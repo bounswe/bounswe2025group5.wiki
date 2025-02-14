@@ -4,8 +4,6 @@ This place is for CMPE352 group 5 project's information for this semester!
 You can find any information about the team here!
 ## Team Members
 
-<details>
-
   - [Uygar Apan](Uygar-Apan)
   - [Abdurrahman Arslan](Abdurrahman-Arslan)
   - [Serdar Bahar](Serdar-Bahar)
@@ -18,4 +16,3 @@ You can find any information about the team here!
   - [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
   - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
 
-</details>
