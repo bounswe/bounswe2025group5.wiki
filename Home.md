@@ -5,7 +5,6 @@ You can find any information about the team here!
 ## Team Members
 
 <details>
-  <summary>Click to view team members</summary>
   - [Uygar Apan](Uygar-Apan)  
   - [Abdurrahman Arslan](Abdurrahman-Arslan)  
   - [Serdar Bahar](Serdar-Bahar)  
