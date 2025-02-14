@@ -21,7 +21,7 @@
 </details>
 
 ## ✍️ Meeting Notes
-- [Meeting Notes Template](Meeting-Notes-Template)
+
 <details>
   <summary>📌 Meeting Notes of Project</summary>
 
