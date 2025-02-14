@@ -1,0 +1,30 @@
+🏠 [Home](Home)
+
+📑 [Communication Plan](Communication-Plan)
+
+## 🚀 Team Members
+<details>
+  <summary>📌 Team Members</summary>
+
+  - [Uygar Apan](Uygar-Apan)
+  - [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [Serdar Bahar](Serdar-Bahar)
+  - [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
+  - [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
+  - [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
+  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+
+</details>
+
+## ✍️ Meeting Notes
+- [Meeting Notes Template](Meeting-Notes-Template)
+<details>
+  <summary>📌 Meeting Notes of Project</summary>
+
+  - [Meeting 1 -(14.02.2025)](Meeting-1-of-451)
+
+</details>
