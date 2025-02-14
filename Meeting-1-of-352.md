@@ -1,5 +1,6 @@
 # Meeting Notes - [14.02.2025]
-
+Duration: 90 minutes
+Location: Zoom
 ## Participants
 - [Uygar Apan](Uygar-Apan)
 - [Abdurrahman Arslan](Abdurrahman-Arslan)
