@@ -1,4 +1,4 @@
-# Senior Computer Engineering and Industrial Engineering Student at Boğaziçi University
+Senior Computer Engineering and Industrial Engineering Student at Boğaziçi University
 
 ## Programming Languages
 - Python
