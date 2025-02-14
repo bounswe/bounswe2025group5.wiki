@@ -25,6 +25,6 @@
 <details>
   <summary>📌 Meeting Notes of Project</summary>
 
-  - [Meeting 1 -(14.02.2025)](Meeting-1-of-451)
+  - [Meeting 1 -(14.02.2025)](Meeting-1-of-352)
 
 </details>
