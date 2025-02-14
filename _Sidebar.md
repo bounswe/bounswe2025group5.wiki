@@ -4,7 +4,7 @@
 
 ## 🚀 Team Members
 <details>
-  <summary>📌 Team Members</summary>
+  <summary>📌 Team Members </summary>
 
   - [Uygar Apan](Uygar-Apan)
   - [Abdurrahman Arslan](Abdurrahman-Arslan)
