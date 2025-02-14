@@ -5,15 +5,15 @@ You can find any information about the team here!
 ## Team Members
 
 <details>
-  - [Uygar Apan](Uygar-Apan)  
-  - [Abdurrahman Arslan](Abdurrahman-Arslan)  
-  - [Serdar Bahar](Serdar-Bahar)  
-  - [Ahmet Mert Balcı](Ahmet-Mert-Balcı)  
-  - [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)  
-  - [Abdülkerim Kasar](Abdülkerim-Kasar)  
-  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)  
-  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)  
-  - [Yüksel Eren Şen](Yüksel-Eren-Şen)  
-  - [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)  
-  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+- [Uygar Apan](Uygar-Apan.md)  
+- [Abdurrahman Arslan](Abdurrahman-Arslan.md)  
+- [Serdar Bahar](Serdar-Bahar.md)  
+- [Ahmet Mert Balcı](Ahmet-Mert-Balcı.md)  
+- [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit.md)  
+- [Abdülkerim Kasar](Abdülkerim-Kasar.md)  
+- [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz.md)  
+- [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı.md)  
+- [Yüksel Eren Şen](Yüksel-Eren-Şen.md)  
+- [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi.md)  
+- [Osman Yusuf Tosun](Osman-Yusuf-Tosun.md)
 </details>
