@@ -28,3 +28,12 @@
   - [Meeting 1 -(14.02.2025)](Meeting-1-of-352)
 
 </details>
+
+## :books: Resources
+
+<details>
+  <summary>📌 Resources Used During the Project</summary>
+
+  - [Markdown Documentation](https://www.markdownguide.org/)
+  - [GitHub Documentation](https://docs.github.com/en)
+</details>
