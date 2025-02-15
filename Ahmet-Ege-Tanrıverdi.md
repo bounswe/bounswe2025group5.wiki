@@ -6,9 +6,9 @@ Hi, I'm Ege Tanriverdi. I am a junior Electrical and Electronics Engineering stu
 
 # Skills and Interests
 
-- ** Programming Languages:  Python, C++, JavaScript, MatLab **
-- ** Systems and Tools: Linux, Bash, Git, HuggingFace **
-- ** Interests: Optimization Theory, Information Theory, Deep Learning
+- **Programming Languages:  Python, C++, JavaScript, MatLab**
+- **Systems and Tools: Linux, Bash, Git, HuggingFace**
+- **Interests: Optimization Theory, Information Theory, Deep Learning**
 
 ---
 
