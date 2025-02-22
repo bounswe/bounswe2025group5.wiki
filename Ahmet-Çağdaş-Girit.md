@@ -8,6 +8,7 @@ Proficient in:
 * Java
 * x86 assembly , RISC_V assembly
 * VHDL
+* HTML
 
 ## Contact
 * Email - ahmetcagdasgirit@gmail.com
