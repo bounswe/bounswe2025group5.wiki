@@ -13,7 +13,7 @@ Location: Zoom
 
 ## Agenda
 1. Issue Labels
-2. Introduce Yourselves
+2. Introduce Ourselves
 3. Meeting Notes
 4. Task Sharing
 
@@ -27,16 +27,16 @@ Location: Zoom
 
 ## Action Items
 1. **Introduce Yourself Issue and Wiki Page** – Responsible: Every Team Member  
-   Deadline: 16.02.2026
+   Deadline: 16.02.2025
 
 2. **Meeting Notes Template and Creation** – Responsible: Cengiz Bilal Sarı, Osman Yusuf Tosun  
-   Deadline: 16.02.2026
+   Deadline: 16.02.2025
 
 3. **Resources Page** – Responsible: Ahmet Ege Tanrıverdi  
-   Deadline: 16.02.2026
+   Deadline: 16.02.2025
 
 4. **Communication Plan** – Responsible: Abdülkerim Kasar  
-   Deadline: 16.02.2026
+   Deadline: 16.02.2025
 
 5. **Home Page and Sidebar** – Responsible: Cengiz Bilal Sarı  
-   Deadline: 16.02.2026
+   Deadline: 16.02.2025
