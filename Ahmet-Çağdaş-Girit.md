@@ -6,6 +6,7 @@ Proficient in:
 * Python
 * C/C++
 * Java
+* Javascript
 * x86 assembly , RISC_V assembly
 * VHDL
 * HTML
