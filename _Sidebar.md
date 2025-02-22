@@ -38,3 +38,5 @@
   - [Markdown Documentation](https://www.markdownguide.org/)
   - [GitHub Documentation](https://docs.github.com/en)
 </details>
+
+## :mag: Research
