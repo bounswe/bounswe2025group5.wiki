@@ -37,7 +37,7 @@
   - [Requirements](Requirements)
   - [Scenarios](Scenarios)
   - [Elicitation Questions](ElicitationQuestions)
-<details>
+</details>
 
 ## :books: Resources
 
