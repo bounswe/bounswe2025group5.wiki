@@ -7,16 +7,17 @@
 📝 Note Taker: TBA  
 
 ## 👥 Attendees:
-- [ ] Sezer Çot  
-- [ ] Ersel Çanaklı  
-- [ ] Onur Çerli  
-- [ ] Eren Dönmez  
-- [ ] Yekta Eren Ercul  
-- [ ] Dağhan Erdönmez  
-- [ ] Oğuz Kağnıcı  
-- [ ] Muhammed Şamil Kurt  
-- [ ] Deniz Ulaş Poyraz  
-- [ ] Ceylanberk Tola  
+  - [ ] Uygar Apan
+  - [ ] Abdurrahman Arslan
+  - [ ] Serdar Bahar
+  - [ ] Ahmet Mert Balcı
+  - [ ] Ahmet Çağdaş Girit
+  - [ ] Abdülkerim Kasar 
+  - [ ] Yusuf Onur Öksüz
+  - [ ] Cengiz Bilal Sarı
+  - [ ] Yüksel Eren Şen
+  - [ ] Ahmet Ege Tanrıverdi
+  - [ ] Osman Yusuf Tosun
 
 ## Agenda
 -  
