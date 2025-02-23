@@ -30,7 +30,7 @@ Since its release, Git has become the **industry standard** for version control,
 
 ## Branching
 
-## Rebasing and Merging
+## Rebasing,Merging and Squash
 ### Merging 
 
 Merging in Git is a method used to **combine changes from different branches** into a single branch. It typically involves integrating changes from a feature branch into the main branch (e.g., `main` or `develop`).
