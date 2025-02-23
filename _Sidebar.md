@@ -30,6 +30,14 @@
 
 </details>
 
+##  Project
+
+<details>
+  <summary>📌 Project Requirements, Scenarios, Elicitation Questions</summary>
+
+  - [Requirements](Requirements)
+  - [Scenarios](Scenarios)
+  - [Elicitation Questions](ElicitationQuestions)
 ## :books: Resources
 
 <details>
@@ -47,6 +55,7 @@
   - [Git as VCM](Git-as-VCM)
 
 </details>
+
 
 ## Templates
 
