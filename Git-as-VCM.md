@@ -30,7 +30,37 @@ Since its release, Git has become the **industry standard** for version control,
 
 ## Branching
 
-## Rebasing Merging
+## Rebasing and Merging
+### Merging 
+
+Merging in Git is a method used to **combine changes from different branches** into a single branch. It typically involves integrating changes from a feature branch into the main branch (e.g., `main` or `develop`).
+When you perform a merge, Git creates a **merge commit**, which ties together the histories of both branches. This allows you to preserve the changes from both branches while maintaining a linear project history.
+A merge stops if there’s a **conflict that cannot be resolved automatically** or if the `--no-commit` option was provided when initiating the merge.  
+
+At this point, you can:  
+
+- 
+  ```bash
+  git merge --abort
+  git merge --continue
+
+git merge --abort will abort the merge process and try to reconstruct the pre-merge state. However, if there were uncommitted changes when the merge started (and especially if those changes were further modified after the merge was started), git merge --abort will in some cases be unable to reconstruct the original (pre-merge) changes. 
+
+### Rebasing  
+Rebasing is an alternative to merging that rewrites the commit history by applying changes from one branch on top of another. Instead of merging two branches and preserving their history, rebasing takes the changes from the source branch and replays them onto the target branch as if they were developed there. This results in a cleaner, linear history without extra merge commits.   
+The command `git rebase <branch>` moves the current branch’s commits on top of the specified branch, one by one. While rebasing makes the commit history more readable, it can be dangerous when working with shared branches, as it rewrites commit hashes and can cause issues if not handled properly. To avoid conflicts, developers often use `interactive rebase` (`git rebase -i`) to edit, squash, or reorder commits before applying them.  
+
+### When to Use Merging vs. Rebasing  
+Merging is generally preferred for preserving a complete history of development, especially in collaborative projects where multiple developers contribute simultaneously. It ensures that every branch’s work is recorded as it originally happened. Rebasing, on the other hand, is useful for maintaining a clean history, particularly in personal or feature branches before merging into the main branch. A common workflow is to rebase a feature branch onto the latest version of the main branch (`git rebase main`) before merging it back, ensuring a clean history while avoiding unnecessary merge commits.  
+
+### What is Squash in Git?  
+Commits can be combined into a single commits by squashing. Squashing can be done as part of a merge or rebase operation (--squash flag), in which case it's often called a squash-merge or a squash-rebase.
+
+### Benefits of Squash?  
+- **Cleaner commit history:** Instead of having multiple small commits (e.g., typo fixes, debug prints), you can consolidate them into meaningful commits.  
+- **Simplifies rollback:** A single, well-structured commit is easier to revert if needed.  
+
+
 
 ## Commands
 The commands listed below form the backbone of everyday Git operations and are essential for both beginners and experienced
