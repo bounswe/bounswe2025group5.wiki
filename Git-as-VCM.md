@@ -30,14 +30,35 @@ Since its release, Git has become the **industry standard** for version control,
 
 ## Branching
 
-## Rebasing,Merging and Squash
+## Rebasing, Merging and Squash
 ### Merging 
 
 Merging in Git is a method used to **combine changes from different branches** into a single branch. It typically involves integrating changes from a feature branch into the main branch (e.g., `main` or `develop`).
-When you perform a merge, Git creates a **merge commit**, which ties together the histories of both branches. This allows you to preserve the changes from both branches while maintaining a linear project history.
-A merge stops if there’s a **conflict that cannot be resolved automatically** or if the `--no-commit` option was provided when initiating the merge.  
 
-At this point, you can:  
+When you perform a merge, Git creates a **merge commit**, which ties together the histories of both branches. The newly created **merge commit** has two parent commits, the commit of the current branch and the commit from the branch being merged. This allows you to preserve the changes from both branches, maintaining a clear distinction between different lines of development.
+
+To merge current branch, say "feature", into a stable branch, say "main", use the following command, while in branch "feature":
+
+- 
+  ```bash
+  git merge main
+
+This action will result in the following branch history:
+
+- 
+  ```bash
+  * Merge commit
+  |\
+  | * Commit Feature-N
+  | * ...
+  | * Commit Feature-M
+  |/
+  * Commit Main-M
+  * ...
+
+Note that **merge commit** has two parent commits, therefore creating a nonlinear branch history.
+
+A merge stops if there’s a **conflict that cannot be resolved automatically** or if the `--no-commit` option was provided when initiating the merge. At this point, you can:  
 
 - 
   ```bash
@@ -46,17 +67,48 @@ At this point, you can:
 
 git merge --abort will abort the merge process and try to reconstruct the pre-merge state. However, if there were uncommitted changes when the merge started (and especially if those changes were further modified after the merge was started), git merge --abort will in some cases be unable to reconstruct the original (pre-merge) changes. 
 
+#### Other useful merge flags
+
+1. --no-ff: Ensures a merge commit is created even if a fast-forward merge is possible. (A fast-forward merge in Git occurs when the branch being merged is strictly ahead of the current branch, meaning no new commits have been made on the target branch since branching point. In this case, a merge commit is **not** created.)
+2. --ff-only: Only allows fast-forward merges, fails otherwise.
+3. --no-commit: Merges the changes but does not create an automatic commit.
+4. -X theirs / -X ours: Specifies how to resolve merge conflicts automatically. "-X theirs" prefers the incoming branch's changes, vice versa.
+
 ### Rebasing  
-Rebasing is an alternative to merging that rewrites the commit history by applying changes from one branch on top of another. Instead of merging two branches and preserving their history, rebasing takes the changes from the source branch and replays them onto the target branch as if they were developed there. This results in a cleaner, linear history without extra merge commits.   
-The command `git rebase <branch>` moves the current branch’s commits on top of the specified branch, one by one. While rebasing makes the commit history more readable, it can be dangerous when working with shared branches, as it rewrites commit hashes and can cause issues if not handled properly. To avoid conflicts, developers often use `interactive rebase` (`git rebase -i`) to edit, squash, or reorder commits before applying them.  
+Rebasing is an alternative to merging that rewrites the commit history by applying changes from one branch on top of another. Instead of merging two branches and preserving their history, rebasing takes the changes from the source branch and replays them onto the target branch as if they were developed there. This results in a cleaner, **linear** history without extra merge commits.
+
+While rebasing makes the commit history more readable, it can be dangerous when working with shared branches, as it rewrites commit hashes and can cause issues if not handled properly. To avoid conflicts, developers often use `interactive rebase` (`git rebase -i`) to edit, squash, or reorder commits before applying them.  
+
+To rebase current branch, say "feature", into a stable branch, say "main", use the following command, while in branch "feature":
+
+- 
+  ```bash
+  git rebase main
+
+This action will result in the following branch history:
+
+- 
+  ```bash
+  * Commit Feature-N
+  * ...
+  * Commit Feature-M
+  * Commit Main-M
+  * ...
+
+#### Useful rebase flags
+
+1. --interactive: Explained above.
+2. --rebase-merges: Retains merge commits instead of flattening history.
+3. --continue, abort, skip
+
 
 ### When to Use Merging vs. Rebasing  
 Merging is generally preferred for preserving a complete history of development, especially in collaborative projects where multiple developers contribute simultaneously. It ensures that every branch’s work is recorded as it originally happened. Rebasing, on the other hand, is useful for maintaining a clean history, particularly in personal or feature branches before merging into the main branch. A common workflow is to rebase a feature branch onto the latest version of the main branch (`git rebase main`) before merging it back, ensuring a clean history while avoiding unnecessary merge commits.  
 
-### What is Squash in Git?  
+### Squash
 Commits can be combined into a single commits by squashing. Squashing can be done as part of a merge or rebase operation (--squash flag), in which case it's often called a squash-merge or a squash-rebase.
 
-### Benefits of Squash?  
+### Benefits of Squash
 - **Cleaner commit history:** Instead of having multiple small commits (e.g., typo fixes, debug prints), you can consolidate them into meaningful commits.  
 - **Simplifies rollback:** A single, well-structured commit is easier to revert if needed.  
 
