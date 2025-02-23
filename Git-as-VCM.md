@@ -112,7 +112,7 @@ Commits can be combined into a single commits by squashing. Squashing can be don
 - **Cleaner commit history:** Instead of having multiple small commits (e.g., typo fixes, debug prints), you can consolidate them into meaningful commits.  
 - **Simplifies rollback:** A single, well-structured commit is easier to revert if needed.  
 
-
+#### ℹ️ Sources: [3](https://docs.github.com/en)
 
 ## Commands
 The commands listed below form the backbone of everyday Git operations and are essential for both beginners and experienced
