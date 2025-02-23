@@ -31,13 +31,14 @@
 </details>
 
 ##  Project
-
 <details>
   <summary>📌 Project Requirements, Scenarios, Elicitation Questions</summary>
 
   - [Requirements](Requirements)
   - [Scenarios](Scenarios)
   - [Elicitation Questions](ElicitationQuestions)
+<details>
+
 ## :books: Resources
 
 <details>
