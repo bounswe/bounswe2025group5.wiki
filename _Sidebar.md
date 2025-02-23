@@ -47,3 +47,12 @@
   - [Git as VCM](Git-as-VCM)
 
 </details>
+
+## Templates
+
+<details>
+  <summary>📌 Templates </summary>
+
+  - [Meeting Notes Template](Meeting-notes-template)
+
+</details>
