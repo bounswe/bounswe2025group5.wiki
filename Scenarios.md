@@ -9,7 +9,7 @@ He does not care about the other motivational features or socialization in the a
 ### System features that Ahmet will utilize:
 
 #### Goal Creation:
-Ahmet opened the app and saw the easy interface for creating goals as part of the app. He directly clicked it and set some self-created goals for himself, like a to-do list. He realized that there were some default titles for the goals. He selected "waste reduction for plastic" from the list and targeted to reduce his plastic consumption by 80% in the next 6 months.
+Ahmet opened the app and saw the easy interface for creating goals as part of the app. He directly clicked it and set some self-created goals for himself, like a to-do list. He realized that there were some default titles for the goals, but he wanted to create his own goal and he added "waste reduction for plastic" to the goal list and targeted to reduce his plastic consumption by 80% in the next 6 months.
 
 #### Tracking Enhancement:
 Each week, he purchased some plastic products, and he put his information on the website every weekend. The app visualized his waste production to him. After each week, he saw how much he was allowed to buy plastics and he restricted himself from buying much more than that.
