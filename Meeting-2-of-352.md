@@ -1,12 +1,12 @@
-# Meeting Notes - [20.02.2025]
+## Meeting 2 
 
+## Details
+📅 Date: 20/02/2025  
+📍 Location: Zoom  
+🕐 Duration: 20.00 - 21.40  
+📝 Note Taker: Abdülkerim Kasar  
 
-
-Duration: 110 minutes
-
-Location: Zoom
-
-## Attendance Sheet
+## 👥 Attendees
   - [X] [Uygar Apan](Uygar-Apan)
   - [X] [Abdurrahman Arslan](Abdurrahman-Arslan)
   - [X] [Serdar Bahar](Serdar-Bahar)
@@ -27,7 +27,7 @@ Location: Zoom
 4. Task allocation and sharing.
 
 
-## Discussion Items
+## Discussion 
 
 - We evaluated the project candidates from Moodle, actively discussed whether based on what we want to do as a group 
 - After discussing each project, we took a vote. We discussed most two voted projects a little more. Raised feasibility concerns.
