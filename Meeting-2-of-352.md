@@ -36,11 +36,6 @@ Location: Zoom
 - We distributed tasks.
 
 ## Action Items
-
-
-## Action Item
-
-## Action Items
 | # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
 |--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
 | 1      |           | Git documentation                                     | Every Team Member                                                | 26.02.2025  |
