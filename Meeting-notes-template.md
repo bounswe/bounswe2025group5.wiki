@@ -1,9 +1,9 @@
-# MEETING
+## MEETING 
 
 ## Details
 📅 Date: XX/XX/2024  
-📍 Location: Discord  
-🕐 Duration: 20.00 - 21.00  
+📍 Location: XXXX  
+🕐 Duration: 20.00 - 21.40  
 📝 Note Taker: TBA  
 
 ## 👥 Attendees:
@@ -31,6 +31,6 @@
 -  
 
 ## Action Items
-| #  | Details  | Assignee(s)  |
-|----|---------|-------------|
-| 1  | Details | Assignee    |
+| #  | Details  | Assignee(s)  | Deadline |
+|----|---------|-------------|----------|
+| 1  | Details | Assignee    | Deadline |
