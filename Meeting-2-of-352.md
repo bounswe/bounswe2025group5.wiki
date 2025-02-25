@@ -39,19 +39,19 @@
 | # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
 |--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
 | 1      |           | Git documentation                                     | Every Team Member                                                | 26.02.2025  |
-|       | 1.1       | Introduction & History                                | Abdurrahman Arslan                                               |             |
-|       | 1.2       | Commands                                              | Yusuf Onur Öksüz, Ahmet Ege Tanrıverdi                             |             |
-|       | 1.3       | Rebasing & Merging                                    | Serdar Bahar, Cengiz Bilal Sarı                                   |             |
-|       | 1.4       | Branching                                             | Ahmet Mert Balcı, Abdülkerim Kasar                                 |             |
-|       | 1.5       | Key Concepts                                          | Ahmet Çağdaş Girit, Osman Yusuf Tosun                              |             |
+|       | 1.1       | Introduction & History                                | Abdurrahman Arslan                                               |      "       |
+|       | 1.2       | Commands                                              | Yusuf Onur Öksüz, Ahmet Ege Tanrıverdi                             |    "         |
+|       | 1.3       | Rebasing & Merging                                    | Serdar Bahar, Cengiz Bilal Sarı                                   |      "       |
+|       | 1.4       | Branching                                             | Ahmet Mert Balcı, Abdülkerim Kasar                                 |      "       |
+|       | 1.5       | Key Concepts                                          | Ahmet Çağdaş Girit, Osman Yusuf Tosun                              |      "      |
 | 2      |           | Issue Template Bug Report                             | Ahmet Çağdaş Girit                                               | 22.02.2025  |
 | 3      |           | Issue Template Document Update                        | Yusuf Onur Öksüz                                                 | 23.02.2025  |
 | 4      |           | Meeting Templates                                     | Osman Yusuf Tosun                                                | 23.02.2025  |
 | 5      |           | Meeting Notes Keeping and Uploading                   | Abdülkerim Kasar                                                 | 25.02.2025  |
 | 6      |           | Project Concepts Tasks                                | Every Team Member                                                 | 26.02.2025  |
-|       | 6.1       | Functional Requirements                               | Osman Yusuf Tosun, Ahmet Ege Tanrıverdi                             |             |
-|       | 6.2       | Non-functional Requirements                           | Yusuf Onur Öksüz, Ahmet Mert Balcı                                  |             |
-|       | 6.3       | Reviewer                                              | Yüksel Eren Şen, Uygar Apan                                         |             |
-|       | 6.4       | Scenario 1,2                                          | Cengiz Bilal Sarı                                                |             |
-|       | 6.5       | Scenario 3,4                                          | Abdurrahman Arslan                                               |             |
-|       | 6.6       | Elicitation Questions                                 | Ahmet Çağdaş Girit, Serdar Bahar, Abdülkerim Kasar                   |             |
+|       | 6.1       | Functional Requirements                               | Osman Yusuf Tosun, Ahmet Ege Tanrıverdi                             |     "       |
+|       | 6.2       | Non-functional Requirements                           | Yusuf Onur Öksüz, Ahmet Mert Balcı                                  |     "       |
+|       | 6.3       | Reviewer                                              | Yüksel Eren Şen, Uygar Apan                                         |     "       |
+|       | 6.4       | Scenario 1,2                                          | Cengiz Bilal Sarı                                                |        "    |
+|       | 6.5       | Scenario 3,4                                          | Abdurrahman Arslan                                               |        "    |
+|       | 6.6       | Elicitation Questions                                 | Ahmet Çağdaş Girit, Serdar Bahar, Abdülkerim Kasar                   |    "        |
