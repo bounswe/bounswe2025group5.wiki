@@ -5,16 +5,16 @@
 - What input methods should be available for users to log their waste reduction progress? (e.g., manual entry, barcode scanning, photo uploads)
 - How frequently should users update their progress?
 
-## Gamification
+## Gamification
 - What types of incentives or rewards would motivate users to participate?
 - Should there be different levels or badges based on achievements?
 - How should leaderboard rankings be determined (e.g., points, percentage of waste reduced)?
 
-## User Experience
+## User Experience
 - Is it possible to connect with external data sources (e.g., municipal recycling programs, IoT devices) to enhance user experience?
 - Would push notifications or reminders help users stay engaged?
 
-## Technical Considerations
+## Technical Considerations
 - What data privacy concerns do users have regarding their waste tracking information?
 
 ## Platform Availability
