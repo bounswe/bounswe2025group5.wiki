@@ -28,6 +28,48 @@ Since its release, Git has become the **industry standard** for version control,
 
 ## Key Concepts
 
+Git is a distributed version control system that helps track changes in source code and collaborate with others. Here are the key concepts:
+
+### 1. Repository (Repo)
+A repository is a storage space where your project’s files and their revision history are kept.
+It can be local (on your machine) or remote (on platforms like GitHub, GitLab).
+### 2. Commit
+It's a snapshot of changes in the repository.
+Each commit has a unique ID (SHA) and a message describing the changes.
+### 3. Branch
+Each brach is a separate line of development.
+The default branch is usually main or master.
+Allows working on new features without affecting the main codebase.
+### 4. Merge
+Combines changes from different branches into one.
+Can be a fast-forward (simple move) or merge commit (new commit combining histories).
+### 5. Pull and Push
+These are two functions of git that enables developers to transfer files from remote to local and vice versa.
+- git pull: Fetches and integrates changes from a remote repository to your local repo.
+- git push: Sends your committed changes to a remote repository.
+### 6. Clone and Fork
+These two functions of the git allow developers to copy some other repo and store it either localy or remotely.
+- git clone: Creates a copy of a remote repository on your local machine.
+- Fork: Creates a personal copy of someone else’s repo on a hosting platform like GitHub. Note that this isn't a git command and cannot be used from the terminal.
+### 7. Staging Area (Index)
+A temporary space where changes are prepared before committing.
+- git add: moves files to the staging area.
+### 8. Working Directory
+The local directory where you make changes to files.
+Untracked, modified, or staged files exist here before committing.
+### 9. Remote Repository
+A version of your repository stored on a server (e.g., GitHub, GitLab, Bitbucket).
+Used for collaboration and backup.
+### 10. Rebase and Cherry-Pick
+- git rebase: Moves or integrates commits onto another branch, rewriting commit history.
+- git cherry-pick: Applies a specific commit from one branch to another.
+### 11. Checkout and Reset
+- git checkout: Switches between branches or restores files.
+- git reset: Undoes changes, moving the branch pointer back in history.
+### 12. Tagging
+Used to mark important commits (e.g., release versions).
+- git tag v1.0 creates a tag named v1.0
+
 ## Branching
 
 Branching is a fundamental and essential feature in Git that allows you to create independent lines of development within your repository. It allows you to split off from the main line of development and work on changes separately without affecting the original codebase. 
