@@ -9,7 +9,7 @@
 - How frequently should users update their progress?
 
 ## Gamification
--In terms of social engagement, should users be able to comment on, like, or share eco-friendly tips and product recommendations, and how should this feedback be managed?
+- In terms of social engagement, should users be able to comment on, like, or share eco-friendly tips and product recommendations, and how should this feedback be managed?
 - What types of incentives or rewards would motivate users to participate?
 - Should there be different levels or badges based on achievements?
 - How should leaderboard rankings be determined (e.g., points, percentage of waste reduced)?
