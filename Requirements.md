@@ -1,4 +1,42 @@
 # Functional Requirements 
+
+### 1.1 User Requirements
+
+#### 1.1.1 Account Requirements
+1.1.1.1 Users shall be able to register for the system using an email and password.  
+1.1.1.2 Registered users shall be able to log in to the system with valid credentials.  
+1.1.1.3 Registered users shall be able to reset their passwords via an email verification link.  
+1.1.1.4 Registered users shall be able to delete their accounts, removing all associated data.  
+1.1.1.5 Registered users shall be able to log out from the system.  
+1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.  
+1.1.1.7 Registered users shall be able to edit their profile, including username and goals.  
+1.1.1.8 Registered users shall be able to set and update their waste reduction goals in kilograms per week.  
+1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
+
+#### 1.1.2 Waste Tracking Requirements
+1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
+1.1.2.2 The system shall generate weekly and monthly visual reports summarizing waste data.  
+1.1.2.3 Users shall be able to categorize waste into at least five predefined types (e.g., plastic, organic, paper, metal, glass).  
+1.1.2.4 Users shall be able to view historical waste data for at least the past 12 months.  
+1.1.2.5 The system shall calculate and display the percentage reduction in waste over time.  
+
+#### 1.1.3 Gamification and Challenges
+1.1.3.1 Users shall be able to join community sustainability challenges with a defined start and end date.  
+1.1.3.2 The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.  
+1.1.3.3 Users shall be able to earn points for logging waste reduction, with 10 points awarded per 500 grams reduced.  
+1.1.3.4 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).  
+
+
+### 1.2 System Requirements
+
+#### 1.2.1 Performance and Storage
+1.2.1.1 The system shall support at least 10,000 concurrent users.  
+1.2.1.2 User data, including waste logs and progress reports, shall be stored for a minimum of 3 years.  
+1.2.1.3 The system shall process and update waste reduction analytics within 5 seconds after new data entry.  
+
+
+
+
 # Non-Functional Requirements
 
 ## 1. Performance Requirements
