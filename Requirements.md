@@ -1,4 +1,6 @@
-# Functional Requirements 
+# 🎨 Glossary
+
+# ⚙️ Functional Requirements 
 
 ### 1.1 User Requirements
 
@@ -55,7 +57,7 @@
 1.2.4.1 The system shall support text, image, and link attachments in shared posts.  
 1.2.4.1 The system shall include tagging and categorization features to help organize content by sustainability topics.  
 
-# Non-Functional Requirements
+# ⚡ Non-Functional Requirements
 
 #### 2.1 Performance Requirements
 2.1.1 Concurrent Users Handling: The platform should efficiently handle at least **1000 concurrent users** without performance degradation.  
