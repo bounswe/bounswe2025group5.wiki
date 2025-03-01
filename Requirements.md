@@ -10,21 +10,34 @@
 1.1.1.5 Registered users shall be able to log out from the system.  
 1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.  
 1.1.1.7 Registered users shall be able to edit their profile, including username and goals.  
-1.1.1.8 Registered users shall be able to set and update their waste reduction goals in kilograms per week.  
+1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
 
 #### 1.1.2 Waste Tracking Requirements
 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
 1.1.2.2 The system shall generate weekly and monthly visual reports summarizing waste data.  
-1.1.2.3 Users shall be able to categorize waste into at least five predefined types (e.g., plastic, organic, paper, metal, glass).  
-1.1.2.4 Users shall be able to view historical waste data for at least the past 12 months.  
+1.1.2.3 Registered users shall be able to categorize waste into at least five predefined types (e.g., plastic, organic, paper, metal, glass).  
+1.1.2.4 Registered users shall be able to view historical waste data for at least the past 12 months.  
 1.1.2.5 The system shall calculate and display the percentage reduction in waste over time.  
 
-#### 1.1.3 Gamification and Challenges
-1.1.3.1 Users shall be able to join community sustainability challenges with a defined start and end date.  
-1.1.3.2 The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.  
-1.1.3.3 Users shall be able to earn points for logging waste reduction, with 10 points awarded per 500 grams reduced.  
-1.1.3.4 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).  
+#### 1.1.3 Gamification and Challenge Requirements
+1.1.3.1 Registered users shall be able to join community sustainability challenges with a defined start and end date.  
+1.1.3.2 The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.   
+1.1.3.3 Registered users shall be able to earn points for logging waste reduction, with 10 points awarded per 500 grams reduced.   
+1.1.3.4 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).   
+
+#### 1.1.4 Post Requirements
+1.1.4.1 Registered users shall be able to create and share posts containing tips, eco-friendly product recommendations, and stories.  
+1.1.4.2 The system shall support text, image, and link attachments in shared posts.  
+1.1.4.3 The system shall include tagging and categorization features to help organize content by sustainability topics.  
+1.1.4.4 Registered users shall be able to delete their own posts.  
+
+
+#### 1.1.5 Incentive and Reward Requirements
+1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
+1.1.5.2 The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)  
+1.1.5.3 Registered users shall be able to view their points balance and transaction history.  
+1.1.5.4 Registered users shall be able to redeem rewards through a confirmation process.  
 
 
 ### 1.2 System Requirements
@@ -33,8 +46,6 @@
 1.2.1.1 The system shall support at least 10,000 concurrent users.  
 1.2.1.2 User data, including waste logs and progress reports, shall be stored for a minimum of 3 years.  
 1.2.1.3 The system shall process and update waste reduction analytics within 5 seconds after new data entry.  
-
-
 
 
 # Non-Functional Requirements
