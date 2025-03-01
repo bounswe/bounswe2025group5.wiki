@@ -55,7 +55,7 @@
   <summary>📌 Research Documentations </summary>
 
   - [Git as VCM](Git-as-VCM)
-
+  - [Zero-Waste Communities](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)
 </details>
 
 
