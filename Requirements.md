@@ -54,7 +54,8 @@
 
 # ⚡ Non-Functional Requirements
 
-### 2.1 User Experience Requirements
+### 2.1 User Experience Requirements
+
 #### 2.1.1 Performance Requirements
 2.1.1.1 The system shall provide a response time of under 2 seconds for 95% of user actions, including logging waste, viewing leaderboards, and interacting with the community.
 
