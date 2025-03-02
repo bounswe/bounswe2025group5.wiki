@@ -32,6 +32,7 @@
 - After realizing that issues were not being closed after completion, we decided to use the comment section of each issue to request a review from a team member before closing it.
 - After discussing the requirements, we decided to revise the functional and non-functional requirements as a draft and assign the task to more team members.
 - The scenarios were also changed into a draft and will be finalized after completing the requirements.
+- It was decided to use the Discussions page for requirements, scenarios, and elicitation questions so that all team members can actively participate in discussions on these topics.
 - To gain a better understanding of the project, we agreed to research zero-waste communities and similar software solutions.
 - We conducted a vote and selected Tuesday as the meeting day with the client.
 - Task assignments were distributed among team members.
