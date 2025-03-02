@@ -18,9 +18,6 @@ Ahmet installed the app and registered to system in advance.
 3. He entered the values for his waste production into the system via just putting the numbers.
 4. App visualized his production and he saw his production.
 5. He closed the app until entering the next time to log his production.
-### System Postcondition Actions
-1. The system keep its production in the database.
-2. The system provide visual representation of his production.
 
 ### Requirements Covered
  - 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.
@@ -34,21 +31,35 @@ Ahmet installed the app and registered to system in advance.
 ## Scenario 2: Sharing Eco-Friendly Product Recommendations
 
 ### User:
-İrem is a 35-year-old entrepreneur in the sustainability sector. She wants to communicate with other people to enhance her thinking and also provide suggestions to others. She also sells products that contribute to the sustainability of the world. She desires to introduce herself on these platforms.
+İrem is a 35-year-old entrepreneur and also a mother.
+### User Aims: 
+İrem wants her daughter to be careful about the environment. She found this app for her and is trying to use it.
+She provides this app to her daughter for learning new information about waste management.
+### Precondition
+İrem just installed the app.
 
-### System features that İrem will utilize:
 
-#### Searching for Products:
-İrem opened the app and saw the product recommendation part in the interface. She realized that there were suitable products that she had never thought about selling or providing to people. She obtained information about the products, and it was good for her entrepreneurship.
 
-#### Sharing Reviews and Recommendations:
-İrem saw some products that she did not think were good for the environment in the app, but people thought they were great for the environment. She decided to search these products on the internet and then provide true information to people, which was the main aim of her life.
+### Actions
+1. İrem clicked to open the app.
+2. She clicked to log in part and try to sign up to system.
+3. She provides username and password information.
+4. She came to the new page after the creating account.
+5. She were  now in the main screen of the app.
+6. She clicked to profile page and she founds that she can add profile picture.
+7. She put her daughter photo to the app to motivate her.
+8. She log out to the profile since she wants to her daughter log in to the system when first using the app.
+6. She had some jobs to do and she directly clicked the app.
 
-#### Communicating with People:
-After İrem shared her knowledge about the products and general waste management, she received comments on her reviews and socialized with people in these recommendation parts. The app provided rewards to her, which contributed to her fame in the app.
 
-Scenario 3: Amir, the Competitive Eco-Warrior
-Persona
+### Requirements Covered
+1.1.1.1 Users shall be able to register for the system using an email and password.
+1.1.1.2 Registered users shall be able to log in to the system with valid credentials.
+1.1.1.5 Registered users shall be able to log out from the system.
+1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.
+1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.
+
+
 
 ## Scenario 3: Amir, the Competitive Eco-Warrior
 
