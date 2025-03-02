@@ -61,10 +61,11 @@
 #### 2.1 Performance Requirements
 2.1.2 User actions such as logging waste, viewing leaderboards, and interacting with the community should have a response time of under 2 seconds.   
 
-#### 2.2 Usability Requirements
-2.2.1 The platform content should be translatable, enabling communities worldwide to engage with the system effectively. 
-2.2.2 The platform should have an intuitive user interface (UI) that follows UX best practices to minimize user learning curves and accomodate ease of use. 
-2.2.3 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.
+#### 2.2 Usability Requirements  
+2.2.1 The platform content should be translatable, enabling communities worldwide to engage with the system effectively.  
+2.2.2 The platform should have an intuitive user interface (UI) that follows UX best practices to minimize user learning curves and accommodate ease of use.  
+2.2.3 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.  
+
 
 #### 2.3 Scalability Requirements
 2.3.1 The platform should keep in mind that it must be designed for horizontal scalability, enabling the addition of more servers or cloud instances as user demand increases.
