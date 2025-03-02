@@ -31,6 +31,7 @@
 
 - After realizing that issues were not being closed after completion, we decided to use the comment section of each issue to request a review from a team member before closing it.
 - After discussing the requirements, we decided to revise the functional and non-functional requirements as a draft and assign the task to more team members.
+- The scenarios were also changed into a draft and will be finalized after completing the requirements.
 - To gain a better understanding of the project, we agreed to research zero-waste communities and similar software solutions.
 - We conducted a vote and selected Tuesday as the meeting day with the client.
 - Task assignments were distributed among team members.
@@ -39,10 +40,9 @@
 ## Action Items
 | # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
 |--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
-|       | 1       | Functional Requirements                               | Osman Yusuf Tosun, Ahmet Ege Tanrıverdi                             |     "       |
-|       | 6.2       | Non-functional Requirements                           | Yusuf Onur Öksüz, Ahmet Mert Balcı                                  |     "       |
-|       | 6.3       | Reviewer                                              | Yüksel Eren Şen, Uygar Apan                                         |     "       |
-|       | 6.4       | Scenario 1,2                                          | Cengiz Bilal Sarı                                                |        "    |
-|       | 6.5       | Scenario 3,4                                          | Abdurrahman Arslan                                               |        "    |
-|       | 6.6       | Elicitation Questions                                 | Ahmet Çağdaş Girit, Serdar Bahar, Abdülkerim Kasar                   |    "        |
+|       | 1       | Updating functional Requirements                               | Osman Yusuf Tosun, Ahmet Ege Tanrıverdi, Abdülkerim Kasar, Ahmet Çağdaş Girit                            |    02.03.2025       |
+|       | 2       | Updating non-functional Requirements                           | Yusuf Onur Öksüz, Ahmet Mert Balcı, Uygar Apan, Serdar Bahar                                  |     02.03.2025        |
+|       | 3       | Research on zero-waste social circles                                             | Abdülkerim Kasar                                         |     "       |
+|       |4       | Updating scenarios                                         | Cengiz Bilal Sarı, Abdurrahman Arslan                                               |       03.03.2025    |
+
 
