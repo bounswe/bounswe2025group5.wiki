@@ -7,7 +7,7 @@ Ahmet is a 30-year-old doctor. He is a careful person when it comes to his contr
 He does not care about the other motivational features or socialization in the app; he just wants to use the app to keep track of his waste management.
 
 ### Precondition
-Ahmet  just installed the app.
+Ahmet installed the app and registered to system in advance.
 
 
 ### Actions
