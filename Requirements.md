@@ -80,7 +80,6 @@
 2.3.1 User data must be encrypted to prevent unauthorized access and data breaches.  
 2.3.2 The system should use authentication mechanisms to allow users to securely log in via social media or email authentication.  
 2.3.3 The platform must comply with Turkish KVKK, ensuring minimal, accurate data storage and robust security measures to prevent unauthorized access.   
-2.3.4 ??? Different user roles (e.g., administrator, default_user) should have defined permissions to prevent unauthorized actions.   
 
 ### 2.4 Portability & Compatibility Requirements
 2.4.1 The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.\
