@@ -53,11 +53,11 @@ She provides this app to her daughter for learning new information about waste m
 
 
 ### Requirements Covered
-1.1.1.1 Users shall be able to register for the system using an email and password.
-1.1.1.2 Registered users shall be able to log in to the system with valid credentials.
-1.1.1.5 Registered users shall be able to log out from the system.
-1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.
-1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.
+1.1.1.1 Users shall be able to register for the system using an email and password.  
+1.1.1.2 Registered users shall be able to log in to the system with valid credentials.  
+1.1.1.5 Registered users shall be able to log out from the system.  
+1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.  
+1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
 
 
 
