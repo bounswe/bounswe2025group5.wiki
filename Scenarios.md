@@ -6,16 +6,28 @@ Ahmet is a 30-year-old doctor. He is a careful person when it comes to his contr
 ### User Aims: 
 He does not care about the other motivational features or socialization in the app; he just wants to use the app to keep track of his waste management.
 
-### System features that Ahmet will utilize:
+### Precondition
+Ahmet  just installed the app.
 
-#### Goal Creation:
-Ahmet opened the app and saw the easy interface for creating goals as part of the app. He directly clicked it and set some self-created goals for himself, like a to-do list. He realized that there were some default titles for the goals, but he wanted to create his own goal and he added "waste reduction for plastic" to the goal list and targeted to reduce his plastic consumption by 80% in the next 6 months.
 
-#### Tracking Enhancement:
-Each week, he purchased some plastic products, and he put his information on the website every weekend. The app visualized his waste production to him. After each week, he saw how much he was allowed to buy plastics and he restricted himself from buying much more than that.
+### Actions
 
-#### Suggestions:
-After using the app for months, he sometimes could not achieve his goals and needed help with that. He saw the recommendation part of the app and decided to look at that. After seeing individuals' plans for reducing waste, they inspired him, and he started to achieve his goals more easily in this direction.
+1. Ahmet opened the app and saw the interface for creating goals as part of the app while scrolling down. 
+2. He directly clicked it and set some and he saw pre-defined waste production types in the screen.
+3. He clicked and selected plastic to keep track of his plastic production. 
+3. He entered the values for his waste production into the system via just putting the numbers.
+4. App visualized his production and he saw his production.
+5. He closed the app until entering the next time to log his production.
+### System Postcondition Actions
+1. The system keep its production in the database.
+2. The system provide visual representation of his production.
+
+### Requirements Covered
+ - 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.
+- 1.1.2.2 Registered users shall be able to categorize waste into at least five predefined types (e.g., plastic, organic, paper, metal, glass).
+- 1.1.2.3 Registered users shall be able to view historical waste data for at least the past 12 months.
+- 1.2.1.1 The system shall store user data, including waste logs and progress reports for a minimum of 3 years.
+- 1.2.1.2 The system shall process and update waste reduction analytics within 5 seconds after new data entry.
 
 ---
 
