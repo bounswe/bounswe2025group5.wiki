@@ -59,59 +59,69 @@ She provides this app to her daughter for learning new information about waste m
 1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
 
+---
 
+# Scenario 3: Participating in a Community Challenge  
 
-## Scenario 3: Amir, the Competitive Eco-Warrior
+## User:  
+**Mehmet** – A 28-year-old university student passionate about sustainability. He enjoys participating in group activities that motivate him to stay consistent in reducing waste.  
 
-### Persona
-- **Name:** Amir Rahman  
-- **Age:** 28  
-- **Gender:** Male  
-- **Occupation:** Software Engineer  
-- **Location:** Berlin, Germany  
-- **Sustainability Approach:** Loves gamified experiences and visual motivation  
+## User Aims:  
+- Mehmet wants to join a community challenge to stay motivated and track his progress compared to others.  
 
-### Story
-Amir has always been conscious about reducing waste, but he never found an engaging way to track his progress. When he sees the **"Zero Waste Challenge"** app and its **visual leaderboard**, he jumps in, eager to see his improvements over time.
+## Precondition:  
+- Mehmet has already created an account and logged into the app.  
 
-### Use Case Flow
-1. **Exploring the Leaderboard** – He checks his **ranking category** (e.g., "Eco Enthusiast") and sees how much waste he has saved compared to past months.  
-2. **Setting a Personal Goal** – He sets a **new goal**: "Reduce plastic waste by 50% this month."  
-3. **Tracking Progress** – He logs his daily sustainable actions (e.g., using reusable bags, avoiding single-use plastics).  
-4. **Community Engagement** – He browses others' progress updates and shares his own, receiving encouragement.  
-5. **Unlocking Achievements** – Over time, he earns a "Sustainability Pro" badge for consistent effort.  
+## Actions:  
+1. Mehmet opens the app and navigates to the **"Challenges"** section.  
+2. He sees a challenge called **"Plastic-Free Month"** and clicks on it to view details.  
+3. He decides to join and clicks the **"Join Challenge"** button.  
+4. As he logs his waste reductions, the system awards him points based on predefined rules.  
+5. He regularly checks his ranking in the challenge leaderboard.  
+6. At the end of the challenge, he receives a **completion badge**.  
 
-### Features Covered
-✅ Leaderboard (as visual motivation, not strict ranking)  
-✅ Goal setting & tracking  
-✅ Community engagement & sharing  
-✅ Achievement badges  
+## What Can Go Wrong?  
+- He tries to join a challenge, but registration has closed. The system displays a message:  
+  *"This challenge is now closed for new participants."*  
+- If Mehmet logs waste inconsistently, he may not accumulate enough points to rank high on the leaderboard.  
+
+## Terminating Situation:  
+- Mehmet successfully participates in the challenge and earns a **badge**.  
+
+## Requirements Covered:  
+✅ **1.1.3.1** Registered users shall be able to join community sustainability challenges with a defined start and end date.  
+✅ **1.2.3.1** The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.  
+✅ **1.2.3.2** The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).  
 
 ---  
 
-## Scenario 4: Sophia, the Eco-Habit Builder
+# Scenario 4: Redeeming Eco-Friendly Rewards
 
-### Persona
-- **Name:** Sophia Lin  
-- **Age:** 35  
-- **Gender:** Female  
-- **Occupation:** Marketing Manager  
-- **Location:** San Francisco, USA  
-- **Sustainability Approach:** Wants to be eco-friendly but thrives on habit-building motivation  
+## User:
+**Zeynep** is a 40-year-old teacher who has been using the app for three months. She has accumulated points by consistently logging her waste reduction efforts.
 
-### Story
-Sophia wants to adopt an eco-friendly lifestyle, but she struggles to stay consistent. When she learns that the **Zero Waste Challenge** app helps users track their impact with visual progress and motivational milestones, she decides to try it.
+## User Aims:
+- Zeynep wants to redeem her earned points for an eco-friendly product from the rewards catalog.
 
-### Use Case Flow
-1. **Discovering Personal Progress Tracking** – She sees a feature that **visualizes her waste reduction** over time.  
-2. **Daily Engagement** – She logs sustainable actions (e.g., bringing a reusable cup, choosing package-free groceries).  
-3. **Earning Virtual Milestones** – After a week, she earns a **"Waste Warrior" badge** and sees her progress compared to past habits.  
-4. **Community Motivation** – She shares a post about her progress and receives **"Eco Encouragement"** from other users.  
-5. **Long-Term Habit Formation** – Seeing her **waste reduction stats improve**, she stays motivated and sets a **new personal goal.**  
+## Precondition:
+- Zeynep has enough points to redeem a reward.
 
-### Features Covered
-✅ Habit tracking & visual progress  
-✅ Virtual badges & achievements  
-✅ Community encouragement system  
-✅ Goal setting  
+## Actions:
+1. Zeynep opens the app and goes to the **"Rewards"** section.
+2. She browses the available options and finds a reusable water bottle that requires 500 points.
+3. She selects the item and clicks the **"Redeem"** button.
+4. The app asks for confirmation: *"Are you sure you want to redeem this reward for 500 points?"*
+5. She confirms the redemption.
+6. The app deducts 500 points from her balance.
+
+## What Can Go Wrong?
+- Zeynep selects a reward but realizes she does not have enough points. The system displays an error message: *"Insufficient points for this reward."*
+- The reward is out of stock. The system informs her and suggests alternative options.
+
+## Terminating Situation:
+- Zeynep successfully redeems a reusable water bottle, and her points balance is updated.
+
+## Requirements Covered (More Focused Now):
+- ✅ **1.1.5.1** Registered users shall be able to view available eco-friendly rewards.
+- ✅ **1.1.5.3** Registered users shall be able to redeem rewards through a confirmation process.
 
