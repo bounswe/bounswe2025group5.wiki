@@ -49,7 +49,7 @@ She provides this app to her daughter for learning new information about waste m
 6. She clicked to profile page and she founds that she can add profile picture.
 7. She put her daughter photo to the app to motivate her.
 8. She log out to the profile since she wants to her daughter log in to the system when first using the app.
-6. She had some jobs to do and she directly clicked the app.
+6. She had some jobs to do and she directly closed the app.
 
 
 ### Requirements Covered
