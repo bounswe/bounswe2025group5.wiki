@@ -64,7 +64,14 @@ She provides this app to her daughter for learning new information about waste m
 # Scenario 3: Participating in a Community Challenge  
 
 ## User:  
-**Mehmet** – A 28-year-old university student passionate about sustainability. He enjoys participating in group activities that motivate him to stay consistent in reducing waste.  
+
+**Mehmet**  
+
+<img src="https://github.com/user-attachments/assets/6e3748a0-c8bf-4897-bc33-1da27ced9ea1" width="300"/>  
+
+--
+
+A 28-year-old university student passionate about sustainability. He enjoys participating in group activities that motivate him to stay consistent in reducing waste. 
 
 ## User Aims:  
 - Mehmet wants to join a community challenge to stay motivated and track his progress compared to others.  
@@ -98,7 +105,13 @@ She provides this app to her daughter for learning new information about waste m
 # Scenario 4: Redeeming Eco-Friendly Rewards
 
 ## User:
-**Zeynep** is a 40-year-old teacher who has been using the app for three months. She has accumulated points by consistently logging her waste reduction efforts.
+**Zeynep** 
+
+<img src="https://github.com/user-attachments/assets/f0f3b2b5-5cdf-4de5-bed9-b36af769b12b" width="300"/>  
+
+--
+
+is a 40-year-old teacher who has been using the app for three months. She has accumulated points by consistently logging her waste reduction efforts.
 
 ## User Aims:
 - Zeynep wants to redeem her earned points for an eco-friendly product from the rewards catalog.
