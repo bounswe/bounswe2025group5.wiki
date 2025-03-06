@@ -164,3 +164,40 @@ is a 40-year-old teacher who has been using the app for three months. She has ac
 - ✅ **1.1.5.1** Registered users shall be able to view available eco-friendly rewards.
 - ✅ **1.1.5.3** Registered users shall be able to redeem rewards through a confirmation process.
 
+# Scenario 5: Creating and Leading a Community Challenge (Draft)
+
+## User:  
+**Nisa**  
+
+A 32-year-old environmental activist who actively participates in environmental NGOs. She is passionate about influencing people and incentivizing them to adopt waste reduction habits. She discovers that she can create and lead community challenges through the app to engage others in sustainable practices.  
+
+## User Aims:  
+- Nisa wants to start a community challenge, encourage people to participate, and track the collective impact of the participants.  
+
+## Precondition:  
+- Nisa has installed the app, registered, and logged in.  
+
+## Actions:  
+1. Nisa opens the app and navigates to the **"Challenges"** section.  
+2. She clicks on the **"Create a Challenge"** button.  
+3. She enters details for her challenge.
+4. She selects the type of waste participants should track (e.g., plastic, food, paper).  
+5. She sets up a point system to encourage participation (e.g., users earn points for daily logging).  
+6. She clicks **"Create"**, and the challenge is published.  
+7. Nisa shares the challenge link via social media to invite participants.  
+8. As people join, she monitors the leaderboard and collective waste reduction statistics.  
+9. At the end of the challenge, she reviews participants' progress and awards top contributors with achievement badges.  
+
+## What Can Go Wrong?  
+- Nisa might enter an invalid challenge duration (e.g., a past start date), causing an error message.  
+- The challenge may not gain enough participants, leading to low engagement.  
+
+## Terminating Situation:  
+- Nisa successfully creates a challenge, and participants join and track their waste reduction efforts, and the challenge finishes.
+
+## Requirements Covered:  
+- **1.1.3.1** Registered users shall be able to join community sustainability challenges with a defined start and end date.
+- **1.2.3.1** The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.
+- **To be added**
+
+
