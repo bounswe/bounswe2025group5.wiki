@@ -1,6 +1,7 @@
 # 🎨 Glossary
 - **User:** An individual who interacts with the system, either by browsing or engaging with its features; may be registered or unregistered.
 - **Registered User:** A user who has created an account by registering with an email and password, thereby gaining access to additional features such as waste logging, setting goals, and participating in challenges.
+- **Non-registered User:** A user who does not have an account; they can roam in forums and view the profiles of other registered users.
 - **Account:** The credentials and associated data a user creates during registration, enabling them to log in, manage their profile, and access system functionalities.
 - **Profile:** The personal page of a registered user displaying their waste reduction statistics, profile picture, and details such as username and waste reduction goals.
 - **Waste Log:** A daily record where registered users enter the amount of waste they generate, measured with predefined items, grams or kilograms.
