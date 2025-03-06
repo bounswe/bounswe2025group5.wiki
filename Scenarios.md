@@ -63,7 +63,7 @@ She provides this app to her daughter for learning new information about waste m
 6. She clicked to profile page and she founds that she can add profile picture.
 7. She put her daughter photo to the app to motivate her.
 8. She log out to the profile since she wants to her daughter log in to the system when first using the app.
-6. She had some jobs to do and she directly closed the app.
+9. She had some jobs to do and she directly closed the app.
 
 
 ### Requirements Covered
@@ -81,8 +81,12 @@ She provides this app to her daughter for learning new information about waste m
 
 ## Terminating Situation:
 - İrem successfully created her profile and closed the app. 
----
+## Mockup
+<img src="https://github.com/user-attachments/assets/c57ee69b-bf22-4d18-9ddb-03253ee3341f" width="800"  height="800"/>  
 
+
+
+---
 # Scenario 3: Participating in a Community Challenge  
 
 ## User:  
