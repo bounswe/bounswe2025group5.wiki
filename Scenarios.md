@@ -7,7 +7,9 @@ Ahmet is a 30-year-old doctor. He is a careful person when it comes to his contr
 He does not care about the other motivational features or socialization in the app; he just wants to use the app to keep track of his waste management.
 
 ### Precondition
-Ahmet installed the app and registered to system in advance.
+Ahmet installed the app and 
+registered to system in advance.
+
 
 
 ### Actions
@@ -26,7 +28,19 @@ Ahmet installed the app and registered to system in advance.
 - 1.2.1.1 The system shall store user data, including waste logs and progress reports for a minimum of 3 years.
 - 1.2.1.2 The system shall process and update waste reduction analytics within 5 seconds after new data entry.
 
+
+## What Can Go Wrong?
+- While Ahmet was selecting the type he want for the waste management and putting input to the system, he might struggle to put his desired unit since the system may just support pre-defined units (bottle , liters etc) and range.
+
+## Terminating Situation:
+- Ahmet successfully created his goal and put waste logs to it. The system takes care of his data in database.
+
+## Mockup
+<img src="https://github.com/user-attachments/assets/c0365ce9-c1c5-4a25-927e-7770ff9739fa" width="800"  height="800"/>  
+
+
 ---
+
 
 ## Scenario 2: Sharing Eco-Friendly Product Recommendations
 
@@ -59,6 +73,14 @@ She provides this app to her daughter for learning new information about waste m
 1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
 
+
+## What Can Go Wrong?
+- While İrem was registering , İrem might provide some insecure and not suitable password to the system and get error or warning message.
+- She might provide profile photo whose size or file extension is not suitable for the system and take error for that.
+
+
+## Terminating Situation:
+- İrem successfully created her profile and closed the app. 
 ---
 
 # Scenario 3: Participating in a Community Challenge  
