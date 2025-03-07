@@ -30,11 +30,13 @@
 1.1.1.7 Registered users shall be able to edit their profile, including username and goals.  
 1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
+1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts and read the forums, but excludes any interactive or posting capabilities.
 
 #### 1.1.2 Waste Tracking Requirements
 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
 1.1.2.2 Registered users shall be able to categorize waste into at least five predefined types (e.g., plastic, organic, paper, metal, glass).  
-1.1.2.3 Registered users shall be able to view historical waste data for at least the past 12 months.  
+1.1.2.3 Registered users shall be able to view historical waste data for at least the past 12 months. 
+1.1.2.4 Registered users shall be able to visualize historical waste data through charts and bar graphs. 
 
 #### 1.1.3 Gamification and Challenge Requirements
 1.1.3.1 Registered users shall be able to join community sustainability challenges with a defined start and end date.  
@@ -60,7 +62,7 @@
 1.2.2.2 The system shall calculate and display the percentage reduction in waste over time. 
 
 #### 1.2.3 Gamification and Incentive Requirements
-1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.    
+1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed waster reduction goals per user.
 1.2.3.2 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).   
 1.2.3.3 The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)    
 
