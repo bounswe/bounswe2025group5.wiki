@@ -35,7 +35,7 @@
 #### 1.1.2 Waste Tracking Requirements
 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
 1.1.2.2 Registered users shall be able to categorize waste into at least five predefined types (e.g., plastic, organic, paper, metal, glass).  
-1.1.2.3 Registered users shall be able to view historical waste data for at least the past 12 months. 
+1.1.2.3 Registered users shall be able to view historical waste data for at least the past 12 months.   
 1.1.2.4 Registered users shall be able to visualize historical waste data through charts and bar graphs. 
 
 #### 1.1.3 Gamification and Challenge Requirements
