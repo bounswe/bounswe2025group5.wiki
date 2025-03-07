@@ -22,6 +22,7 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 Account Requirements
+
 1.1.1.1 Users shall be able to register for the system using an email, a username and a password.  
 1.1.1.2 Registered users shall be able to log in to the system with valid credentials.  
 1.1.1.3 Registered users shall be able to reset their passwords via an email verification link.  
@@ -31,7 +32,7 @@
 1.1.1.7 Registered users shall be able to edit their profile, including username and goals.  
 1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
-1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts and read the forums, but excludes any interactive or posting capabilities.
+1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts and read the forums, but excludes any interactive or posting capabilities.  
 1.1.1.11 Registered users shall be able to save posts.
 
 #### 1.1.2 Waste Tracking Requirements
@@ -48,7 +49,7 @@
 #### 1.1.4 Post Requirements
 1.1.4.1 Registered users shall be able to create and share posts containing tips, eco-friendly product recommendations, and stories.  
 1.1.4.2 Registered users shall be able to delete their own posts.  
-1.1.4.3 Moderator shall be able to see the reports for a post.
+1.1.4.3 Moderator shall be able to see the reports for a post.  
 1.1.4.4 Moderator shall be able to delete a post if it includes inappropriate words or hate speech.
 
 #### 1.1.5 Incentive and Reward Requirements
@@ -68,7 +69,7 @@
 1.2.2.3 The system shall generate graphs and charts for visualizing waste data.  
 
 #### 1.2.3 Gamification and Incentive Requirements
-1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed waster reduction goals per user.
+1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed waster reduction goals per user.  
 1.2.3.2 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).   
 1.2.3.3 The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)      
 1.2.3.4 The system shall grant the predetermined rewards automatically (if any) to users whenever they level up or achieve a top-three finish in a challenge.     
@@ -82,7 +83,7 @@
 
 #### 1.2.5 Post Requirements 
 1.2.5.1 The system shall support text, image, and link attachments in shared posts.  
-1.2.5.2 The system shall include tagging and categorization features to help organize content by sustainability topics.
+1.2.5.2 The system shall include tagging and categorization features to help organize content by sustainability topics.  
 1.2.5.3 System shall provide semantic search over forum page.
 
 # ⚡ Non-Functional Requirements
@@ -110,7 +111,7 @@
 
 ### 2.3 Security Requirements  
 2.3.1 User data shall be encrypted to prevent unauthorized access and data breaches.  
-2.3.2 System shall require a password with at least 6 characters that includes at least a number and a letter.
+2.3.2 System shall require a password with at least 6 characters that includes at least a number and a letter.  
 2.3.3 The platform should comply with Turkish KVKK, ensuring minimal, accurate data storage and robust security measures to prevent unauthorized access.   
 2.3.4 System shall ask user for KVKK approval to register.
 
