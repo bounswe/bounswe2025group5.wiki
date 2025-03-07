@@ -90,7 +90,6 @@
 
 #### 2.1.2 Usability Requirements  
 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.\
-2.1.2.2 The user interface (UI) shall follow UX best practices to ensure an intuitive experience with a minimal learning curve.\
 2.1.2.3 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.\
 2.1.2.4 All form inputs shall include inline validation to prevent errors before submission. 
 
@@ -106,9 +105,9 @@
 2.2.1 The platform should be designed for horizontal scalability, enabling the addition of more servers or cloud instances as user demand increases.
 
 ### 2.3 Security Requirements  
-2.3.1 User data must be encrypted to prevent unauthorized access and data breaches.  
+2.3.1 User data shall be encrypted to prevent unauthorized access and data breaches.  
 2.3.2 The system should use authentication mechanisms to allow users to securely log in via social media or email authentication.  
-2.3.3 The platform must comply with Turkish KVKK, ensuring minimal, accurate data storage and robust security measures to prevent unauthorized access.   
+2.3.3 The platform should comply with Turkish KVKK, ensuring minimal, accurate data storage and robust security measures to prevent unauthorized access.   
 
 ### 2.4 Portability & Compatibility Requirements
 2.4.1 The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.\
