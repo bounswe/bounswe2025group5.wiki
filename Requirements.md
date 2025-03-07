@@ -60,7 +60,8 @@
 
 #### 1.2.2 Waste Tracking Requirements
 1.2.2.1 The system shall generate weekly and monthly visual reports summarizing waste data.  
-1.2.2.2 The system shall calculate and display the percentage reduction in waste over time. 
+1.2.2.2 The system shall calculate and display the percentage reduction in waste over time.      
+1.2.2.3 The system shall generate graphs and charts for visualizing waste data.  
 
 #### 1.2.3 Gamification and Incentive Requirements
 1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed waster reduction goals per user.
