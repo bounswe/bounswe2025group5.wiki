@@ -33,7 +33,6 @@
 1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
 1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts and read the forums, but excludes any interactive or posting capabilities.  
-1.1.1.11 Registered users shall be able to save posts.
 
 #### 1.1.2 Waste Tracking Requirements
 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
@@ -51,6 +50,7 @@
 1.1.4.2 Registered users shall be able to delete their own posts.  
 1.1.4.3 Moderator shall be able to see the reports for a post.  
 1.1.4.4 Moderator shall be able to delete a post if it includes inappropriate words or hate speech.
+1.1.4.5 Registered users shall be able to save posts.
 
 #### 1.1.5 Incentive and Reward Requirements
 1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
@@ -85,6 +85,7 @@
 1.2.5.1 The system shall support text, image, and link attachments in shared posts.  
 1.2.5.2 The system shall include tagging and categorization features to help organize content by sustainability topics.  
 1.2.5.3 System shall provide semantic search over forum page.
+
 
 # ⚡ Non-Functional Requirements
 
