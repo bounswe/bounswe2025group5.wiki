@@ -90,8 +90,8 @@
 
 #### 2.1.2 Usability Requirements  
 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.\
-2.1.2.3 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.\
-2.1.2.4 All form inputs shall include inline validation to prevent errors before submission. 
+2.1.2.2 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.\
+2.1.2.3 All form inputs shall include inline validation to prevent errors before submission. 
 
 #### 2.1.3 Waste Tracking Requirements
 2.1.3.1 The system shall ensure waste tracking data is updated in real-time, reflecting the latest user inputs without requiring a page refresh.\
