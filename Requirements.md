@@ -51,8 +51,8 @@
 #### 1.1.5 Incentive and Reward Requirements
 1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
 1.1.5.2 Registered users shall be able to view their points balance and transaction history.  
-1.1.5.3 Registered users shall be able to redeem rewards through a confirmation process.  
-
+1.1.5.3 Registered users shall be able to redeem rewards through a confirmation process.       
+1.1.5.4 Registered users shall be able to take rewards from the forum activities.
 ### 1.2 System Requirements
 
 #### 1.2.1 Performance and Storage
@@ -68,7 +68,14 @@
 1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed waster reduction goals per user.
 1.2.3.2 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).   
 1.2.3.3 The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)      
-1.2.3.4 The system shall grant the predetermined rewards automatically (if any) to users whenever they level up or achieve a top-three finish in a challenge.
+1.2.3.4 The system shall grant the predetermined rewards automatically (if any) to users whenever they level up or achieve a top-three finish in a challenge.     
+1.2.3.5 The system shall create different leaderboards for different countries since the waste management politics about the countries are different.    
+1.2.3.6 The system shall assign achievement badges when users are in the first three places in the leaderboard for the end of the challenges.   
+
+#### 1.2.4 Notification System Requirements
+1.2.4.1 The system shall send notification to people for their progress about the goals as warning.     
+1.2.4.2 The system shall send notification to people for the update of the leaderboard situation.
+
 
 #### 1.2.4 Post Requirements 
 1.2.4.1 The system shall support text, image, and link attachments in shared posts.  
