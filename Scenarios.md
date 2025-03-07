@@ -1,4 +1,4 @@
-## Scenario 1: Setting Personal Waste Reduction Goals
+# Scenario 1: Setting Personal Waste Reduction Goals
 
 ### User: 
 Ahmet is a 30-year-old doctor. He is a careful person when it comes to his contribution to the environment. In the last few months, he realized that he did not care as much as before about his personal waste. He decided to utilize this app.
@@ -42,7 +42,7 @@ registered to system in advance.
 ---
 
 
-## Scenario 2: Sharing Eco-Friendly Product Recommendations
+# Scenario 2: Sharing Eco-Friendly Product Recommendations
 
 ### User:
 İrem is a 35-year-old entrepreneur and also a mother.
@@ -201,3 +201,41 @@ A 32-year-old environmental activist who actively participates in environmental 
 - **To be added**
 
 
+# Scenario 6: Keeping Track of the Waste Reduction
+## User
+**John**
+
+
+<img src="https://github.com/user-attachments/assets/1ea9e807-973b-4da3-bd54-5dbbc161f775" alt="Example image" width="300" />       
+
+
+John is a 54 year old coffee shop owner in London. He cares about the environemnt and wants people who care about the environment to work in his shop. He also wants to help the environment and accepted to provide coffee vouchers.
+
+## User Aims
+He wants to work with people who care about the environment. He wants to see that his are workers giving effort reducing waste in his shop. He also wants more customers and does this via providing coffee vouchers for the application.
+
+## Precondition
+John installed the app and registered.
+
+## Actions
+1. John opens the application and logs in.
+2. One by one he checks his worker's profile pages displaying their waste reduction statistics.
+3. He gets the visualized charts and bar graphs of the amount of plastic cups recycled by his workers.
+4. He than shares the progress of his coffee crew to show the community how well they are doing, along with a photo of his shop and crew. 
+5. He deletes the last week's post since last week they reduced much less waste and is embarrassed.
+
+## What Can Go Wrong?
+John's barista encounters a warning message while trying to visualize his plastic bottle waste reduction progress. The message says "Not enough data to be visualized" since the barista forgot to log his daily savings.
+
+## Terminating Situation
+John successfully viewed his worker's profiles and saw their visualized waste reduction charts. He also successfully created a post mentioning the success of his crew and deleted his last post.
+
+## Requirements Covered
+* **1.1.1.2** Registered users shall be able to log in to the system with valid credentials.
+*  **1.1.1.6** Registered users shall have a profile page displaying their waste reduction statistics.
+*  **1.1.2.5** Registered users shall be able to visualize historical waste data through charts and bar graphs.
+*  **1.2.2.3** The system shall generate graphs and charts for visualizing waste data.  
+*  **1.1.4.1** Registered users shall be able to create and share posts containing tips, eco-friendly product recommendations, and stories. 
+* **1.2.4.1** The system shall support text, image, and link attachments in shared posts.
+*  **1.1.4.2** Registered users shall be able to delete their own posts.
+* **1.2.3.3** The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)
