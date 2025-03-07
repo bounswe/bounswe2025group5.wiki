@@ -48,7 +48,7 @@
 #### 1.1.4 Post Requirements
 1.1.4.1 Registered users shall be able to create and share posts containing tips, eco-friendly product recommendations, and stories.  
 1.1.4.2 Registered users shall be able to delete their own posts.  
-1.1.4.3 Moderator shall be able to see the reports for a post.  
+1.1.4.3 Moderator shall be able to see reports that are sent by users about a post.  
 1.1.4.4 Moderator shall be able to delete a post if it includes inappropriate words or hate speech.  
 1.1.4.5 Registered users shall be able to save posts.
 
@@ -121,5 +121,4 @@
 2.4.2 The platform shall be responsive and function correctly on mobile devices, tablets, and desktop screens.
 
 ### 2.5 Eco-Requirements
-2.5.1 The platform shall prioritize hosting providers with certified renewable energy usage and low carbon footprints to align with sustainability goals.\
-2.5.2 The system shall optimize API calls and reduce unnecessary data transfers to minimize energy consumption.
+2.5.1 The platform shall prioritize hosting providers with certified renewable energy usage and low carbon footprints to align with sustainability goals.
