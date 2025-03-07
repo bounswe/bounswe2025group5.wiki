@@ -22,7 +22,7 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 Account Requirements
-1.1.1.1 Users shall be able to register for the system using an email, a username and a password.
+1.1.1.1 Users shall be able to register for the system using an email, a username and a password.  
 1.1.1.2 Registered users shall be able to log in to the system with valid credentials.  
 1.1.1.3 Registered users shall be able to reset their passwords via an email verification link.  
 1.1.1.4 Registered users shall be able to delete their accounts, removing all associated data.  
