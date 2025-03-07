@@ -30,7 +30,7 @@
 1.1.1.7 Registered users shall be able to edit their profile, including username and goals.  
 1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
-1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts and read the forums, but excludes any interactive or posting capabilities.
+1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts and read the forums, but excludes any interactive or posting capabilities.
 
 #### 1.1.2 Waste Tracking Requirements
 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
