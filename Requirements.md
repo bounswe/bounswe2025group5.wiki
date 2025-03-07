@@ -67,7 +67,7 @@
 #### 1.2.3 Gamification and Incentive Requirements
 1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed waster reduction goals per user.
 1.2.3.2 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).   
-1.2.3.3 The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.) 
+1.2.3.3 The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)      
 1.2.3.4 The system shall grant the predetermined rewards automatically (if any) to users whenever they level up or achieve a top-three finish in a challenge.
 
 #### 1.2.4 Post Requirements 
