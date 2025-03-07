@@ -22,7 +22,7 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 Account Requirements
-1.1.1.1 Users shall be able to register for the system using an email and password.  
+1.1.1.1 Users shall be able to register for the system using an email, an username and a password.
 1.1.1.2 Registered users shall be able to log in to the system with valid credentials.  
 1.1.1.3 Registered users shall be able to reset their passwords via an email verification link.  
 1.1.1.4 Registered users shall be able to delete their accounts, removing all associated data.  
@@ -32,6 +32,7 @@
 1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
 1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts and read the forums, but excludes any interactive or posting capabilities.
+1.1.1.11 Registered users shall be able to save posts.
 
 #### 1.1.2 Waste Tracking Requirements
 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
@@ -47,6 +48,8 @@
 #### 1.1.4 Post Requirements
 1.1.4.1 Registered users shall be able to create and share posts containing tips, eco-friendly product recommendations, and stories.  
 1.1.4.2 Registered users shall be able to delete their own posts.  
+1.1.4.3 Moderator shall be able to see the reports for a post.
+1.1.4.4 Moderator shall be able to delete a post if it includes inappropriate words or hate speech.
 
 #### 1.1.5 Incentive and Reward Requirements
 1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
@@ -77,9 +80,10 @@
 1.2.4.2 The system shall send notification to people for the update of the leaderboard situation.
 
 
-#### 1.2.4 Post Requirements 
-1.2.4.1 The system shall support text, image, and link attachments in shared posts.  
-1.2.4.1 The system shall include tagging and categorization features to help organize content by sustainability topics.  
+#### 1.2.5 Post Requirements 
+1.2.5.1 The system shall support text, image, and link attachments in shared posts.  
+1.2.5.2 The system shall include tagging and categorization features to help organize content by sustainability topics.
+1.2.5.3 System shall provide semantic search over forum page.
 
 # ⚡ Non-Functional Requirements
 
@@ -106,8 +110,9 @@
 
 ### 2.3 Security Requirements  
 2.3.1 User data shall be encrypted to prevent unauthorized access and data breaches.  
-2.3.2 The system should use authentication mechanisms to allow users to securely log in via social media or email authentication.  
+2.3.2 System shall require a password with at least 6 characters that includes at least a number and a letter.
 2.3.3 The platform should comply with Turkish KVKK, ensuring minimal, accurate data storage and robust security measures to prevent unauthorized access.   
+2.3.4 System shall ask user for KVKK approval to register.
 
 ### 2.4 Portability & Compatibility Requirements
 2.4.1 The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.\
