@@ -10,6 +10,7 @@
 - **Community Sustainability Challenge:** A competitive event with a defined start and end date where registered users commit to reducing waste and earn points based on their performance.
 - **Points:** A gamification metric awarded to users for reducing waste (e.g., 10 points per 500 grams reduced), which can be accumulated and later redeemed for eco-friendly rewards.
 - **Post:** Content created by registered users that shares tips, eco-friendly product recommendations, or sustainability stories with the community.
+- **Forum:** A section of the system where users (both registered and non-registered) can browse discussions, share insights, and interact on topics related to sustainability, waste reduction, and eco-friendly practices.
 - **Eco-friendly Reward:** Incentives offered within the system that users can redeem with accumulated points, such as discount vouchers or eco-friendly products.
 - **Leaderboard:** A ranking display that highlights the top performers in community challenges based on the percentage of waste reduction achieved.
 - **Achievement Badge:** A digital award assigned when users reach predefined waste reduction milestones (e.g., 5kg, 10kg, 20kg), recognizing their progress.
