@@ -62,7 +62,8 @@
 1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
 1.1.5.2 Registered users shall be able to view their points balance and transaction history.  
 1.1.5.3 Registered users shall be able to redeem rewards through a confirmation process.       
-1.1.5.4 Registered users shall be able to take rewards from the forum activities.
+1.1.5.4 Registered users shall be able to take rewards (such as points) from the forum activities automatically.
+
 ### 1.2 System Requirements
 
 #### 1.2.1 Performance and Storage
