@@ -38,7 +38,7 @@ technically possible.
 ## Action Items
 | #  | Details  | Assignee(s)  | Deadline |
 |----|---------|-------------|----------|
-| 1  | Add one scenario with unique set of requirements they cover | Uygar Apan, Serdar Bahar, Ahmet Mert Balcı, Ahmet Çağdaş Girit, Abdülkerim Kasar, Yusuf Onur Öksüz, Yüksel Eren Şen, Ahmet Ege Tanrıverdi, Osman Yusuf Tosun | 07.03.2025 - 23.00 |
+| 1  | Add one scenario with unique set of requirements they cover | Uygar Apan, Serdar Bahar, Ahmet Mert Balcı, Ahmet Çağdaş Girit, Abdülkerim Kasar, Yusuf Onur Öksüz, Yüksel Eren Şen, Ahmet Ege Tanrıverdi, Osman Yusuf Tosun | 08.03.2025 - 23.00 |
 | 2  | Add answers for elicitation questions to wiki | Cengiz Bilal Sarı | 07.03.2025 - 23.00 |
 | 3  | Add "Glossary" page for requirements | Abdulkerim Kasar | 07.03.2025 - 12.00 |
 | 4  | Update requirements with the answers from customer | Cengiz Bilal Sarı, Ahmet Ege Tanrıverdi, Abdurrahman Arslan | 07.03.2025 - 23.00 |
