@@ -164,42 +164,42 @@ is a 40-year-old teacher who has been using the app for three months. She has ac
 - ✅ **1.1.5.1** Registered users shall be able to view available eco-friendly rewards.
 - ✅ **1.1.5.3** Registered users shall be able to redeem rewards through a confirmation process.
 
-# Scenario 5: Creating and Leading a Community Challenge (Draft)
+# Scenario 5: Earning a Badge From a Community Challenge
 
-## User:  
-**Nisa**  
+### User:
+Zeynep is a 25-year-old environmental engineering student. She is highly interested in sustainability and waste management. She has been using the app for a while and enjoys participating in community challenges. She is particularly motivated by tracking her progress and competing on the leaderboard.  
 
-A 32-year-old environmental activist who actively participates in environmental NGOs. She is passionate about influencing people and incentivizing them to adopt waste reduction habits. She discovers that she can create and lead community challenges through the app to engage others in sustainable practices.  
+### User Aims:
+Zeynep wants to efficiently log her waste data in batches, track her leaderboard ranking, and receive notifications about leaderboard updates. She is also eager to earn achievement badges when she ranks in the top three in challenges.  
 
-## User Aims:  
-- Nisa wants to start a community challenge, encourage people to participate, and track the collective impact of the participants.  
+### Precondition:  
+Zeynep has installed the app, registered, and participated in a waste reduction challenge.  
 
-## Precondition:  
-- Nisa has installed the app, registered, and logged in.  
+### Actions:  
+1. Zeynep collects waste data for the week and decides to log it all at once.  
+2. She opens the app and navigates to the waste tracking section.  
+3. She notices a tooltip explaining that she can enter multiple waste records at once instead of logging them one by one.  
+4. She selects "Batch Entry" mode and inputs her waste reduction for different categories (plastic: 2kg, organic: 3kg, glass: 1kg).  
+5. The system processes her entries and updates her waste reduction statistics instantly.  
+6. A notification pops up, confirming the successful update.  
+7. Later, she receives a push notification informing her that the leaderboard has been updated.  
+8. She checks the leaderboard and sees that she has moved up to second place.  
+9. At the end of the challenge, she finishes in the top three. The system assigns her an achievement badge for ranking in the top three.  
+10. She sees the badge displayed on her profile, motivating her to continue participating in challenges.  
 
-## Actions:  
-1. Nisa opens the app and navigates to the **"Challenges"** section.  
-2. She clicks on the **"Create a Challenge"** button.  
-3. She enters details for her challenge.
-4. She selects the type of waste participants should track (e.g., plastic, food, paper).  
-5. She sets up a point system to encourage participation (e.g., users earn points for daily logging).  
-6. She clicks **"Create"**, and the challenge is published.  
-7. Nisa shares the challenge link via social media to invite participants.  
-8. As people join, she monitors the leaderboard and collective waste reduction statistics.  
-9. At the end of the challenge, she reviews participants' progress and awards top contributors with achievement badges.  
+### Requirements Covered:  
+- **1.2.4.2** The system shall send notifications to people for the update of the leaderboard situation.  
+- **1.2.3.6** The system shall assign achievement badges when users are in the first three places in the leaderboard for the end of the challenges.  
+- **2.1.3.2** The waste tracking module shall support batch data entry, enabling users to log multiple waste records at once.  
+- **2.1.2.2** The system shall provide tooltips, tutorials, or onboarding guides for first-time users.  
 
-## What Can Go Wrong?  
-- Nisa might enter an invalid challenge duration (e.g., a past start date), causing an error message.  
-- The challenge may not gain enough participants, leading to low engagement.  
+### What Can Go Wrong?  
+- Zeynep might not notice the tooltip about batch entry and try to enter waste logs one by one, which could be time-consuming.  
+- The leaderboard notification might be delayed, causing her to check the leaderboard manually.  
+- If she ranks in the top three but does not receive her badge due to a system bug, she might feel demotivated.  
 
-## Terminating Situation:  
-- Nisa successfully creates a challenge, and participants join and track their waste reduction efforts, and the challenge finishes.
-
-## Requirements Covered:  
-- **1.1.3.1** Registered users shall be able to join community sustainability challenges with a defined start and end date.
-- **1.2.3.1** The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.
-- **To be added**
-
+### Terminating Situation:  
+Zeynep successfully logs multiple waste records in one go, receives timely leaderboard notifications, and earns her achievement badge, enhancing her motivation to continue using the app.
 
 # Scenario 6: Keeping Track of the Waste Reduction
 ## User
