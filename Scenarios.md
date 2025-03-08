@@ -239,3 +239,38 @@ John successfully viewed his worker's profiles and saw their visualized waste re
 * **1.2.4.1** The system shall support text, image, and link attachments in shared posts.
 *  **1.1.4.2** Registered users shall be able to delete their own posts.
 * **1.2.3.3** The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)
+
+---
+# Scenario 7: Reporting an Inappropriate Post  
+
+## User:  
+
+Burak is a 25-year-old software developer who actively participates in sustainability discussions. He frequently engages in forums but values respectful and informative conversations.
+
+## User Aims:  
+- Burak wants to report a post that contains misleading information about waste recycling. 
+
+## Precondition:  
+- Burak has already created an account and logged into the app.  
+
+## Actions:  
+1. Burak navigates to the forum and sees a post spreading false information about plastic recycling.
+2. Concerned, he clicks on the **Report** button below the post.
+3. A dialog box appears, asking him to select a reason (e.g., misleading information, offensive content, spam).
+4. He selects **Misleading Information** and submits the report.
+5. The system confirms that the report has been submitted for review.
+6. A moderator later reviews the report and decides whether to remove the post.
+
+## What Can Go Wrong?  
+- Burak might accidentally report a post and need a way to cancel the report.
+- If the system does not notify moderators promptly, action on the reported post may be delayed. 
+
+## Terminating Situation:  
+- Burak successfully submits the report, and the system ensures it is reviewed by a moderator. 
+
+## Requirements Covered:  
+ ✅ **1.1.4.3** Moderator shall be able to see reports that are sent by users about a post.  
+ ✅ **1.1.4.4** Moderator shall be able to delete a post if it includes inappropriate words or hate speech.  
+ ✅ **1.2.5.3** System shall provide semantic search over the forum page (to help find problematic content easily).  
+
+---  
