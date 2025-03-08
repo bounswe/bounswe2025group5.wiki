@@ -209,7 +209,7 @@ Zeynep successfully logs multiple waste records in one go, receives timely leade
 <img src="https://github.com/user-attachments/assets/1ea9e807-973b-4da3-bd54-5dbbc161f775" alt="Example image" width="300" />       
 
 
-John is a 54 year old coffee shop owner in London. He cares about the environemnt and wants people who care about the environment to work in his shop. He also wants to help the environment and accepted to provide coffee vouchers.
+John is a 54 year old coffee shop owner in London. He cares about the environment and wants people who care about the environment to work in his shop. He also wants to help the environment and accepted to provide coffee vouchers.
 
 ## User Aims
 He wants to work with people who care about the environment. He wants to see that his are workers giving effort reducing waste in his shop. He also wants more customers and does this via providing coffee vouchers for the application.
