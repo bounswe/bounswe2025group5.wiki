@@ -275,7 +275,7 @@ Burak is a 25-year-old software developer who actively participates in sustainab
 
 ---  
 
-# Scenario 8: Viewing Posts As An Unregistered User [Draft]
+# Scenario 8: Viewing Posts As An Unregistered User
 
 ### User: 
 Arda is a  16-year-old student. He cares about the environment and the ways it can be preserved. He's not sure what steps should be taken though.
