@@ -190,8 +190,8 @@ Zeynep has installed the app, registered, and participated in a waste reduction 
 ### Requirements Covered:  
 - **1.2.4.2** The system shall send notifications to people for the update of the leaderboard situation.  
 - **1.2.3.6** The system shall assign achievement badges when users are in the first three places in the leaderboard for the end of the challenges.  
-- **2.1.3.2** The waste tracking module shall support batch data entry, enabling users to log multiple waste records at once.  
 - **2.1.2.2** The system shall provide tooltips, tutorials, or onboarding guides for first-time users.  
+- **2.1.3.2** The waste tracking module shall support batch data entry, enabling users to log multiple waste records at once.  
 
 ### What Can Go Wrong?  
 - Zeynep might not notice the tooltip about batch entry and try to enter waste logs one by one, which could be time-consuming.  
