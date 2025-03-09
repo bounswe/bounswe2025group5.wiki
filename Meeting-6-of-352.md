@@ -18,10 +18,13 @@
   - [ ] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
 
 ## Agenda
-1. 
-2. 
-3. 
+1. Meeting notes template page is missing, first meeting does not align with the template too. -Kerim
+2. We should seperate Scenarios into different pages since this version is too long -Kerim
+3. Should we merge some of the scenarios? (maybe 3-5 and 1-6) -Kerim
 4. 
+5.
+6.
+
 
 ## Discussion Items
 
