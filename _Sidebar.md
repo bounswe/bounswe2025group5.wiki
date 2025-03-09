@@ -49,7 +49,7 @@
   <summary>📌 Software Design Diagrams</summary>
 
   - [Use Case Diagrams Draft](UseCaseDiagramsDraft)
-  - [Class UML diagram draft](ClassUMLdiagramdraft)
+  - [Class UML Diagram Draft](ClassUMLdiagramdraft)
   - [Sequence Diagrams Draft](SequenceDiagramsDraft)
 
 
