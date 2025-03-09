@@ -330,7 +330,7 @@ Because he is new to the city, he wants to find social circles and connect with 
  >  While scrolling, he comes across several posts about sustainable design and eco-friendly practices. He wants to save a few posts for future reference. But he receives a warning saying "You need to register to save the posts". .
 
 3. Deciding to Be Part of the Community
-   Impressed by the available content, Juanse decides to transition from read-only access to full participation. He initiates the registration process to unlock additional features .
+ >  Impressed by the available content, Juanse decides to transition from read-only access to full participation. He initiates the registration process to unlock additional features .
 
 4. Registration
 >   Juanse registers by providing his email, username, and password. Upon successful registration, he gains full access to the app’s functionalities.
