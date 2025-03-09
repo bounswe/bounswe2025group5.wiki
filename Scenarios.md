@@ -294,7 +294,7 @@ He just learned about the app from his friend and he wanted to learn more about 
 4. He wanted to comment but was notified by the app that he needed to register for that.
 5. He closed to the post and returned to the original community posts page.
 6. He opened another post.
-7. He wanted to check the profile that posted the post.So clicked the uploader's icon to open his/her page.
+7. He wanted to check the profile that posted the post. So clicked the uploader's icon to open his/her page.
 8. He saw the poster's xp, bagdes and his/her place in the current leaderboard.
 9. He closed the app.  
 
@@ -305,7 +305,56 @@ He just learned about the app from his friend and he wanted to learn more about 
 ## What Can Go Wrong?
 - The system might crash at any point, making Arda lose his interest in the app.
 - The system might allow him to comment even though it shouldn't.
-- The systme may deny access to view a post.
+- The system may deny access to view a post.
 
 ## Terminating Situation:
 - Arda successfully looked at a community posts, its detail and comments. He also successfully looked at a registered user's account and saw his/her xp, badges and place at the current leaderboard.
+
+
+# Scenario 9: From Browsing to Active Participation [To be Continued]
+
+## User
+Juanse is a 32-year-old Product Developer working remotely from Amsterdam. He lives in a tiny apartment with his dog.
+
+## User Aims
+- **Explore as a non-registered user:** Enjoy the read-only browsing experience with auto-translated UI elements in Spanish (2.1.2.1) and save interesting posts while browsing (1.1.4.5).
+- **Transition to active participation:** Register for full access (1.1.1.10), receive automated reminders to log waste data (2.1.3.3), and update his profile with new waste reduction goals (1.1.1.7).
+- **Engage in community challenges:** Join the Netherlands-specific leaderboard (1.2.3.5) to compare his progress with local users.
+
+## Actions
+1. **Browsing in Read-Only Mode**  
+   Juanse opens the app and begins browsing without registering. The auto-translate feature converts all UI elements into Spanish, ensuring he fully understands the content.
+
+2. **Saving Posts**  
+   While scrolling, he comes across several posts about sustainable design and eco-friendly practices. He saves a few posts for future reference (1.1.4.5).
+
+3. **Deciding to Join**  
+   Impressed by the available content, Juanse decides to transition from read-only access to full participation. He initiates the registration process to unlock additional features (1.1.1.10).
+
+4. **Registration**  
+   Juanse registers by providing his email, username, and password. Upon successful registration, he gains full access to the app’s functionalities.
+
+5. **Receiving Automated Reminders**  
+   Shortly after registering, he receives an automated push notification reminding him to log his daily waste reduction efforts (2.1.3.3).
+
+6. **Editing Profile Details**  
+   Motivated by the reminder, Juanse navigates to his profile page and updates his details by editing his username and setting new waste reduction goals (1.1.1.7).
+
+7. **Joining the Netherlands Leaderboard**  
+   He explores the challenges section and opts for the Netherlands-specific leaderboard (1.2.3.5) to see how his progress compares with that of local users.
+
+8. **Ongoing Interaction**  
+   Juanse continues to actively use the app, logging his waste data regularly, saving additional posts, and engaging with the Netherlands leaderboard to track his environmental impact.
+
+## What Can Go Wrong?
+- **Translation Issues:** The auto-translate feature might misinterpret certain technical terms, leading to confusion.
+- **Registration Errors:** Weak passwords or email validation errors could interrupt the registration process.
+- **Missed Notifications:** If push notifications are disabled or delayed, Juanse might miss reminders to log his waste data.
+- **Profile Update Failures:** Technical issues could prevent his updated profile details from being saved.
+- **Leaderboard Display Errors:** The Netherlands-specific leaderboard might not filter correctly, causing ranking discrepancies.
+
+## Terminating Situation
+Juanse successfully transitions from a non-registered user to a registered member. He enjoys the multilingual interface, saves posts during his initial browsing, receives timely automated reminders, updates his profile with new goals, and actively participates in the Netherlands-specific leaderboard.
+
+## Mockup
+
