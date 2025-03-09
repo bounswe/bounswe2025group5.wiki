@@ -1,15 +1,21 @@
-# Meeting Notes - [14.02.2025]
-Duration: 90 minutes
-Location: Zoom
-## Participants
-- [Abdurrahman Arslan](Abdurrahman-Arslan)
-- [Serdar Bahar](Serdar-Bahar)
-- [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
-- [Abdülkerim Kasar](Abdülkerim-Kasar)
-- [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-- [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-- [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
-- [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+## Details
+📅 Date: 14/02/2025  
+📍 Location: Zoom  
+🕐 Duration: 20.00 - 21.40  
+📝 Note Taker: Osman Yusuf Tosun
+
+## 👥 Attendees
+  - [ ] [Uygar Apan](Uygar-Apan)
+  - [X] [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [X] [Serdar Bahar](Serdar-Bahar)
+  - [ ] [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
+  - [X] [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
+  - [X] [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [X] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [X] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [ ] [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [X] [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
+  - [X] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
 
 ## Agenda
 1. Issue Labels
@@ -26,17 +32,12 @@ Location: Zoom
 - Decided that weekly meetings will be held every Thursday at 20:00.
 
 ## Action Items
-1. **Introduce Yourself Issue and Wiki Page** – Responsible: Every Team Member  
-   Deadline: 16.02.2025
+| # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
+|--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
+|       | 1       | Introduce Yourself Issue and Wiki Page | Every Team Member                            |    16.02.2025       |
+|       | 2       | Meeting Notes Template and Creation    | Osman Yusuf Tosun, Cengiz Bilal Sarı          |    16.02.2025       |
+|       | 3       | Resources Page                         | Ahmet Ege Tanrıverdi                           |     16.02.2025      |
+|       | 4       | Communication Plan                     | Abdülkerim Kasar                                |     16.02.2025      |
+|       | 5       | Home Page and Sidebar                  | Cengiz Bilal Sarı                               |       16.02.2025    |
+ 
 
-2. **Meeting Notes Template and Creation** – Responsible: Cengiz Bilal Sarı, Osman Yusuf Tosun  
-   Deadline: 16.02.2025
-
-3. **Resources Page** – Responsible: Ahmet Ege Tanrıverdi  
-   Deadline: 16.02.2025
-
-4. **Communication Plan** – Responsible: Abdülkerim Kasar  
-   Deadline: 16.02.2025
-
-5. **Home Page and Sidebar** – Responsible: Cengiz Bilal Sarı  
-   Deadline: 16.02.2025
