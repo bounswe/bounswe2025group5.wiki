@@ -362,3 +362,42 @@ Juanse successfully transitions from a non-registered user to a registered membe
 
 ## Mockup
 
+# **Scenario 10: First-Time User Experience with Notifications [Draft]**  
+
+## **User:**  
+Merve is a 49-year-old businesswoman and environmental enthusiast who is committed to reducing her waste footprint. Although she is new to waste tracking and sustainability apps, she is eager to integrate eco-friendly habits into her busy lifestyle. Since she frequently switches between her laptop and mobile phone throughout the day, she needs a seamless experience across multiple devices.
+
+## **User Aims:**  
+Merve wants a smooth and intuitive onboarding process that quickly teaches her how to log her waste efficiently. She values simplicity and time efficiency, so she prefers clear guidance without unnecessary distractions. Additionally, she wants to receive timely reminders and progress updates across all her devices to stay motivated and on track with her waste reduction goals.
+
+## **Precondition:**  
+- Merve installed the app and registered with her username and password.  
+
+## **Actions:**  
+1. Merve opened the app on her laptop’s Chrome browser. She noticed that the UI was properly aligned, and the app functioned without layout or display issues.  
+2. Later that day she switched to her mobile device and accessed the same app through her mobile browser. The app adjusted perfectly to her screen size, maintaining all functionalities.  
+3. As a first-time user, she was guided through an onboarding tutorial that explained how to log her waste and track her progress.  
+4. She followed the tutorial and successfully logged her first waste entry (a plastic bottle).  
+5. Later that day, the system sent her a push notification reminding her to log any new waste entries for the day.  
+6. Satisfied with the experience, she continued using the app daily.  
+
+## **Requirements Covered:**  
+✅ **2.4.1** The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.  
+✅ **2.4.2** The platform shall be responsive and function correctly on mobile devices, tablets, and desktop screens.  
+✅ **2.1.2.2** The system shall provide tooltips, tutorials, or onboarding guides for first-time users.  
+✅ **1.2.4.1** The system shall send notifications to people for their progress about the goals as a warning.  
+
+## **What Can Go Wrong?**  
+- If the app is not optimized for mobile devices, Merve might struggle to use it on her phone.  
+- If the onboarding tutorial is unclear, she might not fully understand how to log her waste.  
+- If notifications do not work properly, she might miss reminders and progress updates.  
+
+## **Terminating Situation:**  
+- Merve successfully used the app on both her laptop and mobile device.  
+- She completed the onboarding tutorial and logged her first waste entry.  
+- The system sent her timely notifications, keeping her engaged in her waste tracking journey.
+
+## **Mockup**
+
+
+
