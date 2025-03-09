@@ -40,6 +40,16 @@
   - [Requirements](Requirements)
   - [Scenarios](Scenarios)
   - [Elicitation Questions](ElicitationQuestions)
+  - [Class UML diagram draft](ClassUMLdiagramdraft)
+
+</details>
+<details>
+  <summary>📌 Software Design Diagrams</summary>
+
+  - [Use Case Diagrams Draft](UseCaseDiagramsDraft)
+  - [Sequence Diagrams Draft](SequenceDiagramsDraft)
+  - [Class UML diagram draft](ClassUMLdiagramdraft)
+
 </details>
 
 ## :books: Resources
