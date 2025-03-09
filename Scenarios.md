@@ -274,3 +274,38 @@ Burak is a 25-year-old software developer who actively participates in sustainab
  ✅ **1.2.5.3** System shall provide semantic search over the forum page (to help find problematic content easily).  
 
 ---  
+
+# Scenario 8: Viewing Posts As An Unregistered User [Draft]
+
+### User: 
+Arda is a  16-year-old student. He cares about the environment and the ways it can be preserved. He's not sure what steps should be taken though.
+
+### User Aims: 
+He just learned about the app from his friend and he wanted to learn more about the app .We wanted to check the community posts but he wasn't bothered enough to register. He also wanted to see other user's profiles and what can be done with the app.
+
+### Precondition
+1. Arda opens the application
+
+### Actions
+
+1. Arda opened the app and saw an interface asking whether he wants to log in or join as unregistered user.
+2. He choose the "unregistered user" option and saw bunch of community posts with a search bar.
+3. Opened a post and looked at the details including upload date , the uploader and the comments.
+4. He wanted to comment but was notified by the app that he needed to register for that.
+5. He closed to the post and returned to the original community posts page.
+6. He opened another post.
+7. He wanted to check the profile that posted the post.So clicked the uploader's icon to open his/her page.
+8. He saw the poster's xp, bagdes and his/her place in the current leaderboard.
+9. He closed the app.  
+
+### Requirements Covered
+ - 1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts, community challenges and read the forums, but excludes any interactive or posting capabilities.
+
+
+## What Can Go Wrong?
+- The system might crash at any point, making Arda lose his interest in the app.
+- The system might allow him to comment even though it shouldn't.
+- The systme may deny access to view a post.
+
+## Terminating Situation:
+- Arda successfully looked at a community posts, its detail and comments. He also successfully looked at a registered user's account and saw his/her xp, badges and place at the current leaderboard.
