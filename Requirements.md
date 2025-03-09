@@ -109,7 +109,6 @@
 #### 2.1.3 Waste Tracking Requirements
 2.1.3.1 The system shall ensure waste tracking data is updated in real-time, reflecting the latest user inputs without requiring a page refresh.\
 2.1.3.2 The waste tracking module shall support batch data entry, enabling users to log multiple waste records at once.\
-2.1.3.3 The system should provide automated reminders (e.g., push notifications or emails) to encourage users to log their waste consistently.
 
 #### 2.1.4 Gamification and Challenge Requirements
 2.1.4.1 The system shall ensure fairness in leaderboards by preventing fraudulent activity (e.g., duplicate waste logs).
