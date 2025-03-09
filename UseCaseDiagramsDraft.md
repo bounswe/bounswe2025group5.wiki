@@ -110,3 +110,10 @@ selectChallange <-. participate :<<extends>>
 createpost <-. post :<<extends>>
 
 @enduml
+```
+
+**Draft 3** by Serdar Bahar
+
+![usecase-diagram](https://github.com/user-attachments/assets/5d04292f-93c3-480d-80be-18fb0321419b)
+
+(I will upload by UML code)
