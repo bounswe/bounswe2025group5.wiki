@@ -1,5 +1,3 @@
-## MEETING 3
-
 ## Details
 📅 Date: 04/03/2025  
 📍 Location: BM36  
