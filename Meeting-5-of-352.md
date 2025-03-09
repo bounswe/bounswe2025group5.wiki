@@ -1,5 +1,3 @@
-## MEETING 
-
 ## Details
 📅 Date: 06/03/2025 
 📍 Location: Zoom  
