@@ -311,7 +311,7 @@ He just learned about the app from his friend and he wanted to learn more about 
 - Arda successfully looked at a community posts, its detail and comments. He also successfully looked at a registered user's account and saw his/her xp, badges and place at the current leaderboard.
 
 
-# Scenario 9: From Browsing to Active Participation [To be Continued]
+# Scenario 9: From Browsing to Active Participation [To be Reviewed]
 
 ## User
 Juanse is a 32-year-old Peruvian Product Developer working remotely from Amsterdam, Netherlands. He lives in a tiny apartment with his dog. 
