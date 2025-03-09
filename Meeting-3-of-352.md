@@ -1,5 +1,3 @@
-## MEETING 3
-
 ## Details
 📅 Date: 27/02/2025  
 📍 Location: Zoom  
