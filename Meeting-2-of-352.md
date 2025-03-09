@@ -1,5 +1,3 @@
-## Meeting 2 
-
 ## Details
 📅 Date: 20/02/2025  
 📍 Location: Zoom  
