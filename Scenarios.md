@@ -348,8 +348,8 @@ Because he is new to the city, he wants to find social circles and connect with 
 - 1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts, community challenges and read the forums, but excludes any interactive or posting capabilities.
 - 1.1.4.5 Registered users shall be able to save posts.
 - 1.2.3.5 The system shall create different leaderboards for different countries since the waste management politics about the countries are different.
+- 1.2.4.1 The system shall send notification to people for their progress about the goals as a warning.
 - 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.
-- 2.1.3.3 The system should provide automated reminders (e.g., push notifications or emails) to encourage users to log their waste consistently.
 
 ## What Can Go Wrong?
 - Translation Issues: The lack of auto-translate integration might misinterpret certain terms, leading to confusion.
