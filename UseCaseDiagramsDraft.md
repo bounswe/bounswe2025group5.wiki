@@ -133,15 +133,14 @@ createpost <-. post :<<extends>>
 
 **Draft 5** by Abdülkerim Kasar
 (This draft reflects the discussions and agreements reached during our [meeting](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-6-of-352))
-![image](https://github.com/user-attachments/assets/d70c596f-86ef-46f9-b8e1-be26dc85285f)
-
+![image](https://github.com/user-attachments/assets/802f84dc-d77c-470e-a12a-d79a0702d5f5)
 
 
 <details> 
 <summary>The full code of Draft 5: </summary>
 
 
-```markdown
+```plantuml
 @startuml
 left to right direction
 
@@ -210,6 +209,12 @@ usecase savePost as "Save Post"
 usecase sharePost as "Share Post"
 usecase reportPost as "Report a Post"
 
+' New Forum Use Case for unregistered User (View Only Mode)
+usecase accessForumViewOnly as "Access Forum (View Only Mode)"
+
+' New extension for viewing post owner's profile from a post
+usecase viewOwnerProfile as "View Profile (of the Post Owner)"
+
 ' IAM Relationships
 RegisteredUser --> UC21
 UC21 -.> UC22 :<<includes>>
@@ -247,7 +252,7 @@ Admin --> viewAppStats
 Moderator --> modReports
 Moderator --> modChallengeRequests
 
-' New Forum Relationships
+' New Forum Relationships for RegisteredUser
 RegisteredUser --> viewChallenges
 viewChallenges <-. selectCommunityChallenge :<<extends>>
 selectCommunityChallenge <-. viewLeaderboard :<<extends>>
@@ -256,21 +261,28 @@ selectCommunityChallenge <-. joinChallenge :<<extends>>
 RegisteredUser --> accessForum
 accessForum <-. createPost :<<extends>>
 accessForum <-. viewPost :<<extends>>
-accessForum <-. semanticSearch :<<extends>>
+' Removed the direct arrow from Access Forum to Semantic Search
 
+' View Post Relationships
 viewPost <-. likePost :<<extends>>
 viewPost <-. commentPost :<<extends>>
 viewPost <-. savePost :<<extends>>
 viewPost <-. sharePost :<<extends>>
 viewPost <-. reportPost :<<extends>>
-
-' Semantic Search extends View Post
-viewPost <-. semanticSearch :<<extends>>
+' Semantic Search now included in View Post
+viewPost -.> semanticSearch :<<includes>>
 
 ' Arrow from Wikidata to Semantic Search
 Wikidata --> semanticSearch
 
+' New Forum Relationship for User (View Only Mode)
+User --> accessForumViewOnly
+
+' Extend View Post with ability to view the post owner's profile
+viewPost <-. viewOwnerProfile :<<extends>>
+
 @enduml
+
 
 ``` 
 </details>
