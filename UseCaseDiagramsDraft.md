@@ -117,3 +117,8 @@ createpost <-. post :<<extends>>
 ![usecase-diagram](https://github.com/user-attachments/assets/5d04292f-93c3-480d-80be-18fb0321419b)
 
 (I will upload by UML code)
+
+
+**Draft 4** by Abdurrahman Arslan
+
+![plantuml-diagram](https://github.com/user-attachments/assets/79275bc4-a0f5-4ff4-99bb-926d50a11c8d)
