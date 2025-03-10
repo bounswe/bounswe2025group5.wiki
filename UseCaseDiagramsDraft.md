@@ -1,4 +1,4 @@
-**Draft 1**
+**Draft 1** by Cengiz Bilal Sarı
 ![PlantUml](https://github.com/user-attachments/assets/60855f87-6cbb-40d4-8eaa-6d5958ef5535)
 
 **Draft 2** by Ege Tanriverdi
