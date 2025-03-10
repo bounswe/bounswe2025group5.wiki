@@ -22,18 +22,17 @@
 
 ## ✍️ Meeting Notes
 
-<details>
-  <summary>📌 Meeting Notes of Project</summary>
 
   - [Meeting 1 - (14.02.2025)          ](Meeting-1-of-352)
   - [Meeting 2 - (20.02.2025)          ](Meeting-2-of-352)
   - [Meeting 3 - (27.02.2025)          ](Meeting-3-of-352)
   - [Customer Meeting 1 - (03.03.2025) ](Meeting-4-of-352)
   - [Meeting 5 - (06.03.2025)          ](Meeting-5-of-352)
-  - [Meeting 6 - (13.03.2025)          ](Meeting-6-of-352)
+  - [Meeting 6 - (11.03.2025)          ](Meeting-6-of-352)
+  - [Meeting 7 - (13.03.2025)          ](Meeting-7-of-352)
 
 
-</details>
+
 
 ##  Project
 <details>
