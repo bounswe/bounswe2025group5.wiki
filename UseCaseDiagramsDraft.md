@@ -3,6 +3,11 @@
 
 **Draft 2** by Ege Tanriverdi
 <img width="1064" alt="UseCaseDiagramDraft" src="https://github.com/user-attachments/assets/74950f3c-804b-46cd-a62f-1bc47d0188af" />
+
+
+<details> 
+<summary>The full code of Draft 2: </summary>
+
 ```plantuml
 @startuml
 left to right direction
@@ -111,6 +116,8 @@ createpost <-. post :<<extends>>
 
 @enduml
 ```
+</details> 
+
 
 **Draft 3** by Serdar Bahar
 
@@ -122,3 +129,148 @@ createpost <-. post :<<extends>>
 **Draft 4** by Abdurrahman Arslan
 
 ![plantuml-diagram](https://github.com/user-attachments/assets/79275bc4-a0f5-4ff4-99bb-926d50a11c8d)
+
+
+**Draft 5** by Abdülkerim Kasar
+(This draft reflects the discussions and agreements reached during our [meeting](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-6-of-352))
+![image](https://github.com/user-attachments/assets/d70c596f-86ef-46f9-b8e1-be26dc85285f)
+
+
+
+<details> 
+<summary>The full code of Draft 5: </summary>
+
+
+```markdown
+@startuml
+left to right direction
+
+actor User as "User"
+actor RegisteredUser as "Registered User"
+actor Moderator as "Moderator"
+actor Admin as "Admin"
+actor Wikidata as "Wikidata"
+
+skinparam usecase {
+  BorderColor Black
+  BackgroundColor White
+  RoundCorner 15
+  Margin 20
+}
+skinparam actorMargin 30
+skinparam usecaseMargin 30
+
+' Identity and Access Management (IAM) Use Cases
+usecase UC11 as "Register"
+usecase UC12 as "Set Up Credentials"
+usecase UC15 as "Verify Credentials"
+usecase UC21 as "Login"
+usecase UC22 as "Enter Username and Password"
+usecase UC23 as "Approve Credentials"
+usecase UC24 as "Reject Credentials"
+
+' Profile Management Use Cases
+usecase viewProfile as "View Profile"
+usecase up as "Add/Change Profile Picture"
+usecase bio as "Add/Change Bio Section"
+usecase display as "Select Badges to Display"
+usecase addText as "Add/Change Descriptive Text"
+usecase set as "Set Waste Management Goals"
+usecase view as "View Goals" 
+usecase selectType as "Select the Goal Type"
+usecase select as "Select Goal"
+usecase log as "Log Waste"
+usecase removeGoal as "Remove Goal"
+usecase visualize as "Visualize Progress"
+usecase seePosts as "See Posted Content"
+usecase deletePosts as "Delete Posted Content"
+usecase logout as "Log Out"
+usecase edit as "Edit Profile"
+usecase changePassword as "Change Password"
+
+' Admin and Moderator Use Cases
+usecase createDefaultChallenges as "Create default challenges"
+usecase viewAppStats as "View statistics about app usage"
+usecase modReports as "View and Moderate Reported posts"
+usecase modChallengeRequests as "Verify challenge requests from registered users"
+
+' New Forum Use Cases for RegisteredUser
+usecase viewChallenges as "View Challenges"
+usecase selectCommunityChallenge as "Select a Community Challenge"
+usecase viewLeaderboard as "View Leaderboard"
+usecase joinChallenge as "Join a Challenge"
+
+usecase accessForum as "Access Forum"
+usecase createPost as "Create Post"
+usecase viewPost as "View Post"
+usecase semanticSearch as "Semantic Search"
+usecase likePost as "Like Post"
+usecase commentPost as "Comment on Post"
+usecase savePost as "Save Post"
+usecase sharePost as "Share Post"
+usecase reportPost as "Report a Post"
+
+' IAM Relationships
+RegisteredUser --> UC21
+UC21 -.> UC22 :<<includes>>
+UC22 <-. UC15 :<<extends>>
+UC15 <-. UC23 :<<extends>>
+UC15 <-. UC24 :<<extends>>
+
+User --> UC11
+UC11 <-. UC12 :<<extends>>
+
+' Profile Management Relationships
+RegisteredUser --> viewProfile
+bio <-. display :<<extends>>
+bio <-. addText :<<extends>>
+viewProfile <-. view :<<extends>>
+view <-. set :<<extends>>
+set -.> selectType :<<includes>>
+view <-. select :<<extends>>
+select <-. removeGoal :<<extends>>
+select <-. visualize :<<extends>>
+' Moved Log Waste to extend View Profile
+viewProfile <-. log :<<extends>>
+viewProfile <-. seePosts :<<extends>>
+seePosts <-. deletePosts :<<extends>>
+viewProfile <-. logout :<<extends>>
+viewProfile <-. edit :<<extends>>
+edit <-. bio :<<extends>>
+edit <-. up :<<extends>>
+' Edit Profile now extends Change Password
+edit <-. changePassword :<<extends>>
+
+' Admin and Moderator Relationships
+Admin --> createDefaultChallenges
+Admin --> viewAppStats
+Moderator --> modReports
+Moderator --> modChallengeRequests
+
+' New Forum Relationships
+RegisteredUser --> viewChallenges
+viewChallenges <-. selectCommunityChallenge :<<extends>>
+selectCommunityChallenge <-. viewLeaderboard :<<extends>>
+selectCommunityChallenge <-. joinChallenge :<<extends>>
+
+RegisteredUser --> accessForum
+accessForum <-. createPost :<<extends>>
+accessForum <-. viewPost :<<extends>>
+accessForum <-. semanticSearch :<<extends>>
+
+viewPost <-. likePost :<<extends>>
+viewPost <-. commentPost :<<extends>>
+viewPost <-. savePost :<<extends>>
+viewPost <-. sharePost :<<extends>>
+viewPost <-. reportPost :<<extends>>
+
+' Semantic Search extends View Post
+viewPost <-. semanticSearch :<<extends>>
+
+' Arrow from Wikidata to Semantic Search
+Wikidata --> semanticSearch
+
+@enduml
+
+``` 
+</details>
