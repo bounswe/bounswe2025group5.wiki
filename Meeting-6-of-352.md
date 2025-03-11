@@ -1,46 +1,41 @@
 ## Details
-📅 Date:    / /2025  
+📅 Date:    10/03/2025  
 📍 Location: Zoom  
-🕐 Duration: 20.00 - 21.40  
-📝 Note Taker: TBA
+🕐 Duration: 23.00 - 23.55  
+📝 Note Taker: Yüksel Eren Şen
 
 ## 👥 Attendees
   - [ ] [Uygar Apan](Uygar-Apan)
-  - [ ] [Abdurrahman Arslan](Abdurrahman-Arslan)
-  - [ ] [Serdar Bahar](Serdar-Bahar)
+  - [X] [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [X] [Serdar Bahar](Serdar-Bahar)
   - [ ] [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
   - [ ] [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
-  - [ ] [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [X] [Abdülkerim Kasar](Abdülkerim-Kasar)
   - [ ] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-  - [ ] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-  - [ ] [Yüksel Eren Şen](Yüksel-Eren-Şen)
-  - [ ] [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
-  - [ ] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+  - [X] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [X] [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [X] [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
+  - [X] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
 
 ## Agenda
 1. Meeting notes template page is missing, first meeting does not align with the template too. -Kerim
 2. We should seperate Scenarios into different pages since this version is too long -Kerim
 3. Should we merge some of the scenarios? (maybe 3-5 and 1-6) -Kerim
-4. 
-5.
-6.
 
 
 ## Discussion Items
 
-- 
-- 
-- 
-- 
-- 
+- We checked some open issues and talked about if we need further steps
+- We talked about adding workdone part to personal pages
+- We reviewed use case diagram drafts, settled final layout to be added as a new draft
+- Decided that features that every user can do will only be shown from user as it covers other
+- We decided to keep all the scenarios for now
+- The issues opened for drafts can be closed after a comment then can be discussed on [discussions](https://github.com/bounswe/bounswe2025group5/discussions) part
 
 ## Action Items
 | # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
 |--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
-|  1     | 1       |        XXXX        | Every Team Member       |    .2025       |
-|       | 2       |                    |                          |    .2025       |
-|       | 3       |                    |                            |     .2025      |
-|       | 4       |                    |                              |     .2025      |
-|       | 5       |                    |                                |       .2025    |
- 
+|       | 1       | Adding workdone to personal pages        | Every Team Member       |    None   |
+|       | 2       | Creating new draft for finalized use case diagrams|  Abdulkerim Kasar                        |    11.03.2025       |
+
 
