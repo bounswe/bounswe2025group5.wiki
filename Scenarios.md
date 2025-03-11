@@ -126,6 +126,10 @@ A 28-year-old university student passionate about sustainability. He enjoys part
 ✅ **1.2.3.1** The system shall maintain leaderboards displaying the top 10 users in each challenge based on waste reduction percentage.  
 ✅ **1.2.3.2** The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).  
 
+
+## Mockup
+<img src="https://github.com/user-attachments/assets/d21b36ee-8247-4fcf-8ff3-b2514509b627" width="800"/> 
+
 ---  
 
 # Scenario 4: Redeeming Eco-Friendly Rewards
