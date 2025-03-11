@@ -330,7 +330,7 @@ Juanse successfully transitions from a non-registered user to a registered membe
 
 ## Mockup
 
-# **Scenario 9: First-Time User Experience with Notifications [Draft]**  
+# **Scenario 9: First-Time User Experience with Notifications**  
 
 ## **User:**  
 Merve is a 49-year-old businesswoman and environmental enthusiast who is committed to reducing her waste footprint. Although she is new to waste tracking and sustainability apps, she is eager to integrate eco-friendly habits into her busy lifestyle. Since she frequently switches between her laptop and mobile phone throughout the day, she needs a seamless experience across multiple devices.
