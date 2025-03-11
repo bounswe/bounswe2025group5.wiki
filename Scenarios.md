@@ -130,45 +130,9 @@ A 28-year-old university student passionate about sustainability. He enjoys part
 ## Mockup
 <img src="https://github.com/user-attachments/assets/d21b36ee-8247-4fcf-8ff3-b2514509b627" width="800"/> 
 
----  
+---
 
-# Scenario 4: Redeeming Eco-Friendly Rewards
-
-## User:
-**Zeynep** 
-
-<img src="https://github.com/user-attachments/assets/f0f3b2b5-5cdf-4de5-bed9-b36af769b12b" width="300"/>  
-
---
-
-is a 40-year-old teacher who has been using the app for three months. She has accumulated points by consistently logging her waste reduction efforts.
-
-## User Aims:
-- Zeynep wants to redeem her earned points for an eco-friendly product from the rewards catalog.
-
-## Precondition:
-- Zeynep has enough points to redeem a reward.
-
-## Actions:
-1. Zeynep opens the app and goes to the **"Rewards"** section.
-2. She browses the available options and finds a reusable water bottle that requires 500 points.
-3. She selects the item and clicks the **"Redeem"** button.
-4. The app asks for confirmation: *"Are you sure you want to redeem this reward for 500 points?"*
-5. She confirms the redemption.
-6. The app deducts 500 points from her balance.
-
-## What Can Go Wrong?
-- Zeynep selects a reward but realizes she does not have enough points. The system displays an error message: *"Insufficient points for this reward."*
-- The reward is out of stock. The system informs her and suggests alternative options.
-
-## Terminating Situation:
-- Zeynep successfully redeems a reusable water bottle, and her points balance is updated.
-
-## Requirements Covered (More Focused Now):
-- ✅ **1.1.5.1** Registered users shall be able to view available eco-friendly rewards.
-- ✅ **1.1.5.3** Registered users shall be able to redeem rewards through a confirmation process.
-
-# Scenario 5: Earning a Badge From a Community Challenge
+# Scenario 4: Earning a Badge From a Community Challenge
 
 ### User:
 Zeynep is a 25-year-old environmental engineering student. She is highly interested in sustainability and waste management. She has been using the app for a while and enjoys participating in community challenges. She is particularly motivated by tracking her progress and competing on the leaderboard.  
@@ -205,7 +169,7 @@ Zeynep has installed the app, registered, and participated in a waste reduction 
 ### Terminating Situation:  
 Zeynep successfully logs multiple waste records in one go, receives timely leaderboard notifications, and earns her achievement badge, enhancing her motivation to continue using the app.
 
-# Scenario 6: Keeping Track of the Waste Reduction
+# Scenario 5: Keeping Track of the Waste Reduction
 ## User
 **John**
 
@@ -245,7 +209,7 @@ John successfully viewed his worker's profiles and saw their visualized waste re
 * **1.2.3.3** The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)
 
 ---
-# Scenario 7: Reporting an Inappropriate Post  
+# Scenario 6: Reporting an Inappropriate Post  
 
 ## User:  
 
@@ -279,7 +243,7 @@ Burak is a 25-year-old software developer who actively participates in sustainab
 
 ---  
 
-# Scenario 8: Viewing Posts As An Unregistered User
+# Scenario 7: Viewing Posts As An Unregistered User
 
 ### User: 
 Arda is a  16-year-old student. He cares about the environment and the ways it can be preserved. He's not sure what steps should be taken though.
@@ -315,7 +279,7 @@ He just learned about the app from his friend and he wanted to learn more about 
 - Arda successfully looked at a community posts, its detail and comments. He also successfully looked at a registered user's account and saw his/her xp, badges and place at the current leaderboard.
 
 
-# Scenario 9: From Browsing to Active Participation
+# Scenario 8: From Browsing to Active Participation
 
 ## User
 Juanse is a 32-year-old Peruvian Product Developer working remotely from Amsterdam, Netherlands. He lives in a tiny apartment with his dog. 
@@ -366,7 +330,7 @@ Juanse successfully transitions from a non-registered user to a registered membe
 
 ## Mockup
 
-# **Scenario 10: First-Time User Experience with Notifications [Draft]**  
+# **Scenario 9: First-Time User Experience with Notifications [Draft]**  
 
 ## **User:**  
 Merve is a 49-year-old businesswoman and environmental enthusiast who is committed to reducing her waste footprint. Although she is new to waste tracking and sustainability apps, she is eager to integrate eco-friendly habits into her busy lifestyle. Since she frequently switches between her laptop and mobile phone throughout the day, she needs a seamless experience across multiple devices.
