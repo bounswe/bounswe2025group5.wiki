@@ -57,6 +57,9 @@
 1.1.4.3 Moderator shall be able to see reports that are sent by users about a post.  
 1.1.4.4 Moderator shall be able to delete a post if it includes inappropriate words or hate speech.  
 1.1.4.5 Registered users shall be able to save posts.
+1.1.4.6 Registered users shall be able to like posts.
+1.1.4.7 Registered users shall be able to comment on posts.
+1.1.4.8 Registered users shall be able to share posts.
 
 #### 1.1.5 Incentive and Reward Requirements
 1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
