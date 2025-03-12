@@ -310,11 +310,14 @@ Because he is new to the city, he wants to find social circles and connect with 
  >  He explores the challenges section and opts for the Netherlands-specific leaderboard  to see how his progress compares with that of local users.
 
 7. Ongoing Interaction  
- >  Juanse continues to actively use the app, logging his waste data regularly, saving additional posts, and engaging with the Netherlands leaderboard to track his environmental impact.
+ >  Juanse actively uses the app by regularly logging his waste data and saving insightful posts. He likes the posts that resonate with him, comments to join discussions and learn more, and shares posts he finds valuable. Additionally, he engages with the Netherlands leaderboard to track his environmental impact..
 
 ## Requirements Covered 
 - 1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts, community challenges and read the forums, but excludes any interactive or posting capabilities.
 - 1.1.4.5 Registered users shall be able to save posts.
+- 1.1.4.6 Registered users shall be able to like posts.
+- 1.1.4.7 Registered users shall be able to comment on posts.
+- 1.1.4.8 Registered users shall be able to share posts.
 - 1.2.3.5 The system shall create different leaderboards for different countries since the waste management politics about the countries are different.
 - 1.2.4.1 The system shall send notification to people for their progress about the goals as a warning.
 - 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.
