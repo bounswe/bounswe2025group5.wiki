@@ -132,9 +132,10 @@ createpost <-. post :<<extends>>
 
 
 **Draft 5** by Abdülkerim Kasar
-(This draft reflects the discussions and agreements reached during our [meeting](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-6-of-352))
-![image](https://github.com/user-attachments/assets/802f84dc-d77c-470e-a12a-d79a0702d5f5)
+(This draft reflects the discussions and agreements reached during our [meeting](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-6-of-352))    
+Edit1: I deleted verify credentials and connected login to the "User" actor as we spoke during the 12th March PS hour. (by Abdülkerim Kasar)
 
+![image](https://github.com/user-attachments/assets/fd1b382b-a618-4f53-97ec-4379af240b18)
 
 <details> 
 <summary>The full code of Draft 5: </summary>
@@ -162,11 +163,9 @@ skinparam usecaseMargin 30
 ' Identity and Access Management (IAM) Use Cases
 usecase UC11 as "Register"
 usecase UC12 as "Set Up Credentials"
-usecase UC15 as "Verify Credentials"
 usecase UC21 as "Login"
 usecase UC22 as "Enter Username and Password"
-usecase UC23 as "Approve Credentials"
-usecase UC24 as "Reject Credentials"
+
 
 ' Profile Management Use Cases
 usecase viewProfile as "View Profile"
@@ -216,13 +215,9 @@ usecase accessForumViewOnly as "Access Forum (View Only Mode)"
 usecase viewOwnerProfile as "View Profile (of the Post Owner)"
 
 ' IAM Relationships
-RegisteredUser --> UC21
-UC21 -.> UC22 :<<includes>>
-UC22 <-. UC15 :<<extends>>
-UC15 <-. UC23 :<<extends>>
-UC15 <-. UC24 :<<extends>>
-
 User --> UC11
+User --> UC21
+UC21 -.> UC22 :<<includes>>
 UC11 <-. UC12 :<<extends>>
 
 ' Profile Management Relationships
@@ -280,6 +275,13 @@ User --> accessForumViewOnly
 
 ' Extend View Post with ability to view the post owner's profile
 viewPost <-. viewOwnerProfile :<<extends>>
+
+' Note for the "Enter Username and Password" use case
+note right of UC22
+  Based on the account type selected during login,
+  a User is granted the appropriate role,
+  such as Registered User, Admin, or Moderator.
+end note
 
 @enduml
 
