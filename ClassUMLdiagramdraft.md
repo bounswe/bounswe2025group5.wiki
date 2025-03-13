@@ -143,8 +143,163 @@ class Notification {
 
 RegisteredUser "1" -- "*" Notification : receives
 @enduml
+```
 
 
+### Draft 2 by Cengiz Bilal Sarı
+![ZLPThzis37tthn3oKdStUTYhKGpzw51SuBOBiXPxvhLOHwijUHATeDZstolJIcBQJPm2ZItwy4Wy9CNxEX1uwfewUx6v-YzxeRu4z0giLc_AqdMMrBiQGi1mqotBoXwbTbYPGEXHCys_cL8g_jyeRC3KXVgJlB4LMxe8iD2WCBQHvEYydY4VfUa8WN27kYl9EFl1GUJMhdkkaJzNqV35](https://github.com/user-attachments/assets/9518ac0d-8bcb-46d8-8eae-addb22a107c7)
+
+
+```markdown
+
+@startuml
+'--------------------------
+' User and Account Classes
+'--------------------------
+
+
+class RegisteredUser {
+   
+  - email: String
+  - username: String
+  - password: String
+  - userId: String
+  - wasteReductionGoal: double
+  - goalUnit: String
+  - points: int
+  - profilePhoto: String
+  + register(email: String, password:String): boolean
+  + login(email: String, password: String): boolean
+  + resetPassword(email: String): void
+  + deleteAccount(): boolean
+  + logout(): void
+}
+
+
+class Moderator {
+  + moderatePost(postId: int): void
+  + reviewReports(reportId: int): void
+}
+
+RegisteredUser <|-- Moderator
+
+'--------------------------
+' Waste Tracking
+'--------------------------
+class WasteLog {
+  - logId: int
+  - date: Date
+  - amount: double
+  - unit: String
+  - wasteType: WasteType
+  + logWaste(amount: double, unit: String, type: WasteType): boolean
+}
+
+RegisteredUser "1" -- "*" WasteLog : logs
+
+enum WasteType {
+  Plastic
+  Organic
+  Paper
+  Metal
+  Glass
+}
+
+'--------------------------
+' Post and Reporting
+'--------------------------
+class Post {
+  - postId: int
+  - content: String
+  - attachments: List<String>
+  - timestamp: Date
+  + createPost(content: String, attachments: List<String>): boolean
+  + deletePost(postId: int): boolean
+  + savePost(postId: int): boolean
+}
+
+RegisteredUser "1" -- "*" Post : creates
+RegisteredUser "1" -- "*" Profile: has
+
+class Report {
+  - reportId: int
+  - reason: String
+  - reportDate: Date
+  - status: String
+  + reportPost(postId: int, reason: String): boolean
+  + resolve(reportId: int): boolean
+}
+
+Post "1" -- "*" Report : has
+Moderator "1" -- "*" Report : reviews
+
+'--------------------------
+' Challenges and Participation
+'--------------------------
+class Challenge {
+  - challengeId: int
+  - title: String
+  - description: String
+  - startDate: Date
+  - endDate: Date
+  + joinChallenge(challengeId: int, userId: string): boolean
+}
+
+class ChallengeParticipation {
+  - participationDate: Date
+  - pointsEarned: int
+}
+
+class Profile{
+  - userName: String
+  - photo: Image
+  -biography: String
+  + getPhoto():Image
+  + setPhoto(photo:Image):boolean
+  + getBiography(): String
+  + setBiography(biography:String) :String
+}
+
+RegisteredUser "1" -- "*" ChallengeParticipation : participates
+Challenge "1" -- "*" ChallengeParticipation : involves
+
+'--------------------------
+' Leaderboard
+'--------------------------
+class Leaderboard {
+  - leaderboardId: int
+  - location: String
+  - type : WasteType
+  + updateRanking(userId: String, leaderboardId: int): void
+}
+
+Leaderboard "1" -- "*" RegisteredUser : "ranks in"
+
+'--------------------------
+' Rewards
+'--------------------------
+class Reward {
+  - rewardId: int
+  - description: String
+  - pointsRequired: int
+  + redeemReward(rewardId: int): boolean
+}
+
+RegisteredUser "1" -- "*" Reward : redeems
+
+'--------------------------
+' Notifications
+'--------------------------
+class Notification {
+  - notificationId: int
+  - message: String
+  - timestamp: Date
+  - read: Boolean
+  + markAsRead(notificationId: int): void
+}
+
+RegisteredUser "1" -- "*" Notification : receives
+@enduml
 
 
 ```
