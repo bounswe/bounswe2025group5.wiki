@@ -482,7 +482,7 @@ RegisteredUser "1" -- "*" Notification : receives
 
 ### Draft 4 by Serdar Bahar
 
-![class_diagram](https://github.com/user-attachments/assets/8efc7fb2-c26c-4730-b715-448bec0dd3ab)
+![class_diagram](https://github.com/user-attachments/assets/b7f40708-2ff9-49e2-aedb-03ce3cafa9f1)
 
 ```
 '--------------------------
@@ -552,6 +552,10 @@ class WasteLog {
   - logId: int
   - amount: double
   - wasteType: WasteType
+  - goalId: int
+  - userId: int
+  + updateChallengeProgress(challengeId: int, amount: double): void
+  + updateGoalProgress(): void
 }
 
 RegisteredUser "1" -- "*" WasteLog : logs
