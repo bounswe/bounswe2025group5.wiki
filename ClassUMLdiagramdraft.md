@@ -482,7 +482,7 @@ RegisteredUser "1" -- "*" Notification : receives
 
 ### Draft 4 by Serdar Bahar
 
-![class-diagram](https://github.com/user-attachments/assets/2a5f775c-9970-4049-b816-ef55be2670d9)
+![class_diagram](https://github.com/user-attachments/assets/8efc7fb2-c26c-4730-b715-448bec0dd3ab)
 
 ```
 '--------------------------
@@ -508,7 +508,7 @@ class RegisteredUser {
   + deletePost(postId: int): boolean
   + likePost(postId: int): void
   + commentOnPost(postId: int, comment: String): void
-  + reportIssue(reason: String): void
+  + reportPost(postId: int, reason: String): void
   + editProfile(flag: String): void
   + createWasteGoal(name:String, duration:double, type:WasteType, amount: double): void
   + logWaste(amount: double, type: WasteType): void
