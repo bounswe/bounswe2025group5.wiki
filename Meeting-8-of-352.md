@@ -1,7 +1,7 @@
 ## Details
 📅 Date: 16/03/2025  
 📍 Location: Zoom  
-🕐 Duration: Evening
+🕐 Duration: Evening  
 📝 Note Taker: TBA
 
 ## 👥 Attendees
