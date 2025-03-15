@@ -133,9 +133,11 @@ createpost <-. post :<<extends>>
 
 **Draft 5** by Abdülkerim Kasar
 (This draft reflects the discussions and agreements reached during our [meeting](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-6-of-352))    
-Edit1: I deleted verify credentials and connected login to the "User" actor as we spoke during the 12th March PS hour. (by Abdülkerim Kasar)
+Edit1: I deleted verify credentials and connected "Login" to the "User" actor as we spoke during the 12th March PS hour. (by Abdülkerim Kasar)  
+Edit2: Regular "Login" and "Admin Login" have been separated for the "User" actor.  (by Abdülkerim Kasar)  
 
-![image](https://github.com/user-attachments/assets/fd1b382b-a618-4f53-97ec-4379af240b18)
+![image](https://github.com/user-attachments/assets/81b2af8f-450a-40ac-87f4-02d833aa34d5)
+
 
 <details> 
 <summary>The full code of Draft 5: </summary>
@@ -166,6 +168,9 @@ usecase UC12 as "Set Up Credentials"
 usecase UC21 as "Login"
 usecase UC22 as "Enter Username and Password"
 
+' New IAM Use Cases (added bubbles)
+usecase adminLogin as "Admin Login"
+usecase verifyAccount as "Verify Account"
 
 ' Profile Management Use Cases
 usecase viewProfile as "View Profile"
@@ -219,6 +224,10 @@ User --> UC11
 User --> UC21
 UC21 -.> UC22 :<<includes>>
 UC11 <-. UC12 :<<extends>>
+
+' New IAM Relationships for Admin Login
+User --> adminLogin
+adminLogin -.> verifyAccount :<<includes>>
 
 ' Profile Management Relationships
 RegisteredUser --> viewProfile
@@ -280,10 +289,11 @@ viewPost <-. viewOwnerProfile :<<extends>>
 note right of UC22
   Based on the account type selected during login,
   a User is granted the appropriate role,
-  such as Registered User, Admin, or Moderator.
+  such as Registered User or Moderator.
 end note
 
 @enduml
+
 
 
 ``` 
