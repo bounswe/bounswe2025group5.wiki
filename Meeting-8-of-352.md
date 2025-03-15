@@ -20,7 +20,7 @@
 ## Agenda
 1. Sequence diagrams 
 2. About waste logging logic
-3. 
+3. Block/ unblock / follow / unfollow users?
 4. 
 
 ## Discussion Items
