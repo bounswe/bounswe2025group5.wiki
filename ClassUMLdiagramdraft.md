@@ -2,8 +2,8 @@
 
 ![image](https://github.com/user-attachments/assets/80b7bd32-185d-46c4-bc08-f2e8dc8995cc)
 
-
-Here is the full PlantUML Code:
+<details> 
+<summary> Here is the full PlantUML Code: </summary>
 
 ```markdown
 @startuml
@@ -145,10 +145,15 @@ RegisteredUser "1" -- "*" Notification : receives
 @enduml
 ```
 
+</details> 
+
+
 
 ### Draft 2 by Cengiz Bilal Sarı
 ![ZLPThzis37tthn3oKdStUTYhKGpzw51SuBOBiXPxvhLOHwijUHATeDZstolJIcBQJPm2ZItwy4Wy9CNxEX1uwfewUx6v-YzxeRu4z0giLc_AqdMMrBiQGi1mqotBoXwbTbYPGEXHCys_cL8g_jyeRC3KXVgJlB4LMxe8iD2WCBQHvEYydY4VfUa8WN27kYl9EFl1GUJMhdkkaJzNqV35](https://github.com/user-attachments/assets/9518ac0d-8bcb-46d8-8eae-addb22a107c7)
 
+<details> 
+<summary> Here is the full PlantUML Code: </summary>
 
 ```markdown
 
@@ -300,13 +305,17 @@ class Notification {
 
 RegisteredUser "1" -- "*" Notification : receives
 @enduml
-
-
 ```
+
+</details>
+
+
+
 ### Draft 3 by Ege Tanriverdi
 <img width="1507" alt="class_diagram_draft_png" src="https://github.com/user-attachments/assets/c9d3c3db-2ac2-4504-be20-3a25cfe082b0" />
 
-Here is the full PlantUML Code:
+<details> 
+<summary> Here is the full PlantUML Code: </summary>
 
 ```markdown
 
@@ -314,7 +323,6 @@ Here is the full PlantUML Code:
 '--------------------------
 ' User and Account Classes
 '--------------------------
-
 
 class RegisteredUser {
    
@@ -476,13 +484,18 @@ class Notification {
 
 RegisteredUser "1" -- "*" Notification : receives
 @enduml
-
-
 ```
+
+</details>
+
+
 
 ### Draft 4 by Serdar Bahar
 
 ![class_diagram](https://github.com/user-attachments/assets/b7f40708-2ff9-49e2-aedb-03ce3cafa9f1)
+
+<details> 
+<summary> Here is the full PlantUML Code: </summary>
 
 ```
 '--------------------------
@@ -688,4 +701,5 @@ class Notification {
 RegisteredUser "1" -- "*" Notification : receives
 ```
 
+</details>
 
