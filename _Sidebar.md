@@ -30,6 +30,8 @@
   - [Meeting 5 - (06.03.2025)          ](Meeting-5-of-352)
   - [Meeting 6 - (11.03.2025)          ](Meeting-6-of-352)
   - [Meeting 7 - (13.03.2025)          ](Meeting-7-of-352)
+  - [Meeting 8 - (16.03.2025)          ](Meeting-8-of-352)
+
 
 
 
