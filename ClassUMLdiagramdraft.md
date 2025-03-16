@@ -1391,3 +1391,235 @@ classDiagram
 ```
 
 </details>
+
+### Draft 7 by Osman Yusuf Tosun
+
+Enum Classes:     
+   WasteType: Plastic, Organic, Paper, Metal, Glass       
+   ChallengeStatus: Active, Requested, Ended
+
+<details> 
+<summary> Here is the full Mermaid Diagram: </summary>
+
+```mermaid
+
+
+classDiagram
+    %% ---------------------------
+    %% Package: User Management
+    %% ---------------------------
+    class RegisteredUser {
+      - email: String
+      - username: String
+      - password: String
+      - userId: String
+      - totalXp: int
+      - posts: List~Post~
+      - badges: List~Badge~
+      - goals: List~WasteGoal~
+      + register(email: String, password: String): boolean
+      + login(email: String, password: String): boolean
+      + resetPassword(email: String): void
+      + deleteAccount(): boolean
+      + logout(): void
+      + editProfile(flag: String): void
+      + reportPost(postId: int, reason: String): void
+      + createWasteGoal(name: String, duration: double, type: WasteType, amount: double): void
+      + logWaste(amount: double, type: WasteType): void
+      + deleteWasteGoal(goalId: int): boolean
+      + joinChallenge(challengeId: int): boolean
+      + leaveChallenge(challengeId: int): boolean
+      + redeemReward(rewardId: int): boolean
+      + completeWasteGoal(goalId: int): Badge
+      + assignBadge(badge: Badge): void
+      + requestChallenge(description: String, userId: String):int
+    }
+    
+    class NonRegisteredUser {
+      + viewForum(): void
+      + viewProfiles(): void
+    }
+    
+    class Moderator {
+      + moderatePost(postId: int): void
+      + reviewReports(reportId: int): void
+      + approveRequestedChallenge(challengeId: int): int 
+    }
+    
+    RegisteredUser <|-- Moderator
+    RegisteredUser --> PostManager : manages posts
+
+    %% ---------------------------
+    %% Package: Post Management
+    %% ---------------------------
+    class PostManager {
+      + createPost(userId: String, content: String, attachments: List~String~): boolean
+      + deletePost(userId: String, postId: int): boolean
+      + likePost(userId: String, postId: int): void
+      + commentOnPost(userId: String, postId: int, comment: Comment): void
+      + savePost(userId: String, postId: int): boolean
+    }
+    
+    class Post {
+      - postId: int
+      - content: String
+      - attachments: List~String~
+      - timestamp: Date
+      - authorName: String
+      - likes: int
+      - comments: List~Comment~
+      + create(content: String, attachments: List~String~): boolean
+    }
+    
+    class Comment {
+      - commentId: int
+      - content: String
+      - timestamp: Date
+      - authorUserId: String
+      + editComment(newContent: String): boolean
+    }
+    
+    class ForumFeed {
+      - feedId: int
+      - posts: List~Post~
+      + addPost(post: Post): void
+      + removePost(postId: int): boolean
+      + getPosts(): List~Post~
+    }
+    
+    ForumFeed "1" --> "*" Post : contains
+    Post "1" --> "*" Comment : has
+
+    %% ---------------------------
+    %% Package: Waste Tracking
+    %% ---------------------------
+    class WasteGoal {
+      - goalId: int
+      - date: Date
+      - unit: String
+      - wasteType: WasteType
+      - percentOfProgress: double
+      - reward: int
+      - ownerId: String
+      - duration: double
+      - completed: boolean
+      + visualize(): Image
+      + returnPoints(pointAmount: int)
+      + checkCompletion(): boolean
+    }
+    
+    class WasteLog {
+      - logId: int
+      - amount: double
+      - wasteType: WasteType
+      - goalId: int
+      - userId: String
+      + updateChallengeProgress(challengeId: int, amount: double): void
+      + updateGoalProgress(): void
+    }
+    
+    %% Note: Mermaid doesn't have enum support in classDiagram,
+    %% so WasteType can be documented externally as:
+    %% WasteType: Plastic, Organic, Paper, Metal, Glass
+    %% so WasteType can be documented externally as:
+    %% ChallengeStatus: Active, Requested, Ended
+    %% ---------------------------
+    %% Package: Reporting & Challenges
+    %% ---------------------------
+    class Report {
+      - reportId: int
+      - reason: String
+      - reportDate: Date
+      - status: String
+      + resolve(reportId: int): boolean
+    }
+    
+    class Challenge {
+      - challengeId: int
+      - title: String
+      - description: String
+      - startDate: Date
+      - endDate: Date
+      - status: ChallengeStatus
+      - type: WasteType
+      - participants: Map~String, double~
+      + addParticipant(userId: String): boolean
+      + removeParticipant(userId: String): boolean
+      + getLoggedAmounts(userId: String, amount: double): void
+      + updateLoggedAmounts(userId: String, loggedWaste: double): void
+      + sendLoggedAmounts(userId: String, leaderboardId: int): double
+      + deleteUserProgress(userId: String): int
+      + rewardWinners(): void
+    }
+    
+    class Leaderboard {
+      - leaderboardId: int
+      - location: String
+      - type: WasteType
+      - usersList: List~String~
+      + updateRanking(userId: String, leaderboardId: int): void
+    }
+    
+    RegisteredUser --> "*" Report : submits
+    Moderator --> "*" Report : reviews
+    Moderator --> "*" Challenge : approves
+    RegisteredUser --> "*" Challenge : participates
+    RegisteredUser --> "*" Challenge : requests
+
+    Challenge --> "1" Leaderboard : communicates
+
+    %% ---------------------------
+    %% Package: Profile & Rewards
+    %% ---------------------------
+    class Profile {
+      - userName: String
+      - photo: Image
+      - biography: String
+      + getPhoto(): Image
+      + setPhoto(photo: Image): boolean
+      + getBiography(): String
+      + setBiography(biography: String): String
+    }
+    
+    class Reward {
+      - rewardId: int
+      - description: String
+      - pointsRequired: int
+      + redeem(userId: String, points: int, rewardId: int): boolean
+    }
+    
+    class Badge {
+      - badgeId: int
+      - description: String
+      - criteria: String
+    }
+    
+    class Notification {
+      - notificationId: int
+      - message: String
+      - timestamp: Date
+      - read: Boolean
+      + sendNotification(notificationId: int, userId: String, content: String): boolean
+      + markAsRead(notificationId: int): void
+    }
+    
+    RegisteredUser --> Profile : has
+    RegisteredUser --> "*" Reward : redeems
+    RegisteredUser --> "*" Badge : earns
+    WasteGoal --> Badge : awards
+    RegisteredUser --> "*" Notification : receives
+
+    %% ---------------------------
+    %% Cross-Package Associations
+    %% ---------------------------
+    RegisteredUser --> "*" Post : creates
+    RegisteredUser --> "*" WasteGoal : creates
+    RegisteredUser --> "*" WasteLog : logs
+    RegisteredUser --> "*" Report : submits
+    NonRegisteredUser --> ForumFeed : views
+    NonRegisteredUser --> Profile : views
+
+
+```
+
+</details>
