@@ -1435,10 +1435,6 @@ classDiagram
       + requestChallenge(description: String, userId: String):int
     }
     
-    class NonRegisteredUser {
-      + viewForum(): void
-      + viewProfiles(): void
-    }
     
     class Moderator {
       + moderatePost(postId: int): void
@@ -1593,7 +1589,7 @@ classDiagram
       - description: String
       - criteria: String
     }
-    
+
     class Notification {
       - notificationId: int
       - message: String
@@ -1602,23 +1598,29 @@ classDiagram
       + sendNotification(notificationId: int, userId: String, content: String): boolean
       + markAsRead(notificationId: int): void
     }
+        class NonRegisteredUser {
+      + viewForum(): void
+      + viewProfiles(): void
+    }
+    
+    NonRegisteredUser --> "*" Profile : views
     
     RegisteredUser --> Profile : has
     RegisteredUser --> "*" Reward : redeems
     RegisteredUser --> "*" Badge : earns
     WasteGoal --> Badge : awards
+    
     RegisteredUser --> "*" Notification : receives
 
     %% ---------------------------
     %% Cross-Package Associations
     %% ---------------------------
+    
     RegisteredUser --> "*" Post : creates
     RegisteredUser --> "*" WasteGoal : creates
     RegisteredUser --> "*" WasteLog : logs
     RegisteredUser --> "*" Report : submits
-    NonRegisteredUser --> ForumFeed : views
-    NonRegisteredUser --> Profile : views
-
+    NonRegisteredUser --> "*" ForumFeed : views
 
 ```
 
