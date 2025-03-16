@@ -707,8 +707,7 @@ RegisteredUser "1" -- "*" Notification : receives
 
 ### Draft 5 by Abdülkerim Kasar
 
-![image](https://github.com/user-attachments/assets/35015425-c9a9-4031-8dae-5967c579488a)
-
+![image](https://github.com/user-attachments/assets/3cea1419-173c-44a8-a840-257493dfd93d)
 
 
 
@@ -716,12 +715,13 @@ RegisteredUser "1" -- "*" Notification : receives
 <summary> Here is the full PlantUML Code: </summary>
 
 ```plantuml
-
 @startuml
 top to bottom direction
 skinparam nodesep 20
 skinparam ranksep 20
 skinparam linetype ortho 
+skinparam top to bottom
+
 
 '-----------------------------------
 ' Package: User Management
@@ -760,8 +760,7 @@ package "User Management" {
   
   RegisteredUser <|-- Moderator
   
-  ' Each RegisteredUser has one PostManager.
-  RegisteredUser "1" -- "1" PostManager : manages posts
+
 }
 
 '-----------------------------------
@@ -810,6 +809,10 @@ package "Post Management" {
   Post "1" -- "*" Comment : has
 }
 
+  ' Each RegisteredUser has one PostManager.
+  RegisteredUser "1" -- "1" PostManager : manages posts
+
+
 '-----------------------------------
 ' Package: Waste Tracking
 '-----------------------------------
@@ -847,6 +850,7 @@ package "Waste Tracking" {
     Glass
   }
 }
+  WasteLog "1" -- "*" WasteType : contains
 
 '-----------------------------------
 ' Package: Reporting & Challenges
@@ -942,10 +946,7 @@ RegisteredUser "1" -- "*" Post : creates
 RegisteredUser "1" -- "*" WasteGoal : creates
 RegisteredUser "1" -- "*" WasteLog : logs
 RegisteredUser "1" -- "*" Report : submits
-
 @enduml
-
-
 ```
 
 </details>
