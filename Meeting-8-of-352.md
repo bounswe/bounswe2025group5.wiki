@@ -47,11 +47,12 @@
 
 
 ## Action Items
-| #       | Details                                               | Assignee(s)                                                      | Deadline    |
+| #  | Details | Assignee(s) | Deadline |
+|----|---------|-------------|----------|
 | 1       |  Distributing the decided subsets in the meeting on use case diagrams to group members for drafting sequence diagrams  | Ahmet Ege Tanriverdi  |  17.03.2025     |
 | 2       |  Creating sequence diagram drafts for the assigned use case subsets      |   Uygar Apan, Serdar Bahar, Ahmet Mert Balcı, Ahmet Çağdaş Girit, Abdülkerim Kasar, Yusuf Onur Öksüz, Yüksel Eren Şen, Ahmet Ege Tanrıverdi, Osman Yusuf Tosun, Abdurrahman Arslan, Cengiz Bilal Sarı   |    20.03.2025  |
 | 3       |  Asking the customer about the follow system and the sequence diagram |  Abdülkerim Kasar           |     17.03.2025      |
-| 4       |  Checking if our drafts on Class UML diagrams are handling our requirements     |                              |     17.03.2025      |
+| 4       |  Checking if our drafts on Class UML diagrams are handling our requirements     |      Abdurrahman Arslan, Yusuf Onur Öksüz                   |     17.03.2025      |
 
  
 
