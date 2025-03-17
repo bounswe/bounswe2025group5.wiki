@@ -53,6 +53,5 @@
 | 2       |  Creating sequence diagram drafts for the assigned use case subsets      |   Uygar Apan, Serdar Bahar, Ahmet Mert Balcı, Ahmet Çağdaş Girit, Abdülkerim Kasar, Yusuf Onur Öksüz, Yüksel Eren Şen, Ahmet Ege Tanrıverdi, Osman Yusuf Tosun, Abdurrahman Arslan, Cengiz Bilal Sarı   |    20.03.2025  |
 | 3       |  Asking the customer about the follow system and the sequence diagram |  Abdülkerim Kasar           |     17.03.2025      |
 | 4       |  Checking if our drafts on Class UML diagrams are handling our requirements     |      Abdurrahman Arslan, Yusuf Onur Öksüz                   |     17.03.2025      |
-
- 
+| 5       |Make the changes as discussed in the meeting for the feedbacks of Suzan Hoca| Yusuf Onur öksüz  | 18.03.2025 |
 
