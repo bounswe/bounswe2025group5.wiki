@@ -1,2 +1,18 @@
 Draft 1 by AHMET ÇAĞDAŞ GİRİT : sequence of updating profile photo
-![image](https://github.com/user-attachments/assets/ff82ddc3-ce2c-4d1e-a1f3-39d1aa216ae7)
+```mermaid
+sequenceDiagram
+    actor User
+    participant Profile
+    participant Database
+
+    User->>User: editProfile(flag)
+    User->>Profile: setPhoto(photo)
+    Profile-->>User: response
+
+    alt Response: response = True
+        Profile->>Database: update data
+        Database-->>Profile: response
+    else Response : response = False
+        Profile-->>User: Error: Photo does not meet requirements
+    end
+
