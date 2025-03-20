@@ -6,16 +6,19 @@ sequenceDiagram
     participant Database
 
     User->>User: editProfile(flag)
-    activate Profile
     User->>Profile: setPhoto(photo)
-    Profile-->>User: response
+    activate Profile
 
-    alt Response: response = True
-        activate Database
+
         Profile->>Database: update data
+      activate Database
+
         Database-->>Profile: response
-        deactivate Database
+    deactivate Database
+    alt Response: response = True
+        Profile-->>User: Your photo is changed !!
+
     else Response : response = False
         Profile-->>User: Error: Photo does not meet requirements
-        deactivate Profile   
     end
+deactivate Profile
