@@ -59,3 +59,33 @@ else response: true
     deactivate RegisteredUser
 end
 @enduml
+
+
+
+
+## Moderate and Approve Challenge Sequence Draft by Cengiz Bilal Sarı
+
+
+```mermaid
+sequenceDiagram
+    actor Moderator
+    participant ModeratorClass as Moderator Class
+    participant Database
+
+    Moderator->>ModeratorClass: approveRequestedChallenge(challengeId)
+    activate ModeratorClass
+    ModeratorClass->>Database: activate(challengeId)
+    activate Database
+    Database-->>ModeratorClass: status
+    deactivate Database
+
+
+    alt status = 2
+        ModeratorClass-->>Moderator: Already active challenge
+    else status = 0
+        ModeratorClass-->>Moderator: No requested challenge
+    else status = 1
+        ModeratorClass-->>Moderator: Activated
+    end
+    deactivate ModeratorClass
+```````   
