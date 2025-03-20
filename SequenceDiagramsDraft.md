@@ -22,3 +22,40 @@ sequenceDiagram
         Profile-->>User: Error: Photo does not meet requirements
     end
 deactivate Profile
+
+
+``````
+
+
+## Register Sequence Draft by Cengiz Bilal Sarı
+
+![XP5FJZCn3CNtEONLLJ-flS18NrKaO8sAE819N1Gfamos0-Bsa9bEe65eb_xpVizvsOiYQ-w3CMWrCJm9iHcGrLi_O5HO7UZ5YnAJAxCLeC1Pgrc_HSLd51eNvyAOiWZRNIFjQWrhwj673MGXZjZJ1WOKUK_i_fNJ_1igjSRcl5xYCycGej1_U3ZXRgpDZFPZ_Sqt6BHkTd3486G005](https://github.com/user-attachments/assets/1fa69500-3b70-47c8-81f3-d84d622769b6)
+
+@startuml
+
+actor User
+participant "RegisteredUser" as RegisteredUser
+participant "Database" as Database
+
+User -> RegisteredUser: Register (email, username, password)
+activate RegisteredUser
+
+RegisteredUser -> RegisteredUser: response= PasswordAccuracy(password)
+
+alt response: false
+    RegisteredUser --> User: Error: Password does not meet requirements
+    deactivate RegisteredUser
+else response: true
+    RegisteredUser -> Database: addUser(email, username, password)
+    activate Database
+    Database --> RegisteredUser: databaseResponse
+    deactivate Database
+
+    alt databaseResponse: Success
+        RegisteredUser --> User: Registration Successful
+    else databaseResponse: Failure
+        RegisteredUser --> User: Error: Registration Failed
+    end
+    deactivate RegisteredUser
+end
+@enduml
