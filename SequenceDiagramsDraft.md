@@ -143,3 +143,28 @@ sequenceDiagram
         UI-->>User: displayError("Invalid goal")
     end
 ```````
+
+## Semantic Search by Abdurrahman Arslan
+```mermaid
+sequenceDiagram
+    actor Registered User
+    participant ForumFeed as ForumFeed
+    participant Wikidata
+
+    Registered User->>ForumFeed: search(prompt)
+    activate ForumFeed
+    ForumFeed->>Wikidata: semanticSearch(prompt)
+    activate Wikidata
+    
+    alt nothing found
+        Wikidata-->>ForumFeed: No result found
+        ForumFeed-->>Registered User: display("No result found")
+    else result
+        Wikidata-->>ForumFeed: Successful
+        ForumFeed-->>Registered User: display(results)
+    end
+    deactivate Wikidata
+    
+    deactivate ForumFeed
+
+```````
