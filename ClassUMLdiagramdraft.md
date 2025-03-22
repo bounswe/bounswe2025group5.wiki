@@ -1650,13 +1650,12 @@ classDiagram
       + resetPassword(email: String): void
       + deleteAccount(): boolean
       + logout(): void
-      + createWasteGoal(name: String, duration: double, type: WasteType, amount: double): void
-      + logWaste(amount: double, type: WasteType): void
+      + createWasteGoal(name: String, duration: double, type: String, amount: double): void
+      + logWaste(amount: double, type: String): void
       + deleteWasteGoal(goalId: int): boolean
       + redeemReward(rewardId: int): boolean
       + completeWasteGoal(goalId: int): Badge
       + assignBadge(badge: Badge): void
-      + accessForum(): ForumFeed
     }
     
     class Moderator {
@@ -1679,11 +1678,6 @@ classDiagram
       - authorName: String
       - likes: int
       - comments: List~Comment~
-      + deletePost(userId: String, postId: int): boolean
-      + likePost(userId: String, postId: int): void
-      + commentOnPost(userId: String, postId: int, comment: Comment): void
-      + savePost(userId: String, postId: int): boolean
-      + reportPost(postId: int, reason: String): void
     }
     
     class Comment {
@@ -1705,6 +1699,11 @@ classDiagram
       + getPosts(): List~Post~
       + createPost(content: String, attachments: List~String~): boolean
       + selectPost(postId: int): Post
+      + deletePost(userId: String, postId: int): boolean
+      + likePost(userId: String, postId: int): void
+      + commentOnPost(userId: String, postId: int, comment: Comment): void
+      + savePost(userId: String, postId: int): boolean
+      + reportPost(postId: int, reason: String): void
     }
     
     ForumFeed "1" --> "*" Post : contains
@@ -1716,7 +1715,7 @@ classDiagram
       - goalId: int
       - date: Date
       - unit: String
-      - wasteType: WasteType
+      - wasteType: String  %% Allowed values: Plastic, Organic, Paper, Metal, Glass
       - percentOfProgress: double
       - reward: int
       - ownerId: String
@@ -1730,23 +1729,13 @@ classDiagram
     class WasteLog {
       - logId: int
       - amount: double
-      - wasteType: WasteType
+      - wasteType: String  %% Allowed values: Plastic, Organic, Paper, Metal, Glass
       - goalId: int
       - userId: String
       + updateChallengeProgress(challengeId: int, amount: double): void
       + updateGoalProgress(): void
     }
-    
-    WasteLog *-- WasteType : has
-    
-    class WasteType {
-      + Plastic
-      + Organic
-      + Paper
-      + Metal
-      + Glass
-    }
-    
+
     %% ---------------------------
     %% Package: Reporting & Challenges
     %% ---------------------------
@@ -1764,8 +1753,8 @@ classDiagram
       - description: String
       - startDate: Date
       - endDate: Date
-      - status: ChallengeStatus
-      - type: WasteType
+      - status: String  %% Allowed values: Active, Requested, Ended
+      - type: String    %% Allowed values: Plastic, Organic, Paper, Metal, Glass
       - participants: Map~String, double~
       + joinChallenge(challengeId: int): boolean
       + leaveChallenge(challengeId: int): boolean
@@ -1780,7 +1769,7 @@ classDiagram
     class Leaderboard {
       - leaderboardId: int
       - location: String
-      - type: WasteType
+      - type: String  %% Allowed values: Plastic, Organic, Paper, Metal, Glass
       - usersList: List~String~
       + updateRanking(userId: String, leaderboardId: int): void
     }
@@ -1792,14 +1781,7 @@ classDiagram
     RegisteredUser --> "*" Challenge : requests
     
     Challenge --> "1" Leaderboard : communicates
-    Challenge *-- ChallengeStatus : has
-    
-    class ChallengeStatus {
-      + Active
-      + Requested
-      + Ended
-    }
-    
+
     %% ---------------------------
     %% Package: Profile & Rewards
     %% ---------------------------
