@@ -115,3 +115,31 @@ sequenceDiagram
 
 ## Create Post Sequence by Abdülkerim Kasar
 
+## Set Waste Management Goals by Ahmet Mert Balcı
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant UI as Profile
+    participant GC as Goal Controller
+    participant DB as Database
+
+    User->>UI: viewGoals(user_id)
+    UI->>GC: setGoal(user_id, goal_id, goal_value)
+    GC->>GC: checkGoalValidity(goal_id)
+    alt Valid Goal
+        GC->>DB: updateGoal(userId, goal_id, goal_value)
+        alt Database Update Successful
+            DB-->>GC: returnStatus(goal_id)
+            GC-->>UI: goalSetSuccess(userId, goal_id)
+            UI-->>User: displayStatusMessage(user_id)
+        else Database Update Fails
+            DB-->>GC: returnError("DB error")
+            GC-->>UI: goalUpdateFailed(userId, goal_id)
+            UI-->>User: displayError("Failed to update goal")
+        end
+    else Invalid Goal
+        GC-->>UI: goalInvalid(userId, goal_id)
+        UI-->>User: displayError("Invalid goal")
+    end
+```````
