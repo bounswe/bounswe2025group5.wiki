@@ -1678,7 +1678,6 @@ classDiagram
       - authorName: String
       - likes: int
       - comments: List~Comment~
-      + create(content: String, attachments: List~String~): boolean
       + deletePost(userId: String, postId: int): boolean
       + likePost(userId: String, postId: int): void
       + commentOnPost(userId: String, postId: int, comment: Comment): void
@@ -1694,6 +1693,8 @@ classDiagram
       + editComment(newContent: String): boolean
     }
     
+    Post "1" --> "*" Comment : has
+
     %% ---------------------------
     %% Package: Forum Feed
     %% ---------------------------
@@ -1701,6 +1702,8 @@ classDiagram
       - feedId: int
       - posts: List~Post~
       + getPosts(): List~Post~
+      + createPost(content: String, attachments: List~String~): boolean
+      + selectPost(postId: int): Post
     }
     
     ForumFeed "1" --> "*" Post : contains
@@ -1734,6 +1737,14 @@ classDiagram
     }
     
     WasteLog *-- WasteType : has
+    
+    class WasteType {
+      + Plastic
+      + Organic
+      + Paper
+      + Metal
+      + Glass
+    }
     
     %% ---------------------------
     %% Package: Reporting & Challenges
@@ -1781,6 +1792,12 @@ classDiagram
     
     Challenge --> "1" Leaderboard : communicates
     Challenge *-- ChallengeStatus : has
+    
+    class ChallengeStatus {
+      + Active
+      + Requested
+      + Ended
+    }
     
     %% ---------------------------
     %% Package: Profile & Rewards
@@ -1837,25 +1854,5 @@ classDiagram
     RegisteredUser --> "*" WasteLog : logs
     RegisteredUser --> "*" Report : submits
     NonRegisteredUser --> "*" ForumFeed : views
-    
-    %% ---------------------------
-    %% Enumerations as Classes
-    %% ---------------------------
-    class WasteType {
-      <<enumeration>>
-      + Plastic
-      + Organic
-      + Paper
-      + Metal
-      + Glass
-    }
-    
-    class ChallengeStatus {
-      <<enumeration>>
-      + Active
-      + Requested
-      + Ended
-    }
-
 
 ```
