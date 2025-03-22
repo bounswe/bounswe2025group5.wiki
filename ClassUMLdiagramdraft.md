@@ -1656,6 +1656,7 @@ classDiagram
       + redeemReward(rewardId: int): boolean
       + completeWasteGoal(goalId: int): Badge
       + assignBadge(badge: Badge): void
+      + accessForum(): ForumFeed
     }
     
     class Moderator {
