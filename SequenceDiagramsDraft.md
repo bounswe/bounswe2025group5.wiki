@@ -1,4 +1,4 @@
-## Updating Profile Picture Sequence by AHMET ÇAĞDAŞ GİRİT
+## "Updating Profile Picture" Sequence by AHMET ÇAĞDAŞ GİRİT
 ```mermaid
 sequenceDiagram
     actor Registered User
@@ -27,7 +27,7 @@ deactivate Profile
 ``````
 
 
-## Register Sequence Draft by Cengiz Bilal Sarı
+## "Register" Sequence Draft by Cengiz Bilal Sarı
 
 ![XP5FJZCn3CNtEONLLJ-flS18NrKaO8sAE819N1Gfamos0-Bsa9bEe65eb_xpVizvsOiYQ-w3CMWrCJm9iHcGrLi_O5HO7UZ5YnAJAxCLeC1Pgrc_HSLd51eNvyAOiWZRNIFjQWrhwj673MGXZjZJ1WOKUK_i_fNJ_1igjSRcl5xYCycGej1_U3ZXRgpDZFPZ_Sqt6BHkTd3486G005](https://github.com/user-attachments/assets/1fa69500-3b70-47c8-81f3-d84d622769b6)
 ```plantuml
@@ -61,7 +61,7 @@ end
 @enduml
 ```
 
-## Moderate and Approve Challenge Sequence Draft by Cengiz Bilal Sarı
+## "Moderate and Approve Challenge" Sequence Draft by Cengiz Bilal Sarı
 
 
 ```mermaid
@@ -88,7 +88,7 @@ sequenceDiagram
     deactivate ModeratorClass
 ```````   
 
-## Join a Challenge Sequence Draft by Yusuf Onur Öksüz
+## "Join a Challenge" Sequence Draft by Yusuf Onur Öksüz
 
 
 ```mermaid
@@ -113,9 +113,40 @@ sequenceDiagram
     end
 ```````  
 
-## Create Post Sequence by Abdülkerim Kasar
+## "Create Post" Sequence by Abdülkerim Kasar
 
-## Set Waste Management Goals by Ahmet Mert Balcı
+![image](https://github.com/user-attachments/assets/0848343e-ccc5-4e54-8b51-4e3c2264a9ab)
+
+
+``` plantuml
+@startuml
+actor "Registered User" as RU
+participant "Forum Feed" as FF
+participant "Post" as P
+database "Database" as DB
+
+RU -> FF: createPost(content, attachments)
+activate FF
+FF -> P: newPost(content, attachments, timestamp)
+activate P
+note right of P: Creates a new Post instance with provided data
+P -> DB: savePost(post)
+activate DB
+DB --> P: confirmation (postId)
+deactivate DB
+P --> FF: return Post instance
+deactivate P
+FF -> FF: add Post to posts list
+FF --> RU: return true (post created)
+deactivate FF
+@enduml
+
+
+
+```
+
+
+## "Set Waste Management Goals" Sequence by Ahmet Mert Balcı
 
 ```mermaid
 sequenceDiagram
