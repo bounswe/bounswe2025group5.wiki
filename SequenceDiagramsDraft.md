@@ -1,4 +1,4 @@
-Draft 1 by AHMET ÇAĞDAŞ GİRİT : sequence of updating profile photo
+## Updating Profile Picture Sequence by AHMET ÇAĞDAŞ GİRİT
 ```mermaid
 sequenceDiagram
     actor User
@@ -30,7 +30,7 @@ deactivate Profile
 ## Register Sequence Draft by Cengiz Bilal Sarı
 
 ![XP5FJZCn3CNtEONLLJ-flS18NrKaO8sAE819N1Gfamos0-Bsa9bEe65eb_xpVizvsOiYQ-w3CMWrCJm9iHcGrLi_O5HO7UZ5YnAJAxCLeC1Pgrc_HSLd51eNvyAOiWZRNIFjQWrhwj673MGXZjZJ1WOKUK_i_fNJ_1igjSRcl5xYCycGej1_U3ZXRgpDZFPZ_Sqt6BHkTd3486G005](https://github.com/user-attachments/assets/1fa69500-3b70-47c8-81f3-d84d622769b6)
-
+```plantuml
 @startuml
 
 actor User
@@ -59,9 +59,7 @@ else response: true
     deactivate RegisteredUser
 end
 @enduml
-
-
-
+```
 
 ## Moderate and Approve Challenge Sequence Draft by Cengiz Bilal Sarı
 
@@ -114,3 +112,6 @@ sequenceDiagram
         App -->> User: Successfully Joined Challenge
     end
 ```````  
+
+## Create Post Sequence by Abdülkerim Kasar
+
