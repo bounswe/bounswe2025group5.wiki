@@ -89,3 +89,28 @@ sequenceDiagram
     end
     deactivate ModeratorClass
 ```````   
+
+## Join a Challenge Sequence Draft by Yusuf Onur Öksüz
+
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant App
+    participant Challenge
+    participant Database
+
+    User ->> App: Request to Join Challenge (challengeId)
+    App ->> Database: Check if Challenge Exists (challengeId)
+    Database -->> App: Challenge Exists? (Yes/No)
+    
+    alt Challenge Not Found
+        App -->> User: Error: Challenge Not Found
+    else Challenge Exists
+        App ->> Challenge: addParticipant(userId)
+        Challenge ->> Database: Store Participant Entry
+        Database -->> Challenge: Confirmation
+        Challenge -->> App: Success
+        App -->> User: Successfully Joined Challenge
+    end
+```````  
