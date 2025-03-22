@@ -1,12 +1,12 @@
 ## Updating Profile Picture Sequence by AHMET ÇAĞDAŞ GİRİT
 ```mermaid
 sequenceDiagram
-    actor User
+    actor Registered User
     participant Profile
     participant Database
 
-    User->>User: editProfile(flag)
-    User->>Profile: setPhoto(photo)
+    Registered User->>Registered User: editProfile(flag)
+    Registered User->>Profile: setPhoto(photo)
     activate Profile
 
 
@@ -16,10 +16,10 @@ sequenceDiagram
         Database-->>Profile: response
     deactivate Database
     alt Response: response = True
-        Profile-->>User: Your photo is changed !!
+        Profile-->>Registered User: Your photo is changed !!
 
     else Response : response = False
-        Profile-->>User: Error: Photo does not meet requirements
+        Profile-->>Registered User: Error: Photo does not meet requirements
     end
 deactivate Profile
 
