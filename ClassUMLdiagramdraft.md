@@ -1754,7 +1754,6 @@ classDiagram
       - startDate: Date
       - endDate: Date
       - status: String  %% Allowed values: Active, Requested, Ended
-      - type: String    %% Allowed values: Plastic, Organic, Paper, Metal, Glass
       - participants: Map~String, double~
       + joinChallenge(challengeId: int): boolean
       + leaveChallenge(challengeId: int): boolean
