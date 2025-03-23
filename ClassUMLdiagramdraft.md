@@ -1632,6 +1632,8 @@ classDiagram
 
 ``` mermaid
 
+
+
 classDiagram
     %% ---------------------------
     %% Package: User Management
@@ -1655,7 +1657,7 @@ classDiagram
       + deleteWasteGoal(goalId: int): boolean
       + redeemReward(rewardId: int): boolean
       + completeWasteGoal(goalId: int): Badge
-      + assignBadge(badge: Badge): void
+      + selectBadges(badges: List~Badge~): List~Badge~
     }
     
     class Moderator {
@@ -1788,11 +1790,14 @@ classDiagram
       - userName: String
       - photo: Image
       - biography: String
+      - displayedBadges: List~Badge~
       + getPhoto(): Image
       + setPhoto(photo: Image): boolean
       + getBiography(): String
       + setBiography(biography: String): String
       + editProfile(flag: String): void
+      + saveBadges(badges: List~Badge~): List~Badge~
+      + updateDispBadges(badges: List~Badge~): void
     }
     
     class Reward {
@@ -1836,5 +1841,9 @@ classDiagram
     RegisteredUser --> "*" WasteLog : logs
     RegisteredUser --> "*" Report : submits
     NonRegisteredUser --> "*" ForumFeed : views
+
+
+
+
 
 ```
