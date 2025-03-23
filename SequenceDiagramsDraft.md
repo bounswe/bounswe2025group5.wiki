@@ -233,3 +233,63 @@ else databaseResponse: Failure
 end
 @enduml
 ```
+
+## "View Leaderboard" Sequence Draft by Serdar Bahar
+
+![sequence_serdar](https://github.com/user-attachments/assets/18360dfc-82ac-4486-b279-1e4b11bb0efd)
+
+```
+@startuml
+
+actor "Registered User" as RU
+participant "Challenge Controller" as CC
+participant "Leaderboard" as LC
+participant "Database" as Database
+
+note right of CC: Views challenges
+RU -> CC: viewChallenges()
+activate CC
+CC -> Database: fetchChallenges()
+activate Database
+Database --> CC: databaseResponse
+deactivate Database
+
+alt databaseResponse: Failure
+    CC -> RU: error("Try again later.")
+else databaseResponse: Success
+    CC -> RU: display(challenges)
+deactivate CC
+
+note right of CC: Selects a challenge among displayed challenges
+RU -> CC: selectChallenge(challengeID)
+activate CC
+CC -> Database: fetchChallenge(challengeID)
+activate Database
+Database --> CC: databaseResponse
+deactivate Database
+
+alt databaseResponse: Failure
+    CC -> RU: error("Try again later.")
+else databaseResponse: Success
+    CC -> RU: display(challenge)
+deactivate CC
+
+note right of CC: Views the leaderboard of the selected challenge
+RU -> LC: viewLeaderboard(leaderboardID)
+activate LC
+LC -> Database: fetchLeaderboard(leaderboardID)
+activate Database
+Database --> LC: databaseResponse
+deactivate Database
+
+alt databaseResponse: Failure
+    LC -> RU: error("Try again later.")
+else databaseResponse: Success
+    LC -> RU: display(leaderboard)
+deactivate LC
+
+end
+end
+end
+@enduml
+```
