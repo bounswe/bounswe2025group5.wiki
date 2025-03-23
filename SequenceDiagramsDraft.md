@@ -199,3 +199,37 @@ sequenceDiagram
     deactivate ForumFeed
 
 ```````
+
+## "Select Badges to Display" Sequence Draft by Ege Tanriverdi
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f3e59073-0c1e-478e-804a-6ad39a448784" 
+       alt="sequence_diagram_select_badges_to_display" 
+       width="750">
+</p>
+
+
+
+```plantuml
+@startuml
+
+actor "Registered User" as RU
+participant "Profile" as Profile
+participant "Database" as Database
+
+RU -> Profile: selectBadges(badges)
+activate Profile
+Profile -> Database: saveBadges(badges)
+deactivate Profile
+activate Database
+Database --> Profile: databaseResponse
+deactivate Database
+
+alt databaseResponse: Success
+    Profile -> Profile: updateDispBadges(badges)
+    Profile --> RU: msg: New badges selected for display
+else databaseResponse: Failure
+    
+    Profile --> RU: msg: Error
+end
+@enduml
+```
