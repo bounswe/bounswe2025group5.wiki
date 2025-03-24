@@ -5,7 +5,6 @@ sequenceDiagram
     participant Profile
     participant Database
 
-    Registered User->>Registered User: editProfile(flag)
     Registered User->>Profile: setPhoto(photo)
     activate Profile
 
