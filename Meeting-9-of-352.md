@@ -34,8 +34,8 @@
 |  4     | Create Sequence Diagram | Set Waste Management Goals                   | Ahmet Mert Balcı                             |     22.04.2025 - 20.00     |
 |  5     | Create Sequence Diagram | Register                   | Cengiz Bilal Sarı                               |      22.04.2025 - 20.00    |
 |  6     | Create Sequence Diagram | Select Badges to Display                   | Ahmet Ege Tanrıverdi                               |     22.04.2025 - 20.00   |
-|  7     | Create Sequence Diagram | View Statistics About App Usage                   |                                |      22.04.2025 - 20.00   |
-|  8     | Create Sequence Diagram | Verify Challenge Requests From Registered Users                  |                                |      22.04.2025 - 20.00   |
+|  7     | Create Sequence Diagram | View Statistics About App Usage                   |        Yüksel Eren Şen                        |      22.04.2025 - 20.00   |
+|  8     | Create Sequence Diagram | Verify Challenge Requests From Registered Users                  |         Cengiz Bilal Sarı                    |      22.04.2025 - 20.00   |
 |  9     | Create Sequence Diagram | Log Waste                |                  Osman Yusuf Tosun              |      22.04.2025 - 20.00   |
 |  10     | Create Sequence Diagram | Create Post                  | Abdülkerim Kasar                               |      22.04.2025 - 20.00   |
 |  11     | Create Sequence Diagram | Semantic Search                 |  Abdurrahman Arslan                              |      22.04.2025 - 20.00   |
