@@ -293,3 +293,36 @@ end
 end
 @enduml
 ```
+
+## "Log Waste" Sequence Draft by Osman Yusuf Tosun
+![a](https://github.com/user-attachments/assets/406b9657-85c9-4fa4-93bc-8cf7a94fcfea)
+
+```
+@startuml
+actor RegisteredUser
+participant "WasteLogManager" as WasteLogManager
+participant "Database" as Database
+
+RegisteredUser -> WasteLogManager: LogWaste (wasteAmount, category, unit)
+activate WasteLogManager
+
+WasteLogManager -> WasteLogManager: validateWasteEntry(wasteAmount, category, unit)
+
+alt invalid entry
+    WasteLogManager --> RegisteredUser: Error: Invalid Waste Data
+    deactivate WasteLogManager
+else valid entry
+    WasteLogManager -> Database: storeWasteLog(wasteAmount, category, unit)
+    activate Database
+    Database --> WasteLogManager: storageResponse
+    deactivate Database
+
+    alt storageResponse: Success
+        WasteLogManager --> RegisteredUser: Waste Log Successful
+    else storageResponse: Failure
+        WasteLogManager --> RegisteredUser: Error: Logging Failed
+    end
+    deactivate WasteLogManager
+end
+@enduml
+```
