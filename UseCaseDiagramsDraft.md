@@ -298,6 +298,8 @@ end note
 
 ``` 
 </details>
+
+
 **Draft 6** by  Cengiz Bilal Sarı and Ahmet Çağdaş Girit according to feedbacks
 
 ![TLTDSzis4BtpL-peOkVWD76dbquc4qTEE-d4jSUEwpD4h2ZK9C02e5Mrq_zUS45n0LWyMTZtiD_2apyvBwmVkhPgSUl16x2gsNcGocBjbT5L9MflB3mwj20ShCOFgybuZuro7YtA6MOJfCmR8z4ARoBfU9hXAzafJH1zEfgVrBEImWj2ZeTLLRbdfNjXHGU3mreuX7yhWC_61hThquQR](https://github.com/user-attachments/assets/d7cebf3a-3ab9-41f7-9293-33ace097f112)
