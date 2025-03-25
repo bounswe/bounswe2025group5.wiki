@@ -28,7 +28,9 @@ deactivate Profile
 
 ## "Register" Sequence Draft by Cengiz Bilal Sarı
 
-![VP5DRW8n38NtSmgB5PNW0YCLKVLdNL7r06vYgaYPP6exhNhx9c4834MmG6FxlS_MorOKMTFWEpGQ6Tw5k1jponatOb1Ob0uyUXHP04eLr6gkUaB53nIgccFHTTMytfnSFUpequdczf86T7u5ASy23hI2CGj-8jkxSepxHgMpTLtxdFEOP8n1w1vU9_k3COdH_2vFl0wzDcKFU_H27UJV](https://github.com/user-attachments/assets/f6b4e296-08c4-44c6-a6c2-aba795a03ca9)
+
+![VP59RiCm34NtEWMNAP1Sm42301tMHOeUWBMOGe06bwJQwrUA1pUEOIyiM-H__FewYI9h3jvy234SZb3N9uyY3PpfouaImuu2Eh-7N6eH0-sXAms_YUs3mLRT3ohDGcEcpriUatGf2Zq2TXsdZbtHlGsatOmqw7LgRk22NiX0UMRk06xWXJcLPQI0JIGGaq8Wgf3lx9W2HPKhmTAANohy](https://github.com/user-attachments/assets/46f785a6-5d2e-4ae6-867d-9fa84d3e2692)
+
 
 ```plantuml
 @startuml
@@ -39,7 +41,7 @@ participant "Database" as Database
 User -> UserClass: Register (email, username, password)
 activate UserClass
 
-UserClass-> UserClass: response= PasswordAccuracy(password)
+UserClass-> UserClass: response= appropriatePassword(password)
 
 alt response: false
     UserClass--> User: Error: Password does not meet requirements
