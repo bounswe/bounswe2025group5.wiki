@@ -1667,6 +1667,7 @@ classDiagram
     }
     
     RegisteredUser <|-- Moderator
+
     RegisteredUser --> ForumFeed : accesses
 
     %% ---------------------------
@@ -1822,12 +1823,14 @@ classDiagram
       + markAsRead(notificationId: int): void
     }
     
-    class NonRegisteredUser {
+    class User{
       + viewForum(): void
-      + viewProfiles(): void
+      + viewProfiles(): void 
+      + passwordAccuracy(password: String): boolean
+
     }
     
-    NonRegisteredUser --> "*" Profile : views
+    User--> "*" Profile : views
     RegisteredUser --> Profile : has
     RegisteredUser --> "*" Reward : redeems
     RegisteredUser --> "*" Badge : earns
@@ -1840,7 +1843,7 @@ classDiagram
     RegisteredUser --> "*" WasteGoal : creates
     RegisteredUser --> "*" WasteLog : logs
     RegisteredUser --> "*" Report : submits
-    NonRegisteredUser --> "*" ForumFeed : views
+    User--> "*" ForumFeed : views
 
 
 
