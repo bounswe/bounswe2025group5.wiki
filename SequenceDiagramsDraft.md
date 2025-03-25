@@ -28,34 +28,34 @@ deactivate Profile
 
 ## "Register" Sequence Draft by Cengiz Bilal Sarı
 
-![XP5FJZCn3CNtEONLLJ-flS18NrKaO8sAE819N1Gfamos0-Bsa9bEe65eb_xpVizvsOiYQ-w3CMWrCJm9iHcGrLi_O5HO7UZ5YnAJAxCLeC1Pgrc_HSLd51eNvyAOiWZRNIFjQWrhwj673MGXZjZJ1WOKUK_i_fNJ_1igjSRcl5xYCycGej1_U3ZXRgpDZFPZ_Sqt6BHkTd3486G005](https://github.com/user-attachments/assets/1fa69500-3b70-47c8-81f3-d84d622769b6)
+![VP5DRW8n38NtSmgB5PNW0YCLKVLdNL7r06vYgaYPP6exhNhx9c4834MmG6FxlS_MorOKMTFWEpGQ6Tw5k1jponatOb1Ob0uyUXHP04eLr6gkUaB53nIgccFHTTMytfnSFUpequdczf86T7u5ASy23hI2CGj-8jkxSepxHgMpTLtxdFEOP8n1w1vU9_k3COdH_2vFl0wzDcKFU_H27UJV](https://github.com/user-attachments/assets/f6b4e296-08c4-44c6-a6c2-aba795a03ca9)
+
 ```plantuml
 @startuml
-
 actor User
-participant "RegisteredUser" as RegisteredUser
+participant "User Class" as UserClass
 participant "Database" as Database
 
-User -> RegisteredUser: Register (email, username, password)
-activate RegisteredUser
+User -> UserClass: Register (email, username, password)
+activate UserClass
 
-RegisteredUser -> RegisteredUser: response= PasswordAccuracy(password)
+UserClass-> UserClass: response= PasswordAccuracy(password)
 
 alt response: false
-    RegisteredUser --> User: Error: Password does not meet requirements
-    deactivate RegisteredUser
+    UserClass--> User: Error: Password does not meet requirements
+    deactivate UserClass
 else response: true
-    RegisteredUser -> Database: addUser(email, username, password)
+    UserClass-> Database: addUser(email, username, password)
     activate Database
-    Database --> RegisteredUser: databaseResponse
+    Database --> UserClass: databaseResponse
     deactivate Database
 
     alt databaseResponse: Success
-        RegisteredUser --> User: Registration Successful
+        UserClass--> User: Registration Successful
     else databaseResponse: Failure
-        RegisteredUser --> User: Error: Registration Failed
+        UserClass--> User: Error: Registration Failed
     end
-    deactivate RegisteredUser
+    deactivate UserClass
 end
 @enduml
 ```
