@@ -1647,7 +1647,6 @@ classDiagram
       - posts: List~Post~
       - badges: List~Badge~
       - goals: List~WasteGoal~
-      + register(email: String, password: String): boolean
       + login(email: String, password: String): boolean
       + resetPassword(email: String): void
       + deleteAccount(): boolean
@@ -1827,6 +1826,7 @@ classDiagram
       + viewForum(): void
       + viewProfiles(): void 
       + appropriatePassword (password: String): boolean
+      + register(email: String, password: String): boolean
 
     }
     
