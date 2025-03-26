@@ -1826,7 +1826,7 @@ classDiagram
     class User{
       + viewForum(): void
       + viewProfiles(): void 
-      + passwordAccuracy(password: String): boolean
+      + appropriatePassword (password: String): boolean
 
     }
     
