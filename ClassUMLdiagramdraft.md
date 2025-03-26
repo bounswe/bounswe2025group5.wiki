@@ -1634,6 +1634,9 @@ classDiagram
 
 
 
+
+
+
 classDiagram
     %% ---------------------------
     %% Package: User Management
@@ -1647,6 +1650,7 @@ classDiagram
       - posts: List~Post~
       - badges: List~Badge~
       - goals: List~WasteGoal~
+      + register(email: String, password: String): boolean
       + login(email: String, password: String): boolean
       + resetPassword(email: String): void
       + deleteAccount(): boolean
@@ -1656,7 +1660,6 @@ classDiagram
       + deleteWasteGoal(goalId: int): boolean
       + redeemReward(rewardId: int): boolean
       + completeWasteGoal(goalId: int): Badge
-      + selectBadges(badges: List~Badge~): List~Badge~
     }
     
     class Moderator {
@@ -1797,6 +1800,7 @@ classDiagram
       + setBiography(biography: String): String
       + editProfile(flag: String): void
       + saveBadges(badges: List~Badge~): List~Badge~
+      + selectBadges(badges: List~Badge~): List~Badge~
       + updateDispBadges(badges: List~Badge~): void
     }
     
@@ -1825,8 +1829,7 @@ classDiagram
     class User{
       + viewForum(): void
       + viewProfiles(): void 
-      + appropriatePassword (password: String): boolean
-      + register(email: String, password: String): boolean
+      + passwordAccuracy(password: String): boolean
 
     }
     
@@ -1844,6 +1847,12 @@ classDiagram
     RegisteredUser --> "*" WasteLog : logs
     RegisteredUser --> "*" Report : submits
     User--> "*" ForumFeed : views
+
+
+
+
+
+
 
 
 
