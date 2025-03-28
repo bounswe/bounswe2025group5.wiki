@@ -150,32 +150,29 @@ deactivate FF
 
 ## "Set Waste Management Goals" Sequence by Ahmet Mert Balcı
 
-```mermaid
+``` mermaid
 sequenceDiagram
-    participant User
-    participant UI as Profile
-    participant GC as Goal Controller
-    participant DB as Database
+    actor U as User
+    participant RU as RegisteredUser
+    participant WG as WasteGoal
 
-    User->>UI: viewGoals(user_id)
-    UI->>GC: setGoal(user_id, goal_id, goal_value)
-    GC->>GC: checkGoalValidity(goal_id)
-    alt Valid Goal
-        GC->>DB: updateGoal(userId, goal_id, goal_value)
-        alt Database Update Successful
-            DB-->>GC: returnStatus(goal_id)
-            GC-->>UI: goalSetSuccess(userId, goal_id)
-            UI-->>User: displayStatusMessage(user_id)
-        else Database Update Fails
-            DB-->>GC: returnError("DB error")
-            GC-->>UI: goalUpdateFailed(userId, goal_id)
-            UI-->>User: displayError("Failed to update goal")
-        end
-    else Invalid Goal
-        GC-->>UI: goalInvalid(userId, goal_id)
-        UI-->>User: displayError("Invalid goal")
-    end
-```````
+    U ->> RU: viewGoals(userId)
+    activate RU
+    RU -->> U: return List<WasteGoal>
+    deactivate RU
+
+    U ->> RU: createWasteGoal(name, duration, type, amount)
+    activate RU
+
+    RU ->> WG: new WasteGoal(...)
+    activate WG
+    WG -->> RU: return instance
+    deactivate WG
+
+    RU -->> U: return "Goal created successfully"
+    deactivate RU
+
+```
 
 ## Semantic Search by Abdurrahman Arslan
 ```mermaid
