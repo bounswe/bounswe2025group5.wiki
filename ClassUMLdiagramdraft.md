@@ -1878,6 +1878,7 @@ classDiagram
       - badges: List~Badge~
       - goals: List~WasteGoal~
       + login(email: String, password: String): boolean
+      + viewGoals(userId): List~WasteGoal~
       + resetPassword(email: String): void
       + deleteAccount(): boolean
       + logout(): void
