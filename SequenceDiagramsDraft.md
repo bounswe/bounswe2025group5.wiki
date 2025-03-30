@@ -185,15 +185,14 @@ sequenceDiagram
     activate ForumFeed
     ForumFeed->>Wikidata: semanticSearch(prompt)
     activate Wikidata
-    
-    alt nothing found
-        Wikidata-->>ForumFeed: No result found
-        ForumFeed-->>Registered User: display("No result found")
-    else result
-        Wikidata-->>ForumFeed: Successful
-        ForumFeed-->>Registered User: display(results)
-    end
+    Wikidata-->>ForumFeed: response
     deactivate Wikidata
+    alt response=no result
+
+        ForumFeed-->>Registered User: "No result found"
+    else response=result
+        ForumFeed-->>Registered User: results
+    end
     
     deactivate ForumFeed
 
