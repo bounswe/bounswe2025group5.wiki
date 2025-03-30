@@ -1936,6 +1936,7 @@ classDiagram
       + commentOnPost(userId: int, postId: int, comment: Comment): void
       + savePost(userId: int, postId: int): boolean
       + reportPost(postId: int, reason: String): void
+      + search(prompt: String): String
     }
     
     ForumFeed "1" --> "*" Post : contains
