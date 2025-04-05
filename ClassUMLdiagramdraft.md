@@ -1887,6 +1887,10 @@ classDiagram
       + deleteWasteGoal(goalId: int): boolean
       + redeemReward(rewardId: int): boolean
       + completeWasteGoal(goalId: int): Badge
+      + viewChallenges(): List~Challenge~
+      + getChallenges(): List~Challenge~
+      + selectChallenge(challengeId: int): Challenge
+      + getChallenge(challengeId: int): Challenge
     }
     
     class Moderator {
@@ -1996,6 +2000,8 @@ classDiagram
       + sendLoggedAmounts(userId: int, leaderboardId: int): double
       + deleteUserProgress(userId: int): int
       + rewardWinners(): void
+      + viewLeaderboard(leaderboardId: int): Leaderboard
+      + getLeaderboard(leaderboardId: int): Leaderboard
     }
     
     class Leaderboard {
