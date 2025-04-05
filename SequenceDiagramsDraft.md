@@ -234,20 +234,20 @@ end
 
 ## "View Leaderboard" Sequence Draft by Serdar Bahar
 
-![sequence_serdar](https://github.com/user-attachments/assets/18360dfc-82ac-4486-b279-1e4b11bb0efd)
+![viewleaderboard_seq](https://github.com/user-attachments/assets/8ae39be3-b361-46dc-87cf-bac0a3444f64)
 
 ```
 @startuml
 
 actor "Registered User" as RU
-participant "Challenge Controller" as CC
-participant "Leaderboard" as LC
+participant "RegisteredUser" as CC
+participant "Challenge" as LC
 participant "Database" as Database
 
 note right of CC: Views challenges
 RU -> CC: viewChallenges()
 activate CC
-CC -> Database: fetchChallenges()
+CC -> Database: getChallenges()
 activate Database
 Database --> CC: databaseResponse
 deactivate Database
@@ -261,7 +261,7 @@ deactivate CC
 note right of CC: Selects a challenge among displayed challenges
 RU -> CC: selectChallenge(challengeID)
 activate CC
-CC -> Database: fetchChallenge(challengeID)
+CC -> Database: getChallenge(challengeID)
 activate Database
 Database --> CC: databaseResponse
 deactivate Database
@@ -275,7 +275,7 @@ deactivate CC
 note right of CC: Views the leaderboard of the selected challenge
 RU -> LC: viewLeaderboard(leaderboardID)
 activate LC
-LC -> Database: fetchLeaderboard(leaderboardID)
+LC -> Database: getLeaderboard(leaderboardID)
 activate Database
 Database --> LC: databaseResponse
 deactivate Database
@@ -285,7 +285,6 @@ alt databaseResponse: Failure
 else databaseResponse: Success
     LC -> RU: display(leaderboard)
 deactivate LC
-
 end
 end
 end
