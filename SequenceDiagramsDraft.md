@@ -200,12 +200,8 @@ sequenceDiagram
 
 ## "Select Badges to Display" Sequence Draft by Ege Tanriverdi
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f3e59073-0c1e-478e-804a-6ad39a448784" 
-       alt="sequence_diagram_select_badges_to_display" 
-       width="750">
+  <img width="619" alt="sequence_diagram_select_displayed_badges" src="https://github.com/user-attachments/assets/cc66c5d2-7ab9-46d0-87bf-6f8e7bf5846e" />
 </p>
-
-
 
 ```plantuml
 @startuml
