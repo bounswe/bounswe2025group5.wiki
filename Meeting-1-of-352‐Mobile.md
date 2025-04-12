@@ -30,6 +30,7 @@
 |  1     |  Watch the tutorial agreed  upon during the meeting     | Every Mobile Team Member       |    15.04.2025       |
 |  2     |  Read Kerim's ChatGPT conversation regarding the roadmap and project development. |     Every Mobile Team Member       |    15.04.2025       |
 |  3     |  Take a look at previous years' mobile implementations, share your inspections        |  Every Mobile Team Member     |     15.04.2025   |
+|  4     |  Reach out to past project contributors to obtain their insights |  Every Mobile Team Member     |     15.04.2025   |
 
  
 
