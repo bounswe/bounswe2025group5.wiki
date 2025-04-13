@@ -117,8 +117,7 @@ sequenceDiagram
 
 ## "Create Post" Sequence by Abdülkerim Kasar
 
-![image](https://github.com/user-attachments/assets/0848343e-ccc5-4e54-8b51-4e3c2264a9ab)
-
+![image](https://github.com/user-attachments/assets/3a35b9e1-967c-418f-965a-5b9ca16b9c16)
 
 ``` plantuml
 @startuml
@@ -138,10 +137,10 @@ DB --> P: confirmation (postId)
 deactivate DB
 P --> FF: return Post instance
 deactivate P
-FF -> FF: add Post to posts list
 FF --> RU: return true (post created)
 deactivate FF
 @enduml
+
 
 
 
