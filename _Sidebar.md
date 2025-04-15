@@ -60,6 +60,15 @@
 
 
 </details>
+<details>
+  <summary>📌 Implementation</summary>
+
+  - [FrontEnd](FrontEnd)
+  - [Mobile](Mobile)
+  - [BackEnd](BackEnd)
+
+
+</details>
 
 ## :books: Resources
 
