@@ -21,3 +21,76 @@ Feel free to reach out to me via the following:
 - **GitHub**: [https://github.com/CengizBilalSari](https://github.com/CengizBilalSari)
 
 ---
+
+# CMPE351 Contributions
+
+ ## Week 1 
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Created a template for personal wikipages | Medium | 30 minutes | [#1](https://github.com/bounswe/bounswe2025group5/issues/1) |
+| Put the generic information of yourself into the wiki part for group members. | Low | 20 minutes |[#1](https://github.com/bounswe/bounswe2025group5/issues/1)|
+| Created new issue labels | Low| 20 minutes |-|
+| Keeping Meeting Notes | High| 50 minutes | [#3](https://github.com/bounswe/bounswe2025group5/issues/3) |
+| Create Home Page and Sidebar | Medium | 35  minutes | [#5](https://github.com/bounswe/bounswe2025group5/issues/5) |
+
+
+ ## Week 2
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Learning git and github | Medium | 1 hour | [#17](https://github.com/bounswe/bounswe2025group5/issues/17) |
+| Providing information about rebase and merge features for documentation | High| 50 minutes |[#17](https://github.com/bounswe/bounswe2025group5/issues/17)|
+
+
+
+ ## Week 3
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Create draft scenario about "Setting Personal Waste Reduction Goals"  | Medium | 30 minutes| [#18](https://github.com/bounswe/bounswe2025group5/issues/18) |
+| Create draft scenario about "Sharing Eco-Friendly Product Recommendations" | Medium | 35 minutes |[#18](https://github.com/bounswe/bounswe2025group5/issues/18)|
+| Create project pages in sidebar" | Low| 20 minutes |[#25](https://github.com/bounswe/bounswe2025group5/issues/25)|
+
+
+## Week 4 
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Scenarios update and make them more atomic  | Medium | 30 minutes| [#41](https://github.com/bounswe/bounswe2025group5/issues/41) |
+| Drawing Mockups for the scenarios | High| 50 minutes |[#41](https://github.com/bounswe/bounswe2025group5/issues/41)|
+| Update elicitation questions with matching them customer answers " | Medium| 35 minutes |[#44](https://github.com/bounswe/bounswe2025group5/issues/44)|
+
+
+ ## Week 5 
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Create draft use case diagrams  | High | 1.5 hour| [#45](https://github.com/bounswe/bounswe2025group5/issues/45) |
+| Add class draft diagram  | Medium| 40 minutes |[#41](https://github.com/bounswe/bounswe2025group5/issues/74)|
+
+
+
+ ## Week 6
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Create sequence diagram drafts  | High | 2 hours | [#80](https://github.com/bounswe/bounswe2025group5/issues/80) |
+| Update use case diagrams according to customer feedback  | Medium| 40 minutes |[#88](https://github.com/bounswe/bounswe2025group5/issues/88)|
+
+
+
+
+## Week 7 
+- Holiday
+
+
+
+## Week 8 
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+|Back-end initial setup for the individuals/ explanation of the system  | High| 3 hours | [#92](https://github.com/bounswe/bounswe2025group5/issues/92) |
+| Deployment System Search And Setups  | High| 3 hours |[#92](https://github.com/bounswe/bounswe2025group5/issues/92)|
+|write user related sql queries  | High| 1.5 hours | [#93](https://github.com/bounswe/bounswe2025group5/issues/93) |
+
+## Week 9
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Back-end Information Documentation  | High| 1.5 hour |[#93](https://github.com/bounswe/bounswe2025group5/issues/97)|
+|login and register functionality  | High|  2.5 hours| [#99](https://github.com/bounswe/bounswe2025group5/issues/99) [PR](https://github.com/bounswe/bounswe2025group5/pull/98) |
+
+
