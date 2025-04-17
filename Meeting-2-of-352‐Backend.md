@@ -15,6 +15,9 @@
 - Separation of the endpoints to the individuals.
 
 ## Information about the Endpoints:
+
+- Login and Register:   
+For the login and register there will be two endpoints and they needs to return error which  provides message about that such as "username is already taken" or information that specifies "the success of the register or login". 
 - Going to home page:
 After registering and login the client side will request the these things:
 they want to show some parts of the waste goals, leaderboard and forum as button like last three row instances of them.
@@ -47,4 +50,19 @@ For these there should be an endpoint that the new likes comments saved into the
 When the person clicks to waste goals part , he or she needs to see his or her goal lists and info about them ( percentage of achievement etc.)
 For seeing waste button , there needs to be a endpoint that provide the information about that.
 When user tries to log their input, for update of them the client side will provide the information goal id and corresponding log to it etc , and we will  save it, for this one there might be an endpoint.
+
+
+- For the home page part, the service functions that other endpoints uses for the other parts  could be used with the different number ( 3 posts for the forum etc.)
+
+## Action Items
+| # | Details                                                  | Assignee(s)                                                      | Deadline    |
+|--------|------------------------------------------------------|------------------------------------------------------------------|-------------|
+|  1     |     Login and Register  |     Cengiz Bilal Sarı   |    19.04.2025       |
+|  2     |  Waste log and goals part |    Ahmet Mert Balcı      |    19.04.2025       |
+|  3     |  Profile and Comment, Like etc |  Ahmet Ege Tanrıverdi    |     19.04.2025   |
+|  4     | Forum Page  | Osman Yusuf Tosun     |     19.04.2025   |
+|  5     | Home Page  | Cengiz Bilal Sarı |     20.04.2025   |
+
+
+ 
 
