@@ -25,45 +25,45 @@ Hey, I'm Kerim. A senior Computer Engineering and Industrial Engineering Student
 ### Week 1: 12 February – 19 February
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Created a template for personal wikipages | Medium | 30 minutes | [#8](bounswe/bounswe2025group5/issues/8) |
+| Created a template for personal wikipages | Medium | 30 minutes | [#8](https://github.com/bounswe/bounswe2025group5/issues/8) |
 | Initialize Communication Plan            | High   | 50 minutes | [#7](https://github.com/bounswe/bounswe2025group5/issues/7) |
 
 ### Week 2: 20 February – 26 February
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Upload Meeting Notes of week 2 | Medium | 1 hour | [#26](bounswe/bounswe2025group5/issues/26) |
-| Learning git and github | Medium | 1 hour | [#27](bounswe/bounswe2025group5/issues/27) |
-| Providing information about branching features for documentation | High | 1 hour | [#27](bounswe/bounswe2025group5/issues/27) |
-| Add Elicitation Questions | High | 1 hour| [#30](bounswe/bounswe2025group5/issues/30) |
+| Upload Meeting Notes of week 2 | Medium | 1 hour | [#26](https://github.com/bounswe/bounswe2025group5/issues/26) |
+| Learning git and github | Medium | 1 hour | [#27](https://github.com/bounswe/bounswe2025group5/issues/27) |
+| Providing information about branching features for documentation | High | 1 hour | [#27](https://github.com/bounswe/bounswe2025group5/issues/27) |
+| Add Elicitation Questions | High | 1 hour| [#30](https://github.com/bounswe/bounswe2025group5/issues/30) |
 
 ### Week 3: 27 February – 5 March
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Research on Zero Waste Social Media Platforms  | Medium | 2 hours| [#38](bounswe/bounswe2025group5/issues/38) |
-| Add Functional Requirements  | Medium | 1 hour | [#40](bounswe/bounswe2025group5/issues/40) |
-| Review of the Functional and Non-Functional Requirements | High | 2 hours| [#33](bounswe/bounswe2025group5/issues/33) |
+| Research on Zero Waste Social Media Platforms  | Medium | 2 hours| [#38](https://github.com/bounswe/bounswe2025group5/issues/38) |
+| Add Functional Requirements  | Medium | 1 hour | [#40](https://github.com/bounswe/bounswe2025group5/issues/40) |
+| Review of the Functional and Non-Functional Requirements | High | 2 hours| [#33](https://github.com/bounswe/bounswe2025group5/issues/33) |
 
 ### Week 4: 6 March – 12 March
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Create Draft Use Case Diagram | Medium | 2 hours | [#56](bounswe/bounswe2025group5/issues/56) |
-| Add "Glossary" section to requirements page | High | 1 hours | [#51](bounswe/bounswe2025group5/issues/51) |
-| Update Elicitation Questions with Customer Answers  | Medium | 35 minutes | [#44](bounswe/bounswe2025group5/issues/44) |
-| Add a User Scenario | Medium | 1 hour | [#61](bounswe/bounswe2025group5/issues/61) |
-| Create Draft Class Diagram | Medium | 1 hour | [#67](bounswe/bounswe2025group5/issues/67) |
+| Create Draft Use Case Diagram | Medium | 2 hours | [#56](https://github.com/bounswe/bounswe2025group5/issues/56) |
+| Add "Glossary" section to requirements page | High | 1 hours | [#51](https://github.com/bounswe/bounswe2025group5/issues/51) |
+| Update Elicitation Questions with Customer Answers  | Medium | 35 minutes | [#44](https://github.com/bounswe/bounswe2025group5/issues/44) |
+| Add a User Scenario | Medium | 1 hour | [#61](https://github.com/bounswe/bounswe2025group5/issues/61) |
+| Create Draft Class Diagram | Medium | 1 hour | [#67](https://github.com/bounswe/bounswe2025group5/issues/67) |
 
 
 ### Week 5: 13 March – 19 March
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Update Historical Records & Templates | High | 1 hour | [#68](bounswe/bounswe2025group5/issues/68) |
-| Add new Requirements about post interactions  | High | 30 minutes | [#69](bounswe/bounswe2025group5/issues/69) |
-| Improve Class Diagram Draft | Medium | 1 hour| [#73](bounswe/bounswe2025group5/issues/73) |
+| Update Historical Records & Templates | High | 1 hour | [#68](https://github.com/bounswe/bounswe2025group5/issues/68) |
+| Add new Requirements about post interactions  | High | 30 minutes | [#69](https://github.com/bounswe/bounswe2025group5/issues/69) |
+| Improve Class Diagram Draft | Medium | 1 hour| [#73](https://github.com/bounswe/bounswe2025group5/issues/73) |
 
 ### Week 6: 21 March – 27 March
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Add Sequence Diagram | High | 2 hours | [#81](bounswe/bounswe2025group5/issues/81) |
+| Add Sequence Diagram | High | 2 hours | [#81](https://github.com/bounswe/bounswe2025group5/issues/81) |
 To be updated...
 
 ### Week 7: 27 March – 2 April
@@ -77,7 +77,7 @@ To be updated...
 ### Week 9: 10 April – 16 April
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Upload Meeting Notes of Week 11 | High | 30 minutes | [#91](bounswe/bounswe2025group5/issues/91) |
+| Upload Meeting Notes of Week 11 | High | 30 minutes | [#91](https://github.com/bounswe/bounswe2025group5/issues/91) |
 To be updated...
 
 ### Week 10: 17 April – 23 April
