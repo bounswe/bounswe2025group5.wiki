@@ -22,7 +22,6 @@
 
 ## ✍️ Meeting Notes
 
-
   - [Meeting 1 - (14.02.2025)          ](Meeting-1-of-352)
   - [Meeting 2 - (20.02.2025)          ](Meeting-2-of-352)
   - [Meeting 3 - (27.02.2025)          ](Meeting-3-of-352)
@@ -35,14 +34,29 @@
   - [Meeting 10 - (24.03.2025)         ](Meeting-10-%E2%80%90-(24.03.2025))
   - [Meeting 11 - (10.04.2025)          ](Meeting-11-of-352)
   - [Meeting 12 - (16.04.2025)          ](Meeting-12-of-352)
-  - [Meeting 13 - (17.04.2025)          ](Meeting-13-of-352)
+  - [Meeting 13 - (XX.04.2025)          ](Meeting-13-of-352)
 
-  - [Mobile Meeting 1 - (12.04.2025)          ](Meeting-1-of-352‐Mobile)
+
+## 📋 Team Meeting Notes
+<details>
+<summary> 🛠️ Backend Meeting Notes</summary>
+
   - [Backend Meeting 2 - (16.04.2025)          ](Meeting-2-of-352‐Backend)
 
+</details>
 
+<details>
+<summary>  💻 Frontend Meeting Notes </summary>
 
+</details>
 
+<details>
+<summary> 📱 Mobile Meeting Notes </summary>  
+
+  - [Mobile Meeting 1 - (12.04.2025)          ](Meeting-1-of-352‐Mobile)
+  - [Mobile Meeting 2 - (20.04.2025)          ](Meeting-2-of-352‐Mobile)
+
+</details>
 
 
 ##  Project
@@ -61,15 +75,6 @@
   - [Use Case Diagrams Draft](UseCaseDiagramsDraft)
   - [Class UML Diagram Draft](ClassUMLdiagramdraft)
   - [Sequence Diagrams Draft](SequenceDiagramsDraft)
-
-
-</details>
-<details>
-  <summary>📌 Implementation</summary>
-
-  - [FrontEnd](FrontEnd)
-  - [Mobile](Mobile)
-  - [BackEnd](BackEnd)
 
 
 </details>
@@ -93,7 +98,7 @@
 </details>
 
 
-## Templates
+## 📦 Templates
 
 <details>
   <summary>📌 Templates </summary>
