@@ -15,7 +15,7 @@ Name/Bio | Contributions
 [Serdar Bahar](Serdar-Bahar)|
 [Ahmet Mert Balcı](Ahmet-Mert-Balcı)|
 [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)|
-[Abdülkerim Kasar](Abdülkerim-Kasar)| [💡 Contributions](wiki/Abd%C3%BClkerim-Kasar#contributions)
+[Abdülkerim Kasar <sub><sup>  (Communicator) </sup></sub> ](Abdülkerim-Kasar)  | [💡 Contributions](wiki/Abd%C3%BClkerim-Kasar#contributions)
 [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)|
 [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)| [💡 Contributions](wiki/Cengiz-Bilal-Sar%C4%B1#cmpe351-contributions)
 [Yüksel Eren Şen](Yüksel-Eren-Şen)|
