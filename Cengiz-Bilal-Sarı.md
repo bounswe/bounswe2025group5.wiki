@@ -62,7 +62,7 @@ Feel free to reach out to me via the following:
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
 | Create draft use case diagrams  | High | 1.5 hour| [#45](https://github.com/bounswe/bounswe2025group5/issues/45) |
-| Add class draft diagram  | Medium| 40 minutes |[#41](https://github.com/bounswe/bounswe2025group5/issues/74)|
+| Add class draft diagram  | Medium| 40 minutes |[#74](https://github.com/bounswe/bounswe2025group5/issues/74)|
 
 
 
@@ -90,7 +90,7 @@ Feel free to reach out to me via the following:
 ## Week 9
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-| Back-end Information Documentation  | High| 1.5 hour |[#93](https://github.com/bounswe/bounswe2025group5/issues/97)|
+| Back-end Information Documentation  | High| 1.5 hour |[#97](https://github.com/bounswe/bounswe2025group5/issues/97)|
 |login and register functionality  | High|  2.5 hours| [#99](https://github.com/bounswe/bounswe2025group5/issues/99) [PR](https://github.com/bounswe/bounswe2025group5/pull/98) |
 |Review and  corrections of codes written by other individuals, review and correction of database| High| 7.5 hours |[#112](https://github.com/bounswe/bounswe2025group5/issues/112) [PR1](https://github.com/bounswe/bounswe2025group5/pull/108)  [PR2](https://github.com/bounswe/bounswe2025group5/pull/111) [PR3](https://github.com/bounswe/bounswe2025group5/pull/113)|
 
