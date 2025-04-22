@@ -19,18 +19,16 @@
 
 ## Discussion Items
 
--
--
--
--
-- The next meeting will be held on 24.04.2025
+- Recent changes has been discussed with Eren.
+- The next steps have been communicated to the rest of the team.  
+- We also discussed assigning Eren as the reviewer for merging the changes into the main branch.
+- The next meeting is scheduled for 24.04.2025
 
 ## Action Items
 | # | Details                                                  | Assignee(s)                                                      | Deadline    |
 |--------|-----------------------------------------|--------------------------------------------------------|-------------|
-|  1     |  | Every Mobile Team Member       |        |
-|  2     |  | Every Mobile Team Member       |     |
-|  3     |  |        |        |
+|  1     | In the next meeting, remaining tasks should be divided among team members, and corresponding issues should be opened.     |     24.04.2025   |
+
 
 
 
