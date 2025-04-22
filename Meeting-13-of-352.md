@@ -1,7 +1,7 @@
 ## Details
-📅 Date: 17/04/2025  
+📅 Date: 22/04/2025  
 📍 Location: Zoom  
-🕐 Duration: 20.00 - 21.40  
+🕐 Duration: 21.00 - 22.40  
 📝 Note Taker: TBA
 
 ## 👥 Attendees
