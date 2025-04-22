@@ -27,8 +27,8 @@
 ## Action Items
 | # | Details                                                  | Assignee(s)                                                      | Deadline    |
 |--------|-----------------------------------------|--------------------------------------------------------|-------------|
-|  1     | In the next meeting, remaining tasks should be divided among team members, and corresponding issues should be opened.     |     24.04.2025   |
-
+|  1     | In the next meeting, remaining tasks should be divided among team members, and corresponding issues should be opened.     |  Every team member     |
+24.04.2025 
 
 
 
