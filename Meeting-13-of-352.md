@@ -1,7 +1,7 @@
 ## Details
 📅 Date: 22/04/2025  
 📍 Location: Zoom  
-🕐 Duration: 21.00 - 22.20
+🕐 Duration: 21.00 - 22.20 \
 📝 Note Taker: Serdar Bahar
 
 ## 👥 Attendees
