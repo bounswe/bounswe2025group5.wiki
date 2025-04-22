@@ -92,6 +92,6 @@ Feel free to reach out to me via the following:
 |------|--------|-------------|---------------|
 | Back-end Information Documentation  | High| 1.5 hour |[#93](https://github.com/bounswe/bounswe2025group5/issues/97)|
 |login and register functionality  | High|  2.5 hours| [#99](https://github.com/bounswe/bounswe2025group5/issues/99) [PR](https://github.com/bounswe/bounswe2025group5/pull/98) |
-|Review and  corrections of codes written by other individuals, review and correction of database| High| 7.5 hours |[#93](https://github.com/bounswe/bounswe2025group5/issues/112) [PR1](https://github.com/bounswe/bounswe2025group5/pull/108)  [PR2](https://github.com/bounswe/bounswe2025group5/pull/111) [PR3](https://github.com/bounswe/bounswe2025group5/pull/113)|
+|Review and  corrections of codes written by other individuals, review and correction of database| High| 7.5 hours |[#112](https://github.com/bounswe/bounswe2025group5/issues/112) [PR1](https://github.com/bounswe/bounswe2025group5/pull/108)  [PR2](https://github.com/bounswe/bounswe2025group5/pull/111) [PR3](https://github.com/bounswe/bounswe2025group5/pull/113)|
 
 
