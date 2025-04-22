@@ -17,7 +17,7 @@ Name/Bio | Contributions
 [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)|
 [Abdülkerim Kasar <sub><sup>  (Communicator) </sup></sub> ](Abdülkerim-Kasar)  | [💡 Contributions](wiki/Abd%C3%BClkerim-Kasar#contributions)
 [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)|
-[Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)| [💡 Contributions](wiki/Cengiz-Bilal-Sar%C4%B1#cmpe351-contributions)
+[Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)| [💡 Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1#cmpe352-contributions)
 [Yüksel Eren Şen](Yüksel-Eren-Şen)|
 [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)|
 [Osman Yusuf Tosun](Osman-Yusuf-Tosun)|
