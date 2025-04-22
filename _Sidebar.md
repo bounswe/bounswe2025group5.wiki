@@ -73,11 +73,15 @@
 <details>
   <summary>📌 Software Design Diagrams</summary>
 
+  - [Use Case Diagrams](UseCaseDiagram)
+  - [Class UML Diagram](ClassUMLDiagram)
+  - [Sequence Diagrams](SequenceDiagrams)
+
+  <summary>📌 Drafts </summary>
+
   - [Use Case Diagrams Draft](UseCaseDiagramsDraft)
   - [Class UML Diagram Draft](ClassUMLdiagramdraft)
   - [Sequence Diagrams Draft](SequenceDiagramsDraft)
-
-
 </details>
 
 ## :books: Resources
