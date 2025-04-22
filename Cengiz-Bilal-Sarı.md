@@ -22,7 +22,7 @@ Feel free to reach out to me via the following:
 
 ---
 
-# CMPE351 Contributions
+# CMPE352 Contributions
 
  ## Week 1 
 | Task | Effort | Actual Time | Related Issue |
