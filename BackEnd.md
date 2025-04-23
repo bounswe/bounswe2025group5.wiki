@@ -128,3 +128,38 @@ Use orphanRemoval=true when:
 - Child entities have no meaning without their parent (composition)
 - You want to automatically clean up "orphaned" children
 - You're modeling a true parent-child relationship where children shouldn't exist independently
+
+
+
+
+# Cloud Database Setup (Google Cloud SQL)
+
+We will use Google Cloud Service to deploy our database. You can connect to it from your local environment.
+
+**Important Rules:**
+- ⚠️ **DO NOT CHANGE ANYTHING IN THE TABLES** without permission
+- Everyone can use it for:
+  - SELECT queries
+  - Running applications locally
+  - Examining the database structure
+
+### Connecting to Remote MySQL Server
+
+#### MySQL Workbench Setup:
+1. Create a new connection by clicking the "+" button next to "MySQL Connections"
+2. Configure with these details:
+   - **Connection Name**: wasteless
+   - **Hostname**: [server IP provided to you]
+   - **Username**: [username provided to you]
+   - **Password**: [password provided to you] (store in vault)
+3. Click "Test Connection" to verify
+4. Once successful, save and close the configuration
+5. Open the connection to run queries
+
+#### Spring Application Configuration:
+Update your `application.properties` file:
+
+```properties
+spring.datasource.url=jdbc:mysql://<service_ip>/<database_name>?useSSL=false&serverTimezone=UTC
+spring.datasource.username=<givenusername>
+spring.datasource.password=<givenpassword>
