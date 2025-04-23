@@ -95,3 +95,11 @@ Feel free to reach out to me via the following:
 |Review and  corrections of codes written by other individuals, review and correction of database| High| 7.5 hours |[#112](https://github.com/bounswe/bounswe2025group5/issues/112) [PR1](https://github.com/bounswe/bounswe2025group5/pull/108)  [PR2](https://github.com/bounswe/bounswe2025group5/pull/111) [PR3](https://github.com/bounswe/bounswe2025group5/pull/113)|
 
 
+## Week 10
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Back-end Information Documentation  | Medium| 1 hour |[#123](https://github.com/bounswe/bounswe2025group5/issues/123)|
+| Meeting Notes of Backend Meeting 3  | Medium|   30 minute| [#122](https://github.com/bounswe/bounswe2025group5/issues/122)|
+|Research of deployment systems| High| 1 hour |[#124](https://github.com/bounswe/bounswe2025group5/issues/124)
+|Setup of environment, creation of connections to individuals| High| 2.5 hours |[#124](https://github.com/bounswe/bounswe2025group5/issues/124)
+
