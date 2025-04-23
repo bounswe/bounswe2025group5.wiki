@@ -184,7 +184,7 @@ spring.datasource.password=<givenpassword>
 3. **Database Connection**:
    - Configure `application.properties` file with MySQL server details:
      ```properties
-     spring.datasource.url=jdbc:mysql://<provided_server_ip>/<database_name>?useSSL=false&serverTimezone=UTC
+     spring.datasource.url=jdbc:mysql://<provided_server_ip>/waste_less?useSSL=false&serverTimezone=UTC
      spring.datasource.username=<provided_username>
      spring.datasource.password=<provided_password>
      ```
