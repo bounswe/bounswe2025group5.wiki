@@ -6,6 +6,10 @@ This place is for CMPE352 group 5 project's information for this semester!
 ## ♻️ WasteLess App 
 You can find any information about the app here!
 
+
+![image](https://github.com/user-attachments/assets/42640e32-0881-485c-ab8e-6fd8d48bb403)
+
+
 ## 👨‍💻 Contributors & Contributions
 
 Name/Bio | Contributions
