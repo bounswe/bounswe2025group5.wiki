@@ -1,7 +1,9 @@
 <img align="center" width="250"  src="https://github.com/user-attachments/assets/4560898d-e1c1-43b6-a2e7-d9e007288fc6">   
 
 ## About Me
-Hey, I'm Kerim. A senior Computer Engineering and Industrial Engineering Student at Boğaziçi University
+* Hey, I'm Kerim. A senior Computer Engineering and Industrial Engineering Student at Boğaziçi University.   
+* I am interested in various sports, including scuba diving, free diving, and hiking.  
+* I also love to travel. I have been to two exchange semesters, once in India (IIT Bombay) and once in Spain (Uni. de Málaga).
 
 ## Programming Languages
 - Python
@@ -81,6 +83,11 @@ To be updated...
 To be updated...
 
 ### Week 10: 17 April – 23 April
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+To be updated...
+
+### Week 11: 24 April – 30 April
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
 To be updated...
