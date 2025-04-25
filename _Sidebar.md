@@ -68,7 +68,7 @@
 
 </details>
 
-## 📋 Team Meeting Notes
+## 📋 Team Documentations
 - [Backend Documentation          ](Backend-Documentation)
 - [Frontend Documentation          ](Frontend-Documentation)
 - [Mobile Documentation          ](Mobile-Documentation)
