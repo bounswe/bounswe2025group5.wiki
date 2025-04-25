@@ -9,9 +9,9 @@
 
 📑 [Communication Plan](Communication-Plan)
 
-## 🚀 Team Members
+## 🚀 Contributors
 <details>
-  <summary>📌 Team Members </summary>
+  <summary>📌 Team Members and Contributions </summary>
 
   - [Uygar Apan](Uygar-Apan)
   - [Abdurrahman Arslan](Abdurrahman-Arslan)
