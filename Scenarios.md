@@ -292,7 +292,7 @@ Because he is new to the city, he wants to find social circles and connect with 
 
 ## Actions
 1. Browsing in Read-Only Mode   
- >  Juanse opens the app and begins browsing without registering. The auto-translate feature converts all UI elements into Spanish , ensuring he fully understands the content.
+ >  Juanse opens the app and begins browsing without registering. 
 
 2. Trying to Save Posts as a Unregistered User   
  >  While scrolling, he comes across several posts about sustainable design and eco-friendly practices. He wants to save a few posts for future reference. But he receives a warning saying "You need to register to save the posts". .
@@ -320,7 +320,6 @@ Because he is new to the city, he wants to find social circles and connect with 
 - 1.1.4.8 Registered users shall be able to share posts.
 - 1.2.3.5 The system shall create different leaderboards for different countries since the waste management politics about the countries are different.
 - 1.2.4.1 The system shall send notification to people for their progress about the goals as a warning.
-- 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.
 
 ## What Can Go Wrong?
 - Translation Issues: The lack of auto-translate integration might misinterpret certain terms, leading to confusion.
@@ -332,6 +331,8 @@ Because he is new to the city, he wants to find social circles and connect with 
 Juanse successfully transitions from a non-registered user to a registered member. He enjoys the multilingual interface, saves and likes posts during the browsing, receives notifications, and actively participates in the Netherlands-specific leaderboard.
 
 ## Mockup
+| ![Mockup A](https://github.com/user-attachments/assets/d0e399ca-7906-4c23-aa38-dcf671776fbe) | ![Mockup B](https://github.com/user-attachments/assets/c5fcc8e8-9432-46b9-a98a-e3284c05ef32) |
+|:--------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------:|
 
 # **Scenario 9: First-Time User Experience with Notifications**  
 
