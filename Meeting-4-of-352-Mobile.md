@@ -29,7 +29,7 @@
 ## Action Items
 | # | Details                                       | Assignee(s)                                           | Deadline    |
 |--------|-----------------------------------------|--------------------------------------------------------|-------------|
-|  1     | API calls and functionality regarding Waste Goal should be implemented     |  Yusuf Onur Öksüz, Uygar Apan  | 26.04.2025 23:59 |
+|  1     | API calls and functionality regarding Waste Goal and Log Waste should be implemented     |  Yusuf Onur Öksüz, Uygar Apan  | 26.04.2025 23:59 |
 |  2     | Initial home page needs to be implemented while being in contact with the frontend team     |  Abdülkerim Kasar  | 26.04.2025 23:59 |
 |  3     | API calls regarding viewPost, edit Profile, Login, Registration should be implemented |  Serdar Bahar  | 26.04.2025 23:59 |
 
