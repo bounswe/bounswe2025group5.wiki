@@ -81,7 +81,7 @@
   <summary>📌 Project Requirements, Scenarios, Elicitation Questions</summary>
 
   - [Requirements](Requirements)
-  - [Scenarios](Scenarios)
+  - [Scenarios](Project-Scenarios)
   - [Elicitation Questions](ElicitationQuestions)
 
 
@@ -95,6 +95,7 @@
 
   <summary>📌 Drafts </summary>
 
+  - [Scenarios](Scenarios)
   - [Use Case Diagrams Draft](UseCaseDiagramsDraft)
   - [Class UML Diagram Draft](ClassUMLdiagramdraft)
   - [Sequence Diagrams Draft](SequenceDiagramsDraft)
