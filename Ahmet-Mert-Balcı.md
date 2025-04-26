@@ -4,6 +4,13 @@ Hello! I am Ahmet Mert Balcı, a third-year Computer Engineering student at Boga
 
 ***
 
+# SKILLS
+* Python
+* Java
+* C
+
+***
+
 
 # CONTACT
 You can reach me here:
