@@ -75,8 +75,9 @@ The frontend developman team was made up of three members— Ahmet Çağdaş Gir
 For milestone 1, the frontend team had implemented the following features:
 
 - A fully functional home page.  
-- A page for logging in, registering, or continuing as a guest.  
-- A forum page where all users can view posts.  
+- A page for logging in, registering, or continuing as a guest.
+- A main page where tsome goals and post are visible. It has buttons that send the user to feed, goal and user profile. It also has a button for logging out. 
+- A forum page where all users can view posts.
 - A personal profile page for registered users (guests are redirected to the login page at this step).  
 - The ability for users to add waste goals.  
 - The ability for users to add waste log information.  
