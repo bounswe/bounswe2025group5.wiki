@@ -70,6 +70,20 @@ Throughout the project we conducted detailed research on the tools we used, the 
 As a team we believe that keeping detailed and well formatted meeting notes are crucial to ensure communication. That is why we kept all our meeting notes organized under the [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki) section in our wiki. Since in the implementation phase we conduct separate team meetings (i.e. Frontend, Mobile and Backend meetings) we also share them.
 ### 3.2.4 Implementation
 #### 3.2.4.1 Frontend
+The frontend developman team was made up of three members— Ahmet Çağdaş Girit, Eren Şen, Abdülrahman Arslan. Ahmet Çağdaş Girit and Abdülrahman Arslan didn't have an experience in frontend development so, they started off by learning React Native.Different pagees were assigned to different members. Yüksel Eren Şen contacted the mobile team to syncronise the UI in mobile and desktop.
+
+For milestone 1, the frontend team had implemented the following features:
+
+- A fully functional home page.  
+- A page for logging in, registering, or continuing as a guest.  
+- A forum page where all users can view posts.  
+- A personal profile page for registered users (guests are redirected to the login page at this step).  
+- The ability for users to add waste goals.  
+- The ability for users to add waste log information.  
+- The ability for users to update their bio.  
+- Relevant backend API calls (login, register, getTopPosts, getProfileInfo, editProfile getGoals, createGoal, getLog, createLog) were implemented.  
+- An adaptable UI supporting.  
+- Reliable page transitions.
 #### 3.2.4.2 Mobile
 The mobile development team was made up of four members—Abdülkerim Kasar, Serdar Bahar, Yusuf Onur Öksüz, and Uygar Apan. Since none of them had prior experience with mobile frameworks, they started off by watching tutorial videos and built the app while simultaneously getting up to speed on React Native. To avoid problems down the line, each task was reviewed together, allowing them to spot and fix issues early. Working in sync throughout every phase kept the workflow smooth and helped them move faster. Moreover, Yüksel Eren Şen —whose primary role was on the frontend/web team— provided valuable support by applying his strong React expertise to their React Native development.
 For milestone 1, the mobile team had implemented the following features:
