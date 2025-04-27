@@ -102,4 +102,6 @@ Feel free to reach out to me via the following:
 | Meeting Notes of Backend Meeting 3  | Medium|   30 minute| [#122](https://github.com/bounswe/bounswe2025group5/issues/122)|
 |Research of deployment systems| High| 1 hour |[#124](https://github.com/bounswe/bounswe2025group5/issues/124)
 |Setup of environment, creation of connections to individuals| High| 2.5 hours |[#124](https://github.com/bounswe/bounswe2025group5/issues/124)
+|Review of the backend codes written by the others and correct the code, make neccessary modifications and additions | High| 2.5 hours |[#153](https://github.com/bounswe/bounswe2025group5/issues/153)  [PR1](https://github.com/bounswe/bounswe2025group5/pull/152)   [PR2](https://github.com/bounswe/bounswe2025group5/pull/137)
+|bug fix for photo url| Low| 10 minutes |[#136](https://github.com/bounswe/bounswe2025group5/issues/136)
 
