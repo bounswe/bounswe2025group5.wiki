@@ -104,4 +104,5 @@ Feel free to reach out to me via the following:
 |Setup of environment, creation of connections to individuals| High| 2.5 hours |[#124](https://github.com/bounswe/bounswe2025group5/issues/124)
 |Review of the backend codes written by the others and correct the code, make neccessary modifications and additions | High| 2.5 hours |[#153](https://github.com/bounswe/bounswe2025group5/issues/153)  [PR1](https://github.com/bounswe/bounswe2025group5/pull/152)   [PR2](https://github.com/bounswe/bounswe2025group5/pull/137)
 |bug fix for photo url| Low| 10 minutes |[#136](https://github.com/bounswe/bounswe2025group5/issues/136)
+|most liked posts and total amount of logs endpoint for home page | Medium| 1 hour |[#154](https://github.com/bounswe/bounswe2025group5/issues/154) [PR](https://github.com/bounswe/bounswe2025group5/pull/155)
 
