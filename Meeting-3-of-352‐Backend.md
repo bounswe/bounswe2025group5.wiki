@@ -1,5 +1,5 @@
 ## Details
-📅 Date: 12/04/2025  
+📅 Date: 22/04/2025  
 📍 Location: Zoom  
 🕐 Duration: 22.15 - 22.45  
 📝 Note Taker: Cengiz Bilal Sarı
