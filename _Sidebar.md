@@ -29,7 +29,7 @@
 
 ##  ⛳️ Milestones
   - [Milestone #1 Report](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report)
-  - [Milestone #1 Report](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-2-Report)
+  - [Milestone #2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-2-Report)
 
 ## ✍️ Meeting Notes
 
