@@ -58,6 +58,7 @@
 <details>
 <summary>  💻 Frontend Meeting Notes </summary>
 
+  - [Frontend Meeting 3 - (26.04.2025)          ](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-3-of-352%E2%80%90Frontend)
 </details>
 
 <details>
