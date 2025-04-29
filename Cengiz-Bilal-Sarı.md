@@ -107,3 +107,9 @@ Feel free to reach out to me via the following:
 |most liked posts and total amount of logs endpoint for home page | Medium| 1 hour |[#154](https://github.com/bounswe/bounswe2025group5/issues/154) [PR](https://github.com/bounswe/bounswe2025group5/pull/155)
 |keep track of backend meeting notes| Low| 25 minutes |[#156](https://github.com/bounswe/bounswe2025group5/issues/156)
 
+## Week 11
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Back-end Information Documentation   for wikidata | Medium| 1 hour |[#162](https://github.com/bounswe/bounswe2025group5/issues/162)|
+| Create generic structure of the wikidata external API calls | High| 5 hours |[#161](https://github.com/bounswe/bounswe2025group5/issues/161) [PR](https://github.com/bounswe/bounswe2025group5/pull/160)|
+
