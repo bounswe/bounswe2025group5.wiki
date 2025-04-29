@@ -198,3 +198,126 @@ spring.datasource.password=<givenpassword>
      - Send requests to your locally running application
      - Test API endpoints
      - Verify application behavior
+
+
+
+
+
+
+## Wikidata API Endpoint Explanation
+** Search Entity Endpoint:**
+- Example endpoint
+```
+https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&uselang=en&search=Plastic&limit=10
+```
+
+**Purpose:**
+This API endpoint is used to **search for entities in Wikidata** that match a given search term. It returns a list of matching Wikidata items (entities), such as concepts, topics, people, etc.
+
+**Parameters Breakdown:**
+
+| Parameter       | Value       | Description                                                                 |
+|----------------|-------------|-----------------------------------------------------------------------------|
+| `action`       | `wbsearchentities` | Specifies the action to perform, in this case searching for entities.       |
+| `format`       | `json`      | Specifies the format of the response. `json` is commonly used for APIs.     |
+| `language`     | `en`        | The language of the search query and entity labels to return.               |
+| `uselang`      | `en`        | The language used for user-facing messages and labels in the response.      |
+| `search`       | `Plastic`   | The search keyword. The API will look for entities related to "Plastic".    |
+| `limit`        | `10`        | Limits the number of search results returned to 10.                         |
+
+**Example Response (simplified):**
+```json
+{
+  "search": [
+    {
+      "id": "Q11435",
+      "label": "Plastic",
+      "description": "material of a wide range of synthetic or semi-synthetic organic compounds",
+      "match": {
+        "type": "label",
+        "language": "en",
+        "text": "Plastic"
+      }
+    },
+    ...
+  ]
+}
+```
+
+**Usage:**
+You are able to use this endpoint in a semantic search system to help users find Wikidata entities based on text input, such as integrating it into a knowledge graph application or a forum tagging feature.
+
+- In our system we put the input user gave us to this and get the id of the entity from wikidata to use it in the second endpoint.
+
+### Wikidata SPARQL Query Explanation
+- Example endpoint
+**Endpoint:**
+```
+https://query.wikidata.org/sparql
+```
+
+**Full Query (formatted for readability):**
+```sparql
+SELECT DISTINCT ?relatedEntity ?relatedLabel WHERE {
+  VALUES ?appContextEntity {
+      wd:Q45701       # Waste
+      wd:Q180388      # Waste management
+      wd:Q131201      # Sustainable development
+  }
+  BIND(wd:Q11474 AS ?userInputEntity)  # Plastic
+
+  {
+    BIND(?userInputEntity AS ?relatedEntity)
+  }
+  UNION
+  {
+    BIND(?appContextEntity AS ?relatedEntity)
+  }
+  UNION { ?userInputEntity wdt:P279 ?relatedEntity . FILTER(?relatedEntity != ?userInputEntity) }   # Plastic subclass of ...
+  UNION { ?userInputEntity wdt:P361 ?relatedEntity . FILTER(?relatedEntity != ?userInputEntity) }   # Plastic part of ...
+  UNION { ?userInputEntity wdt:P1269 ?relatedEntity . FILTER(?relatedEntity != ?userInputEntity) }  # Plastic facet of ...
+  UNION { ?relatedEntity wdt:P279* ?userInputEntity . FILTER(?relatedEntity != ?userInputEntity) }  # ... subclass of Plastic
+  UNION { ?relatedEntity wdt:P31 ?userInputEntity . FILTER(?relatedEntity != ?userInputEntity) }    # ... instance of Plastic
+  UNION { ?relatedEntity wdt:P527 ?userInputEntity . FILTER(?relatedEntity != ?userInputEntity) }   # ... has part Plastic
+  UNION { ?relatedEntity wdt:P279* wd:Q180374 . }  # ... subclass of Environmental issue
+  UNION { ?relatedEntity wdt:P31 wd:Q180374 . }    # ... instance of Environmental issue
+  UNION { ?relatedEntity wdt:P279* wd:Q45701 . }   # ... subclass of Waste
+
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "en,und".
+    ?relatedEntity rdfs:label ?relatedLabel .
+  }
+}
+LIMIT 150
+```
+
+**Purpose:**
+This SPARQL query finds entities **related to "Plastic" (Q11474)** and environmental context concepts such as:
+- Waste (Q45701)
+- Waste Management (Q180388)
+- Sustainable development(Q131201)
+
+It gathers items based on semantic relationships like:
+- Subclass (`P279`)
+- Part of (`P361`)
+- Facet of (`P1269`)
+- Instance of (`P31`)
+- Has part (`P527`)
+
+**Key Concepts in Query:**
+
+| SPARQL Element         | Meaning                                                                 |
+|------------------------|-------------------------------------------------------------------------|
+| `VALUES`               | Defines a fixed list of context entities.                              |
+| `BIND`                 | Assigns a value (like `Plastic`) to a variable (`?userInputEntity`).   |
+| `UNION`                | Combines multiple query patterns to gather a broad set of relationships.|
+| `FILTER`               | Avoids self-links (e.g., avoids `Plastic` linking to itself).          |
+| `SERVICE wikibase:label` | Fetches human-readable English labels for each result entity.         |
+
+**Return Format:**
+The query returns a JSON response with:
+- `?relatedEntity` → the Wikidata entity ID
+- `?relatedLabel` → the human-readable label (e.g., "Plastic pollution")
+
+**Usage:**
+- In our system, we will put the id of entity we get in the former endpoint, then take the related terms and search it in the content of the posts.
