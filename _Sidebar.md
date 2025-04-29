@@ -5,9 +5,9 @@
 <code>WasteLess App</code>
 
 
-🏠 [Home](Home)
+### 🏠 [Home](Home)
 
-📑 [Communication Plan](Communication-Plan)
+### 📑 [Communication Plan](Communication-Plan)
 
 ## 🚀 Contributors
 <details>
