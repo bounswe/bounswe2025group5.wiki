@@ -321,3 +321,7 @@ The query returns a JSON response with:
 
 **Usage:**
 - In our system, we will put the id of entity we get in the former endpoint, then take the related terms and search it in the content of the posts.
+
+
+## Digital Ocean VM
+
