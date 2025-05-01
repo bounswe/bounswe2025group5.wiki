@@ -2,7 +2,7 @@
 
 **End Date:** 04.05.2025
 
-[Milestone 1 Issues](https://github.com/bounswe/bounswe2025group5/milestone/1)
+[Milestone 2 Issues](https://github.com/bounswe/bounswe2025group5/milestone/2)
 
 # 1. Introduction
 This milestone report summarizes the progress of our CMPE 352 group project, *Wasteless*. Our goal is to develop an eco-friendly application that helps users track and reduce their personal waste footprint. The app records the amount of waste each user diverts or avoids, presents this information through intuitive visualizations, and returns the insights to the user. To keep people engaged, we are adding a social feed where they can share milestones, tips, and ideas, along with a reward system that recognizes those who achieve specific sustainability targets. Users can also create and join waste-reduction challenges, earn points, and redeem them for exclusive rewards.
