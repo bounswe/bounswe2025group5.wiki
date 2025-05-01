@@ -325,3 +325,71 @@ The query returns a JSON response with:
 
 ## Digital Ocean VM
 
+After creating an environment on **DigitalOcean**, I followed these steps to set up the backend:
+
+### 🔑 Add SSH Key to Connect From the PC
+
+1. Generate SSH key:
+   ```bash
+   ssh-keygen -t rsa -b 4096 -C "-------"
+   ```
+   - Press `Enter` to accept default file location and no passphrase.
+   - This creates public/private key pair in `~/.ssh`.
+
+2. Display your public key:
+   ```bash
+   cat ~/.ssh/id_rsa.pub
+   ```
+
+3. Copy and paste the output into your VM’s **authorized keys** file (via the DigitalOcean dashboard or manually).
+
+---
+
+### 🔗 Connect to the VM from the PC.
+
+```bash
+ssh root@<ip_address>
+```
+
+---
+
+### 🐳 Deploy with Docker
+
+Once connected to the VM , I did these steps to create the container and run the backend application:
+
+```bash
+git clone <repo_url>
+cd <project_folder>
+docker-compose up --build -d
+```
+
+- This builds the Docker image and runs the container in detached mode.
+---
+
+### 🧾 Check Logs
+
+To see logs from the running container:
+```bash
+docker logs <container_name>
+```
+
+---
+
+### 🌐 Access the Backend
+
+- Spring Boot application is running on the VM inside a Docker container.
+- Everyone can access it via:
+```
+http://<ip_address>:8080
+```
+
+- You can send requests using Postman or any other REST client.
+
+---
+
+### 📝 Notes
+
+- The **IP address** is shared with you via **WhatsApp**.
+- The VM and container are **not always running**, you can reach out to me if you want to try it.  
+- Usage of backend from the postman is enough for you for local development and no dealing with backend.
+- When you deploy your part **Front-end and **Mobile to it, you need to connect to VM, so you need to create ssh key and give it to me so that I can add your key to the VM authorized keys file.
