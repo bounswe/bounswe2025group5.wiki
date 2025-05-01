@@ -112,4 +112,5 @@ Feel free to reach out to me via the following:
 |------|--------|-------------|---------------|
 | Back-end Information Documentation   for wikidata | Medium| 1 hour |[#162](https://github.com/bounswe/bounswe2025group5/issues/162)|
 | Create generic structure of the wikidata external API calls | High| 5 hours |[#161](https://github.com/bounswe/bounswe2025group5/issues/161) [PR](https://github.com/bounswe/bounswe2025group5/pull/160)|
-
+|Creation of the deployment environment and deployment of the backend with docker container | High| 3 hours |[#165](https://github.com/bounswe/bounswe2025group5/issues/165)  [PR](https://github.com/bounswe/bounswe2025group5/pull/164)|
+| Back-end Information Documentation for deployment system | Low | 30 minute |[#166](https://github.com/bounswe/bounswe2025group5/issues/166)|
