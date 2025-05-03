@@ -115,3 +115,4 @@ Feel free to reach out to me via the following:
 |Creation of the deployment environment and deployment of the backend with docker container | High| 3 hours |[#165](https://github.com/bounswe/bounswe2025group5/issues/165)  [PR](https://github.com/bounswe/bounswe2025group5/pull/164)|
 | Back-end Information Documentation for deployment system | Low | 30 minute |[#166](https://github.com/bounswe/bounswe2025group5/issues/166)|
 | Create challenge related endpoints| High| 2.5 hours |[#177](https://github.com/bounswe/bounswe2025group5/issues/177) [PR](https://github.com/bounswe/bounswe2025group5/pull/176)
+| Create leaderboard related endpoints- triggers update for it | Medium| 2 hours |[#179](https://github.com/bounswe/bounswe2025group5/issues/179) [PR](https://github.com/bounswe/bounswe2025group5/pull/178)
