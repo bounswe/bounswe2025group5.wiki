@@ -118,4 +118,5 @@ Feel free to reach out to me via the following:
 | Create leaderboard related endpoints- triggers update for it | Medium| 2 hours |[#179](https://github.com/bounswe/bounswe2025group5/issues/179) [PR](https://github.com/bounswe/bounswe2025group5/pull/178)
 | Addition of saved liked info to the post endpoints | Medium| 1 hour |[#183](https://github.com/bounswe/bounswe2025group5/issues/183) [PR](https://github.com/bounswe/bounswe2025group5/pull/182)
 | Review of the save and unsave post- modification of code and merge | Low| 30 minute| [PR](https://github.com/bounswe/bounswe2025group5/pull/170)
-| bug fix - modify get post endpoints for unregistered users  | Low| 30 minute| [185](https://github.com/bounswe/bounswe2025group5/issues/185) [PR](https://github.com/bounswe/bounswe2025group5/pull/184)
+| bug fix - modify get post endpoints for unregistered users  | Low| 30 minute| [#185](https://github.com/bounswe/bounswe2025group5/issues/185) [PR](https://github.com/bounswe/bounswe2025group5/pull/184)
+| Review of the get saved posts- resolve conflict and modify the code for requirements | Low| 20 minute| [#173](https://github.com/bounswe/bounswe2025group5/issues/173) [PR](https://github.com/bounswe/bounswe2025group5/pull/189)
