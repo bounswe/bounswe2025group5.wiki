@@ -9,8 +9,9 @@ You can find any information about the app here!
 
 ![image](https://github.com/user-attachments/assets/42640e32-0881-485c-ab8e-6fd8d48bb403)
 
-## Milestones
-  - [Milestone 1 Report        ](Milestone-1-Report)
+##  ⛳️ Milestones
+  - [Milestone #1 Report](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report)
+  - [Milestone #2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-2-Report)
 
 
 ## 👨‍💻 Contributors & Contributions
@@ -29,6 +30,7 @@ Name/Bio | Contributions
 [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)|
 [Osman Yusuf Tosun](Osman-Yusuf-Tosun)|
 
+
 ## ✍️ Meeting Notes
 
   - [Meeting 1 - (14.02.2025)          ](Meeting-1-of-352)
@@ -45,19 +47,24 @@ Name/Bio | Contributions
   - [Meeting 12 - (16.04.2025)          ](Meeting-12-of-352)
   - [Meeting 13 - (22.04.2025)          ](Meeting-13-of-352)
   - [Meeting 14 - (28.04.2025)          ](Meeting-14-of-352)
-
-
+  - [Meeting 15 - (03.05.2025)          ](Meeting-15-of-352)
 
 ## 📋 Team Meeting Notes
 <details>
 <summary> 🛠️ Backend Meeting Notes</summary>
 
   - [Backend Meeting 2 - (16.04.2025)          ](Meeting-2-of-352‐Backend)
+  - [Backend Meeting 3 - (22.04.2025)          ](Meeting-3-of-352‐Backend)
+  - [Backend Meeting 4 - (27.04.2025)          ](Meeting-4-of-352‐Backend)
+
 
 </details>
 
 <details>
 <summary>  💻 Frontend Meeting Notes </summary>
+
+  - [Frontend Meeting 1 - (15.04.2025)          ](https://github.com/bounswe/bounswe2025group5/wiki/Metting-1-of-352%E2%80%90Frontend)
+  - [Frontend Meeting 3 - (26.04.2025)          ](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-3-of-352%E2%80%90Frontend)
 
 </details>
 
@@ -66,9 +73,62 @@ Name/Bio | Contributions
 
   - [Mobile Meeting 1 - (12.04.2025)          ](Meeting-1-of-352‐Mobile)
   - [Mobile Meeting 2 - (20.04.2025)          ](Meeting-2-of-352‐Mobile)
+  - [Mobile Meeting 3 - (22.04.2025)          ](Meeting-3-of-352-Mobile)
+  - [Mobile Meeting 4 - (25.04.2025)          ](Meeting-4-of-352-Mobile)
+
 
 </details>
 
-## Resources
-...
+## 📋 Team Documentations
+- [Backend Documentation          ](Backend-Documentation)
+- [Frontend Documentation          ](Frontend-Documentation)
+- [Mobile Documentation          ](Mobile-Documentation)
+
+
+
+
+##  Project
+<details>
+  <summary>📌 Project Requirements, Scenarios, Elicitation Questions</summary>
+
+  - [Requirements](Requirements)
+  - [Scenarios](Project-Scenarios)
+  - [Elicitation Questions](ElicitationQuestions)
+
+
+</details>
+<details>
+  <summary>📌 Software Design Diagrams</summary>
+
+  - [Use Case Diagrams](UseCaseDiagram)
+  - [Class UML Diagram](ClassUMLDiagram)
+  - [Sequence Diagrams](SequenceDiagrams)
+
+  <summary>📌 Drafts </summary>
+
+  - [Scenarios](Scenarios)
+  - [Use Case Diagrams Draft](UseCaseDiagramsDraft)
+  - [Class UML Diagram Draft](ClassUMLdiagramdraft)
+  - [Sequence Diagrams Draft](SequenceDiagramsDraft)
+</details>
+
+## :books: Resources
+
+<details>
+  <summary>📌 Resources Used During the Project</summary>
+
+  - [Markdown Documentation](https://www.markdownguide.org/)
+  - [GitHub Documentation](https://docs.github.com/en)
+  - [Backend (Spring Framework) Documentation](https://github.com/bounswe/bounswe2025group5/wiki/BackEnd)
+
+</details>
+
+## :mag: Research
+
+<details>
+  <summary>📌 Research Documentations </summary>
+
+  - [Git as VCM](Git-as-VCM)
+  - [Zero-Waste Communities](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)
+</details>
 
