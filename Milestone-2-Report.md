@@ -89,7 +89,7 @@ The frontend development team was made up of three members
 
 Ahmet Çağdaş Girit and Abdurrahman Arslan didn't have experience in frontend development so they started off by learning React Native. Different pages were assigned to different members. Yüksel Eren Şen contacted the mobile team to synchronize the UI in mobile and desktop.
 
-For milestone 2, the frontend team had implemented the following features:
+For milestone 2, the frontend team planned to implement the following features:
 
 * (Remaining from MS1) Waste goal and log implementations
 * (Remaining from MS1) Profile page
@@ -97,6 +97,12 @@ For milestone 2, the frontend team had implemented the following features:
 * Save posts
 * Semantic search
 * Leaderboard
+
+They had implement the features:
+
+* Comment/like posts
+* Save posts
+* Semantic search
 
 #### 3.2.4.2 Mobile
 The mobile development team was made up of four members
