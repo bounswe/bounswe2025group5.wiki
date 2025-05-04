@@ -103,6 +103,7 @@ They had implement the features:
 * Comment/like posts
 * Save posts
 * Semantic search
+* Leaderboard
 
 #### 3.2.4.2 Mobile
 The mobile development team was made up of four members
