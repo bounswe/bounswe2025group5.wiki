@@ -60,34 +60,75 @@
 |------|--------|-------------|---------------|
 | Update Historical Records & Templates | High | 1 hour | [#68](https://github.com/bounswe/bounswe2025group5/issues/68) |
 | Add new Requirements about post interactions  | High | 30 minutes | [#69](https://github.com/bounswe/bounswe2025group5/issues/69) |
+| CMPE352 Midterm 1 preparations  |  | | |
+
+### Week 6: 20 March – 26 March
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
 | Improve Class Diagram Draft | Medium | 1 hour| [#73](https://github.com/bounswe/bounswe2025group5/issues/73) |
 
-### Week 6: 21 March – 27 March
+### Week 7: 27 March – 2 April
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
 | Add Sequence Diagram | High | 2 hours | [#81](https://github.com/bounswe/bounswe2025group5/issues/81) |
-To be updated...
 
-### Week 7: 27 March – 2 April
-- To be updated.
+- First half of the holiday week
 
 ### Week 8: 3 April – 9 April
-| Task | Effort | Actual Time | Related Issue |
-|------|--------|-------------|---------------|
-To be updated...
+- Second half of the holiday week
 
 ### Week 9: 10 April – 16 April
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
 | Upload Meeting Notes of Week 11 | High | 30 minutes | [#91](https://github.com/bounswe/bounswe2025group5/issues/91) |
-To be updated...
+| Learning about app development and initializing work setup | Very High | 5 hours | [#116](https://github.com/bounswe/bounswe2025group5/issues/116) |
+
 
 ### Week 10: 17 April – 23 April
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-To be updated...
+| Redesign wiki sidebar & refresh home page | Medium | 1 hour  | [#110](https://github.com/bounswe/bounswe2025group5/issues/110)|
+| Implement basic login and register functionality | Very High | 4 hours  | [#115](https://github.com/bounswe/bounswe2025group5/issues/115)|
+| Implementation improvements post–mobile meeting 3 | Very High High | 7 hours  | [#125](https://github.com/bounswe/bounswe2025group5/issues/125)|
+|  Upload meeting notes for mobile meetings (1,2)  |  Medium  | 1 Hours |[#131](https://github.com/bounswe/bounswe2025group5/issues/131)|
+
 
 ### Week 11: 24 April – 30 April
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-To be updated...
+|  Add mobile information documentation to the wiki  |  Medium  | 1.5 hours |[#129](https://github.com/bounswe/bounswe2025group5/issues/129)|
+|  Update sidebar& pages for scenarios  |  Medium  | 30 minutes |[#130](https://github.com/bounswe/bounswe2025group5/issues/130)|
+|  Upload meeting notes for mobile meetings (3,4)  |  Medium  | 1 Hours |[#131](https://github.com/bounswe/bounswe2025group5/issues/131)|
+|  Home page dynamic implementations  |  Very High| 4 Hours |[#134](https://github.com/bounswe/bounswe2025group5/issues/134)|
+|  Upload meeting notes - meeting 14  |  Medium  | 25 minutes |[#158](https://github.com/bounswe/bounswe2025group5/issues/158)|
+|  Upload milestone 2 report and page  |  Medium  | 1 hours |[#159](https://github.com/bounswe/bounswe2025group5/issues/159)|
+
+
+
+### Week 12: 1 May - 7 May
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+|  Ask TAs about milestone reports and unit tests  |  Low | 15 minutes |[#168](https://github.com/bounswe/bounswe2025group5/issues/168)|
+|  Solve the bug regarding CORS policy blocking API requests from Expo web to local backend  |  Very High | 4 hours |[#171](https://github.com/bounswe/bounswe2025group5/issues/171)|
+|  Get saved posts endpoint  |  Medium  | 1.5 hours |[#173](https://github.com/bounswe/bounswe2025group5/issues/173)|
+|  Home page: live user count & trending posts  |  High | 3 Hours |[#174](https://github.com/bounswe/bounswe2025group5/issues/174) [PR#190](https://github.com/bounswe/bounswe2025group5/pull/190)|
+|  Semantic search with correct navigation  |  Medium| 2 Hours |[#175](https://github.com/bounswe/bounswe2025group5/issues/175) [PR#190](https://github.com/bounswe/bounswe2025group5/pull/190)|
+|  Upload meeting notes - meeting 15  |  Low | 20 minutes |[#180](https://github.com/bounswe/bounswe2025group5/issues/180)|
+|  Upload meeting notes - meeting 16  |  Low | 25 minutes |[#204](https://github.com/bounswe/bounswe2025group5/issues/204)|
+
+
+### Week 13: 8 May - 14 May
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+| Research on mobile emulators for presentation  |  Medium | 1.5 Hours  |[#205](https://github.com/bounswe/bounswe2025group5/issues/205)|
+| Upload meeting notes - meeting 17  |  Low | 25 minutes |[#216](https://github.com/bounswe/bounswe2025group5/issues/216)|
+| Create mobile development branch  |  Low | 15 minutes |[#218](https://github.com/bounswe/bounswe2025group5/issues/218)|
+| Create unit tests  |  Low | 1 hour |[#217](https://github.com/bounswe/bounswe2025group5/issues/217)|
+| Implementation of waste goal/log page + emulator compatibility + enhanced UI | Very High | 7 Hours |[#220](https://github.com/bounswe/bounswe2025group5/issues/220)|
+| Edit and Delete Posts | Very High | 4 hours |[#225](https://github.com/bounswe/bounswe2025group5/issues/225)|
+
+
+
+
+
+
