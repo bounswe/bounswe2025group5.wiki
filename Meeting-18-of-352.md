@@ -1,5 +1,5 @@
 ## Details
-📅 Date:  09/05/2025  
+📅 Date:  11/05/2025  
 📍 Location: Zoom  
 🕐 Duration: 20.30 - 21.20   
 📝 Note Taker: Abdülkerim Kasar
