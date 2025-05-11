@@ -57,7 +57,54 @@ If you run into build or version errors (e.g. “Module X not found” or “Inc
 expo install <package-name>
 ```
 
+# Emulator Setup Using Expo Go
 
+
+## Step‑by‑step checklist
+
+1. **Install Java 17 (OpenJDK)**
+
+   ```powershell
+   choco install -y microsoft-openjdk17
+   ```
+
+   This provides the JDK Android Studio needs. 
+
+2. **Download & install Android Studio** — be sure to keep the *Android Virtual Device (AVD)* component checked during setup. 
+
+3. **Open SDK Manager**
+
+   * *SDK Platforms* . Here, tick the latest Android API level.
+   * *SDK Tools* . Tick **Android Emulator** and at least one **Android SDK Build‑Tools** version, then **Apply**. 
+
+4. **Find your SDK path**
+   *Settings → Languages & Frameworks → Android SDK* shows the **Android SDK Location**, copy it. 
+
+5. **Set environment variables**
+
+   * Create a new user variable **ANDROID\_HOME** that points to that path.
+   * Append `%ANDROID_HOME%\platform-tools` (and `%ANDROID_HOME%\emulator` if you like) to your **Path** variable. 
+
+6. **Verify ADB**
+   Open PowerShell and run `adb --version`; seeing a version string confirms the tools are on your PATH. 
+
+7. **Create a virtual device**
+   Android Studio ➜ **More Actions → Virtual Device Manager → Create device**
+   Pick a device profile (Pixel is fine), download a system image (latest *Recommended*), then **Finish**. 
+
+8. **Launch the emulator**
+   In *AVD Manager* press the **Play** ▶️ button to boot your new emulator. 
+
+9. **Start Expo’s dev server**
+
+   ```bash
+   npx expo start
+   ```
+
+   This brings up the Terminal UI with a QR code and hot‑keys. 
+
+10. **Open the app on the emulator**
+    With the emulator running, press **Shift + A** (or just **A** if there is a single target) in the Expo Terminal UI to install and launch your project inside the virtual Android device.
 
 ---
 
