@@ -89,7 +89,7 @@
 |------|--------|-------------|---------------|
 | Redesign wiki sidebar & refresh home page | Medium | 1 hour  | [#110](https://github.com/bounswe/bounswe2025group5/issues/110)|
 | Implement basic login and register functionality | Very High | 4 hours  | [#115](https://github.com/bounswe/bounswe2025group5/issues/115)|
-| Implementation improvements post–mobile meeting 3 | Very High High | 7 hours  | [#125](https://github.com/bounswe/bounswe2025group5/issues/125)|
+| Implementation improvements post–mobile meeting 3 | Very High | 7 hours  | [#125](https://github.com/bounswe/bounswe2025group5/issues/125)|
 |  Upload meeting notes for mobile meetings (1,2)  |  Medium  | 1 Hours |[#131](https://github.com/bounswe/bounswe2025group5/issues/131)|
 
 
@@ -104,7 +104,6 @@
 |  Upload milestone 2 report and page  |  Medium  | 1 hours |[#159](https://github.com/bounswe/bounswe2025group5/issues/159)|
 
 
-
 ### Week 12: 1 May - 7 May
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
@@ -113,9 +112,11 @@
 |  Get saved posts endpoint  |  Medium  | 1.5 hours |[#173](https://github.com/bounswe/bounswe2025group5/issues/173)|
 |  Home page: live user count & trending posts  |  High | 3 Hours |[#174](https://github.com/bounswe/bounswe2025group5/issues/174) [PR#190](https://github.com/bounswe/bounswe2025group5/pull/190)|
 |  Semantic search with correct navigation  |  Medium| 2 Hours |[#175](https://github.com/bounswe/bounswe2025group5/issues/175) [PR#190](https://github.com/bounswe/bounswe2025group5/pull/190)|
+| PR review |  Low | 20 minutes |[PR #191](https://github.com/bounswe/bounswe2025group5/pull/191)|
 |  Upload meeting notes - meeting 15  |  Low | 20 minutes |[#180](https://github.com/bounswe/bounswe2025group5/issues/180)|
+| PR review |  Low | 15 minutes |[PR #198](https://github.com/bounswe/bounswe2025group5/pull/198)|
+| PR review |  Low | 20 minutes |[PR #200](https://github.com/bounswe/bounswe2025group5/pull/200)|
 |  Upload meeting notes - meeting 16  |  Low | 25 minutes |[#204](https://github.com/bounswe/bounswe2025group5/issues/204)|
-
 
 ### Week 13: 8 May - 14 May
 | Task | Effort | Actual Time | Related Issue |
@@ -126,6 +127,12 @@
 | Create unit tests  |  Low | 1 hour |[#217](https://github.com/bounswe/bounswe2025group5/issues/217)|
 | Implementation of waste goal/log page + emulator compatibility + enhanced UI | Very High | 7 Hours |[#220](https://github.com/bounswe/bounswe2025group5/issues/220)|
 | Edit and Delete Posts | Very High | 4 hours |[#225](https://github.com/bounswe/bounswe2025group5/issues/225)|
+| PR review |  Low | 20 minutes |[PR #229](https://github.com/bounswe/bounswe2025group5/pull/229)|
+| Upload meeting notes - meeting 18  |  Low | 15 minutes |[#228](https://github.com/bounswe/bounswe2025group5/issues/228)|
+| Image uploading while creating/editing posts  |  High | 2.5 hours |[#227](https://github.com/bounswe/bounswe2025group5/issues/227)|
+| Add and View profile photo  |  Medium | 2 hours |[#243](https://github.com/bounswe/bounswe2025group5/issues/243)|
+| Waste Goal page and progress bar related UI enhancements  |  High | 3 hours |[#242](https://github.com/bounswe/bounswe2025group5/issues/242)|
+| PR review |  Low | 20 minutes |[PR #246](https://github.com/bounswe/bounswe2025group5/pull/246)|
 
 
 
