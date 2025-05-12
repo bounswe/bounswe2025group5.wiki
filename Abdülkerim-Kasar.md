@@ -109,7 +109,7 @@
 |------|--------|-------------|---------------|
 |  Ask TAs about milestone reports and unit tests  |  Low | 15 minutes |[#168](https://github.com/bounswe/bounswe2025group5/issues/168)|
 |  Solve the bug regarding CORS policy blocking API requests from Expo web to local backend  |  Very High | 4 hours |[#171](https://github.com/bounswe/bounswe2025group5/issues/171)|
-|  Get saved posts endpoint  |  Medium  | 1.5 hours |[#173](https://github.com/bounswe/bounswe2025group5/issues/173)|
+|  Get saved posts API endpoint on backend  |  Medium  | 1.5 hours |[#173](https://github.com/bounswe/bounswe2025group5/issues/173)|
 |  Home page: live user count & trending posts  |  High | 3 Hours |[#174](https://github.com/bounswe/bounswe2025group5/issues/174) [PR#190](https://github.com/bounswe/bounswe2025group5/pull/190)|
 |  Semantic search with correct navigation  |  Medium| 2 Hours |[#175](https://github.com/bounswe/bounswe2025group5/issues/175) [PR#190](https://github.com/bounswe/bounswe2025group5/pull/190)|
 | PR review |  Low | 20 minutes |[PR #191](https://github.com/bounswe/bounswe2025group5/pull/191)|
