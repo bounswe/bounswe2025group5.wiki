@@ -30,7 +30,7 @@
 | #  | Details                                           | Assignee(s)                                                 | Deadline    |
 |------------|-------------------------------------------|-------------------------------------------------------------|-------------|
 | 1 | Finalize frontend and mobile implementations  |    Fronted Web + Mobile Teams   |  12.05.2025|
-| 2 |  Prepare Final Milestone 3 Report |   Ahmet Çağdaş Girit, Ahmet Mert Bostan, Serdar Bahar  |   13.05.2025      |
+| 2 |  Prepare Final Milestone 3 Report |   Ahmet Çağdaş Girit, Ahmet Mert Balcı, Serdar Bahar  |   13.05.2025      |
 | 3 |  Conclude the research on external API to use  |  Ahmet Mert Balcı  |    12.05.2025      |
 | 4 |  Write "My posts" endpoint   |   Cengiz Bilal Sarı |  12.05.2025    |
 | 5 |  Deployment of mobile  |   Abdülkerim Kasar, Yüksel Eren Şen |  13.05.2025    |
