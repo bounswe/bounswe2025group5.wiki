@@ -103,3 +103,7 @@ We extend our sincere gratitude to:
 *   [The Zero Waste community on Reddit](https://www.reddit.com/r/ZeroWaste/) for providing inspiration and practical insights that have informed our platform's design and features.
 *   The open-source community for the robust tools and libraries that have been instrumental in the development of WasteLess.
 *   Our dedicated development team members for their hard work and commitment to this milestone.
+
+# 2. Implementation Details
+
+# 3. Individual Contributions
