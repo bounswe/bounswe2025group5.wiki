@@ -23,7 +23,7 @@
 
 ## Discussion Items
 - Implementation deadline is set for 12.05.2025 23:59
-- 
+- Remaining tasks are divided in Action Items
 
 
 ## Action Items
