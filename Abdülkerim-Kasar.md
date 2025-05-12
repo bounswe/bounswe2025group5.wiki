@@ -133,9 +133,11 @@
 | Add and View profile photo  |  Medium | 2 hours |[#243](https://github.com/bounswe/bounswe2025group5/issues/243)|
 | Waste Goal page and progress bar related UI enhancements  |  High | 3 hours |[#242](https://github.com/bounswe/bounswe2025group5/issues/242)|
 | PR review |  Low | 20 minutes |[PR #246](https://github.com/bounswe/bounswe2025group5/pull/246)|
+| bug: comments are not scrollable |  Low | 25 minutes |[#252](https://github.com/bounswe/bounswe2025group5/issues/252)|
+| *** Find external API, integrate it into backend, then implement it into mobile |  High| 3 hours |[257](https://github.com/bounswe/bounswe2025group5/issues/257)|
+| PR review |  Low | 20 minutes |[PR #251](https://github.com/bounswe/bounswe2025group5/pull/251)|
 
 
 
-
-
+*** Description and the implementation steps of the external API can be found in the corresponding row's commit cell.
 
