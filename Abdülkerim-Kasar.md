@@ -139,5 +139,5 @@
 
 
 
-*** Description and the implementation steps of the external API can be found in the corresponding row's commit cell.
-
+*** Description and the implementation steps of the external API can be found in the corresponding row's commit cell.     
+** Due to an environment configuration bug, several of my commits on the mobile-kerim branch weren’t attributed to my account, can be viewed [here](https://github.com/bounswe/bounswe2025group5/commits/mobile-kerim/?since=2025-04-21&until=2025-04-21)
