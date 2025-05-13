@@ -80,6 +80,14 @@ The development process during this milestone continued to follow the establishe
 
 Throughout this phase, the primary challenges encountered were typical of a multi-faceted software development project. These included ensuring seamless integration between the frontend, backend, and mobile components, and maintaining UI/UX consistency across the different user interfaces. Managing dependencies between sub-teams and coordinating feature rollouts required ongoing communication and agile adjustments, as reflected in our task management. Additionally, the team focused on adapting to new requirements and incorporating feedback effectively, informed by ongoing [research?](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web) and iterative development insights. This involved tasks such as implementing robust image handling capabilities across platforms and refining the user experience. Overcoming these challenges required collaborative problem-solving and a steadfast commitment to the project's core objectives.
 
+### Webpage development 
+
+First We wanted plan the layout of register page , login page and main page (We planned to decide the layout of the other pages later.). So we used Figma in order to decide how these tree pages interract with each other and what their functionalities are. After a general zoom meeting (meeting with all 3 subgroups) , the home page was decided to be added. After implementing the home page, login page, register page and main page ; the profile page and the feed was implemented (which took more time). Finally the challenge page and waste goal page was implemented.  
+
+### Webpage challenges
+
+The first chalenge was Ahmet Çağdaş and Abdurrahman not knowing react, so first they spend few days learning react. Then one of the big challenges was the feed page. It had multiple posts that needed to have a lot of interaction (like liking and commenting), also some backend bugs in regards to liking posts occurred. Currently the biggest challenge is managing to implement all the necessarry functions before the milestone. One of the biggest reoccuring issues for frontend team was many of the member being busy with something else. 
+
 
 ## 1.4 Release Notes
 
