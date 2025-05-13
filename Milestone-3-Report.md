@@ -299,6 +299,9 @@ Response Example:
 
 ## 4.1 Communication Plan
 communication plan guided us through this milestone bla bla. can be found here bla.
+### Frontend Plan 
+As of writing this report ,  we managed to deploy the frontend. Our current goal is to finish the implementation, write the unit tests and fix any bugs that might occur.
+
 ## 4.2 Tools Used
 
 ### Webpage Tools Used
