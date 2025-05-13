@@ -247,6 +247,6 @@ Response Example:
 # 4. Deliverables
 
 ## 4.1 Communication Plan
-communication plan guided as bla bla. can be found here bla.
+communication plan guided us through this milestone bla bla. can be found here bla.
 ## 4.2 ...
 
