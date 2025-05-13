@@ -191,7 +191,7 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | 1.2.4.1                                |        |
 | 1.2.4.2                                |        |
 | **1.2.5 Post Requirements**            |        |
-| 1.2.5.1                                |        |
+| 1.2.5.1                                |Done    |
 | 1.2.5.2                                |        |
 | 1.2.5.3                                |        |
 | **2. Non-Functional Requirements**     |        |
