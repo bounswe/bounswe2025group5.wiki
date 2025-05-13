@@ -269,6 +269,26 @@ Response Example:
 
 # 4. Deliverables
 
+### Webpage deliverables
+
+1- A home page: This is the what the user sees first when he/she enter the website. 
+
+2- Login page: This is page that enables registered users to enter as a registered user.
+
+3- Register page: This page lets unregistered users to register. There are some rules for passwords and e-mails.
+
+4- Main page: This page is like a glue, holding other pages together. It has various statistics and information from other pages.
+
+5- Feed page: This page contains all the posts made my the user and other registereed user. Unregistered users can also enter this page but they cannot give comment, like or report any post.
+
+6- Profile page: This page shows, badges, ranks in leaderboard , and waste reduction statistics of a registered user.
+
+7- Challenge page: This page has few challenges the user attent to. These challenges are uploaded by admins that are selected by the developers.
+
+8- Waste goal page: This page enables registered users to give waste reduction goals. These goals include : duration in days , due date, waste type , unit type and a progress showing how much of it has been achieved.
+
+9- Waste log page: This page enables registered users to enter what type of waste they reduced and how much. The units are predetermined.
+
 ## 4.1 Communication Plan
 communication plan guided us through this milestone bla bla. can be found here bla.
 ## 4.2 ...
