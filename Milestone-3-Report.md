@@ -234,6 +234,30 @@ Response Example:
 
 # 3. Individual Contributions
 
+### Ahmet Çağdaş Girit
+
+1- Implemented [register page](https://github.com/bounswe/bounswe2025group5/tree/frontend-cagdas)
+
+2- Implemented [waste goal page](https://github.com/bounswe/bounswe2025group5/tree/frontend-cagdas)
+
+### Abdurrahman Arslan
+
+1- Implemented [login page](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+
+2- Implemented [feed page](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+
+3- Implemented [posts](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+
+4- Implemented [chalenge page](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+
+### Yüksel Eren Şen
+
+1- Implemented [home page](https://github.com/bounswe/bounswe2025group5/tree/frontend-eren)
+
+2- Implemented [main page](https://github.com/bounswe/bounswe2025group5/tree/frontend-eren)
+
+3- Implemented [profile page](https://github.com/bounswe/bounswe2025group5/tree/frontend-eren)
+
 ## Name Surname
 ### Responsibilities
 ### Main Contributions
