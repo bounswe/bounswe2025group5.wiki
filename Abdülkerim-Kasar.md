@@ -141,3 +141,86 @@
 
 *** Description and the implementation steps of the external API can be found in the corresponding row's commit cell.     
 ** Due to an environment configuration bug, several of my commits on the mobile-kerim branch weren’t attributed to my account, can be viewed [here](https://github.com/bounswe/bounswe2025group5/commits/mobile-kerim/?since=2025-04-21&until=2025-04-21)
+
+
+
+## [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar)
+
+### Member  
+Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
+
+### Responsibilities  
+Group Communicator, Mobile Developer, Documenter.
+
+### Main Contributions  
+#### Mobile Development  
+* Set up the mobile workspace, emulator configuration and a dedicated development branch: [#116](https://github.com/bounswe/bounswe2025group5/issues/116) & [#218](https://github.com/bounswe/bounswe2025group5/issues/218).  
+* Implemented the authentication flow (basic login & register) and refactored it after Mobile Meeting 3: [#115](https://github.com/bounswe/bounswe2025group5/issues/115), [#125](https://github.com/bounswe/bounswe2025group5/issues/125).  
+* Delivered a dynamic Home page featuring live user count and trending posts — merged in [PR #190](https://github.com/bounswe/bounswe2025group5/pull/190) (issue [#174](https://github.com/bounswe/bounswe2025group5/issues/174)).  
+* Implemented semantic search with deep-link navigation — merged in [PR #190](https://github.com/bounswe/bounswe2025group5/pull/190) (issue [#175](https://github.com/bounswe/bounswe2025group5/issues/175)).  
+* Built the end-to-end Waste Goal/Waste Log module with progress visualisation, emulator-safe layout and continuous UI upgrades: [#220](https://github.com/bounswe/bounswe2025group5/issues/220), [#242](https://github.com/bounswe/bounswe2025group5/issues/242).  
+* Added post management tools: edit & delete posts ([#225](https://github.com/bounswe/bounswe2025group5/issues/225)), image upload in post composer ([#227](https://github.com/bounswe/bounswe2025group5/issues/227)) and profile-photo upload/view ([#243](https://github.com/bounswe/bounswe2025group5/issues/243)).  
+* Integrated the saved-posts API endpoint on mobile: [#173](https://github.com/bounswe/bounswe2025group5/issues/173).  
+* Fixed critical runtime issues: CORS policy during local testing [#171](https://github.com/bounswe/bounswe2025group5/issues/171) and non-scrollable comments list [#252](https://github.com/bounswe/bounswe2025group5/issues/252)).  
+* Integrated a global environmental-data API from backend to mobile dashboard widget: [#257](https://github.com/bounswe/bounswe2025group5/issues/257).  
+
+#### Feature Implementation  
+* Added unit tests for HomeScreen.test.tsx and PostItem.test.tsx using Jest & Testing-Library: [#217](https://github.com/bounswe/bounswe2025group5/issues/217).  
+* Contributed to backend endpoints (saved posts, external API wrapper) and ensured Expo-web compatibility for new routes.  
+
+#### Project Management & Documentation  
+* Authored the initial communication plan and personal wiki template: [#7](https://github.com/bounswe/bounswe2025group5/issues/7) & [#8](https://github.com/bounswe/bounswe2025group5/issues/8).  
+* Published and moderated meeting notes for 14+ sessions (e.g., [#26](https://github.com/bounswe/bounswe2025group5/issues/26), [#91](https://github.com/bounswe/bounswe2025group5/issues/91), [#216](https://github.com/bounswe/bounswe2025group5/issues/216)).  
+* Re-organised the wiki sidebar, refreshed the home page and opened dedicated mobile-documentation sections: [#110](https://github.com/bounswe/bounswe2025group5/issues/110), [#129](https://github.com/bounswe/bounswe2025group5/issues/129), [#130](https://github.com/bounswe/bounswe2025group5/issues/130)).  
+* Drafted and iterated on UML artefacts – use-case, class and sequence diagrams: [#56](https://github.com/bounswe/bounswe2025group5/issues/56), [#67](https://github.com/bounswe/bounswe2025group5/issues/67), [#81](https://github.com/bounswe/bounswe2025group5/issues/81)).  
+* Expanded and reviewed requirements, glossary and user scenarios: [#40](https://github.com/bounswe/bounswe2025group5/issues/40), [#51](https://github.com/bounswe/bounswe2025group5/issues/51), [#61](https://github.com/bounswe/bounswe2025group5/issues/61)).  
+* Compiled and uploaded the Milestone 2 report and artefacts: [#159](https://github.com/bounswe/bounswe2025group5/issues/159)).  
+
+---
+
+### Code-Related Significant Issues  
+- [#115](https://github.com/bounswe/bounswe2025group5/issues/115) Basic login & register  
+- [#125](https://github.com/bounswe/bounswe2025group5/issues/125) Mobile refactor after Meeting 3  
+- [#171](https://github.com/bounswe/bounswe2025group5/issues/171) CORS policy fix  
+- [#174](https://github.com/bounswe/bounswe2025group5/issues/174) Dynamic Home page (PR [#190](https://github.com/bounswe/bounswe2025group5/pull/190))  
+- [#175](https://github.com/bounswe/bounswe2025group5/issues/175) Semantic search (PR [#190](https://github.com/bounswe/bounswe2025group5/pull/190))  
+- [#173](https://github.com/bounswe/bounswe2025group5/issues/173) Saved-posts endpoint integration  
+- [#220](https://github.com/bounswe/bounswe2025group5/issues/220) Waste Goal / Waste Log feature  
+- [#225](https://github.com/bounswe/bounswe2025group5/issues/225) Edit & delete posts  
+- [#227](https://github.com/bounswe/bounswe2025group5/issues/227) Image upload in posts  
+- [#243](https://github.com/bounswe/bounswe2025group5/issues/243) Profile-photo upload/view  
+- [#257](https://github.com/bounswe/bounswe2025group5/issues/257) External API integration  
+
+### Management-Related Significant Issues  
+- [#7](https://github.com/bounswe/bounswe2025group5/issues/7) Communication plan  
+- [#8](https://github.com/bounswe/bounswe2025group5/issues/8) Personal wiki template  
+- [#110](https://github.com/bounswe/bounswe2025group5/issues/110) Wiki sidebar redesign  
+- [#129](https://github.com/bounswe/bounswe2025group5/issues/129) Mobile documentation hub  
+- [#158](https://github.com/bounswe/bounswe2025group5/issues/158) & [#159](https://github.com/bounswe/bounswe2025group5/issues/159) Milestone 2 report & uploads  
+- Meeting-note logs (e.g., [#26](https://github.com/bounswe/bounswe2025group5/issues/26), [#131](https://github.com/bounswe/bounswe2025group5/issues/131), [#180](https://github.com/bounswe/bounswe2025group5/issues/180), [#228](https://github.com/bounswe/bounswe2025group5/issues/228))  
+
+### Pull Requests  
+#### Created  
+- [PR #190](https://github.com/bounswe/bounswe2025group5/pull/190) Dynamic Home page, live metrics & semantic search  
+
+#### Reviewed / Merged  
+- [PR #191](https://github.com/bounswe/bounswe2025group5/pull/191) Saved-posts backend  
+- [PR #198](https://github.com/bounswe/bounswe2025group5/pull/198) Mobile UI tweaks  
+- [PR #200](https://github.com/bounswe/bounswe2025group5/pull/200) Backend refactor  
+- [PR #229](https://github.com/bounswe/bounswe2025group5/pull/229) Emulator presentation fixes  
+- [PR #246](https://github.com/bounswe/bounswe2025group5/pull/246) Waste Goal UI polish  
+- [PR #251](https://github.com/bounswe/bounswe2025group5/pull/251) External API dashboard  
+
+### Unit Tests  
+Unit tests for HomeScreen.test.tsx and PostItem.test.tsx are in `mobile/__tests__/` and were merged via issue [#217](https://github.com/bounswe/bounswe2025group5/issues/217).
+
+
+### External API 
+* Researched suitable external APIs and selected the public Numbers API for its simplicity and fit with our existing `totalUserCount` variable.  
+* Implemented a new backend route `/api/number/{n}` by adding three Java files:  
+  - `NumberController.java` to expose the endpoint  
+  - `NumberService.java` to call the Numbers API and handle fallbacks  
+  - `NumberTriviaResponse.java` to model the returned JSON  
+* On the mobile side, extended `HomeScreen` so that immediately after fetching `usersCount` it calls `/api/number/{usersCount}` and saves the returned trivia text.  
+* Updated the UI to render the trivia fact below the trending posts (see screenshot in commit).  
+* All changes committed in [25c6333 on mobile-kerim branch](https://github.com/bounswe/bounswe2025group5/commit/25c6333) and documented in [issue #257](https://github.com/bounswe/bounswe2025group5/issues/257): backend service, controller, response model and mobile integration complete.  
