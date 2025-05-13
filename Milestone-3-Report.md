@@ -1,4 +1,4 @@
-# DRAFTDRAFTDRAFTDRAFT
+# _DRAFT_
 
 # Introduction
 
@@ -6,17 +6,17 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 
 Our team members that have contributed to the project:
 
-- [Uygar Apan](Uygar-Apan)
-- [Abdurrahman Arslan](Abdurrahman-Arslan)
-- [Serdar Bahar](Serdar-Bahar)
-- [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
-- [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
-- [Abdülkerim Kasar](Abdülkerim-Kasar)
-- [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-- [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-- [Yüksel Eren Şen](Yüksel-Eren-Şen)
-- [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
-- [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+- [Uygar Apan](https://github.com/bounswe/bounswe2025group5/wiki/Uygar-Apan)
+- [Abdurrahman Arslan](https://github.com/bounswe/bounswe2025group5/wiki/Abdurrahman-Arslan)
+- [Serdar Bahar](https://github.com/bounswe/bounswe2025group5/wiki/Serdar-Bahar)
+- [Ahmet Mert Balcı](https://github.com/bounswe/bounswe2025group5/wiki/Ahmet-Mert-Balc%C4%B1)
+- [Ahmet Çağdaş Girit](http://github.com/bounswe/bounswe2025group5/wiki/Ahmet-%C3%87a%C4%9Fda%C5%9F-Girit)
+- [Abdülkerim Kasar](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar)
+- [Yusuf Onur Öksüz](https://github.com/bounswe/bounswe2025group5/wiki/Yusuf-Onur-%C3%96ks%C3%BCz)
+- [Cengiz Bilal Sarı](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1)
+- [Yüksel Eren Şen](https://github.com/bounswe/bounswe2025group5/wiki/Y%C3%BCksel-Eren-%C5%9Een)
+- [Ahmet Ege Tanrıverdi](https://github.com/bounswe/bounswe2025group5/wiki/Ahmet-Ege-Tanr%C4%B1verdi)
+- [Osman Yusuf Tosun](https://github.com/bounswe/bounswe2025group5/wiki/Osman-Yusuf-Tosun)
 
 # Table of Contents
 
@@ -27,6 +27,12 @@ Our team members that have contributed to the project:
         *   [B. Status of Deliverables](#b-status-of-deliverables)
     *   [1.3 Development Approach and Challenges](#13-development-approach-and-challenges)
     *   [1.4 Release Notes](#15-release-notes)
+*   [2. Implementation Details](2#-implementation-details)
+    *   [2.1 Status of Requirements](#21-status-of-requirements)
+    *   [2.2 API Endpoints](#22-api-endpoints)
+    *   [2.3 UI-UX](#23-ui-ux)
+*   [3. Individual Contributions](#3-individual-contributions)
+*   [4. Deliverables](#4-deliverables)
 
 # 1. Executive Summary
 
@@ -54,6 +60,11 @@ Specific advancements include the completion of robust content management featur
 
 | Deliverable                | Status | Related Link |
 |----------------------------|--------|--------------|
+| Communication Plan         |        |              |
+| Requirements               |        |              |
+| Scenarios                  |        |              |
+| Research                   |        |              |
+| Meeting Notes              |        |              |
 | Issues and PRs             |        |              |
 | Implementation             |        |              |
 | API Documentation          |        |              |
@@ -65,11 +76,14 @@ Specific advancements include the completion of robust content management featur
 
 ## 1.3 Development Approach and Challenges
 
-The development process during this milestone continued to follow the established framework of parallel sub-teams for frontend (web), backend, and mobile components, facilitating focused work on distinct platform areas. Regular inter-team coordination meetings were maintained to ensure alignment, address dependencies, and integrate functionalities progressively. The team adhered to the agreed-upon version control practices, utilizing separate branches for feature development to maintain the stability of the main codebase until features were ready for group-approved merges. This structured approach enabled concurrent progress across the different parts of the WasteLess platform, contributing to the timely completion of planned features for this period.
+The development process during this milestone continued to follow the established framework of parallel sub-teams for frontend (web), backend, and mobile components, as outlined in our initial project planning and detailed in previous milestone reports ([Milestone 1](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report) and [Milestone 2](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-2-Report)). This structure facilitated focused work on distinct platform areas. Regular inter-team coordination meetings, documented in our [Link to Meeting Notes], were maintained to ensure alignment, address dependencies, and integrate functionalities progressively. The team adhered to the agreed-upon version control practices, utilizing separate branches for feature development to maintain the stability of the main codebase until features were ready for group-approved merges. This structured approach enabled concurrent progress across the different parts of the **WasteLess** platform, contributing to the timely completion of planned features for this period, all of which are tracked within our [issues](https://github.com/bounswe/bounswe2025group5/milestone/3) for this milestone.
 
-Throughout this phase, the primary challenges encountered were typical of a multi-faceted software development project, including ensuring seamless integration between the frontend, backend, and mobile components, and maintaining UI/UX consistency across the different user interfaces. Managing dependencies between sub-teams and coordinating feature rollouts required ongoing communication and agile adjustments. Additionally, the team focused on adapting to new requirements and incorporating feedback effectively, such as implementing robust image handling capabilities across platforms and refining the user experience based on iterative development. Overcoming these challenges involved collaborative problem-solving and a commitment to the project's core objectives.
+Throughout this phase, the primary challenges encountered were typical of a multi-faceted software development project. These included ensuring seamless integration between the frontend, backend, and mobile components, and maintaining UI/UX consistency across the different user interfaces. Managing dependencies between sub-teams and coordinating feature rollouts required ongoing communication and agile adjustments, as reflected in our task management. Additionally, the team focused on adapting to new requirements and incorporating feedback effectively, informed by ongoing [research](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web) and iterative development insights. This involved tasks such as implementing robust image handling capabilities across platforms and refining the user experience. Overcoming these challenges required collaborative problem-solving and a steadfast commitment to the project's core objectives.
+
 
 ## 1.4 Release Notes
+
+DOCKER????
 
 This milestone release delivers a significant set of core features for the WasteLess platform, enabling users to actively engage with key functionalities such as waste logging, forum interactions, and participation in sustainability challenges. This version provides a functional foundation for user testing and further iterative development.
 
@@ -102,8 +116,137 @@ We extend our sincere gratitude to:
 *   Our course instructors for their invaluable guidance and support throughout this project.
 *   [The Zero Waste community on Reddit](https://www.reddit.com/r/ZeroWaste/) for providing inspiration and practical insights that have informed our platform's design and features.
 *   The open-source community for the robust tools and libraries that have been instrumental in the development of WasteLess.
+*   Link to documentations in Wiki page!!!!!????
 *   Our dedicated development team members for their hard work and commitment to this milestone.
 
 # 2. Implementation Details
 
+## 2.1 Status of Requirements
+
+Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements) are extensively documented and can be found in our Wiki page. We present the status of our requirements in the following table. The emojis symbolize three different states:
+- ✅ is for requirements that we finished implementing it.
+- ⚠️ is for requirements that we have started working on but not finished.
+- ❌ is for requirements that we have not started.
+
+| Requirement Number                     | Status |
+|----------------------------------------|--------|
+| **1.1 User Requirements**              |        |
+| **1.1.1 Account Requirements**         |        |
+| 1.1.1.1                                |        |
+| 1.1.1.2                                |        |
+| 1.1.1.3                                |        |
+| 1.1.1.4                                |        |
+| 1.1.1.5                                |        |
+| 1.1.1.6                                |        |
+| 1.1.1.7                                |        |
+| 1.1.1.8                                |        |
+| 1.1.1.9                                |        |
+| 1.1.1.10                               |        |
+| **1.1.2 Waste Tracking Requirements**  |        |
+| 1.1.2.1                                |        |
+| 1.1.2.2                                |        |
+| 1.1.2.3                                |        |
+| 1.1.2.4                                |        |
+| 1.1.2.5                                |        |
+| **1.1.3 Gamification and Challenge Requirements** |        |
+| 1.1.3.1                                |        |
+| 1.1.3.2                                |        |
+| **1.1.4 Post Requirements**            |        |
+| 1.1.4.1                                |        |
+| 1.1.4.2                                |        |
+| 1.1.4.3                                |        |
+| 1.1.4.4                                |        |
+| 1.1.4.5                                |        |
+| 1.1.4.6                                |        |
+| 1.1.4.7                                |        |
+| 1.1.4.8                                |        |
+| **1.1.5 Incentive and Reward Requirements** |        |
+| 1.1.5.1                                |        |
+| 1.1.5.2                                |        |
+| 1.1.5.3                                |        |
+| 1.1.5.4                                |        |
+| **1.2 System Requirements**            |        |
+| **1.2.1 Performance and Storage**      |        |
+| 1.2.1.1                                |        |
+| 1.2.1.2                                |        |
+| **1.2.2 Waste Tracking Requirements**  |        |
+| 1.2.2.1                                |        |
+| 1.2.2.2                                |        |
+| 1.2.2.3                                |        |
+| **1.2.3 Gamification and Incentive Requirements** |        |
+| 1.2.3.1                                |        |
+| 1.2.3.2                                |        |
+| 1.2.3.3                                |        |
+| 1.2.3.4                                |        |
+| 1.2.3.5                                |        |
+| 1.2.3.6                                |        |
+| **1.2.4 Notification System Requirements** |        |
+| 1.2.4.1                                |        |
+| 1.2.4.2                                |        |
+| **1.2.5 Post Requirements**            |        |
+| 1.2.5.1                                |        |
+| 1.2.5.2                                |        |
+| 1.2.5.3                                |        |
+| **2. Non-Functional Requirements**     |        |
+| **2.1 User Experience Requirements**   |        |
+| **2.1.1 Performance Requirements**     |        |
+| 2.1.1.1                                |        |
+| **2.1.2 Usability Requirements**       |        |
+| 2.1.2.1                                |        |
+| 2.1.2.2                                |        |
+| 2.1.2.3                                |        |
+| **2.1.3 Waste Tracking Requirements**  |        |
+| 2.1.3.1                                |        |
+| 2.1.3.2                                |        |
+| **2.1.4 Gamification and Challenge Requirements** |        |
+| 2.1.4.1                                |        |
+| **2.2 Scalability Requirements**       |        |
+| 2.2.1                                  |        |
+| **2.3 Security Requirements**          |        |
+| 2.3.1                                  |        |
+| 2.3.2                                  |        |
+| 2.3.3                                  |        |
+| 2.3.4                                  |        |
+| **2.4 Portability & Compatibility Requirements** |        |
+| 2.4.1                                  |        |
+| 2.4.2                                  |        |
+| **2.5 Eco-Requirements**               |        |
+| 2.5.1                                  |        |
+
+## 2.2 API Endpoints
+Documentation can be found here. Link to API?
+Some example API endpoints are listed below:
+
+### User Registration etc.
+Endpoint: ??
+Base URL: ??
+Description: Registers a new user with the system.
+Required Body Content:
+Request Example:
+Response Example:
+
+## 2.3 UI-UX
+### Code Repository Links
+### Mobile Interface
+- Provide key features with images and link to code
+- Home screen, forum, challenge page, etc...
+### Web Interface
+-Provide key features with images and link to code
+
 # 3. Individual Contributions
+
+## Name Surname
+### Responsibilities
+### Main Contributions
+### Pull Requests
+#### Own PR's
+#### Reviews
+### Unit Tests
+### Additional Information (delete if none)
+
+# 4. Deliverables
+
+## 4.1 Communication Plan
+communication plan guided as bla bla. can be found here bla.
+## 4.2 ...
+
