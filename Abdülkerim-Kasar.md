@@ -202,6 +202,12 @@ Group Communicator, Mobile Developer, Documenter.
 ### Pull Requests  
 #### Created  
 - [PR #190](https://github.com/bounswe/bounswe2025group5/pull/190) Dynamic Home page, live metrics & semantic search  
+- [PR #189](https://github.com/bounswe/bounswe2025group5/pull/189) Backend Side getSavedPosts API implementation  
+- [PR #224](https://github.com/bounswe/bounswe2025group5/pull/224) !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+- [PR #248](https://github.com/bounswe/bounswe2025group5/pull/248) !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+- [PR #258](https://github.com/bounswe/bounswe2025group5/pull/258) External API (Number trivia), comment bugfix, more unit tests
+ 
+
 
 #### Reviewed / Merged  
 - [PR #191](https://github.com/bounswe/bounswe2025group5/pull/191) Saved-posts backend  
@@ -224,3 +230,14 @@ Unit tests for HomeScreen.test.tsx and PostItem.test.tsx are in `mobile/__tests_
 * On the mobile side, extended `HomeScreen` so that immediately after fetching `usersCount` it calls `/api/number/{usersCount}` and saves the returned trivia text.  
 * Updated the UI to render the trivia fact below the trending posts (see screenshot in commit).  
 * All changes committed in [25c6333 on mobile-kerim branch](https://github.com/bounswe/bounswe2025group5/commit/25c6333) and documented in [issue #257](https://github.com/bounswe/bounswe2025group5/issues/257): backend service, controller, response model and mobile integration complete.  
+
+
+For a detailed log of weekly contributions and time spent, please see [here.](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar)
+
+
+
+
+
+
+
+
