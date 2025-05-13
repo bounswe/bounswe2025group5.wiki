@@ -139,34 +139,34 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 |----------------------------------------|--------|
 | **1.1 User Requirements**              |        |
 | **1.1.1 Account Requirements**         |        |
-| 1.1.1.1                                |        |
-| 1.1.1.2                                |        |
+| 1.1.1.1                                |Done    |
+| 1.1.1.2                                |Done    |
 | 1.1.1.3                                |        |
 | 1.1.1.4                                |        |
-| 1.1.1.5                                |        |
-| 1.1.1.6                                |        |
-| 1.1.1.7                                |        |
-| 1.1.1.8                                |        |
+| 1.1.1.5                                |Done    |
+| 1.1.1.6                                |Done    |
+| 1.1.1.7                                |Done    |
+| 1.1.1.8                                |Done    |
 | 1.1.1.9                                |        |
-| 1.1.1.10                               |        |
+| 1.1.1.10                               |Done    |
 | **1.1.2 Waste Tracking Requirements**  |        |
 | 1.1.2.1                                |        |
-| 1.1.2.2                                |        |
+| 1.1.2.2                                |Done    |
 | 1.1.2.3                                |        |
 | 1.1.2.4                                |        |
 | 1.1.2.5                                |        |
 | **1.1.3 Gamification and Challenge Requirements** |        |
-| 1.1.3.1                                |        |
+| 1.1.3.1                                |Done    |
 | 1.1.3.2                                |        |
 | **1.1.4 Post Requirements**            |        |
-| 1.1.4.1                                |        |
-| 1.1.4.2                                |        |
+| 1.1.4.1                                |Done    |
+| 1.1.4.2                                |Done    |
 | 1.1.4.3                                |        |
 | 1.1.4.4                                |        |
-| 1.1.4.5                                |        |
-| 1.1.4.6                                |        |
-| 1.1.4.7                                |        |
-| 1.1.4.8                                |        |
+| 1.1.4.5                                |Done    |
+| 1.1.4.6                                |Done    |
+| 1.1.4.7                                |Done    |
+| 1.1.4.8                                |Done    |
 | **1.1.5 Incentive and Reward Requirements** |        |
 | 1.1.5.1                                |        |
 | 1.1.5.2                                |        |
