@@ -88,6 +88,7 @@
 ## 📋 Team Documentations
 - [Backend Documentation          ](Backend-Documentation)
 - [Docker Documentation          ](Docker-Documentation)
+- [API Endpoints Documentation          ](API-Endpoints-Documentation )
 
 - [Frontend Documentation          ](Frontend-Documentation)
 - [Mobile Documentation          ](Mobile-Documentation)
