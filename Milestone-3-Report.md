@@ -60,19 +60,19 @@ Specific advancements include the completion of robust content management featur
 
 | Deliverable                | Status | Related Link |
 |----------------------------|--------|--------------|
-| Communication Plan         |        |              |
-| Requirements               |        |              |
-| Scenarios                  |        |              |
-| Research                   |        |              |
-| Meeting Notes              |        |              |
-| Issues and PRs             |        |              |
-| Implementation             |        |              |
-| API Documentation          |        |              |
+| Communication Plan         |Done        |    [link](https://github.com/bounswe/bounswe2025group5/wiki/Communication-Plan)          |
+| Requirements               | Done       |    [link](https://github.com/bounswe/bounswe2025group5/wiki/Requirements)          |
+| Scenarios                  |  Done      | [link](https://github.com/bounswe/bounswe2025group5/wiki/Project-Scenarios) [extra_ones](https://github.com/bounswe/bounswe2025group5/wiki/Scenarios)             |
+| Research                   |    Done    |   [git_documentation](https://github.com/bounswe/bounswe2025group5/wiki/Git-as-VCM) [zero-waste-communities](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)          |
+| Meeting Notes              |    Done    |  [everyone](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web) [for-teams](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)           |
+| Issues and PRs             |    Done    |   [PRs](https://github.com/bounswe/bounswe2025group5/pulls) [Issues](https://github.com/bounswe/bounswe2025group5/issues?q=is%3Aissue%20state%3Aclosed)    [contributions](https://github.com/bounswe/bounswe2025group5/wiki#-contributors--contributions)       |
+| Implementation             |        |    [backend-documentation](https://github.com/bounswe/bounswe2025group5/wiki/Backend-Documentation)          |
+| API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
 | UI/UX Documentation        |        |              |
-| Project Plan               |        |              |
+| Project Plan               |  Done      |  [roadmap](https://github.com/orgs/bounswe/projects/101/views/4)            |
 | Demo Video                 |        |              |
-| Unit Tests                 |        |              |
-| Dockerization              |        |              |
+| Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)            |
+| Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)         |
 
 ## 1.3 Development Approach and Challenges
 
