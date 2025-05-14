@@ -104,5 +104,5 @@ Feel free to reach out to me via the following:
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
 | Update and push the unit tests |  Medium | 1.5 Hours  |[#280](https://github.com/bounswe/bounswe2025group5/issues/280)|
-| Add an external API |  High | 3 hours |[#279](https://github.com/bounswe/bounswe2025group5/issues/279)|
+| Add an external API |  High | 3 hours |[#PR](https://github.com/bounswe/bounswe2025group5/pull/287) [#279](https://github.com/bounswe/bounswe2025group5/issues/279)|
 
