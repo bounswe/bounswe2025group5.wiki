@@ -21,18 +21,17 @@ You can find any information about the app here!
 |----------------------------|--------|--------------|
 | Communication Plan         |Done        |    [link](https://github.com/bounswe/bounswe2025group5/wiki/Communication-Plan)          |
 | Requirements               | Done       |    [link](https://github.com/bounswe/bounswe2025group5/wiki/Requirements)          |
-| Scenarios                  |  Done      | [link](https://github.com/bounswe/bounswe2025group5/wiki/Project-Scenarios) [extra_ones](https://github.com/bounswe/bounswe2025group5/wiki/Scenarios)             |
+| Scenarios                  |  Done      | [spotlight](https://github.com/bounswe/bounswe2025group5/wiki/Project-Scenarios) [all](https://github.com/bounswe/bounswe2025group5/wiki/Scenarios)             |
 | Research                   |    Done    |   [git_documentation](https://github.com/bounswe/bounswe2025group5/wiki/Git-as-VCM) [zero-waste-communities](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)          |
-| Meeting Notes              |    Done    |  [everyone](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web) [for-teams](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)           |
+| Meeting Notes              |    Done    |  [general](https://github.com/bounswe/bounswe2025group5/wiki#%EF%B8%8F-meeting-notes) [team](https://github.com/bounswe/bounswe2025group5/wiki#-team-meeting-notes) |
 | Issues and PRs             |    Done    |   [PRs](https://github.com/bounswe/bounswe2025group5/pulls) [Issues](https://github.com/bounswe/bounswe2025group5/issues?q=is%3Aissue%20state%3Aclosed)    [contributions](https://github.com/bounswe/bounswe2025group5/wiki#-contributors--contributions)       |
-| Implementation             |        |    [backend-documentation](https://github.com/bounswe/bounswe2025group5/wiki/Backend-Documentation)          |
-| API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
-| UI/UX Documentation        |        |              |
+| Implementation             |        |    [backend-documentation](https://github.com/bounswe/bounswe2025group5/wiki/Backend-Documentation)      |
 | Project Plan               |  Done      |  [roadmap](https://github.com/orgs/bounswe/projects/101/views/4)            |
 | Demo Video                 |        |              |
-| Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)            |
-| Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)         |
-
+| Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)  [mobile](https://github.com/bounswe/bounswe2025group5/tree/mobile-dev/mobile/app/(tabs)/__tests__)          |
+| Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)   |
+| API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
+| UI/UX Documentation        |        |              |
 ## 👨‍💻 Contributors & Contributions
 
 Name/Bio | Contributions
