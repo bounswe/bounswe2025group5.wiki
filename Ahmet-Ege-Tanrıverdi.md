@@ -105,4 +105,5 @@ Feel free to reach out to me via the following:
 |------|--------|-------------|---------------|
 | Update and push the unit tests |  Medium | 1.5 Hours  |[#280](https://github.com/bounswe/bounswe2025group5/issues/280)|
 | Add an external API |  High | 3 hours |[#PR](https://github.com/bounswe/bounswe2025group5/pull/287) [#279](https://github.com/bounswe/bounswe2025group5/issues/279)|
+| Create mock users, challanges, leaderboards, wastes, waste goals for the application demo and presentation. | Very High | 5 hours ||
 
