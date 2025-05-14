@@ -77,7 +77,7 @@ Feel free to reach out to me via the following:
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
 | Learning about backend development and the tools we are going to use - had no prior experience with backend. | Very High | 3 hours | No related issue for individual research|
-| Setting up tools like Postman, Intellij, MySQL Workbench, SpringBoot | Very High | 3 hours |(https://github.com/bounswe/bounswe2025group5/issues/92) |
+| Setting up tools like Postman, Intellij, MySQL Workbench, SpringBoot | Very High | 3 hours |[#92](https://github.com/bounswe/bounswe2025group5/issues/92) |
 
 
 ### Week 10: 17 April – 23 April
