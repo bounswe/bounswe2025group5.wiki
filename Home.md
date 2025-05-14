@@ -14,6 +14,25 @@ You can find any information about the app here!
   - [Milestone #2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-2-Report)
 
 
+
+##  Status of Deliverables
+
+| Deliverable                | Status | Related Link |
+|----------------------------|--------|--------------|
+| Communication Plan         |Done        |    [link](https://github.com/bounswe/bounswe2025group5/wiki/Communication-Plan)          |
+| Requirements               | Done       |    [link](https://github.com/bounswe/bounswe2025group5/wiki/Requirements)          |
+| Scenarios                  |  Done      | [link](https://github.com/bounswe/bounswe2025group5/wiki/Project-Scenarios) [extra_ones](https://github.com/bounswe/bounswe2025group5/wiki/Scenarios)             |
+| Research                   |    Done    |   [git_documentation](https://github.com/bounswe/bounswe2025group5/wiki/Git-as-VCM) [zero-waste-communities](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)          |
+| Meeting Notes              |    Done    |  [everyone](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web) [for-teams](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web)           |
+| Issues and PRs             |    Done    |   [PRs](https://github.com/bounswe/bounswe2025group5/pulls) [Issues](https://github.com/bounswe/bounswe2025group5/issues?q=is%3Aissue%20state%3Aclosed)    [contributions](https://github.com/bounswe/bounswe2025group5/wiki#-contributors--contributions)       |
+| Implementation             |        |    [backend-documentation](https://github.com/bounswe/bounswe2025group5/wiki/Backend-Documentation)          |
+| API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
+| UI/UX Documentation        |        |              |
+| Project Plan               |  Done      |  [roadmap](https://github.com/orgs/bounswe/projects/101/views/4)            |
+| Demo Video                 |        |              |
+| Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)            |
+| Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)         |
+
 ## 👨‍💻 Contributors & Contributions
 
 Name/Bio | Contributions
