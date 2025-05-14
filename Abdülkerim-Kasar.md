@@ -136,6 +136,9 @@
 | bug: comments are not scrollable |  Low | 25 minutes |[#252](https://github.com/bounswe/bounswe2025group5/issues/252)|
 | *** Find external API, integrate it into backend, then implement it into mobile |  High| 3 hours |[257](https://github.com/bounswe/bounswe2025group5/issues/257)|
 | PR review |  Low | 20 minutes |[PR #251](https://github.com/bounswe/bounswe2025group5/pull/251)|
+| bug: Home page buttons below the screen |  Low | 1 hours |[#283](https://github.com/bounswe/bounswe2025group5/issues/283)|
+| mobile/deployment |  Very High | 5 hours |[#226](https://github.com/bounswe/bounswe2025group5/issues/226)|
+
 
 
 
