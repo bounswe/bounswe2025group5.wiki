@@ -70,7 +70,7 @@ Specific advancements include the completion of robust content management featur
 | API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
 | UI/UX Documentation        |        |              |
 | Project Plan               |  Done      |  [roadmap](https://github.com/orgs/bounswe/projects/101/views/4)            |
-| Demo Video                 |        |              |
+| Demo Video                 |        |   [Web-Demo](https://github.com/bounswe/bounswe2025group5/blob/main/web_demo.mp4https://github.com/bounswe/bounswe2025group5/blob/main/web_demo.mp4)           |
 | Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)            |
 | Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)         |
 
