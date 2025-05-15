@@ -27,7 +27,7 @@ You can find any information about the app here!
 | Issues and PRs             |    Done    |   [PRs](https://github.com/bounswe/bounswe2025group5/pulls) [Issues](https://github.com/bounswe/bounswe2025group5/issues?q=is%3Aissue%20state%3Aclosed)    [contributions](https://github.com/bounswe/bounswe2025group5/wiki#-contributors--contributions)       |
 | Implementation             |        |    [backend-documentation](https://github.com/bounswe/bounswe2025group5/wiki/Backend-Documentation)      |
 | Project Plan               |  Done      |  [roadmap](https://github.com/orgs/bounswe/projects/101/views/4)            |
-| Demo Video                 |        |              |
+| Demo Video                 |  Done      |  [mobile_demo_drive_link](https://drive.google.com/file/d/12bGgzhzY68h3zlbml1avovukW-WBpNgA/view?usp=sharing)            |
 | Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)  [mobile](https://github.com/bounswe/bounswe2025group5/tree/mobile-dev/mobile/app/(tabs)/__tests__)          |
 | Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)   |
 | API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
