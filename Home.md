@@ -33,6 +33,9 @@ You can find any information about the app here!
 | API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
 | UI/UX Documentation        |        |              |
 |Postman Collection |  Done    |  [collection-link](https://www.postman.com/cmpe352-backend/workspace/zero-waste)|
+| APK of the mobile app |  Done    |  [link](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0)|
+
+
 ## 👨‍💻 Contributors & Contributions
 
 Name/Bio | Contributions
