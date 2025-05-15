@@ -32,6 +32,7 @@ You can find any information about the app here!
 | Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)   |
 | API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
 | UI/UX Documentation        |        |              |
+|Postman Collection |  Done    |  [collection-link](https://www.postman.com/cmpe352-backend/workspace/zero-waste)|
 ## 👨‍💻 Contributors & Contributions
 
 Name/Bio | Contributions
