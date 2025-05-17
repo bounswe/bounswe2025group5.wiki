@@ -620,15 +620,41 @@ Backend Lead, Devops Engineer, DB Manager, Documenter.
 | login_InvalidPassword_ThrowsException|[Auth-Tests-6](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java) |
 
 ### External API 
-* Researched suitable external APIs and selected the public Numbers API for its simplicity and fit with our existing `totalUserCount` variable.  
-* Implemented a new backend route `/api/number/{n}` by adding three Java files:  
-  - `NumberController.java` to expose the endpoint  
-  - `NumberService.java` to call the Numbers API and handle fallbacks  
-  - `NumberTriviaResponse.java` to model the returned JSON  
-* On the mobile side, extended `HomeScreen` so that immediately after fetching `usersCount` it calls `/api/number/{usersCount}` and saves the returned trivia text.  
-* Updated the UI to render the trivia fact below the trending posts (see screenshot in commit).  
-* All changes committed in [25c6333 on mobile-kerim branch](https://github.com/bounswe/bounswe2025group5/commit/25c6333) and documented in [issue #257](https://github.com/bounswe/bounswe2025group5/issues/257): backend service, controller, response model and mobile integration complete.  
+Researched and implemented integration with Wikidata's public APIs to enable entity lookup and SPARQL query capabilities.
+#### Implemented two main endpoints:
+1. **Wikidata Entity Search API**
+   - Endpoint: `https://www.wikidata.org/w/api.php`
+   - Purpose: Find top matching Wikidata entity for a given search term
+   - Parameters:
+     - `action=wbsearchentities`
+     - Supports language-specific searches
+     - Returns first matching result with valid Q-ID
+   - Timeout: 10 seconds
+   - Error Handling: Custom WebClientResponseException with detailed error info
 
+2. **Wikidata SPARQL Query API**  
+   - Endpoint: `https://query.wikidata.org/sparql`
+   - Purpose: Execute complex SPARQL queries against Wikidata knowledge base
+   - Parameters:
+     - Accepts raw SPARQL query strings
+     - Returns JSON formatted results
+   - Timeout: 10 seconds (for complex queries)
+   - Error Handling: Detailed error response including headers and body
+
+3. **Implementation Details**  
+- Created `WikidataLookUpService` service class with two key methods:
+  - `findTopEntity()` for entity search
+  - `executeSparqlQuery()` for SPARQL execution
+- Uses reactive WebClient for non-blocking HTTP calls
+- Strict input validation (Q-ID format matching)
+- Comprehensive error handling for API failures
+
+4. **Response Models**  
+- `WikidataSearchResponse`: Models search API JSON response
+- `WikidataSearchResult`: Represents individual search results
+- `SparqlResponse`: Models SPARQL query results
+
+The implementation provides integration with Wikidata's knowledge graph while handling edge cases and timeouts appropriately.
 
 
 
