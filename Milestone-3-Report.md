@@ -37,6 +37,7 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
     *    [2.2 UI-UX](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#22-ui-ux)
 *   [3. Individual Contributions](#3-individual-contributions)
 *   [4. Tools Used ](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#4-tools-used)
+*   [5. Acknowledgments](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#5-acknowledgments)
 
 # 1. Executive Summary
 
