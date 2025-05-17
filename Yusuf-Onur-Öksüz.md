@@ -94,6 +94,7 @@ I was absent this week because it was my first week in Turkey and I had to work 
 ### Week 12: 1 May - 7 May
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
+| Save/Unsave Feature | Very Hard | 1 day | [233](https://github.com/bounswe/bounswe2025group5/issues/233) [PR 246](https://github.com/bounswe/bounswe2025group5/pull/246) |
 
 
 ### Week 13: 8 May - 14 May
