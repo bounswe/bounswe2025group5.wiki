@@ -56,7 +56,26 @@ During the current milestone period, development efforts on the WasteLess platfo
 
 Specific advancements include the completion of the content management features, allowing users to create, share, and interact with posts now enriched with image upload capabilities, thereby fostering more dynamic community participation. User profile functionality was extended to include photo customization and an automated profile creation process post-registration, aiming for a more personalized user journey. The photos are saved in the secure cloud storage. The core waste tracking and goal management systems were implemented and stabilized to ensure a reliable experience for users monitoring their progress. The visualization of the waste tracking is provided to user for to make the tracking be pleasing to the eyes.
 Administrative controls for managing community challenges were developed, providing essential oversight tools. Furthermore, efforts were directed towards ensuring UI/UX parity between the web and mobile interfaces, contributing to a more cohesive and predictable user experience across different access points. Foundational work in backend containerization using Docker has also progressed, alongside the establishment of unit testing procedures. After the deployment part is ended, the releases also provided in the github with the tags "1.24.x". These developments collectively enhance the platform's interactivity, usability, and maintainability.
+- **Status of the apps**:  
+  - Client application is live on http://161.35.42.102:3000/ w
+  - The backend server is live on http://138.68.102.215:8000
+  - Mobile application is present on the [expo](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0) as an `.apk` file
 
+- **Status of the DB**
+    - 200+ realistic users with their profiles
+    - 50+ posts for the forum part
+    - 600+ waste log
+    - 300+ waste goal
+    -  5+ challenge and leaderboard
+
+- **Third Party APIs**
+    - Semantic search: [wikidata]()
+    - Motivational Quote: [zen-quotes](https://zenquotes.io/api/random)
+    - Air Quality : [geocoding-api](https://open-meteo.com/en/docs/geocoding-api)
+    - Number Service for User count [numbers-api](http://numbersapi.com)
+    - Energy Stats : [worldbank-api](https://api.worldbank.org/v2/country/TR/indicator/EG.FEC.RNEW.ZS?format=json&per_page=50)
+    - Weather Stats: [openweather-map](https://openweathermap.org/api)
+    - Forest Stats:  [worldbank-forest-api](https://api.worldbank.org/v2/country/WLD/indicator/AG.LND.FRST.K2?format=json&per_page=100)
 ### B. Status of Deliverables
 
 | Deliverable                | Status | Related Link |
@@ -71,8 +90,8 @@ Administrative controls for managing community challenges were developed, provid
 | Project Plan               |  Done      |  [roadmap](https://github.com/orgs/bounswe/projects/101/views/4)            |
 | Demo Video                 |  Done      |  [mobile_demo_drive_link](https://drive.google.com/file/d/12bGgzhzY68h3zlbml1avovukW-WBpNgA/view?usp=sharing)            [web-demo-drive-link](https://drive.google.com/file/d/1SB303l4Yr2GMWVs8hkotnbtXQeNyww4k/view?usp=sharing)|
 | Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)  [mobile](https://github.com/bounswe/bounswe2025group5/tree/mobile-dev/mobile/app/(tabs)/__tests__)          |
-| Dockerization              |    Done    | [documentation](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)   |
-| API Documentation          | Done       |  [document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
+| Dockerization              |    Done    | [link](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)   |
+| API Documentation          | Done       |  [link](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
 | UI/UX Documentation        |        |              |
 |Postman Collection |  Done    |  [collection-link](https://www.postman.com/cmpe352-backend/workspace/zero-waste)|
 | APK of the mobile app |  Done    |  [link](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0)|
