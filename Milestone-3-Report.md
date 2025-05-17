@@ -418,26 +418,13 @@ For a detailed log of weekly contributions and time spent, please see [here.](ht
 9- Waste log page: This page enables registered users to enter what type of waste they reduced and how much. The units are predetermined.
 
 
-## 4.1 Communication Plan
-
-We defined our communication plan in the first week by outlining channels, meeting schedules, and roles—and followed it without exception. This punctuality and discipline kept the team aligned during both requirements elicitation and implementation, reducing misunderstandings and ensuring we delivered the software on time and to specification.
-
-| Platform | Purpose(s) | Time | Participants |
-|----------|-----------|------|-------------|
-| Face to face | (PS hour) | Wednesday 15:00 - 16:00 | Team members |
-| Face to face | (Lecture hour) | Thursday 13:00 - 15:00  | Team members |
-| Zoom | Regular weekly meetings | Thursday 20:00 | Team members |
-| Whatsapp | Casual chit-chatting platform | Anytime needed | Team members |
-| GitHub | Organizing project development | Anytime needed | Team members |
-
-
 
 
 ### Frontend Plan 
 
 ????????????????????????????????????????????
 
-## 4.2 Tools Used
+## 4.1 Tools Used
 
 ### Webpage Tools Used
 ??????????????????????????????????????????????
