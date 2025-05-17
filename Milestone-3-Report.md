@@ -803,6 +803,7 @@ Implemented a `GET` endpoint for motivational quotes:
   "content": "Life is tough",
   "author": "mertblc"
 }
+```
 The response is fetched from ZenQuotes API and passed through MotivationService before returning to the frontend.
 
 
