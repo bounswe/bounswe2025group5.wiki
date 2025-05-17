@@ -946,6 +946,116 @@ Implemented a `GET` endpoint for motivational quotes:
 ```
 The response is fetched from ZenQuotes API and passed through MotivationService before returning to the frontend.
 
+## 3.8 [Serdar Bahar](https://github.com/bounswe/bounswe2025group5/wiki/Serdar-Bahar)
+
+### Member  
+Serdar Bahar, Group 5, Mobile (React Native/Expo).
+
+### Responsibilities  
+Mobile Developer
+
+### Main Contributions 
+
+Throughout this milestone, I focused on developing key features for the mobile application, integrating backend services, ensuring application stability, and contributing to project documentation and planning.
+ 
+#### Feature Implementation  
+
+I was heavily involved in the mobile application's development from its early stages. My work began with implementing **foundational features like user login and registration** ([Issue #115](https://github.com/bounswe/bounswe2025group5/issues/115)) and quickly moved to **integrating critical backend APIs** for authentication, profile management, and post interactions (Issues [#127](https://github.com/bounswe/bounswe2025group5/issues/127), [#133](https://github.com/bounswe/bounswe2025group5/issues/133)).
+
+A significant part of my efforts was dedicated to building out core engagement features. This included:
+
+-   **Developing the "Challenge" and "Leaderboard" systems**: I implemented the backend endpoint for retrieving challenges ([Issue #186](https://github.com/bounswe/bounswe2025group5/issues/186), [PR #187](https://github.com/bounswe/bounswe2025group5/pull/187)) and then built the corresponding frontend "Challenge" tab and "Leaderboard" display on mobile, enabling users to view, join, and track progress (Issues [#172](https://github.com/bounswe/bounswe2025group5/issues/172), [#181](https://github.com/bounswe/bounswe2025group5/issues/127), [PR #191](https://github.com/bounswe/bounswe2025group5/pull/191)).
+    
+-   **Implementing interactive forum functionalities**: I added the ability for users to like/unlike posts and manage their comments (add, view, edit, delete) within the mobile forum ([Issue #230](https://github.com/bounswe/bounswe2025group5/issues/230), [PR #229](https://github.com/bounswe/bounswe2025group5/pull/229)).
+    
+-   **Integrating an external Air Quality API**: I researched and integrated an external API to display air quality information on the mobile homepage, which involved backend setup and frontend display ([Issue #268](https://github.com/bounswe/bounswe2025group5/issues/268), [PR #269](https://github.com/bounswe/bounswe2025group5/pull/269)).
+    
+-   **Enhancing application quality**: I addressed UI bugs, such as the "My Posts" page scrolling issue ([Issue #244](https://github.com/bounswe/bounswe2025group5/issues/244), [PR #251](https://github.com/bounswe/bounswe2025group5/pull/251)), and implemented comprehensive unit tests for key screens like Login, Profile, and Challenges to ensure stability and prevent regressions ([Issue #250](https://github.com/bounswe/bounswe2025group5/issues/250), [PR #269](https://github.com/bounswe/bounswe2025group5/pull/269)).
+
+#### Project Management & Documentation  
+
+My contributions also extended to project planning and documentation:
+
+-   I conducted **initial research into mobile development tools and emulators** (Issues [#114](https://github.com/bounswe/bounswe2025group5/issues/114), [#205](https://github.com/bounswe/bounswe2025group5/issues/205)), which helped guide our technical choices and setup. This included configuring the API base URL for seamless cross-platform emulator testing ([Issue #205](https://github.com/bounswe/bounswe2025group5/issues/205), [PR #229](https://github.com/bounswe/bounswe2025group5/pull/229)).
+    
+-   I actively participated in **code reviews**, providing feedback and merging pull requests from teammates to maintain code quality and facilitate progress
+    
+-   I contributed to the **preparation of the initial draft of the milestone report** ([Issue #253](https://github.com/bounswe/bounswe2025group5/issues/253)), ensuring my work and the team's progress were accurately documented.
+
+---
+
+### Code-Related Significant Issues  
+
+-   **[#114](https://github.com/bounswe/bounswe2025group5/issues/114) learn about mobile development:** I researched mobile development tools, React Native, and Expo to inform our framework selection.
+    
+-   **[#115](https://github.com/bounswe/bounswe2025group5/issues/115) mobile/ implement basic login and register functionality:** I built the initial mock "Login," "Register," and "Feed" screens.
+    
+-   **[#127](https://github.com/bounswe/bounswe2025group5/issues/127) API integration of login, register and profile:** I integrated backend APIs for user authentication and profile management.
+    
+-   **[#133](https://github.com/bounswe/bounswe2025group5/issues/133) mobile/ view post API implementations:** I implemented API calls for viewing posts and other related functionalities.
+    
+-   **[#172](https://github.com/bounswe/bounswe2025group5/issues/172) implement leaderboard feature:** I developed the mobile leaderboard component, fetching and displaying live data.
+    
+-   **[#181](https://github.com/bounswe/bounswe2025group5/issues/181) implement challenge tab:** I implemented the "Challenge" tab, allowing users to interact with challenges.
+    
+-   **[#186](https://github.com/bounswe/bounswe2025group5/issues/186) implement backend endpoint for retrieving challenges:** I designed and implemented a backend endpoint for challenge data.
+    
+-   **[#230](https://github.com/bounswe/bounswe2025group5/issues/230) mobile/ liking and commenting posts in forum:** I implemented like/unlike and a full comment system for forum posts.
+    
+-   **[#244](https://github.com/bounswe/bounswe2025group5/issues/244) mobile/ "my posts" page scroll down bug:** I diagnosed and fixed a UI scrolling bug on the "My Posts" page.
+    
+-   **[#250](https://github.com/bounswe/bounswe2025group5/issues/250) mobile/ unit tests for login, feed and challenges screens:** I wrote comprehensive unit tests for Login, Profile, and Challenge screens.
+    
+-   **[#268](https://github.com/bounswe/bounswe2025group5/issues/268) implementing an external API:** I researched and integrated an external Air Quality API, including backend and frontend work.
+
+### Documentation-Related Significant Issues  
+
+-   **[#205](https://github.com/bounswe/bounswe2025group5/issues/205) mobile/ research on mobile emulators for presentation:** I researched mobile emulators and documented findings, including an API_BASE configuration update.
+    
+-   **[#253](https://github.com/bounswe/bounswe2025group5/issues/253) preparation of 3rd milestone report:** I contributed to preparing the final milestone report by detailing my individual contributions.
+
+### Pull Requests 
+ 
+#### Created by Me
+
+-   **[PR #187](https://github.com/bounswe/bounswe2025group5/pull/187): endpoint implementation for retrieving challenges:** I implemented the backend GET /api/challenges endpoint (resolves #186).
+    
+-   **[PR #191](https://github.com/bounswe/bounswe2025group5/pull/191): mobile/ milestone 2 improvements regarding challenges and leaderboards:** I delivered frontend implementations for the Challenge tab and Leaderboard modal (resolves #172, #181).
+    
+-   **[PR #229](https://github.com/bounswe/bounswe2025group5/pull/229): Like and comment post functionality in forum:** I implemented like, comment, and edit/delete comment features for forum posts, and included an emulator API base fix (resolves #230, part of #205).
+    
+-   **[PR #251](https://github.com/bounswe/bounswe2025group5/pull/251): scroll down bug in "manage posts" page:** I fixed a scrolling bug on the "Manage Posts" page (resolves #244).
+    
+-   **[PR #269](https://github.com/bounswe/bounswe2025group5/pull/269): external air quality api, unit tests:** I integrated an external Air Quality API and implemented unit tests for several screens (resolves #250, #268).
+
+#### Reviewed / Merged by Me
+
+-   **[PR #190](https://github.com/bounswe/bounswe2025group5/pull/190): mobile/ milestone 2 improvements regarding semantic search implementation and homepage graphics:** I reviewed and merged enhancements for mobile home screen and semantic search.
+    
+-   **[PR #224](https://github.com/bounswe/bounswe2025group5/pull/224): waste goal/log implementations and general improvements on emulator side:** I reviewed and merged Waste Goal/Log features and Android emulator UI improvements.
+    
+-   **[PR #232](https://github.com/bounswe/bounswe2025group5/pull/232): mobile/ add user_id:** I reviewed and merged the integration of userId into the global AuthContext.
+    
+-   **[PR #234](https://github.com/bounswe/bounswe2025group5/pull/234): Mobile dev refresh fix:** I reviewed and merged a bug fix for userId persistence on page refresh.
+    
+-   **[PR #248](https://github.com/bounswe/bounswe2025group5/pull/248): Mobile-kerim final implementations:** I reviewed and merged a large set of UI/UX polishings and feature enhancements for the mobile app.
+    
+-   **[PR #258](https://github.com/bounswe/bounswe2025group5/pull/258): external number trivia api, comment bugfix, unit tests:** I reviewed frontend changes for an external Number Trivia API and a comment scrolling bugfix.
+    
+-   **[PR #289](https://github.com/bounswe/bounswe2025group5/pull/289): external api for weather:** I reviewed and merged the integration of an external weather API for the mobile homepage.
+
+### Unit Tests  
+
+-   I significantly contributed to test coverage by writing comprehensive unit tests for core mobile screens: **Login, Profile, and Challenges** ([Issue #250](https://github.com/bounswe/bounswe2025group5/issues/250)).
+    
+-   These tests, using Jest and @testing-library/react-native, cover rendering, interactions, API mocking, and edge cases, delivered in [PR #269](https://github.com/bounswe/bounswe2025group5/pull/269).
+
+### External API 
+
+-   I successfully researched, implemented, and integrated an **external Air Quality API** ([Issue #268](https://github.com/bounswe/bounswe2025group5/issues/268)).
+    
+-   This involved creating backend DTO, service, and controller classes for a new /api/home/air-quality endpoint and rendering the data in the mobile UI, delivered in [PR #269](https://github.com/bounswe/bounswe2025group5/pull/269).
+
 
 
 
