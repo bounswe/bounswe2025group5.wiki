@@ -496,6 +496,7 @@ Frontend Developer, Documenter.
 #### Own PR's
 
 #### Reviews
+* Implement frontend for external api function: [#274](https://github.com/bounswe/bounswe2025group5/issues/274)
 
 ### Unit Tests
 
