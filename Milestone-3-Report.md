@@ -491,16 +491,11 @@ Frontend Developer, Documenter.
 * Implemented the register page: [#117](https://github.com/bounswe/bounswe2025group5/issues/117) 
 * Implemented Waste goal page: [#157](https://github.com/bounswe/bounswe2025group5/issues/157)
 
-### Pull Requests
+### Project Management & Documentation  
+* Wrote the create ui/ux documentation comments.
 
-#### Own PR's
-
-#### Reviews
+### Reviews
 * Implement frontend for external api function: [#274](https://github.com/bounswe/bounswe2025group5/issues/274)
-
-### Unit Tests
-
-
 
 ## 3.2 Abdurrahman Arslan
 
