@@ -159,10 +159,12 @@ We extend our sincere gratitude to:
 
 ## 2.1 Status of Requirements
 
-Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements) are extensively documented and can be found in our Wiki page. We present the status of our requirements in the following table. The emojis symbolize three different states:
-- ✅ is for requirements that we finished implementing it.
-- ⚠️ is for requirements that we have started working on but not finished.
-- ❌ is for requirements that we have not started.
+Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements) are extensively documented and can be found in our Wiki page. We present the status of our requirements in the following table. We have classified the status of the requirements as the following:
+- Done: is for requirements that we finished implementing.
+- NF (not finished): is for requirements that we have not implemented in our release 3 different ways;
+    - .1 : did not implement it after a customer meeting/communication.
+    - .2 : we decided not to implement it.
+    - .3 : we have not finished implementing it yet / did not start yet.
 
 | Requirement Number                     | Status |
 |----------------------------------------|--------|
@@ -170,84 +172,90 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | **1.1.1 Account Requirements**         |        |
 | 1.1.1.1                                |Done    |
 | 1.1.1.2                                |Done    |
-| 1.1.1.3                                |        |
-| 1.1.1.4                                |        |
+| 1.1.1.3                                |NF.1    |
+| 1.1.1.4                                |NF.3    |
 | 1.1.1.5                                |Done    |
 | 1.1.1.6                                |Done    |
 | 1.1.1.7                                |Done    |
 | 1.1.1.8                                |Done    |
-| 1.1.1.9                                |        |
+| 1.1.1.9                                |Done    |
 | 1.1.1.10                               |Done    |
 | **1.1.2 Waste Tracking Requirements**  |        |
-| 1.1.2.1                                |        |
+| 1.1.2.1                                |Done    |
 | 1.1.2.2                                |Done    |
-| 1.1.2.3                                |        |
-| 1.1.2.4                                |        |
-| 1.1.2.5                                |        |
+| 1.1.2.3                                |Done    |
+| 1.1.2.4                                |NF.2    |
+| 1.1.2.5                                |NF.2    |
 | **1.1.3 Gamification and Challenge Requirements** |        |
 | 1.1.3.1                                |Done    |
-| 1.1.3.2                                |        |
+| 1.1.3.2                                |NF.2    |
 | **1.1.4 Post Requirements**            |        |
 | 1.1.4.1                                |Done    |
 | 1.1.4.2                                |Done    |
-| 1.1.4.3                                |        |
-| 1.1.4.4                                |        |
+| 1.1.4.3                                |NF.2    |
+| 1.1.4.4                                |NF.2    |
 | 1.1.4.5                                |Done    |
 | 1.1.4.6                                |Done    |
 | 1.1.4.7                                |Done    |
 | 1.1.4.8                                |Done    |
 | **1.1.5 Incentive and Reward Requirements** |        |
-| 1.1.5.1                                |        |
-| 1.1.5.2                                |        |
-| 1.1.5.3                                |        |
-| 1.1.5.4                                |        |
+- The gamification procces is reworked, so there is no point balance system implemented.
+- We have decided to continue with a badge earning sytem tracked by the overall historical data of the user tracked by the system.
+- The requirements in this section and 1.1.3.2, are marked as NF.2 because they are not implemented the way they are described as.
+ 
+| 1.1.5.1                                |NF.2    |
+| 1.1.5.2                                |NF.2    |
+| 1.1.5.3                                |NF.2    |
+| 1.1.5.4                                |Done    |
 | **1.2 System Requirements**            |        |
 | **1.2.1 Performance and Storage**      |        |
-| 1.2.1.1                                |        |
-| 1.2.1.2                                |        |
+| 1.2.1.1                                |Done    |
+| 1.2.1.2                                |Done    |
 | **1.2.2 Waste Tracking Requirements**  |        |
-| 1.2.2.1                                |        |
-| 1.2.2.2                                |        |
-| 1.2.2.3                                |        |
+| 1.2.2.1                                |NF.2    |
+| 1.2.2.2                                |Done    |
+| 1.2.2.3                                |NF.3    |
 | **1.2.3 Gamification and Incentive Requirements** |        |
-| 1.2.3.1                                |        |
-| 1.2.3.2                                |        |
-| 1.2.3.3                                |        |
-| 1.2.3.4                                |        |
-| 1.2.3.5                                |        |
-| 1.2.3.6                                |        |
+| 1.2.3.1                                |Done    |
+| 1.2.3.2                                |Done    |
+| 1.2.3.3                                |NF.1    |
+| 1.2.3.4                                |NF.2    |
+| 1.2.3.5                                |NF.3    |
+| 1.2.3.6                                |NF.3   |
 | **1.2.4 Notification System Requirements** |        |
-| 1.2.4.1                                |        |
-| 1.2.4.2                                |        |
+| 1.2.4.1                                |NF.3    |
+| 1.2.4.2                                |NF.3    |
 | **1.2.5 Post Requirements**            |        |
 | 1.2.5.1                                |Done    |
-| 1.2.5.2                                |        |
-| 1.2.5.3                                |        |
+| 1.2.5.2                                |NF.3    |
+| 1.2.5.3                                |Done    |
 | **2. Non-Functional Requirements**     |        |
 | **2.1 User Experience Requirements**   |        |
 | **2.1.1 Performance Requirements**     |        |
-| 2.1.1.1                                |        |
+| 2.1.1.1                                |Done    |
 | **2.1.2 Usability Requirements**       |        |
-| 2.1.2.1                                |        |
-| 2.1.2.2                                |        |
-| 2.1.2.3                                |        |
+| 2.1.2.1                                |NF.3    |
+| 2.1.2.2                                |NF.2    |
+| 2.1.2.3                                |Done    |
 | **2.1.3 Waste Tracking Requirements**  |        |
-| 2.1.3.1                                |        |
-| 2.1.3.2                                |        |
+| 2.1.3.1                                |Done    |
+| 2.1.3.2                                |NF.1    |
 | **2.1.4 Gamification and Challenge Requirements** |        |
-| 2.1.4.1                                |        |
+| 2.1.4.1                                |NF.2    |
 | **2.2 Scalability Requirements**       |        |
-| 2.2.1                                  |        |
+| 2.2.1                                  |Done    |
 | **2.3 Security Requirements**          |        |
-| 2.3.1                                  |        |
-| 2.3.2                                  |        |
-| 2.3.3                                  |        |
-| 2.3.4                                  |        |
+| 2.3.1                                  |Done    |
+| 2.3.2                                  |Done    |
+| 2.3.3                                  |Done    |
+| 2.3.4                                  |Done    |
 | **2.4 Portability & Compatibility Requirements** |        |
-| 2.4.1                                  |        |
-| 2.4.2                                  |        |
+| 2.4.1                                  |Done    |
+| 2.4.2                                  |Done    |
 | **2.5 Eco-Requirements**               |        |
-| 2.5.1                                  |        |
+| 2.5.1                                  |NF.3    |
+
+
 
 
 
