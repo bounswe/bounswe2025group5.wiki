@@ -140,6 +140,25 @@ First We wanted plan the layout of register page , login page and main page (We 
 The first chalenge was Ahmet Çağdaş and Abdurrahman not knowing react, so first they spend few days learning react. Then one of the big challenges was the feed page. It had multiple posts that needed to have a lot of interaction (like liking and commenting), also some backend bugs in regards to liking posts occurred. Currently the biggest challenge is managing to implement all the necessarry functions before the milestone. One of the biggest reoccuring issues for frontend team was many of the member being busy with something else. 
 
 
+### Mobile Development Challenges and Communication
+We followed a plan where we do our weekly mobile meetings in between 2 weekly main group meetings. This way had 2 different pseudo deadlines for doing our works every week and keeped constant communication everyday through the "mobile development" whatsapp group for implementing features, discuss design choices. We also had mixed meetings with frontend team communicator @yukselerensen to decide on in app designs. 
+Here are the key challenges we encountered in our journey of developing the mobile version of our app:
+1. All 4 of the team members had no experience with developing any mobile app or coding process.
+    - We all had to spend significant work hours to understand and get a start on coding/developing with react-native
+    - We gathered documentations and tutorial videos/web pages in order to achieve this. Most of the learning process happened on the way.
+2. We had to keep a consistent UI/UX design with the frontend and had to always keep in touch to sustain that whenever a new feature/design is introduced.
+3. The requirements we wanted to implement before the deadline for our milestones were more than we could handle in time, mostly because of we were very new to developing mobile projects.
+4. Feature Specific Challenges:
+    - We had to re-implement the layouts and page hierarchy because of design choices we made through the development.
+    - Explore page was a difficult task by itself since it required too many different feature to sustain the requirements:
+        - We had to change the way we implemented comment section: from a pop-up view to a resizeable/growing comment section.
+        - Every new feature added such as: lile, save, comment, photo, editing posts, requires a better/new handlement for the page dependencies and other functions. So every new feature required us to re-do some page functions.
+    - We had difficulties on sustaining page ui design consistency across devices, arranging margins, padders and other <view/> layouts took significantly more than we expected.
+5. Deployment Challenges: (We had no previous experience on deploying too. We had difficulties on nearly every step)
+    - Re-deploying after fixing a bug takes more than we envisioned (around 3 hours for 1 re-build since we used expo's free builder options).
+    - We had to do an extended (both as time and depth) research on why our .apk had network errors, it was a result of expo android build properties and certifiation processes.
+
+
 
 
 ### Known Limitations
@@ -682,37 +701,6 @@ Researched and implemented integration with Wikidata's public APIs to enable ent
 
 The implementation provides integration with Wikidata's knowledge graph while handling edge cases and timeouts appropriately.
 
-## 3.6 [Osman Yusuf Tosun](https://github.com/bounswe/bounswe2025group5/wiki/Osman-Yusuf-Tosun)  
-
-### Member  
-Osman Yusuf Tosun, Group 5, Backend Team  
-
-### Responsibilities  
-Backend Developer, SQL Query Developer, API Endpoint Creator.  
-
-### Main Contributions  
-**For a detailed log of weekly contributions and time spent, please see [here](https://github.com/bounswe/bounswe2025group5/wiki/Osman-Yusuf-Tosun)**  
-
-#### Issues  
-
-##### Code-Related Significant Issues  
-| Issue Explanation                         | Issue Link                          |
-|-------------------------------------------|------------------------------------|
-| Filling the roadmap of the project        | [#294](https://github.com/bounswe/bounswe2025group5/issues/294)   |
-| Fill the data tables                      | [#288](https://github.com/bounswe/bounswe2025group5/issues/288)   |
-| Create the endpoints for the like and comment features | [#128](https://github.com/bounswe/bounswe2025group5/issues/128) |
-| Create post-related SQL queries           | [#96](https://github.com/bounswe/bounswe2025group5/issues/96)    |
-
----
-
-### Pull Requests  
-#### Created by Me  
-| PR Explanation                                      | PR Link                             |
-|-----------------------------------------------------|------------------------------------|
-| Like for posts and comment endpoints are added      | [#152](https://github.com/bounswe/bounswe2025group5/pull/152)   |
-| The response for the forum page is added            | [#111](https://github.com/bounswe/bounswe2025group5/pull/111)   |
-
----
 
 
 
