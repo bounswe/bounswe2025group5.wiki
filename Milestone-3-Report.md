@@ -170,7 +170,32 @@ Here are the key challenges we encountered and development ideas we had in our j
     - Re-deploying after fixing a bug takes more than we envisioned (around 3 hours for 1 re-build since we used expo's free builder options).
     - We had to do an extended (both as time and depth) research on why our .apk had network errors, it was a result of expo android build properties and certifiation processes.
 
+----
+### Backend  Development and Challenges
 
+The backend team is responsible for the core logic, database management, and API services of WasteLess. The team has made one backend team meeting per week other than group meetings.
+The encountered several key challenges during this milestone:
+
+1.  **Complex Data Modeling and Database Management:**
+    *   **Challenge:** Designing a relational database schema (MySQL on Google Cloud SQL) to efficiently store and retrieve data for diverse features like user profiles, posts (with likes, comments, saves), waste logs, waste goals, community challenges, and leaderboards involved intricate relationships. Ensuring data integrity, writing efficient queries, and implementing complex triggers (e.g., for automatic profile creation post-registration, leaderboard updates based on waste logs) required careful planning and iteration. Having stable one instance of database and arrranging connections of the individuals and environment.
+    *   **Impact:** This required building stable and deployed database to Google Cloud SQL Server. The trigger parts were hard to arrange but they were tested well.
+2.  **API Design and Integration Consistency:**
+    *   **Challenge:** Developing a comprehensive and consistent RESTful API to serve both the web (React) and mobile (React Native) clients, each with potentially slightly different data needs or interaction flows. Managing evolving API contracts and ensuring clear communication with the frontend and mobile teams was crucial.
+    *   **Impact:** Difference in expected request/response formats or endpoint functionalities occasionally led to integration issues, requiring debugging sessions. The need to support both authenticated and unauthenticated access for certain endpoints (like viewing posts) added another layer of complexity.
+
+3.  **Third-Party API Integration:**
+    *   **Challenge:** Integrating multiple external APIs (Wikidata for semantic search, ZenQuotes for motivational quotes, Open-Meteo for air quality, etc.) each came with its own set of  rate limits, response structures, and reliability concerns.
+    *   **Impact:** This required building services to handle API calls, parse varied responses, implement error handling (e.g., fallbacks), and transform data into a consistent format usable by the WasteLess platform. Debugging issues related to external API were needed.
+
+4.  **Deployment and DevOps :**
+    *   **Challenge:** Setting up the deployment using Docker for containerizing the Spring Boot application, deploying it to DigitalOcean, and connecting it securely to the Google Cloud SQL instance. This was the first time for some team members working with this specific stack and cloud providers.
+    *   **Impact:** Initial deployment setups faced configuration hardness, particularly around environment variables, management of the containers and the cloud database, and ensuring smooth updates. Automating build and deployment processes is an ongoing effort.
+
+5.  **Secure Image Handling and Storage:**
+    *   **Challenge:** Implementing a secure and efficient way to handle image uploads for user profiles and posts, and storing them in a cloud storage solution accessible by the backend.
+    *   **Impact:** The first thing was come to the mind is storing images as binary in the database but it is the worst design since the size of the images are huge. The images were stored in cloud and urls were given to database. This involved setting up the cloud storage, managing access permissions, and ensuring that image URLs were correctly associated with user profiles and posts in the database, while also considering security implications.
+
+Addressing these challenges required a combination of technical research, collaborative problem-solving within the backend team, and close coordination with the frontend, mobile, and DevOps efforts.
 
 
 # 2. Implementation Details
