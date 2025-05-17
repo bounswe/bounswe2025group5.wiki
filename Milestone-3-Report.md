@@ -541,21 +541,20 @@ Backend Lead, Devops Engineer, DB Manager, Documenter.
 - Designed and implemented waste goal-waste log feature of the application
 
 #### Deployment & Infrastructure
-- Researched and deployed backend on DigitalOcean with Docker containers
-- Configured Google Cloud SQL for managed MySQL database instance and connections
-- Arranged docker container system and docker compose file for it
-- MySQL database schema design and initialization scripts, including triggers for waste log, waste goal, profile etc.
+- Researched and deployed backend on DigitalOcean with Docker containers [here](https://github.com/bounswe/bounswe2025group5/issues/165)
+- Configured Google Cloud SQL for managed MySQL database instance and connections (ip: 34.58.140.184)
+- Arranged docker container system and docker compose file for it  [here](https://github.com/bounswe/bounswe2025group5/blob/main/docker-compose.yml)
+- MySQL database schema design and initialization scripts, including triggers for waste log, waste goal, profile etc. [here](https://github.com/bounswe/bounswe2025group5/blob/main/database/init.sql)
 
 #### Code Review & Quality Assurance
-- Reviewed 20+ PRs
-- Authored unit tests for auth services, validating edge cases like duplicate registration
+- Reviewed 20+ PRs  [here](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#reviewed-modifiedmerged-by-me)
+- Authored unit tests for auth services, validating edge cases like duplicate registration [here](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java)
 
 #### Documentation & Leadership
-- Created comprehensive backend documentation covering API contracts, setup, and Wikidata integration
-- Published deployment guides for Docker and cloud infrastructure
-- Moderated 4+ backend team meetings and maintained decision logs
-- Writing API documentation for the deliverable
-- Writing Dockerization documentation for the deliverable
+- Created comprehensive backend documentation covering API contracts, setup, and Wikidata integration [here](https://github.com/bounswe/bounswe2025group5/wiki/Backend-Documentation)
+- Moderated 4+ backend team meetings and maintained decision logs  [here](https://github.com/bounswe/bounswe2025group5/wiki#-team-meeting-notes)
+- Writing API documentation for the deliverable [here](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)
+- Writing Dockerization documentation for the deliverable [here](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)
 #### Issues
 
 ##### Code-Related Significant Issues  
