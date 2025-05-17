@@ -34,6 +34,7 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
     
 *   [2. Implementation Details](2#-implementation-details)
     *   [2.1 Status of Requirements](#21-status-of-requirements)
+    *    [2.2 UI-UX](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#22-ui-ux)
 *   [3. Individual Contributions](#3-individual-contributions)
 *   [4. Tools Used ](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#4-tools-used)
 
