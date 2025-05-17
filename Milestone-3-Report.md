@@ -459,6 +459,23 @@ In the first slide we can either login , register or enter the feed as an unregi
 ![7](https://github.com/user-attachments/assets/4decaa95-081b-4204-8c27-ffc9dadf6070)
 - After logging in, you are redirected to mainpage. Here you can use the top bar to navigate and visit goal pgae, challenge page, the feed or your profile. You also log out. In the left side mainpage shows some of the posts in feed without the user needing to visit the feed. In the left side some of the challenges are shown from challenge page. User can join these challenges inside mainpage.
 
+![8](https://github.com/user-attachments/assets/c6ec571a-2a09-4bfb-a665-c6c89ed11546)
+- In feed, We page posts , a search bar(1) and a create post button(2). The search bar can be used to search various post semantically. The posts themselves have many functionalities including like(3) , edit(4),make comment(7)i delete(6) and save. The post shows who posted it(5), how many likes and comments is has and whether you saved it or not.
+
+![9](https://github.com/user-attachments/assets/d218fa2b-53e2-49ad-8585-c4f1c24407ec)
+- If the use presses the create post button in feed, a panel opens that the user to post any text and a picture (optional). When the user is ready to send the post , he/she can push the post button.
+
+![10](https://github.com/user-attachments/assets/81c2726b-aea1-4e16-b83b-27dd98b4d54a)
+- In the challenge page, we have various challenges(6) created by the admins in the left. Users can  join(1) and leave(3) these challenges. Each challenge has a due date and a set amount(5). These are the amounts you shouldn’t exceed until the due date if you join the challenge.  Each challenge also has a leaderboard(2). By clicking the leaderboard button(2) , user can view the leaderboard fort hat challenge in the right side. The number in the leaderboard correstpond to the amount set by the challenge minus the amount of waste that user created. 
+
+![11](https://github.com/user-attachments/assets/a09819c2-d69f-4b1c-b889-7999cda04915)
+- In the goal page, users can create(1), view, edit(2) and delete waste goals. Each goal has a type(3), unit(4) , a limit(3) and a duration. The user is supposed to not react the limit in this duration. When the user wants to log their waste, They can press the add log button inside each goal and give how many waste they created. If the user wants to create a new goal ; he/she can press the create goal button , give maste type, unit, duration and amount, and create a new goal.
+
+![12](https://github.com/user-attachments/assets/7db766ff-6c3a-47d9-8d17-fa1f87f6fc04)
+
+- In the profile page, the user sees his/her name, biography(2), profile picture (if there is one)(1) and any saved post(5). The user can edit(3) profile details then save(6) it.
+The user can also get various badges(4) from challenges and waste logs. These bagdes are shown in the profile page.
+
 
 # 3. Individual Contributions
 
