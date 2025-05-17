@@ -395,6 +395,136 @@ Unit tests for HomeScreen.test.tsx and PostItem.test.tsx are in `mobile/__tests_
 
 For a detailed log of weekly contributions and time spent, please see [here.](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar)
 
+## 3.5 [Cengiz Bilal Sarı](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1) 
+
+### Member  
+Cengiz Bilal Sarı, Group 5, Backend Team
+
+### Responsibilities  
+Backend Lead, Devops Engineer, DB Manager, Documenter.
+### Main Contributions  
+**For a detailed log of weekly contributions and time spent, please see [here](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1#cmpe352-contributions)**
+#### Issues
+
+##### Code-Related Significant Issues  
+| Issue Explanation| Issue Link|
+|-------------|---------------|
+| login and register functionality  |[#99](https://github.com/bounswe/bounswe2025group5/issues/99)  |
+|Review and  corrections of codes written by other individuals, review and correction of database |[#112](https://github.com/bounswe/bounswe2025group5/issues/112)  |
+|Review of the backend codes written by the others and correct the code, make neccessary modifications and additions |[#153](https://github.com/bounswe/bounswe2025group5/issues/153)  |
+|Review of the backend codes written by the others and correct the code, make neccessary modifications and additions |[#153](https://github.com/bounswe/bounswe2025group5/issues/153) |
+|bug fix for photo url  |[#136](https://github.com/bounswe/bounswe2025group5/issues/136)  |
+| most liked posts and total amount of logs endpoint for home page  |[#154](https://github.com/bounswe/bounswe2025group5/issues/154)  |
+|  Create generic structure of the wikidata external API calls   |[#161](https://github.com/bounswe/bounswe2025group5/issues/161)  |
+|  Create challenge related endpoints  |[#177](https://github.com/bounswe/bounswe2025group5/issues/177)  |
+|  Create leaderboard related endpoints- triggers update for it|[#179](https://github.com/bounswe/bounswe2025group5/issues/179)  |
+|   Addition of saved liked info to the post endpoints |[#183](https://github.com/bounswe/bounswe2025group5/issues/183)  |
+|   bug fix - modify get post endpoints for unregistered users |[#185](https://github.com/bounswe/bounswe2025group5/issues/185)  |
+| Review of the get saved posts- resolve conflict and modify the code for requirements |[#173](https://github.com/bounswe/bounswe2025group5/issues/173)  |
+|change the response of waste goal for progress of the user|[#214](https://github.com/bounswe/bounswe2025group5/issues/214)  |
+|research and find a way for the saving photos for profile and posts|[#221](https://github.com/bounswe/bounswe2025group5/issues/221)  |
+|implementation of saving photos for profile and post to the storage |[#222](https://github.com/bounswe/bounswe2025group5/issues/222)  |
+### Deployment Related Significant Issues  
+| Issue Explanation| Issue Link|
+|-------------|---------------|
+| Back-end initial setup for the individuals/ explanation of the system/ Deployment System Search And Setups  |[#92](https://github.com/bounswe/bounswe2025group5/issues/92) |
+|Research of deployment systems-Setup of environment, creation of connections to individuals|[#124](https://github.com/bounswe/bounswe2025group5/issues/124)|
+|Creation of the deployment environment and deployment of the backend with docker container |[#165](https://github.com/bounswe/bounswe2025group5/issues/165)|
+
+### Database Related Significant Issues  
+| Issue Explanation| Issue Link|
+|-------------|---------------|
+|write user related sql queries    |[#93](https://github.com/bounswe/bounswe2025group5/issues/93) |
+|create profile trigger after register for each user     |[#203](https://github.com/bounswe/bounswe2025group5/issues/203) |
+
+## Documentation Related Significant Issues
+| Issue Explanation| Issue Link/Documentation Link|
+|-------------|---------------|
+|Back-end Information Documentation |[#97](https://github.com/bounswe/bounswe2025group5/issues/97) |
+|Back-end Information Documentation New Additions|[#123](https://github.com/bounswe/bounswe2025group5/issues/123) |
+| Meeting Notes of Backend Meeting 3 |[#122](https://github.com/bounswe/bounswe2025group5/issues/122) |
+| keep track of backend meeting notes |[#156](https://github.com/bounswe/bounswe2025group5/issues/156) |
+| Back-end Information Documentation   for wikidata |[#162](https://github.com/bounswe/bounswe2025group5/issues/162) |
+|Back-end Information Documentation for deployment system |[#166](https://github.com/bounswe/bounswe2025group5/issues/166) |
+
+### Pull Requests 
+#### Created by Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+|Login And Register endpoint |[#98](https://github.com/bounswe/bounswe2025group5/pull/98) |
+|Initial Setup|[#106](https://github.com/bounswe/bounswe2025group5/pull/106) |
+|Database Creation|[#113](https://github.com/bounswe/bounswe2025group5/pull/113)|
+|bug-fix , sending photo url in get Posts too |[#135](https://github.com/bounswe/bounswe2025group5/pull/135) |
+|Endpoints for home page  |[#155](https://github.com/bounswe/bounswe2025group5/pull/155) |
+|Wikidata api integration- generic usage |[#160](https://github.com/bounswe/bounswe2025group5/pull/160) |
+|just arrange of exceptions |[#163](https://github.com/bounswe/bounswe2025group5/pull/163) |
+|deployment of backend, dockerfile and docker compose file  |[#164](https://github.com/bounswe/bounswe2025group5/pull/164) |
+|Challenge leaderboard essential parts  |[#176](https://github.com/bounswe/bounswe2025group5/pull/176) |
+|Leaderboard part of challenge- triggers and endpoint |[#178](https://github.com/bounswe/bounswe2025group5/pull/178) |
+|Get posts response change |[#182](https://github.com/bounswe/bounswe2025group5/pull/182)|
+|make username optional, and modify the methods according to that |[#184](https://github.com/bounswe/bounswe2025group5/pull/184) |
+|just return the user id in login response |[#201](https://github.com/bounswe/bounswe2025group5/pull/201) |
+|there is a little issue about saving profile- it is solved |[#202](https://github.com/bounswe/bounswe2025group5/pull/202) |
+|change the response of waste goal for progress of the user|[#213](https://github.com/bounswe/bounswe2025group5/pull/213) |
+|upload of photos for profile and post |[#223](https://github.com/bounswe/bounswe2025group5/pull/223) |
+|get Posts for user endpoint and its method in service|[#236](https://github.com/bounswe/bounswe2025group5/pull/236) |
+|change user id to username for request and response|[#237](https://github.com/bounswe/bounswe2025group5/pull/237) |
+|send photo url too in the response for the get saved posts, change the request to send username|[#241](https://github.com/bounswe/bounswe2025group5/pull/241) |
+|comment count and creator username for saved posts|[#267](https://github.com/bounswe/bounswe2025group5/pull/267) |
+|badge part|[#278](https://github.com/bounswe/bounswe2025group5/pull/278) |
+|fix for editing goal or progress|[#291](https://github.com/bounswe/bounswe2025group5/pull/291) |
+
+
+
+#### Reviewed-Modified/Merged By Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+|challenge, leaderboard, report, user-challenge entities|[#95](https://github.com/bounswe/bounswe2025group5/pull/95) |
+|waste goal and waste log endpoints implementation|[#108](https://github.com/bounswe/bounswe2025group5/pull/108) |
+|the response for forum page is added |[#111](https://github.com/bounswe/bounswe2025group5/pull/111) |
+|Add user count endpoint - backend changes only |[#137](https://github.com/bounswe/bounswe2025group5/pull/137) |
+|Like for posts and comment endpoints are added  |[#152](https://github.com/bounswe/bounswe2025group5/pull/152) |
+|Save Post related endpoints and the database query |[#170](https://github.com/bounswe/bounswe2025group5/pull/170) |
+|endpoint implementation for retrieving challenges  |[#187](https://github.com/bounswe/bounswe2025group5/pull/187) |
+|getSavedPosts endpoint implementation |[#189](https://github.com/bounswe/bounswe2025group5/pull/189) |
+|Main frontend |[#199](https://github.com/bounswe/bounswe2025group5/pull/199) |
+|created get-motivated-endpoint  |[#240](https://github.com/bounswe/bounswe2025group5/pull/240) |
+|external number trivia api, comment bugfix, unit tests|[#258](https://github.com/bounswe/bounswe2025group5/pull/258) |
+|new design, latest frontend implementations|[#265](https://github.com/bounswe/bounswe2025group5/pull/265) |
+|external air quality api, unit tests |[#269](https://github.com/bounswe/bounswe2025group5/pull/269) |
+|created the unit tests for waste goal service and waste log service|[#273](https://github.com/bounswe/bounswe2025group5/pull/273) |
+|main frontend |[#282](https://github.com/bounswe/bounswe2025group5/pull/282) |
+|All mobile implementations (mobile-dev)  |[#286](https://github.com/bounswe/bounswe2025group5/pull/286) |
+|main frontend|[#297](https://github.com/bounswe/bounswe2025group5/pull/297) |
+|mobile dev |[#298](https://github.com/bounswe/bounswe2025group5/pull/298) |
+|main frontend bug fixes|[#300](https://github.com/bounswe/bounswe2025group5/pull/300) |
+|configuration files of deployed APK |[#301](https://github.com/bounswe/bounswe2025group5/pull/301) |
+|fix load more in feed |[#303](https://github.com/bounswe/bounswe2025group5/pull/303) |
+
+
+### Unit Tests  
+| Unit Test Explanation|Unit Test Link|
+|-------------|---------------|
+| registerSuccessfulRegistrationReturnsResponse|[Auth-Tests-1](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java) |
+| register_EmailAlreadyExists_ThrowsException|[Auth-Tests-2](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java) |
+| register_UsernameAlreadyExists_ThrowsException|[Auth-Tests-3](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java) |
+| login_Successful_ReturnsLoginResponse|[Auth-Tests-4](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java)|
+| login_UserNotFound_ThrowsException|[Auth-Tests-5](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java) |
+| login_InvalidPassword_ThrowsException|[Auth-Tests-6](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/test/java/com/example/CMPE352/service/AuthServiceTest.java) |
+
+### External API 
+* Researched suitable external APIs and selected the public Numbers API for its simplicity and fit with our existing `totalUserCount` variable.  
+* Implemented a new backend route `/api/number/{n}` by adding three Java files:  
+  - `NumberController.java` to expose the endpoint  
+  - `NumberService.java` to call the Numbers API and handle fallbacks  
+  - `NumberTriviaResponse.java` to model the returned JSON  
+* On the mobile side, extended `HomeScreen` so that immediately after fetching `usersCount` it calls `/api/number/{usersCount}` and saves the returned trivia text.  
+* Updated the UI to render the trivia fact below the trending posts (see screenshot in commit).  
+* All changes committed in [25c6333 on mobile-kerim branch](https://github.com/bounswe/bounswe2025group5/commit/25c6333) and documented in [issue #257](https://github.com/bounswe/bounswe2025group5/issues/257): backend service, controller, response model and mobile integration complete.  
+
+
+
+
 
 ## Name Surname
 ### Responsibilities
