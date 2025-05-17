@@ -424,7 +424,6 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 - A user can save a post to see it later and unsave it if they change their minds. The saved posts page can be accessed from the profile page.       
 - A user can also view the badges they earn after starting using the app. After adding some specific amount of waste log, a user may earn several badges for those waste types.        
 - It is also possible to edit your bio and update your profile picture anytime.    
-- In the 
 
 <table>
   <tr>
