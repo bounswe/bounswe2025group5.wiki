@@ -200,7 +200,6 @@ Addressing these challenges required a combination of technical research, collab
 
 
 # 2. Implementation Details
-
 ## 2.1 Status of Requirements
 Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements) are extensively documented and can be found in our Wiki page. We present the status of our requirements in the following table. We have classified the status of the requirements as the following:
 - ✅ Done: Requirements that we finished implementing.
@@ -232,7 +231,7 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | 1.1.2.5                                | Registered users shall be able to visualize historical waste data through charts and bar graphs.                                                                                                                                      | ⏳ Partially Done       |
 | **1.1.3** | **Gamification and Challenge Requirements**                                                                                                                                                                               |                |
 | 1.1.3.1                                | Registered users shall be able to join community sustainability challenges with a defined start and end date.                                                                                                                        | ✅ Done        |
-| 1.1.3.2                                | Registered users shall earn 10 points per 500 g of waste reduction logged.                                                                                                                                                            | 🔜 NF.2       |
+| 1.1.3.2                                | Registered users shall earn 10 points per 500 g of waste reduction logged.                                                                                                                                                            | ⏳ Partially Done      |
 | **1.1.4**            | **Post Requirements**                                                                                                                                                                                                                     |                |
 | 1.1.4.1                                | Registered users shall be able to create and share posts containing tips, eco-friendly product recommendations, and stories.                                                                                                        | ✅ Done        |
 | 1.1.4.2                                | Registered users shall be able to delete their own posts.                                                                                                                                                                            | ✅ Done        |
@@ -241,12 +240,12 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | 1.1.4.5                                | Registered users shall be able to save posts.                                                                                                                                                                                         | ✅ Done        |
 | 1.1.4.6                                | Registered users shall be able to like posts.                                                                                                                                                                                        | ✅ Done        |
 | 1.1.4.7                                | Registered users shall be able to comment on posts.                                                                                                                                                                                  | ✅ Done        |
-| 1.1.4.8                                | Registered users shall be able to share posts.                                                                                                                                                                                       | ✅ Done        |
+| 1.1.4.8                                | Registered users shall be able to share (create) posts (to the explore page).                                                                                                                                                                                       | ✅ Done        |
 | **1.1.5** | **Incentive and Reward Requirements**                                                                                                                                                                                            |                |
-| 1.1.5.1                                | Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.                                                                                                                 | 🔜 NF.2         |
+| 1.1.5.1                                | Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.                                                                                                                 | 🗣️ NF.1          |
 | 1.1.5.2                                | Registered users shall be able to view their points balance and transaction history.                                                                                                                                                  | 🔜 NF.2      |
 | 1.1.5.3                                | Registered users shall be able to redeem rewards through a confirmation process.                                                                                                                                                     | 🔜 NF.2        |
-| 1.1.5.4                                | Registered users shall be able to take rewards (such as points) from forum activities automatically.                                                                                                                                  | ✅ Done        |
+| 1.1.5.4                                | Registered users shall be able to take rewards (such as points) from forum activities automatically.                                                                                                                                  | 🔜 NF.2       |
 | **1.2**            | **System Requirements**                                                                                                                                                                                                                  |                |
 | **1.2.1**      | **Performance and Storage**                                                                                                                                                                                                               |                |
 | 1.2.1.1                                | The system shall store user data, including waste logs and progress reports, for a minimum of 3 years.                                                                                                                                | ✅ Done        |
@@ -293,12 +292,11 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | 2.4.1                                  | The platform shall function correctly on modern web browsers (Chrome, Firefox, Edge) without layout or feature issues.                                                                                                              | ✅ Done        |
 | 2.4.2                                  | The platform shall be responsive and function correctly on mobile devices, tablets, and desktops.                                                                                                                                   | ✅ Done        |
 | **2.5**               | **Eco-Requirements**                                                                                                                                                                                                                     |                |
-| 2.5.1                                  | The platform shall prioritize hosting providers with certified renewable energy usage and low carbon footprints to align with sustainability goals.                                                                                 | 🔜 NF.2        |
+| 2.5.1                                  | The platform shall prioritize hosting providers with certified renewable energy usage and low carbon footprints to align with sustainability goals. 
+                                                                                | 🔜 NF.2        |
 ### Additional Notes
-- The gamification procces is reworked, so there is no point balance system implemented.
-- We have decided to continue with a badge earning sytem tracked by the overall historical data of the user tracked by the system.
-- The requirements in the relevant section (1.2.3.) and 1.1.3.2 are marked as NF.2 because they are not implemented the way they are described as.
-
+- The gamification procces is reworked, so there is no need to add point balance system implementation.
+- We have decided to continue with a badge sytem tracked by the overall historical data of the user.
 
 
 ## 2.2 UI-UX
