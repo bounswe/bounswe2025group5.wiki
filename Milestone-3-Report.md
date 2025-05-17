@@ -136,11 +136,28 @@ Throughout this phase, the primary challenges encountered were typical of a mult
 
 ### Webpage Development 
 
-First We wanted plan the layout of register page , login page and main page (We planned to decide the layout of the other pages later.). So we used Figma in order to decide how these tree pages interract with each other and what their functionalities are. After a general zoom meeting (meeting with all 3 subgroups) , the home page was decided to be added. After implementing the home page, login page, register page and main page ; the profile page and the feed was implemented (which took more time). Finally the challenge page and waste goal page was implemented.  
+We made an initial plan for our design and page navigation. After that we followed the plan with consistent meetings mostly once a week. Also whenever we needed to work together we were on 1-1 meetings. @yukseleren lead the scenario for our development and made the division of labor mostly. We also exchanged ideas for any challenge in our whatsapp group. The main thing we focused on was the backend-database implementation before we began implementing anything. 
 
-### Webpage Challenges
+Key challenges & learnings
 
-The first chalenge was Ahmet Çağdaş and Abdurrahman not knowing react, so first they spend few days learning react. Then one of the big challenges was the feed page. It had multiple posts that needed to have a lot of interaction (like liking and commenting), also some backend bugs in regards to liking posts occurred. Currently the biggest challenge is managing to implement all the necessarry functions before the milestone. One of the biggest reoccuring issues for frontend team was many of the member being busy with something else. 
+* Learning Frontend development
+2 of our team members didn't have any prior web development experience. So they needed to learn how react, javascript, html, css and browser engines work.
+
+* Steep Bootstrap learning curve
+We didn't have experience with React-Bootstrap, so we spent several days diving into the docs, experimenting with the grid system, and custom‐overriding its Sass variables to match our brand.
+
+* Maintaining cross-device consistency
+Tweaking margins, paddings, and breakpoints across desktop/tablet/mobile took far more time than anticipated—especially around our custom PostCard and GoalCard components.
+
+* Figma→Code handoff
+Ensuring every CSS property from Figma made it into our Tailwind/Bootstrap mix with the designer and frequent style.
+
+* State & props propagation
+Passing url, isLoggedIn, username (and later isAdmin) down multiple levels forced us to refactor our routing and lift state into App.js—we learned the value of context early on.
+
+* Third-party integration pain points
+Adding the Bootstrap carousel and modal for our home and leaderboard views uncovered CORS edge cases and forced us to mock API calls locally before hitting our staging server.
+
 
 ----
 
