@@ -22,7 +22,7 @@ Feel free to reach out to me via the following:
 
 ## Contributions
 
-Until march 15 I was not in turkey and having classes and their final exams/ projects in Germany, so my contribution in this era is weak.
+Until march 13 I was not in turkey and having classes and their final exams/ projects in Germany, so my contribution in this era is weak.
 
 ### Week 1: 12 February – 19 February
 | Task | Effort | Actual Time | Related Issue |
@@ -48,22 +48,21 @@ Until march 15 I was not in turkey and having classes and their final exams/ pro
 
 ### Week 4: 6 March – 12 March
 
-I was absent in this time era because it was the week of my erasmus final exams finishing and coming back to turkey operations.
+I was absent in this time era because it was the week of my erasmus final exams.
 
 
 ### Week 5: 13 March – 19 March
-| Task | Effort | Actual Time | Related Issue |
-|------|--------|-------------|---------------|
-|
+I was absent this week because it was my first week in Turkey and I had to work on handing in erasmus documents, working out dates for bogazici exams and projects, and spend time with my family after 6 months.
+
 
 ### Week 6: 20 March – 26 March
 | Task | Effort | Actual Time | Related Issue |
-|------|--------|-------------|---------------|
+|Use Case Diagram | Medium | 1 hour |[49](https://github.com/bounswe/bounswe2025group5/issues/49)|
 
 
 ### Week 7: 27 March – 2 April
 | Task | Effort | Actual Time | Related Issue |
-|------|--------|-------------|---------------|
+|Class UML Diagrams | Medium |2 Hours|[76](https://github.com/bounswe/bounswe2025group5/issues/76)|
 
 
 - First half of the holiday week
@@ -95,42 +94,10 @@ I was absent in this time era because it was the week of my erasmus final exams 
 
 
 ### Week 13: 8 May - 14 May
-| Task | Effort | Actual Time | Related Issue |
-|------|--------|-------------|---------------|
+| Task | Effort | Actual Time | Related Issue/PR |
+|Milestone Report|Medium|2 hours|[305](https://github.com/bounswe/bounswe2025group5/issues/305)|
+|Milestone Report|Medium|2 hours|[305](https://github.com/bounswe/bounswe2025group5/issues/305)|
+|Milestone Report|Medium|2 hours|[305](https://github.com/bounswe/bounswe2025group5/issues/305)|
 
 
-
-
-*** Description and the implementation steps of the external API can be found in the corresponding row's commit cell.     
-
-
-
-### Member  
-Yusuf Onur Öksüz, Group 5, Mobile (React Native/Expo).
-
-
-
-### Main Contributions  
-#### Mobile Development  
-
-#### Feature Implementation  
-
-#### Project Management & Documentation  
-
----
-
-### Code-Related Significant Issues  
-
-### Management-Related Significant Issues  
-
-### Pull Requests  
-#### Created  
-
-
-#### Reviewed / Merged  
-
-### Unit Tests  
-
-
-### External API 
 
