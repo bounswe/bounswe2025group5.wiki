@@ -511,6 +511,32 @@ Cengiz Bilal Sarı, Group 5, Backend Team
 Backend Lead, Devops Engineer, DB Manager, Documenter.
 ### Main Contributions  
 **For a detailed log of weekly contributions and time spent, please see [here](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1#cmpe352-contributions)**
+
+#### Backend Development
+- Designed and implemented core authentication endpoints (login/register) with secure credential handling
+- Designed and implemented profile feature of the users
+- Designed and implemented post feature (like-comment-save-create) of the application
+- Designed and implemented forum-semantic search feature of the application
+- Designed and implemented challenge-leaderboard feature of the application
+- Designed and implemented badge feature of the application
+- Designed and implemented waste goal-waste log feature of the application
+
+#### Deployment & Infrastructure
+- Researched and deployed backend on DigitalOcean with Docker containers
+- Configured Google Cloud SQL for managed MySQL database instance and connections
+- Arranged docker container system and docker compose file for it
+- MySQL database schema design and initialization scripts, including triggers for waste log, waste goal, profile etc.
+
+#### Code Review & Quality Assurance
+- Reviewed 20+ PRs
+- Authored unit tests for auth services, validating edge cases like duplicate registration
+
+#### Documentation & Leadership
+- Created comprehensive backend documentation covering API contracts, setup, and Wikidata integration
+- Published deployment guides for Docker and cloud infrastructure
+- Moderated 4+ backend team meetings and maintained decision logs
+- Writing API documentation for the deliverable
+- Writing Dockerization documentation for the deliverable
 #### Issues
 
 ##### Code-Related Significant Issues  
