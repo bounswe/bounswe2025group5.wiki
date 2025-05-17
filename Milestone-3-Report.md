@@ -279,8 +279,10 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 
 ## 2.2 UI-UX
 ### Code Repository Links
-### Mobile Interface
+- Mobile UI Implementation: [repo](https://github.com/bounswe/bounswe2025group5/tree/main/mobile)    
+- Web UI Implementation: [repo](https://github.com/bounswe/bounswe2025group5/tree/main/frontend)       
 
+### Mobile Interface
 
 <table>
   <tr>
@@ -290,17 +292,17 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
     <td><img src="https://github.com/user-attachments/assets/d9a4985b-b962-4424-8de6-280a9ca1db98" width="300"/></td>
   </tr>
   <tr>
-    <td>1. Welcome page  </td>
-    <td>2. Explore (Forum) page  </td>
-    <td>3. Login Required warning</td>
-    <td>4. Register page  </td>
+    <td>1. Welcome Page  </td>
+    <td>2. Guest Explore Page  </td>
+    <td>3. Login Required Warning</td>
+    <td>4. Register Page  </td>
   </tr>
 </table>
 
-- There are navigators to the Login page, Register page, and Continuing to Forum Without Logging In. Also external APIs such as "Trivia with the number of total users", "Air quality report", and "Weather widget".    
-- A first-time user can directly start viewing the forum page and explore the content about waste reduction and environmental topics.     
+- The app greets us with the welcome page. There are navigators to the "Login", "Register", and "Continuing to Forum Without Login" there. Also, external APIs such as "Trivia Associated With the Total Number of Users", "Air Quality Report", and "Weather Widget" and trending posts container can be seen.    
+- A first-time user can directly start viewing the explore (forum) page and explore the content about waste reduction and environmental topics.     
 - In order to save (or like and comment on) posts, a user needs to log in first.    
-- By clicking on the "Go to Login" button on top of the Guest Forum page, the user can create an account with secure credentials or log in.     
+- By clicking on the "Go to Login" button on top of the "Guest Forum" page, the user can create an account with secure credentials or log in.     
 
 <table>
   <tr>
@@ -310,10 +312,10 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
     <td><img src="https://github.com/user-attachments/assets/5895a30a-c00b-47a4-a8fc-2cc932fa6c14" width="300"/></td>
   </tr>
   <tr>
-    <td>5. Explore page & navigation bar</td>
-    <td>6. Light mode </td>
-    <td>7. Comment on post</td>
-    <td>8. Edit & delete comments</td>
+    <td>5. Explore Page </td>
+    <td>6. Light Mode </td>
+    <td>7. Comment on Post</td>
+    <td>8. Edit & Delete Comments</td>
   </tr>
 </table>
 
@@ -330,64 +332,83 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
     <td><img src="https://github.com/user-attachments/assets/9378dfd0-5838-403b-aa6f-81dc9ed701cb" width="300"/></td>
   </tr>
   <tr>
-    <td>9. Semantic-based search posts</td>
+    <td>9. Search posts</td>
     <td>10. Goals page</td>
     <td>11. Challenges page</td>
-    <td>12. Leaderboard of the challenges</td>
+    <td>12. Leaderboard </td>
   </tr>
 </table>
 
 -  By using Wikidata's external API, a user can search for a specific word semantically, in the example above the word "Trash" has been searched and related posts are shown.   
-- A user can switch the Goals page from the navigation bar at the bottom. On this page, it is possible to create new waste reduction goal entries, edit and delete them, add a waste log associated with that waste type, and visually track the Waste Log with a colorful progression bar.   
+- A user can switch the Goals page from the navigation bar at the bottom. On this page, it is possible to create new waste reduction goal entries, edit and delete them, add a waste log associated with that waste goal, and visually track the Waste Log with a colorful progression bar.   
 - On the challenges page, a user can view and filter challenges. After a specific challenge has been clicked, a user can attend/leave that challenge and view the leaderboard associated with it.   
 - Administrators are able to create a challenge by assigning a deadline, waste type, and a base point. Initially, everyone has that base point, (in the example above the user @kerim.kasar just attended the challenge so he has 100 base points). The more waste log entries a user logs, the more points they lose and end up being demoted from the upper places in the leaderboard.
 
 
 <table>
   <tr>
-    <td><img src="https://github.com/user-attachments/assets/17313563-d9e7-440d-b37d-0123d31b8bcb" width="300"/></td>
-    <td><img src="https://github.com/user-attachments/assets/b44d0778-ef76-43b4-9c84-16bee6787870" width="300"/></td>
-    <td><img src="https://github.com/user-attachments/assets/0388efcf-172e-47a0-9264-9defc26d05c9" width="300"/></td>
-    <td><img src="https://github.com/user-attachments/assets/c0495670-a7bf-4e47-a8a5-2a9f4d3305b6" width="300"/></td>
-  </tr>
-  <tr>
-    <td>13.</td>
-    <td>14.</td>
-    <td>15.</td>
-    <td>16.</td>
-  </tr>
-</table>
-
-
-<table>
-
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/c75bc82e-0381-4416-8769-d04e3ee67e60" width="300"/></td>
-    <td><img src="https://github.com/user-attachments/assets/2515ccaa-33dd-4c5c-9d8c-e9780dbfa0d5" width="300"/></td>
-    <td><img src="https://github.com/user-attachments/assets/7d774c81-3731-4537-8fd3-79d36e27f290" width="300"/></td>
-  </tr>
-  <tr>
-    <td>17.</td>
-    <td>18.</td>
-    <td>19.</td>
-  </tr>
-  
-
-</table>
-
-
-<table>
-  <tr>
-    <td><img src="https://github.com/user-attachments/assets/17cf7238-95d7-48ee-89f5-07a7cc3a5258" width="300"/></td>
     <td><img src="https://github.com/user-attachments/assets/ed1b7cde-4bd7-45bd-a4ba-05d36493efe4" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/17cf7238-95d7-48ee-89f5-07a7cc3a5258" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/0388efcf-172e-47a0-9264-9defc26d05c9" width="300"/></td>
     <td><img src="https://github.com/user-attachments/assets/78a1470c-bed5-44f4-9a4c-5e0ce44ccbbc" width="300"/></td>
   </tr>
   <tr>
-    <td>20.</td>
-    <td>21.</td>
-    <td>22.</td>
+    <td>13. Create New Waste Goal</td>
+    <td>14. Add Waste Log </td>
+    <td>15. Updated Leaderboard</td>
+    <td>16. Profile Page</td>
   </tr>
 </table>
+
+
+- If a user adds a waste log entry after joining a challenge, their rank in the leaderboard will change dynamically. In the example above, the user logs 1.9 kilograms of plastic and as a result, moves to 4th place in the leaderboard. This process goes on till the end of the challenge.      
+- On the personalized profile page, it is possible to navigate to the logout, edit profile, view badges, view saved posts, and create and manage posts. 
+
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/2515ccaa-33dd-4c5c-9d8c-e9780dbfa0d5" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/17313563-d9e7-440d-b37d-0123d31b8bcb" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/b44d0778-ef76-43b4-9c84-16bee6787870" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/c0495670-a7bf-4e47-a8a5-2a9f4d3305b6" width="300"/></td>
+
+  </tr>
+  <tr>
+    <td>17. Saved Posts Page</td>
+    <td>18. My Badges Page</td>
+    <td>19. Edit Profile Page</td>
+    <td>20. Create a New Post Page</td>
+
+  </tr>
+</table>
+
+- A user can save a post to see it later and unsave it if they change their minds. The saved posts page can be accessed from the profile page.       
+- A user can also view the badges they earn after starting using the app. After adding some specific amount of waste log, a user may earn several badges for those waste types.        
+- It is also possible to edit your bio and update your profile picture anytime.    
+- In the 
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/37b28b74-bcb4-4236-bf77-3cdb96af78f0" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/ee128730-b7a2-497e-92ec-a1b8ed8798c7" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/7d774c81-3731-4537-8fd3-79d36e27f290" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/c75bc82e-0381-4416-8769-d04e3ee67e60" width="300"/></td>
+  </tr>
+  <tr>
+    <td>21. Add Image </td>
+    <td>22. Updated Explore Page</td>
+    <td>23. Manage My Posts Page</td>
+    <td>24. Edit Posts Page</td>
+  </tr>
+</table>
+
+- A user can attach a photo that is selected from the gallery too.      
+- After a post is created, it can be interacted from the explore page by other users as well.   
+- To edit or delete a post, the user can go to the "Manage Posts" section under the profile page. It is possible to edit the description of the post or change the image.
+
+
+
+
 ### Web Interface
 -Provide key features with images and link to code
 
