@@ -161,18 +161,6 @@ Here are the key challenges we encountered in our journey of developing the mobi
 
 
 
-### Known Limitations
-
-No significant limitations impacting the core functionalities delivered in this milestone have been identified at this time. Further refinements and feature enhancements are planned for subsequent development cycles.
-
-### Acknowledgments
-
-We extend our sincere gratitude to:
-
-*   Our course instructors for their invaluable guidance and support throughout this project.
-*   [The Zero Waste community on Reddit](https://www.reddit.com/r/ZeroWaste/) for providing inspiration and practical insights that have informed our platform's design and features.
-*   The open-source community for the robust tools and libraries that have been instrumental in the development of WasteLess.
-*   Our dedicated development team members for their hard work and commitment to this milestone.
 
 # 2. Implementation Details
 
@@ -820,4 +808,14 @@ The response is fetched from ZenQuotes API and passed through MotivationService 
 - [DigitalOcean](https://www.digitalocean.com/?refcode=30c7a0ab06b6&gad_source=1&gad_campaignid=254319895&gbraid=0AAAAADsJEUFcnRIrAs-7mh3xqJje5ikf5&gclid=CjwKCAjw56DBBhAkEiwAaFsG-oe8Othc0FquR2vt40fYXi4Z8foJEEy9w9vAWbQHfes_7NRmR--FYxoCRIAQAvD_BwE) : A cloud infrastructure provider offering scalable virtual machines (droplets), managed databases, and other tools for deploying and managing applications.
 - [Expo](https://docs.expo.dev/build/setup/) is a framework and platform for universal React applications. It helps you develop, build, and deploy React Native apps quickly, often without needing to touch native code.   
 - [Android-Studio](https://developer.android.com/studio/run/emulator) is the official IDE for Android development, and it includes tools to test Android apps on virtual devices called emulators.
+
+
+##  5 Acknowledgments
+
+We extend our sincere gratitude to:
+
+*   Our course instructors for their invaluable guidance and support throughout this project.
+*   [The Zero Waste community on Reddit](https://www.reddit.com/r/ZeroWaste/) for providing inspiration and practical insights that have informed our platform's design and features.
+*   The open-source community for the robust tools and libraries that have been instrumental in the development of WasteLess.
+*   Our dedicated development team members for their hard work and commitment to this milestone.
 
