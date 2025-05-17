@@ -517,6 +517,38 @@ Abdurrahman Arslan, Group 5, Frontend (React).
 ### Responsibilities  
 Frontend Developer, Documenter.
 
+### Main Contributions
+| Task | Duration | Related Link |
+-- | -- | -- 
+Added "Research" section in sidebar | 10 mins | [issue-20](https://github.com/bounswe/bounswe2025group5/issues/20)
+Made a research about git and added introduction section of [git documentation](https://github.com/bounswe/bounswe2025group5/wiki/Git-as-VCM) | 2 hours | [issue-21](https://github.com/bounswe/bounswe2025group5/issues/21)
+Added two scenarios and one of them is in final page with mockups as [Scenario-3](https://github.com/bounswe/bounswe2025group5/wiki/Scenarios#scenario-3-participating-in-a-community-challenge) | 2 hour |  [issue-28](https://github.com/bounswe/bounswe2025group5/issues/28)
+Took and finalize notes of [meeting-5](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-5-of-352) | 1 hour | https://github.com/bounswe/bounswe2025group5/issues/46
+Attended to customer meeting and updated requirements according to meeting notes. Here are my changes "1.1.1.1 is modified; 1.1.4.5, 1.1.4.3, 1.1.4.4, 1.2.5.3, 2.3.2 and 2.34 are new; 2.3.2(old) is removed, fixed some enumarations"| 2 hours | [issue-47](https://github.com/bounswe/bounswe2025group5/issues/47)
+Updated glossary with following additions: Moderator, Report, Tagging, Semantic Search, Batch Data Entry, KVKK | 40 mins | [issue-59](https://github.com/bounswe/bounswe2025group5/issues/59)
+Added a use case diagram draft as [draft-4](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagramsDraft#:~:text=by%20UML%20code)-,Draft%204,-by%20Abdurrahman%20Arslan). | 2 hours | [issue-48](https://github.com/bounswe/bounswe2025group5/issues/48)
+Reviewed user scenario of Ahmet Çağdaş | 10mins | [issue-63](https://github.com/bounswe/bounswe2025group5/issues/63)
+Reviewed class uml diagram with @yukseleren | 30 mins | [issue-76](https://github.com/bounswe/bounswe2025group5/issues/76)
+Created a class uml diagram draft as [draft-8](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLdiagramdraft#draft-8-by-abd%C3%BClkerim-kasar-and-abdurrahman-arslan) | 2 hours | [issue-77](https://github.com/bounswe/bounswe2025group5/issues/77)
+Created [semantic search sequence diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagramsDraft#semantic-search-by-abdurrahman-arslan) and add necessary methods to class uml diagram | 2 hours | [issue-84](https://github.com/bounswe/bounswe2025group5/issues/84), [issue-90](https://github.com/bounswe/bounswe2025group5/issues/90)
+Learned about frontend development from youtube-[link1](https://www.youtube.com/watch?v=G6D9cBaLViA)-[link-2](https://www.youtube.com/watch?v=wIyHSOugGGw) and [freecodecamp](https://www.freecodecamp.org/news/how-to-set-up-a-front-end-development-project/)| 5 hours | [#103](https://github.com/bounswe/bounswe2025group5/issues/103) |
+update sidebar for diagrams | 10 mins | Done | 
+Implemented login page | 2 hours | [issue-104](https://github.com/bounswe/bounswe2025group5/issues/103), [pr](https://github.com/bounswe/bounswe2025group5/pull/199) |
+Implemented post cards, like button, save button and their functionalities. | 5 hours | [issue-143](https://github.com/bounswe/bounswe2025group5/issues/143), [issue-144](https://github.com/bounswe/bounswe2025group5/issues/144), [issue-146](https://github.com/bounswe/bounswe2025group5/issues/146), [pr](https://github.com/bounswe/bounswe2025group5/pull/199)
+Implemented feed page with limitations according to login status | 1.5 hours | [issue-138](https://github.com/bounswe/bounswe2025group5/issues/138),[pr](https://github.com/bounswe/bounswe2025group5/pull/199) |
+Implemented comment system | 2 hours | [issue-188](https://github.com/bounswe/bounswe2025group5/issues/188),[pr](https://github.com/bounswe/bounswe2025group5/pull/199) |
+Implemented post, update and delete features | 3 hours | [issue-197](https://github.com/bounswe/bounswe2025group5/issues/197),[pr](https://github.com/bounswe/bounswe2025group5/pull/199)| 
+Reviewed and helped @yukseleren while he is fixing cache handling for username | 20 mins | [issue-193](https://github.com/bounswe/bounswe2025group5/issues/193)
+Implemented challenge page with viewing, attending or leaving and viewing leaderboard using the leaderboard cards Ahmet Çağdaş implemented.| 4 hours | [issue-196](https://github.com/bounswe/bounswe2025group5/issues/196) ,[pr](https://github.com/bounswe/bounswe2025group5/pull/199)| 
+Implemented create and end challenge features reserved to admins. | 2 hours | [issue-245](https://github.com/bounswe/bounswe2025group5/issues/245) |,[pr](https://github.com/bounswe/bounswe2025group5/pull/199)
+Fixed the delayed reaction of like and save buttons and prevent api call conflicts with repetitive clicks | 1 hour | [issue-212](https://github.com/bounswe/bounswe2025group5/issues/212),[pr](https://github.com/bounswe/bounswe2025group5/pull/265) |
+Added spinner component to be used for loading information all around the app. | 1 hour | [issue-247](https://github.com/bounswe/bounswe2025group5/issues/247)
+Updated feed page for new decisions about bootstrap integration | 2 hours | [issue-259](https://github.com/bounswe/bounswe2025group5/issues/259) |
+Implemented an api function using an external api as sustainable energy to total energy consumption ratio from world bank | 2 hours | [issue-270](https://github.com/bounswe/bounswe2025group5/issues/270) |
+Implemented search bar for feed page for semantic search in a way that feed page shows the resulting posts and allowing to go back to feed. | 3 hours | [issue-272](https://github.com/bounswe/bounswe2025group5/issues/272), [pr](https://github.com/bounswe/bounswe2025group5/pull/282) |
+Implemented frontend for external api function | 1 hour | [issue-274](https://github.com/bounswe/bounswe2025group5/issues/274),[pr](https://github.com/bounswe/bounswe2025group5/pull/282) |
+Implemented badges for profile page | 1 hour | [issue-293](https://github.com/bounswe/bounswe2025group5/issues/293) | 
+Fix load more in feed | 1 hour| [pr](https://github.com/bounswe/bounswe2025group5/pull/303) |
 ## 3.3 Yüksel Eren Şen
 
 ### Member  
