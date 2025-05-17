@@ -631,7 +631,9 @@ Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 - [PR #224](https://github.com/bounswe/bounswe2025group5/pull/224) Functionally complete Waste Log/Goal page with proper input validation, edit/delete post page, Android UI improvements, unit test, view posts with images
 - [PR #248](https://github.com/bounswe/bounswe2025group5/pull/248) Photo upload option on edit/create post, graphical improvements on Waste Log/Goals page, add/edit profile photo, scrollable comments, proper API handling of manage posts page, more UI adjustments
 - [PR #258](https://github.com/bounswe/bounswe2025group5/pull/258) External API (Number trivia), comment bugfix, more unit tests
- 
+ - [PR #285](https://github.com/bounswe/bounswe2025group5/pull/285) margin fix
+ - [PR #286](https://github.com/bounswe/bounswe2025group5/pull/286) All mobile implementations (mobile-dev) 
+ - [PR #301](https://github.com/bounswe/bounswe2025group5/pull/301) configuration files of deployed APK 
 
 #### Reviewed / Merged by Me
 - [PR #191](https://github.com/bounswe/bounswe2025group5/pull/191) Implement challenges and leaderboard tab. 
