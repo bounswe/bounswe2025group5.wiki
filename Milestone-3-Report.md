@@ -37,7 +37,7 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
     *   [2.2 API Endpoints](#22-api-endpoints)
     *   [2.3 UI-UX](#23-ui-ux)
 *   [3. Individual Contributions](#3-individual-contributions)
-*   [4. Deliverables](#4-deliverables)
+*   [4. Tools Used ](#4-deliverables)
 
 # 1. Executive Summary
 
@@ -395,41 +395,10 @@ For a detailed log of weekly contributions and time spent, please see [here.](ht
 ### Unit Tests
 ### Additional Information (delete if none)
 
-# 4. Deliverables
-
-### Webpage Deliverables
-
-1- A home page: This is the what the user sees first when he/she enter the website. 
-
-2- Login page: This is page that enables registered users to enter as a registered user.
-
-3- Register page: This page lets unregistered users to register. There are some rules for passwords and e-mails.
-
-4- Main page: This page is like a glue, holding other pages together. It has various statistics and information from other pages.
-
-5- Feed page: This page contains all the posts made my the user and other registereed user. Unregistered users can also enter this page but they cannot give comment, like or report any post.
-
-6- Profile page: This page shows, badges, ranks in leaderboard , and waste reduction statistics of a registered user.
-
-7- Challenge page: This page has few challenges the user attent to. These challenges are uploaded by admins that are selected by the developers.
-
-8- Waste goal page: This page enables registered users to give waste reduction goals. These goals include : duration in days , due date, waste type , unit type and a progress showing how much of it has been achieved.
-
-9- Waste log page: This page enables registered users to enter what type of waste they reduced and how much. The units are predetermined.
 
 
+## 4 Tools Used
 
-
-### Frontend Plan 
-
-????????????????????????????????????????????
-
-## 4.1 Tools Used
-
-### Webpage Tools Used
-??????????????????????????????????????????????
-
-We used react js for our project. At the start of the project only Yüksel Eren knew react. So Ahmet Çağdaş and Abdurrahman needed to spend few days to learn react before implementing anything. ???????????????????????????????????????????????????????
 
 
 
