@@ -532,13 +532,15 @@ Backend Lead, Devops Engineer, DB Manager, Documenter.
 **For a detailed log of weekly contributions and time spent, please see [here](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1#cmpe352-contributions)**
 
 #### Backend Development
-- Designed and implemented core authentication endpoints (login/register) with secure credential handling
-- Designed and implemented profile feature of the users
-- Designed and implemented post feature (like-comment-save-create) of the application
-- Designed and implemented forum-semantic search feature of the application
-- Designed and implemented challenge-leaderboard feature of the application
-- Designed and implemented badge feature of the application
-- Designed and implemented waste goal-waste log feature of the application
+- Designed and implemented core authentication endpoints (login/register) with secure credential handling [here](https://github.com/bounswe/bounswe2025group5/pull/98)
+- Designed and implemented profile feature of the users [here-controller](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/controller/ProfileController.java)
+[here-service](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/service/ProfileService.java)
+- Designed and implemented post feature (like-comment-save-create) of the application [here-controller](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/controller/PostController.java) [here-service](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/service/PostService.java)
+
+- Designed and implemented forum-semantic search feature of the application [here-controller](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/controller/SearchController.java) [here-service-1](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/service/ForumSearchService.java) [here-service-2](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/service/WikidataLookUpService.java)
+- Designed and implemented challenge-leaderboard feature of the application [here-controller](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/controller/ChallengeController.java) [here-service](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/service/ChallengeService.java)
+- Designed and implemented waste goal  feature of the application [here-controller](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/controller/WasteGoalController.java) [here-service](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/service/WasteGoalService.java)
+- Designed and implemented waste log feature of the application [here-controller](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/controller/WasteLogController.java) [here-service](https://github.com/bounswe/bounswe2025group5/blob/main/backend/src/main/java/com/example/CMPE352/service/WasteLogService.java)
 
 #### Deployment & Infrastructure
 - Researched and deployed backend on DigitalOcean with Docker containers [here](https://github.com/bounswe/bounswe2025group5/issues/165)
