@@ -164,7 +164,8 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 - NF (not finished): is for requirements that we have not implemented in our release 3 different ways;
     - .1 : did not implement it after a customer meeting/communication.
     - .2 : we decided not to implement it.
-    - .3 : we have not finished implementing it yet / did not start yet.
+    - .3 : will be implemented in the next releases.
+
 
 | Requirement Number                     | Status |
 |----------------------------------------|--------|
@@ -198,11 +199,7 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | 1.1.4.6                                |Done    |
 | 1.1.4.7                                |Done    |
 | 1.1.4.8                                |Done    |
-| **1.1.5 Incentive and Reward Requirements** |        |
-- The gamification procces is reworked, so there is no point balance system implemented.
-- We have decided to continue with a badge earning sytem tracked by the overall historical data of the user tracked by the system.
-- The requirements in this section and 1.1.3.2, are marked as NF.2 because they are not implemented the way they are described as.
- 
+| **1.1.5 Incentive and Reward Requirements** |        | 
 | 1.1.5.1                                |NF.2    |
 | 1.1.5.2                                |NF.2    |
 | 1.1.5.3                                |NF.2    |
@@ -255,7 +252,10 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | **2.5 Eco-Requirements**               |        |
 | 2.5.1                                  |NF.3    |
 
-
+### Additional Notes
+- The gamification procces is reworked, so there is no point balance system implemented.
+- We have decided to continue with a badge earning sytem tracked by the overall historical data of the user tracked by the system.
+- The requirements in the relevant section (1.2.3.) and 1.1.3.2 are marked as NF.2 because they are not implemented the way they are described as.
 
 
 
