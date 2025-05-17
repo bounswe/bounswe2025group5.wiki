@@ -88,7 +88,7 @@ I was absent this week because it was my first week in Turkey and I had to work 
 ### Week 11: 24 April – 30 April
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
-
+| Comment modal implementation | Very Hard | 1 day | [PR 198](https://github.com/bounswe/bounswe2025group5/pull/198) |
 
 
 ### Week 12: 1 May - 7 May
