@@ -25,6 +25,10 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
     *   [1.1 Project Description](#11-project-description)
     *   [1.2 Project Status](#12-project-status)
         *   [1.2.1 Summary of Project Status](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#121-summary-of-project-status)
+            * [1.2.1.1 Status of the Applications](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#1211-status-of-the-apps)
+            * [1.2.1.2 Status of the DB](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#1212-status-of-the-db)
+            * [1.2.1.3 Status of the Releases](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#1213-status-of-the-releases)
+            * [1.2.1.4 Status of the Third Party APIs](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#1214-third-party-apis)
         *   [1.2.2. Status of Deliverables](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#122-status-of-deliverables)
     *   [1.3 Development Approach and Challenges](#13-development-approach-and-challenges)
     
