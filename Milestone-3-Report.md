@@ -1072,6 +1072,92 @@ My contributions also extended to project planning and documentation:
 
 
 
+## 3.9 [Yusuf Onur Öksüz](https://github.com/bounswe/bounswe2025group5/wiki/Yusuf-Onur-Öksüz)
+
+### Member  
+Yusuf Onur Öksüz, Group 5, Mobile Team (React Native/Expo, MySQL)
+
+### Responsibilities  
+Mobile Developer, Data Generator, Documenter.
+
+### Main Contributions 
+The outline of my work is: implementing needed features in our code, fixing minor bugs, adding new ui elements, rewising our mobile-dev code branch with the updates from the main branch to keep the current working branch new, finding bugs and reporting them to my team members, testing in different devices, preparing my team for the presentation, adding scenario tips, preparing the database for the presentation.
+
+#### Project Design, Presentation, Management and Documentation
+* Generated realistic **fake data** for project presentation:  
+  - 50+ real users with real biographies and 20+ users with profile photos
+  - 15+ forum realistic forum posts with relevant interactions
+  - 150+ waste goals for the users I've created  
+* Documented git commands in our wikipage
+* Documented use case diagram, sewuence diagram and reviewed my team members work on these diagrams.
+* Documented a meeting note for the weekly meeting. 
+* Reviewed and updated our status in the requirements for milestone 3 report.
+* Added mobile team's work flow and summary in the milestone report. 
+
+ 
+#### Mobile Development
+* Set up mobile workspace and necessary development branches.
+* Implemented the following pages, their functionalities, and testings.
+   - Saved Posts
+   - Badges
+   - Explore Page, Profile Page, Log in Page. 
+      - These are team efforts not a personal products.
+      - Implemented save, unsave, enhanced like, dislike features in these pages, implemented a pre-version of comments, implemented a pre-release version of wastelog and wastegoal pages.
+   - Reviewed @serdarbahar and @kerimkasar 's works and gave feedback on how to change things in their respective commits and pull requests. These can be found in their contribution pages.
+
+#### Feature Implementation  
+* Added unit tests for SaveLikeToggle.test.tsx using Jest & Testing-Library 
+* Contributed to backend endpoints for external APIs (link can be found below). Gave feedback on use of endpoints under the headline : Saved Posts.
+
+---
+
+### Significant Issues Regarding through the semester
+- [#16](https://github.com/bounswe/bounswe2025group5/issues/16) Creation of Templates
+- [#49](https://github.com/bounswe/bounswe2025group5/issues/49) Use Case Diagrams
+- [#76](https://github.com/bounswe/bounswe2025group5/issues/76) Class UML Diagrams
+- [#16](https://github.com/bounswe/bounswe2025group5/issues/82) Sequence Diagrams
+- [#231](https://github.com/bounswe/bounswe2025group5/issues/231) Mobile/Backend Variable passing
+- [#233](https://github.com/bounswe/bounswe2025group5/issues/233) Save/ Unsave Post feature and relevant page updates.
+- [#275](https://github.com/bounswe/bounswe2025group5/issues/275) External API
+- [#276](https://github.com/bounswe/bounswe2025group5/issues/276) Unit Test
+
+
+### Pull Requests 
+ 
+#### Created by Me
+- [PR #198](https://github.com/bounswe/bounswe2025group5/pull/198) Adding comment feature for the explore page.  
+- [PR #232](https://github.com/bounswe/bounswe2025group5/pull/232) Implementing user_id variable usage for mobile.
+- [PR #234](https://github.com/bounswe/bounswe2025group5/pull/234) Fixing a bug that happens when a page is refreshed.
+- [PR #246](https://github.com/bounswe/bounswe2025group5/pull/246) Adding save/unsave posts feature to the explore page. Adding saved posts page to the profile. Adding save unsave, and relevant data for the posts to the saved posts page.
+- [PR #277](https://github.com/bounswe/bounswe2025group5/pull/277) Adding unit test for the features like and save.
+- [PR #284](https://github.com/bounswe/bounswe2025group5/pull/284) Adding badges page for the profile. 
+- [PR #289](https://github.com/bounswe/bounswe2025group5/pull/289) Implementing external API from open-weather.
+- [PR #299](https://github.com/bounswe/bounswe2025group5/pull/299) Fixed a bug happening with the server IP's
+ 
+
+#### Reviewed / Merged by Me
+- [PR #286](https://github.com/bounswe/bounswe2025group5/pull/286) mobile team's multiple commits, several feature implementations that are tested . 
+- [PR #140](https://github.com/bounswe/bounswe2025group5/pull/140) First milestone total work merge.
+- [PR #285](https://github.com/bounswe/bounswe2025group5/pull/285) UI/UX enhancements.
+
+### Unit Tests  
+Unit tests for SaveLikeToggle.test.tsx  in `mobile/__tests__/` and were merged.
+The relevant PR is [here](https://github.com/bounswe/bounswe2025group5/pull/277) and the bug fix, feature change commits are done in the PR.
+
+### External API 
+* Researched suitable external APIs and selected the open-weather API for its simplicity and the new developer friendly implementation. 
+* Implemented a new backend route `/api/getCurrentWeather` by adding three Java files:  
+  - `CurrentWeatherController.java` to expose the endpoint  
+  - `CurrentWeatherService.java` to call the open weather API and handle fallbacks  
+  - `CurrentWeatherResponse.java` to model the returned JSON  
+* Implemented a safe API key usage to prevent potential miisuse by external users.
+* On the mobile side, extended `HomeScreen` so that immediately after fetching mounting/refreshing it calls `/api/getCurrentWeather` and returns the necessary fields such as humidity and current weather.  
+* Updated the UI in HomeScreen to show an emoji of the current weather, simple and attractive. 
+* Relevant PR's are below, they include all the commits or these changes:
+    - [External API Implementation PR](https://github.com/bounswe/bounswe2025group5/pull/289)
+
+
+
 
 
 ## 4 Tools Used
