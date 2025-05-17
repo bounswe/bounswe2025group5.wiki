@@ -2,7 +2,7 @@
 
 # Introduction
 
-This is the milestone report for our group project, **bounswe2025group5**. We are a group of dedicated students, committed to building **WasteLess**, a comprehensive platform designed to empower users to track, manage, and reduce their environmental footprint through features like waste logging, community challenges, and a supportive forum.
+This is the milestone report for our group project, **bounswe2025group5**. We are a group of dedicated students, committed to building **WasteLess**, a comprehensive platform designed to empower users to track, manage, and reduce their environmental footprint through features like waste logging, community challenges, and a supportive forum. The documentations for the different parts such as deployment, backend, dockerization etc are done at the wiki and the links to them are provided at the deliverables part of this report.
 
 Our team members that have contributed to the project:
 
