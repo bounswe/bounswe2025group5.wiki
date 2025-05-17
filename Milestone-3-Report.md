@@ -436,7 +436,11 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 
 
 ### Web Interface
--Provide key features with images and link to code
+![1](https://github.com/user-attachments/assets/b84c9bb0-8664-4bf4-a0fb-f612f9ae3a7f)
+- The first page when we open the website is the homepage. 
+There are Multiple slides in homespage.
+In the first slide we can either login , register or enter the feed as an unregistered user.
+
 
 # 3. Individual Contributions
 
