@@ -136,3 +136,10 @@ Feel free to reach out to me via the following:
 
 
 
+## Week 13
+| Task | Effort | Actual Time | Related Issue |
+|------|--------|-------------|---------------|
+|API Documentation | Normal| 1 hour |[document](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)|
+|Docker Documentation | Normal| 1 hour |[document](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)|
+|Deployment Night - Bug Fixes, Continuous Deployment | High| 6 hours |-|
+
