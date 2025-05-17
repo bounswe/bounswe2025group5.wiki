@@ -167,7 +167,7 @@ Here are the key challenges we encountered and development ideas we had in our j
         - Every new feature added such as: lile, save, comment, photo, editing posts, requires a better/new handlement for the page dependencies and other functions. So every new feature required us to re-do some page functions.
     - We had difficulties on sustaining page ui design consistency across devices, arranging margins, padders and other <view/> layouts took significantly more than we expected.
 6. Building with Expo Challenges: (We had no previous experience on deploying too. We had difficulties on nearly every step)
-    - We had an CORS-policy error when we changed the IP's for deployment, even though it is very easily fixable since this was our first encounter with such a problem, it took 5 hours to find a solution for it searching online, asking pears, scaning documentations on expo page.
+    - We had an CORS-policy error when we changed the IP's for deoployment, even though it is very easily fixable since this was our first encounter with such a problem, it took 5 hours to find a solution for it searching online, asking pears, scaning documentations on expo page.
     - Re-deploying after fixing a bug takes more than we envisioned (around 3 hours for 1 re-build since we used expo's free builder options).
     - We had to do an extended (both as time and depth) research on why our .apk had network errors, it was a result of expo android build properties and certifiation processes.
 
@@ -446,6 +446,19 @@ In the first slide we can either login , register or enter the feed as an unregi
 
 ![3](https://github.com/user-attachments/assets/1d60ea08-e0d9-45b2-8feb-b38566cde76b)
 - The third slide of homepage shows how much plastic,paper,metal,glass and organic waste is produced  each year. This lets people see how much of an impact we can have on our planet.
+
+![4](https://github.com/user-attachments/assets/19299458-2998-40cb-8878-b68b1f5958f7)
+- The forth slide of homepage shows the percentage of renewable energies in energy production in the world,EU and Turkey. Note the there is an trend towards increase as years pass.
+
+![5](https://github.com/user-attachments/assets/92aec70d-de5e-49f4-af36-b44b525c9da3)
+- The fifth slide of homepage shows how much forest we lost in 2022 to highlight the importance of waste reduction.
+
+![6](https://github.com/user-attachments/assets/14690936-7eee-4749-ba02-38ee523ecdbe)
+- The first slide of main page allows us to go to register or login page. In register page you can register with a username, password and e-mail. You must also accept the KVKK to register.  After registering you can enter via login page with your e-mail or username and password.
+
+![7](https://github.com/user-attachments/assets/4decaa95-081b-4204-8c27-ffc9dadf6070)
+- After logging in, you are redirected to mainpage. Here you can use the top bar to navigate and visit goal pgae, challenge page, the feed or your profile. You also log out. In the left side mainpage shows some of the posts in feed without the user needing to visit the feed. In the left side some of the challenges are shown from challenge page. User can join these challenges inside mainpage.
+
 
 # 3. Individual Contributions
 
