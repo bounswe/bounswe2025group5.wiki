@@ -138,9 +138,7 @@
 | PR review |  Low | 20 minutes |[PR #251](https://github.com/bounswe/bounswe2025group5/pull/251)|
 | bug: Home page buttons below the screen |  Low | 1 hours |[#283](https://github.com/bounswe/bounswe2025group5/issues/283)|
 | mobile/deployment |  Very High | 5 hours |[#226](https://github.com/bounswe/bounswe2025group5/issues/226)|
-
-
-
+| mobile/ create UI/UX documentation |  Medium | 2 hours |[#306](https://github.com/bounswe/bounswe2025group5/issues/306)|
 
 *** Description and the implementation steps of the external API can be found in the corresponding row's commit cell.     
 ** Due to an environment configuration bug, several of my commits on the mobile-kerim branch weren’t attributed to my account, can be viewed [here](https://github.com/bounswe/bounswe2025group5/commits/mobile-kerim/?since=2025-04-21&until=2025-04-21)
