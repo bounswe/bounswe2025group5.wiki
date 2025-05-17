@@ -67,9 +67,12 @@ Administrative controls for managing community challenges were developed, provid
     - 600+ waste log
     - 300+ waste goal
     -  5+ challenge and leaderboard
-
+- **Status of the Releases**
+     - [1.24.9](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.9) - First release with the deployment
+     - [1.24.10](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.10) -Feed page for load more fix
+     - [1.24.11](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.11) -Mobile apk configuration files
 - **Third Party APIs**
-    - Semantic search: [wikidata]()
+    - Semantic search: [wikidata](https://www.wikidata.org)
     - Motivational Quote: [zen-quotes](https://zenquotes.io/api/random)
     - Air Quality : [geocoding-api](https://open-meteo.com/en/docs/geocoding-api)
     - Number Service for User count [numbers-api](http://numbersapi.com)
