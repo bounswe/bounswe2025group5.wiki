@@ -1143,7 +1143,7 @@ The outline of my work is: implementing needed features in our code, fixing mino
 
 ---
 
-### Significant Issues Regarding through the semester
+### Significant issues through the semester
 - [#16](https://github.com/bounswe/bounswe2025group5/issues/16) Creation of Templates
 - [#49](https://github.com/bounswe/bounswe2025group5/issues/49) Use Case Diagrams
 - [#76](https://github.com/bounswe/bounswe2025group5/issues/76) Class UML Diagrams
