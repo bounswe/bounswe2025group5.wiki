@@ -34,10 +34,8 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
     
 *   [2. Implementation Details](2#-implementation-details)
     *   [2.1 Status of Requirements](#21-status-of-requirements)
-    *   [2.2 API Endpoints](#22-api-endpoints)
-    *   [2.3 UI-UX](#23-ui-ux)
 *   [3. Individual Contributions](#3-individual-contributions)
-*   [4. Tools Used ](#4-deliverables)
+*   [4. Tools Used ](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#4-tools-used)
 
 # 1. Executive Summary
 
@@ -250,19 +248,9 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 | **2.5 Eco-Requirements**               |        |
 | 2.5.1                                  |        |
 
-## 2.2 API Endpoints
-Documentation can be found here. Link to API?
-Some example API endpoints are listed below:
 
-### User Registration etc.
-Endpoint: ??
-Base URL: ??
-Description: Registers a new user with the system.
-Required Body Content:
-Request Example:
-Response Example:
 
-## 2.3 UI-UX
+## 2.2 UI-UX
 ### Code Repository Links
 ### Mobile Interface
 - Provide key features with images and link to code
