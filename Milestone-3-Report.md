@@ -701,6 +701,37 @@ Researched and implemented integration with Wikidata's public APIs to enable ent
 
 The implementation provides integration with Wikidata's knowledge graph while handling edge cases and timeouts appropriately.
 
+## 3.6 [Osman Yusuf Tosun](https://github.com/bounswe/bounswe2025group5/wiki/Osman-Yusuf-Tosun)  
+
+### Member  
+Osman Yusuf Tosun, Group 5, Backend Team  
+
+### Responsibilities  
+Backend Developer, SQL Query Developer, API Endpoint Creator.  
+
+### Main Contributions  
+**For a detailed log of weekly contributions and time spent, please see [here](https://github.com/bounswe/bounswe2025group5/wiki/Osman-Yusuf-Tosun)**  
+
+#### Issues  
+
+##### Code-Related Significant Issues  
+| Issue Explanation                         | Issue Link                          |
+|-------------------------------------------|------------------------------------|
+| Filling the roadmap of the project        | [#294](https://github.com/bounswe/bounswe2025group5/issues/294)   |
+| Fill the data tables                      | [#288](https://github.com/bounswe/bounswe2025group5/issues/288)   |
+| Create the endpoints for the like and comment features | [#128](https://github.com/bounswe/bounswe2025group5/issues/128) |
+| Create post-related SQL queries           | [#96](https://github.com/bounswe/bounswe2025group5/issues/96)    |
+
+---
+
+### Pull Requests  
+#### Created by Me  
+| PR Explanation                                      | PR Link                             |
+|-----------------------------------------------------|------------------------------------|
+| Like for posts and comment endpoints are added      | [#152](https://github.com/bounswe/bounswe2025group5/pull/152)   |
+| The response for the forum page is added            | [#111](https://github.com/bounswe/bounswe2025group5/pull/111)   |
+
+---
 
 
 
