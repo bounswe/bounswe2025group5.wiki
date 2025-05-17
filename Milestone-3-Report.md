@@ -476,30 +476,30 @@ Yüksel Eren Şen, Group 5, Frontend (React).
 
 ### Responsibilities  
 Group Communicator, Frontend Developer, Documenter.
-
-## 3.4 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) DRAFTTTTTTT
+## 3.4 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) 
 
 ### Member  
 Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
 
 ### Responsibilities  
-Group Communicator, Mobile Developer, Documenter.
+Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 
 ### Main Contributions  
+
 #### Mobile Development  
+
 * Set up the mobile workspace, emulator configuration and a dedicated development branch: [#116](https://github.com/bounswe/bounswe2025group5/issues/116) & [#218](https://github.com/bounswe/bounswe2025group5/issues/218).  
 * Implemented the authentication flow (basic login & register) and refactored it after Mobile Meeting 3: [#115](https://github.com/bounswe/bounswe2025group5/issues/115), [#125](https://github.com/bounswe/bounswe2025group5/issues/125).  
 * Delivered a dynamic Home page featuring live user count and trending posts — merged in [PR #190](https://github.com/bounswe/bounswe2025group5/pull/190) (issue [#174](https://github.com/bounswe/bounswe2025group5/issues/174)).  
-* Implemented semantic search with deep-link navigation — merged in [PR #190](https://github.com/bounswe/bounswe2025group5/pull/190) (issue [#175](https://github.com/bounswe/bounswe2025group5/issues/175)).  
-* Built the end-to-end Waste Goal/Waste Log module with progress visualisation, emulator-safe layout and continuous UI upgrades: [#220](https://github.com/bounswe/bounswe2025group5/issues/220), [#242](https://github.com/bounswe/bounswe2025group5/issues/242).  
+* Implemented semantic search with deep-link navigation, merged in [PR #190](https://github.com/bounswe/bounswe2025group5/pull/190) (issue [#175](https://github.com/bounswe/bounswe2025group5/issues/175)).  
+* Built the end-to-end Waste Goal/Waste Log page with progress visualisation, emulator-safe layout and continuous UI upgrades: [#220](https://github.com/bounswe/bounswe2025group5/issues/220), [#242](https://github.com/bounswe/bounswe2025group5/issues/242).  
 * Added post management tools: edit & delete posts ([#225](https://github.com/bounswe/bounswe2025group5/issues/225)), image upload in post composer ([#227](https://github.com/bounswe/bounswe2025group5/issues/227)) and profile-photo upload/view ([#243](https://github.com/bounswe/bounswe2025group5/issues/243)).  
-* Integrated the saved-posts API endpoint on mobile: [#173](https://github.com/bounswe/bounswe2025group5/issues/173).  
+* Integrated the saved-posts API endpoint on backend side: [#173](https://github.com/bounswe/bounswe2025group5/issues/173).  
 * Fixed critical runtime issues: CORS policy during local testing [#171](https://github.com/bounswe/bounswe2025group5/issues/171) and non-scrollable comments list [#252](https://github.com/bounswe/bounswe2025group5/issues/252)).  
 * Integrated a global environmental-data API from backend to mobile dashboard widget: [#257](https://github.com/bounswe/bounswe2025group5/issues/257).  
-
-#### Feature Implementation  
 * Added unit tests for HomeScreen.test.tsx and PostItem.test.tsx using Jest & Testing-Library: [#217](https://github.com/bounswe/bounswe2025group5/issues/217).  
 * Contributed to backend endpoints (saved posts, external API wrapper) and ensured Expo-web compatibility for new routes.  
+
 
 #### Project Management & Documentation  
 * Authored the initial communication plan and personal wiki template: [#7](https://github.com/bounswe/bounswe2025group5/issues/7) & [#8](https://github.com/bounswe/bounswe2025group5/issues/8).  
@@ -507,8 +507,7 @@ Group Communicator, Mobile Developer, Documenter.
 * Re-organised the wiki sidebar, refreshed the home page and opened dedicated mobile-documentation sections: [#110](https://github.com/bounswe/bounswe2025group5/issues/110), [#129](https://github.com/bounswe/bounswe2025group5/issues/129), [#130](https://github.com/bounswe/bounswe2025group5/issues/130)).  
 * Drafted and iterated on UML artefacts – use-case, class and sequence diagrams: [#56](https://github.com/bounswe/bounswe2025group5/issues/56), [#67](https://github.com/bounswe/bounswe2025group5/issues/67), [#81](https://github.com/bounswe/bounswe2025group5/issues/81)).  
 * Expanded and reviewed requirements, glossary and user scenarios: [#40](https://github.com/bounswe/bounswe2025group5/issues/40), [#51](https://github.com/bounswe/bounswe2025group5/issues/51), [#61](https://github.com/bounswe/bounswe2025group5/issues/61)).  
-* Compiled and uploaded the Milestone 2 report and artefacts: [#159](https://github.com/bounswe/bounswe2025group5/issues/159)).  
-
+* Compiled and uploaded the Milestone 2&3 report and artefacts: [#159](https://github.com/bounswe/bounswe2025group5/issues/159) [#306](https://github.com/bounswe/bounswe2025group5/issues/306)).  
 ---
 
 ### Code-Related Significant Issues  
@@ -565,6 +564,8 @@ Unit tests for HomeScreen.test.tsx and PostItem.test.tsx are in `mobile/__tests_
 * All changes committed in [25c6333 on mobile-kerim branch](https://github.com/bounswe/bounswe2025group5/commit/25c6333) and documented in [issue #257](https://github.com/bounswe/bounswe2025group5/issues/257): backend service, controller, response model and mobile integration complete.  
 
 For a detailed log of weekly contributions and time spent, please see [here.](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar)
+
+
 
 ## 3.5 [Cengiz Bilal Sarı](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1) 
 
