@@ -57,12 +57,12 @@ I was absent this week because it was my first week in Turkey and I had to work 
 
 ### Week 6: 20 March – 26 March
 | Task | Effort | Actual Time | Related Issue |
-|Use Case Diagram | Medium | 1 hour |[49](https://github.com/bounswe/bounswe2025group5/issues/49)|
+| Use Case Diagram | Medium | 1 hour | [49](https://github.com/bounswe/bounswe2025group5/issues/49) |
 
 
 ### Week 7: 27 March – 2 April
 | Task | Effort | Actual Time | Related Issue |
-|Class UML Diagrams | Medium |2 Hours|[76](https://github.com/bounswe/bounswe2025group5/issues/76)|
+| Class UML Diagrams | Medium | 2 Hours | [76](https://github.com/bounswe/bounswe2025group5/issues/76) |
 
 
 - First half of the holiday week
@@ -95,9 +95,11 @@ I was absent this week because it was my first week in Turkey and I had to work 
 
 ### Week 13: 8 May - 14 May
 | Task | Effort | Actual Time | Related Issue/PR |
-|Milestone Report|Medium|2 hours|[305](https://github.com/bounswe/bounswe2025group5/issues/305)|
-|Milestone Report|Medium|2 hours|[305](https://github.com/bounswe/bounswe2025group5/issues/305)|
-|Milestone Report|Medium|2 hours|[305](https://github.com/bounswe/bounswe2025group5/issues/305)|
+| Milestone Report | Medium | 2 hours | [305](https://github.com/bounswe/bounswe2025group5/issues/305) |
+| Unit Tests for like/save | Medium | 2 hours | [276](https://github.com/bounswe/bounswe2025group5/issues/276) [PR 277](https://github.com/bounswe/bounswe2025group5/pull/277) |
+| Badges Page | Medium | 1 hour | [PR 284](https://github.com/bounswe/bounswe2025group5/pull/284 |
+| External API | Medium | 2 hours | [275](https://github.com/bounswe/bounswe2025group5/issues/275) [PR 289](https://github.com/bounswe/bounswe2025group5/pull/289) |
+
 
 
 
