@@ -70,6 +70,9 @@ Name/Bio | Contributions
   - [Meeting 13 - (22.04.2025)          ](Meeting-13-of-352)
   - [Meeting 14 - (28.04.2025)          ](Meeting-14-of-352)
   - [Meeting 15 - (03.05.2025)          ](Meeting-15-of-352)
+  - [Meeting 16 - (05.05.2025)          ](Meeting-16-of-352)
+  - [Meeting 17 - (09.05.2025)          ](Meeting-17-of-352)
+  - [Meeting 18 - (11.05.2025)          ](Meeting-18-of-352)
 
 ## 📋 Team Meeting Notes
 <details>
@@ -107,8 +110,6 @@ Name/Bio | Contributions
 - [Backend Documentation          ](Backend-Documentation)
 - [Frontend Documentation          ](Frontend-Documentation)
 - [Mobile Documentation          ](Mobile-Documentation)
-
-
 
 
 ##  Project
