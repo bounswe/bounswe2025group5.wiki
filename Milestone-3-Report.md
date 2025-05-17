@@ -526,7 +526,7 @@ Added two scenarios and one of them is in final page with mockups as [Scenario-3
 Took and finalize notes of [meeting-5](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-5-of-352) | 1 hour | [issue-46](https://github.com/bounswe/bounswe2025group5/issues/46)
 Attended to customer meeting and updated requirements according to meeting notes. Here are my changes "1.1.1.1 is modified; 1.1.4.5, 1.1.4.3, 1.1.4.4, 1.2.5.3, 2.3.2 and 2.34 are new; 2.3.2(old) is removed, fixed some enumarations"| 2 hours | [issue-47](https://github.com/bounswe/bounswe2025group5/issues/47)
 Updated glossary with following additions: Moderator, Report, Tagging, Semantic Search, Batch Data Entry, KVKK | 40 mins | [issue-59](https://github.com/bounswe/bounswe2025group5/issues/59)
-Added a use case diagram draft as [draft-4](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagramsDraft#:~:text=by%20UML%20code)-,Draft%204,-by%20Abdurrahman%20Arslan). | 2 hours | [issue-48](https://github.com/bounswe/bounswe2025group5/issues/48)
+Added a use case diagram draft as [draft-4](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagramsDraft). | 2 hours | [issue-48](https://github.com/bounswe/bounswe2025group5/issues/48)
 Reviewed user scenario of Ahmet Çağdaş | 10mins | [issue-63](https://github.com/bounswe/bounswe2025group5/issues/63)
 Reviewed class uml diagram with @yukseleren | 30 mins | [issue-76](https://github.com/bounswe/bounswe2025group5/issues/76)
 Created a class uml diagram draft as [draft-8](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLdiagramdraft#draft-8-by-abd%C3%BClkerim-kasar-and-abdurrahman-arslan) | 2 hours | [issue-77](https://github.com/bounswe/bounswe2025group5/issues/77)
