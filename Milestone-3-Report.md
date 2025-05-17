@@ -262,7 +262,114 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 ## 2.2 UI-UX
 ### Code Repository Links
 ### Mobile Interface
-<table> <tr> <td><img src="https://github.com/user-attachments/assets/d9a4985b-b962-4424-8de6-280a9ca1db98" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/a3728b9b-9400-4d8c-8e48-cc61a4b8861a" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/448f17ad-e6a4-4cb1-be23-5c56bd020e67" width="300"/></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table> <table> <tr> <td><img src="https://github.com/user-attachments/assets/ed1b7cde-4bd7-45bd-a4ba-05d36493efe4" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/87146baf-4d2f-4579-bfe7-3b11c12051f9" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/8ac3cfc9-d079-4cf5-b2bc-9c3394548c5a" width="300"/></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table> <table> <tr> <td><img src="https://github.com/user-attachments/assets/9378dfd0-5838-403b-aa6f-81dc9ed701cb" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/a9793b65-c4b6-451a-8d86-467a53db054b" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/b6baa351-812f-4e0f-ace9-397a8c59ecbe" width="300"/></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table> <table> <tr> <td><img src="https://github.com/user-attachments/assets/17cf7238-95d7-48ee-89f5-07a7cc3a5258" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/0388efcf-172e-47a0-9264-9defc26d05c9" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/78a1470c-bed5-44f4-9a4c-5e0ce44ccbbc" width="300"/></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table> <table> <tr> <td><img src="https://github.com/user-attachments/assets/17313563-d9e7-440d-b37d-0123d31b8bcb" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/b44d0778-ef76-43b4-9c84-16bee6787870" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/c0495670-a7bf-4e47-a8a5-2a9f4d3305b6" width="300"/></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table> <table> <tr> <td><img src="https://github.com/user-attachments/assets/7d774c81-3731-4537-8fd3-79d36e27f290" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/c75bc82e-0381-4416-8769-d04e3ee67e60" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/2515ccaa-33dd-4c5c-9d8c-e9780dbfa0d5" width="300"/></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table> <table> <tr> <td><img src="https://github.com/user-attachments/assets/4e0b7ce7-ada5-4694-8ec9-b6cd867c9803" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/5895a30a-c00b-47a4-a8fc-2cc932fa6c14" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/57b1f137-8057-4db0-86fd-9c81cc246d7b" width="300"/></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table> <table> <tr> <td><img src="https://github.com/user-attachments/assets/52e5773e-737b-4924-9b4a-8e03f0728646" width="300"/></td> <td><img src="https://github.com/user-attachments/assets/559bb92a-2386-442d-abb4-dcbb211846e4" width="300"/></td> <td></td> </tr> <tr> <td></td><td></td><td></td> </tr> </table>
+
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/57b1f137-8057-4db0-86fd-9c81cc246d7b" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/52e5773e-737b-4924-9b4a-8e03f0728646" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/559bb92a-2386-442d-abb4-dcbb211846e4" width="300"/></td>   
+    <td><img src="https://github.com/user-attachments/assets/d9a4985b-b962-4424-8de6-280a9ca1db98" width="300"/></td>
+  </tr>
+  <tr>
+    <td>1. Welcome page  </td>
+    <td>2. Explore (Forum) page  </td>
+    <td>3. Login Required warning</td>
+    <td>4. Register page  </td>
+  </tr>
+</table>
+
+- There are navigators to the Login page, Register page, and Continuing to Forum Without Logging In. Also external APIs such as "Trivia with the number of total users", "Air quality report", and "Weather widget".    
+- A first-time user can directly start viewing the forum page and explore the content about waste reduction and environmental topics.     
+- In order to save (or like and comment on) posts, a user needs to log in first.    
+- By clicking on the "Go to Login" button on top of the Guest Forum page, the user can create an account with secure credentials or log in.     
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/a3728b9b-9400-4d8c-8e48-cc61a4b8861a" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/ecb28a71-a6f2-4315-8747-a03a83919699" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/4e0b7ce7-ada5-4694-8ec9-b6cd867c9803" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/5895a30a-c00b-47a4-a8fc-2cc932fa6c14" width="300"/></td>
+  </tr>
+  <tr>
+    <td>5. Explore page & navigation bar</td>
+    <td>6. Light mode </td>
+    <td>7. Comment on post</td>
+    <td>8. Edit & delete comments</td>
+  </tr>
+</table>
+
+- Logged-in users can enjoy the full capabilities of the feed page by liking, saving, and commenting on posts.   
+- The mobile app also fully supports both light and dark modes across all pages.      
+- It is also possible to edit and delete a comment. 
+
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/448f17ad-e6a4-4cb1-be23-5c56bd020e67" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/a9793b65-c4b6-451a-8d86-467a53db054b" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/8ac3cfc9-d079-4cf5-b2bc-9c3394548c5a" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/9378dfd0-5838-403b-aa6f-81dc9ed701cb" width="300"/></td>
+  </tr>
+  <tr>
+    <td>9. Semantic-based search posts</td>
+    <td>10. Goals page</td>
+    <td>11. Challenges page</td>
+    <td>12. Leaderboard of the challenges</td>
+  </tr>
+</table>
+
+-  By using Wikidata's external API, a user can search for a specific word semantically, in the example above the word "Trash" has been searched and related posts are shown.   
+- A user can switch the Goals page from the navigation bar at the bottom. On this page, it is possible to create new waste reduction goal entries, edit and delete them, add a waste log associated with that waste type, and visually track the Waste Log with a colorful progression bar.   
+- On the challenges page, a user can view and filter challenges. After a specific challenge has been clicked, a user can attend/leave that challenge and view the leaderboard associated with it.   
+- Administrators are able to create a challenge by assigning a deadline, waste type, and a base point. Initially, everyone has that base point, (in the example above the user @kerim.kasar just attended the challenge so he has 100 base points). The more waste log entries a user logs, the more points they lose and end up being demoted from the upper places in the leaderboard.
+
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/17313563-d9e7-440d-b37d-0123d31b8bcb" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/b44d0778-ef76-43b4-9c84-16bee6787870" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/0388efcf-172e-47a0-9264-9defc26d05c9" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/c0495670-a7bf-4e47-a8a5-2a9f4d3305b6" width="300"/></td>
+  </tr>
+  <tr>
+    <td>13.</td>
+    <td>14.</td>
+    <td>15.</td>
+    <td>16.</td>
+  </tr>
+</table>
+
+
+<table>
+
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/c75bc82e-0381-4416-8769-d04e3ee67e60" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/2515ccaa-33dd-4c5c-9d8c-e9780dbfa0d5" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/7d774c81-3731-4537-8fd3-79d36e27f290" width="300"/></td>
+  </tr>
+  <tr>
+    <td>17.</td>
+    <td>18.</td>
+    <td>19.</td>
+  </tr>
+  
+
+</table>
+
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/17cf7238-95d7-48ee-89f5-07a7cc3a5258" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/ed1b7cde-4bd7-45bd-a4ba-05d36493efe4" width="300"/></td>
+    <td><img src="https://github.com/user-attachments/assets/78a1470c-bed5-44f4-9a4c-5e0ce44ccbbc" width="300"/></td>
+  </tr>
+  <tr>
+    <td>20.</td>
+    <td>21.</td>
+    <td>22.</td>
+  </tr>
+</table>
 ### Web Interface
 -Provide key features with images and link to code
 
