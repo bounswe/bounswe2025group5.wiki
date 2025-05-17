@@ -49,7 +49,7 @@ Name/Bio | Contributions
 [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)|
 [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)| [💡 Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Cengiz-Bilal-Sar%C4%B1#cmpe352-contributions)
 [Yüksel Eren Şen](Yüksel-Eren-Şen)|
-[Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)|
+[Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)| [💡 Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Ahmet-Ege-Tanr%C4%B1verdi)|
 [Osman Yusuf Tosun](Osman-Yusuf-Tosun)|
 
 
