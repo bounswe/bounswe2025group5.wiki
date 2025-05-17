@@ -441,6 +441,11 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 There are Multiple slides in homespage.
 In the first slide we can either login , register or enter the feed as an unregistered user.
 
+![2](https://github.com/user-attachments/assets/22f99cdc-c664-41a2-9eaa-5e1a33dd51e8)
+- The second slide of homepage shows how many user we have.
+
+![3](https://github.com/user-attachments/assets/1d60ea08-e0d9-45b2-8feb-b38566cde76b)
+- The third slide of homepage shows how much plastic,paper,metal,glass and organic waste is produced  each year. This lets people see how much of an impact we can have on our planet.
 
 # 3. Individual Contributions
 
