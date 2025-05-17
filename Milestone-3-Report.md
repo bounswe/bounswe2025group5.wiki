@@ -512,10 +512,66 @@ Frontend Developer, Documenter.
 ## 3.3 Yüksel Eren Şen
 
 ### Member  
-Yüksel Eren Şen, Group 5, Frontend (React).
+Yüksel Eren Şen, Group 5, Frontend Team (React).
 
 ### Responsibilities  
-Group Communicator, Frontend Developer, Documenter.
+Frontend Lead, Documenter.
+
+### Main Contributions  
+#### Web Development  
+* Set up the figma pages and showed members how to use figma : [issue](https://github.com/bounswe/bounswe2025group5/issues/100)
+* Explained and showed how react, javascript and related components work to my teammates
+* Arranged the flow of pages in frontend : [issue](https://github.com/bounswe/bounswe2025group5/issues/102)
+* Created carousel element in homePage with login register and feed buttons. Added some motivatonal carousel items after first page. [issue](https://github.com/bounswe/bounswe2025group5/issues/256)
+* Added some effects to the numbers we show in homepage.
+* Implemented the cache handling for caching username and isAdmin properties.
+* Added navigation between pages
+* Showed how to pass variables to children elements to teammates for component handling and implemented it for url, isLoggedIn, username variables for app.js. Then used this technique if needed between children.
+* Implemented main page where we show some posts and challenges. Used bootstrap carousel and cards. Edited PostCard accordingly. [issue](https://github.com/bounswe/bounswe2025group5/issues/262)
+* Implemented profile page showing biography, username and user photo. [issue](https://github.com/bounswe/bounswe2025group5/issues/192)
+* Added edit profile logic to profile page. [issue1](https://github.com/bounswe/bounswe2025group5/issues/192) , [issue2](https://github.com/bounswe/bounswe2025group5/issues/209)
+Added saved posts and posts by user to profile page. Implemented a button to switch between them. [issue](https://github.com/bounswe/bounswe2025group5/issues/263)
+* Reimplemented the goals page. Since the initial implementation of goals page was not fit to our design parameters and didnt include some features (adding log, showing progress bar, showing duration and amount) I reimplemented it from scratch. [issue](https://github.com/bounswe/bounswe2025group5/issues/296)
+* Implemented goalcard. [issue](https://github.com/bounswe/bounswe2025group5/issues/296)
+* Implemented the navigation bar. Added logout button as a side component which is also implemented by me. [issue1](https://github.com/bounswe/bounswe2025group5/issues/145) , [issue2](https://github.com/bounswe/bounswe2025group5/issues/150)
+* Solved issue of navbar scrolling and background image zooming. [issue](https://github.com/bounswe/bounswe2025group5/issues/249)
+* Edited login page according to our new approach with bootstrap, created a new css field for it. [issue](https://github.com/bounswe/bounswe2025group5/issues/254?issue=bounswe%7Cbounswe2025group5%7C260)
+* Finalized registration page with some new functionalities. [issue](https://github.com/bounswe/bounswe2025group5/issues/254?issue=bounswe%7Cbounswe2025group5%7C261)
+* Edited registration page with our new approach with bootstrap. [issue](https://github.com/bounswe/bounswe2025group5/issues/254?issue=bounswe%7Cbounswe2025group5%7C261)
+* Edited challenges page with our new approach with bootstrap, created a new css field for it.
+* Implemented challenge card according to new bootstrap approach and added edit and leaderboard buttons to it.
+* Implemented leaderboard modal.
+* Reviewed all the pages and solved bugs that are generated because of bootstrap import. [issue](https://github.com/bounswe/bounswe2025group5/issues/254)
+
+#### Project Management & Documentation  
+* Managed the meetings of frontend
+* Arrenged the division of labor for frontend throughout the implementation
+* Wrote the create ui/ux documentation slides
+* Guided mobile team in the beginning of their implementation for 2 weeks showed them some basic implementations and how react native works. Implemented a basic login logic.
+
+
+
+
+### Pull Requests 
+
+- [PR1](https://github.com/bounswe/bounswe2025group5/pull/137) : I created an endpoint for backend to give the total users registered to system currently.
+- [PR2](https://github.com/bounswe/bounswe2025group5/pull/199) : The initial implementation of most of the pages for frontend. I implemented Logout, homepage, mainpage, profile page, navbar, goalcard in this pr. But the main work for me was to fix the bugs in all of the frontend and lead the implementation for frontend team. 
+- [PR3](https://github.com/bounswe/bounswe2025group5/pull/206) : I arranged the frontend requests according to deployed url
+- [PR4](https://github.com/bounswe/bounswe2025group5/pull/265) : After using bootstrap for both implementation and design, all the pages except waste goal page are changed. Added new functionalities of milestone 3.
+- [PR5](https://github.com/bounswe/bounswe2025group5/pull/282) : Added final implementations for frontend. I reviewed all the pages again, fixed bugs, added waste goal page and components, added external api handling to both frontend and backend, added progress bar and goaldcard edit functionality
+- [PR6](https://github.com/bounswe/bounswe2025group5/pull/297) : Added saved posts in profile page. Fixed bugs
+
+
+### External API 
+* Researched suitable external APIs and selected the total forest area api for world. The reason for that was it was closely related to wasting and I wanted to show that in homepage how much forest we lost in a year with api call.
+* Implemented a new backend route `/forestReduction` by adding three Java files:  
+  - `HomePageController.java` edited this file to include endpoint  
+  - `ForestStatsService.java` to call the forest area api and calculate the forest reduced in a year  
+  - `ForestResponse.java` to model the returned JSON  
+* On the frontend side, extended `HomePage` so that immediately after fetching `usersCount` it calls `/api/number/{usersCount}` and saves the returned forest area number.  
+* Added a carousel to show forest area reduced in 2022(latest year api returns)  
+* All changes committed in [PR Commits](https://github.com/bounswe/bounswe2025group5/pull/282/commits)
+
 ## 3.4 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) 
 
 ### Member  
