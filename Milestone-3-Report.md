@@ -759,6 +759,7 @@ Backend Developer, PR Reviewer & Tester
 - [#83](https://github.com/bounswe/bounswe2025group5/issues/83): Added **Sequence Diagrams** to visualize backend logic.  
 - [#89](https://github.com/bounswe/bounswe2025group5/issues/89): Updated and finalized **Class Diagram** after team meeting #10 based on collective feedback.  
 - [#215](https://github.com/bounswe/bounswe2025group5/issues/215): Conducted research and curated a list of **suitable external APIs** for project features like motivation, sustainability, and product recommendations.
+- [#253](https://github.com/bounswe/bounswe2025group5/issues/253): Prepared the 3rd Milestone Report with the other team members. Assisted in creating Executive Summary, and general structure of the document. 
 
 ### Code-Related Issues  
 - [#107](https://github.com/bounswe/bounswe2025group5/issues/107): Core implementation for Waste Goal and Waste Log services, repositories, controllers, and DTOs.  
@@ -803,7 +804,7 @@ Implemented a `GET` endpoint for motivational quotes:
   "author": "mertblc"
 }
 The response is fetched from ZenQuotes API and passed through MotivationService before returning to the frontend.
----
+
 
 ## Name Surname
 ### Responsibilities
