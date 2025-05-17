@@ -809,14 +809,6 @@ Implemented a `GET` endpoint for motivational quotes:
 The response is fetched from ZenQuotes API and passed through MotivationService before returning to the frontend.
 
 
-## Name Surname
-### Responsibilities
-### Main Contributions
-### Pull Requests
-#### Own PR's
-#### Reviews
-### Unit Tests
-### Additional Information (delete if none)
 
 
 
