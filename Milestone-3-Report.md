@@ -105,7 +105,7 @@ Administrative controls for managing community challenges were developed, provid
 | Unit Tests                 |   Done     | [backend](https://github.com/bounswe/bounswe2025group5/tree/main/backend/src/test/java/com/example/CMPE352/service)  [mobile](https://github.com/bounswe/bounswe2025group5/tree/mobile-dev/mobile/app/(tabs)/__tests__)          |
 | Dockerization              |    Done    | [link](https://github.com/bounswe/bounswe2025group5/wiki/Docker-Documentation)   |
 | API Documentation          | Done       |  [link](https://github.com/bounswe/bounswe2025group5/wiki/API-Endpoints-Documentation)           |
-| UI/UX Documentation        |        |              |
+| UI/UX Documentation        | Done       |              |
 |Postman Collection |  Done    |  [collection-link](https://www.postman.com/cmpe352-backend/workspace/zero-waste)|
 | APK of the mobile app |  Done    |  [link](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0)|
 
