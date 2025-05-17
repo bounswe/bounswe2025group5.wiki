@@ -412,14 +412,32 @@ For a detailed log of weekly contributions and time spent, please see [here.](ht
 
 9- Waste log page: This page enables registered users to enter what type of waste they reduced and how much. The units are predetermined.
 
+
 ## 4.1 Communication Plan
-communication plan guided us through this milestone bla bla. can be found here bla.
+
+We defined our communication plan in the first week by outlining channels, meeting schedules, and roles—and followed it without exception. This punctuality and discipline kept the team aligned during both requirements elicitation and implementation, reducing misunderstandings and ensuring we delivered the software on time and to specification.
+
+| Platform | Purpose(s) | Time | Participants |
+|----------|-----------|------|-------------|
+| Face to face | (PS hour) | Wednesday 15:00 - 16:00 | Team members |
+| Face to face | (Lecture hour) | Thursday 13:00 - 15:00  | Team members |
+| Zoom | Regular weekly meetings | Thursday 20:00 | Team members |
+| Whatsapp | Casual chit-chatting platform | Anytime needed | Team members |
+| GitHub | Organizing project development | Anytime needed | Team members |
+
+
+
+
 ### Frontend Plan 
-As of writing this report ,  we managed to deploy the frontend. Our current goal is to finish the implementation, write the unit tests and fix any bugs that might occur.
+
+????????????????????????????????????????????
 
 ## 4.2 Tools Used
 
 ### Webpage Tools Used
-We used react js for our project. At the start of the project only Yüksel Eren knew react. So Ahmet Çağdaş and Abdurrahman needed to spend few days to learn react before implementing anything.
+??????????????????????????????????????????????
+
+We used react js for our project. At the start of the project only Yüksel Eren knew react. So Ahmet Çağdaş and Abdurrahman needed to spend few days to learn react before implementing anything. ???????????????????????????????????????????????????????
+
 
 
