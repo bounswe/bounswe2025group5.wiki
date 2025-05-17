@@ -733,6 +733,76 @@ Backend Developer, SQL Query Developer, API Endpoint Creator.
 
 ---
 
+## 3.7 [Ahmet Mert Balcı](https://github.com/bounswe/bounswe2025group5/wiki/Ahmet-Mert-Balcı) DRAFT
+### Member  
+Ahmet Mert Balcı, Group 5, Backend Development (Spring Boot, MySQL).
+
+### Responsibilities  
+Backend Developer, PR Reviewer & Tester
+
+### Main Contributions  
+
+#### Backend Development  
+* I was responsible of implementations of waste goal services, controllers, repositories, as well as adding necessry 
+request response files related to the endpoints for waste goals. 
+* The same thing for waste logs as above. 
+* I was responsible of maintaining and updating database tables. Also I added necessary triggers for our backend.  
+* Added unit tests for WasteLogService and WasleLogService. 
+* Filled in the data tables with fake data before the presentation, creating over 200 users, 50 posts, 300+ waste goals, 600+ waste logs and challenges. 
+* Helped the team by researching external apis that can be used for our project, the implementation side 
+were their duty, I acted as an advisor. Added examplery endpoints to our Postman collections, and examplery request/response structure. 
+
+#### Documentation & Research Related Issues 
+- [#55](https://github.com/bounswe/bounswe2025group5/issues/55) Created use case diagram drafts, which were then finalized.   
+- [#66](https://github.com/bounswe/bounswe2025group5/issues/66) Created a user scenario, which was reviewed and then finalized.
+- [#83](https://github.com/bounswe/bounswe2025group5/issues/83) Added sequence diagrams for our project. 
+- [#89](https://github.com/bounswe/bounswe2025group5/issues/89) We have decided to update class diagrams after meeting 10. I added the updated version according to feedback of our team members, and finalized it. 
+- [#215](https://github.com/bounswe/bounswe2025group5/issues/215) I have did a research on which external APIs can be used in our project. The details can be seen in the issue. 
+
+### Code-Related Issues  
+- [#107](https://github.com/bounswe/bounswe2025group5/issues/107) Implementation of waste goal/waste log related repos, service files, controllers, and request/response files.   
+- [#167](https://github.com/bounswe/bounswe2025group5/issues/167) I have added new triggers, and updated the database tables 
+by adding new triggers, and some attributes in tables were updated to ensure efficiency. 
+- [#271](https://github.com/bounswe/bounswe2025group5/issues/271) Written unit tests for waste goal, and waste log service files, ensuring correct implementation. 
+
+### Pull Requests 
+ 
+#### Created by Me
+
+- [PR #108](https://github.com/bounswe/bounswe2025group5/pull/108) I have added necessary request/response models, repositories, services, and controllers to our Spring Boot backend for Waste Goal and Waste Log classes. Also I have made a minor change in User.java file. The PR was then reviewed & updated and merged into main. 
+
+- [PR #240](https://github.com/bounswe/bounswe2025group5/pull/240) Each member was requested to implement an external endpoint. I created a "motivational quote" endpoint, which returns as the name suggests quotes, which then we use in our project. Also added HomePageController, MotivationService which includes a call to external api zenquotes, from which we get the wanted response. 
+
+- [PR #273](https://github.com/bounswe/bounswe2025group5/pull/273) I was responsible of creating unit tests for the waste log and waste goals logic in the backend. We have tested the related service files, no issues or bugs have been found.  
+ 
+
+#### Reviewed / Merged by Me
+I have reviewed & tested newly added/updated functionalities related to our backend. The summary is here below. 
+
+- [PR #178](https://github.com/bounswe/bounswe2025group5/pull/178) Get leaderboard endpoint, new triggers. Reviewed and merged.
+- [PR #182](https://github.com/bounswe/bounswe2025group5/pull/182) Changing response structure of get posts end point. Reviewed & merged, no issues found.  
+- [PR #184](https://github.com/bounswe/bounswe2025group5/pull/184) Made username optional for getting posts. Minor change. Reviewed & merged. 
+- [PR #201](https://github.com/bounswe/bounswe2025group5/pull/201) Return user_id in login response. Minor change. Reviewed & merged. 
+- [PR #202](https://github.com/bounswe/bounswe2025group5/pull/202) Minor profile bug about saving biographies & profile pic URL's. Changes made reviewed & merged.  
+- [PR #213](https://github.com/bounswe/bounswe2025group5/pull/213) In waste goal response, we should have had progress attribute. Reviewed & merged.
+- [PR #223](https://github.com/bounswe/bounswe2025group5/pull/223) Uploading photos for posts and profile pictures. Works as intended, it is possible to add photos to posts in forum, as well as to profile. Reviewed & merged. 
+- [PR #236](https://github.com/bounswe/bounswe2025group5/pull/236) The user will be able to see his/her posts on the page, being able to edit or delete. Tested the functionalities locally, reviewed and merged. 
+- [PR #237](https://github.com/bounswe/bounswe2025group5/pull/237) Minor change in request/response structure. Now using username instead of user_id. 
+- [PR #267](https://github.com/bounswe/bounswe2025group5/pull/267) We now keep comment count and author name for posts as well. Minor changes, reviewed and tested locally.  
+- [PR #278](https://github.com/bounswe/bounswe2025group5/pull/278) Badge logic for the project. Users can get badges for logging waste, or by creating waste goals. Reviewed & merged it. 
+- [PR #289](https://github.com/bounswe/bounswe2025group5/pull/289) I have reviewed a team member's external API implementation, corrected errors, and then approved the PR. 
+
+### Unit Tests  
+I have written unit tests for waste log and waste goal services, to ensure correct logic. 
+You can see them in the PRs above. 
+
+### External API 
+I have implemented a  simple MotivationalQuote endpoint, which returns a JSON as follows:
+' {
+  content: "Life is tough",
+  author: "mertblc"
+}'
+The frontend can make the GET requests to "{{base_url}}/api/home/getMotivated", and will get a JSON response structured as above. Inside the MotiavtionService, we make calls to ZenQuote api, from where we get the necessary response, and then return it. 
 
 
 ## Name Surname
