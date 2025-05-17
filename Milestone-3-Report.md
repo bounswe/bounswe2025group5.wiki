@@ -165,7 +165,7 @@ Here are the key challenges we encountered and development ideas we had in our j
         - We had to change the way we implemented comment section: from a pop-up view to a resizeable/growing comment section.
         - Every new feature added such as: lile, save, comment, photo, editing posts, requires a better/new handlement for the page dependencies and other functions. So every new feature required us to re-do some page functions.
     - We had difficulties on sustaining page ui design consistency across devices, arranging margins, padders and other <view/> layouts took significantly more than we expected.
-6. Deployment Challenges: (We had no previous experience on deploying too. We had difficulties on nearly every step)
+6. Building with Expo Challenges: (We had no previous experience on deploying too. We had difficulties on nearly every step)
     - We had an CORS-policy error when we changed the IP's for deoployment, even though it is very easily fixable since this was our first encounter with such a problem, it took 5 hours to find a solution for it searching online, asking pears, scaning documentations on expo page.
     - Re-deploying after fixing a bug takes more than we envisioned (around 3 hours for 1 re-build since we used expo's free builder options).
     - We had to do an extended (both as time and depth) research on why our .apk had network errors, it was a result of expo android build properties and certifiation processes.
