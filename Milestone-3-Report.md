@@ -260,29 +260,43 @@ Our [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirement
 
 # 3. Individual Contributions
 
-### 3.1 Ahmet Çağdaş Girit
+## 3.1 Ahmet Çağdaş Girit
 
-1- Implemented [register page](https://github.com/bounswe/bounswe2025group5/tree/frontend-cagdas)
+### Member  
+Ahmet Çağdaş Girit, Group 5, Frontend (React).
 
-2- Implemented [waste goal page](https://github.com/bounswe/bounswe2025group5/tree/frontend-cagdas)
+### Responsibilities  
+Frontend Developer, Documenter.
 
-### 3.2 Abdurrahman Arslan
+### Main Contributions
+* Implemented the register page: [#117](https://github.com/bounswe/bounswe2025group5/issues/117) 
+* Implemented Waste goal page: [#157](https://github.com/bounswe/bounswe2025group5/issues/157)
 
-1- Implemented [login page](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+### Pull Requests
 
-2- Implemented [feed page](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+#### Own PR's
 
-3- Implemented [posts](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+#### Reviews
 
-4- Implemented [chalenge page](https://github.com/bounswe/bounswe2025group5/tree/frontend-arslan)
+### Unit Tests
 
-### 3.3 Yüksel Eren Şen
 
-1- Implemented [home page](https://github.com/bounswe/bounswe2025group5/tree/frontend-eren)
 
-2- Implemented [main page](https://github.com/bounswe/bounswe2025group5/tree/frontend-eren)
+## 3.2 Abdurrahman Arslan
 
-3- Implemented [profile page](https://github.com/bounswe/bounswe2025group5/tree/frontend-eren)
+### Member  
+Abdurrahman Arslan, Group 5, Frontend (React).
+
+### Responsibilities  
+Frontend Developer, Documenter.
+
+## 3.3 Yüksel Eren Şen
+
+### Member  
+Yüksel Eren Şen, Group 5, Frontend (React).
+
+### Responsibilities  
+Group Communicator, Frontend Developer, Documenter.
 
 ## 3.4 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) DRAFTTTTTTT
 
