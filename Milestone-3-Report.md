@@ -111,7 +111,7 @@ Administrative controls for managing community challenges were developed, provid
 
 ## 1.3 Development Approach and Challenges
 
-### Team Member Main Jobs
+### Team Members Main Jobs
 | Team Member | Main Jobs|
 |-------------|---------------|
 | Kerim Kasar| Mobile Development|
