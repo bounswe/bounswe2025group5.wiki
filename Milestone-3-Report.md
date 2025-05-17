@@ -131,6 +131,8 @@ The development process during this milestone continued to follow the establishe
 
 Throughout this phase, the primary challenges encountered were typical of a multi-faceted software development project. These included ensuring seamless integration between the frontend, backend, and mobile components, and maintaining UI/UX consistency across the different user interfaces. Managing dependencies between sub-teams and coordinating feature rollouts required ongoing communication and agile adjustments, as reflected in our task management. Additionally, the team focused on adapting to new requirements and incorporating feedback effectively, informed by ongoing [research](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web) and iterative development insights. This involved tasks such as implementing robust image handling capabilities across platforms and refining the user experience. Overcoming these challenges required collaborative problem-solving and a steadfast commitment to the project's core objectives.
 
+----
+
 ### Webpage Development 
 
 First We wanted plan the layout of register page , login page and main page (We planned to decide the layout of the other pages later.). So we used Figma in order to decide how these tree pages interract with each other and what their functionalities are. After a general zoom meeting (meeting with all 3 subgroups) , the home page was decided to be added. After implementing the home page, login page, register page and main page ; the profile page and the feed was implemented (which took more time). Finally the challenge page and waste goal page was implemented.  
@@ -139,25 +141,34 @@ First We wanted plan the layout of register page , login page and main page (We 
 
 The first chalenge was Ahmet Çağdaş and Abdurrahman not knowing react, so first they spend few days learning react. Then one of the big challenges was the feed page. It had multiple posts that needed to have a lot of interaction (like liking and commenting), also some backend bugs in regards to liking posts occurred. Currently the biggest challenge is managing to implement all the necessarry functions before the milestone. One of the biggest reoccuring issues for frontend team was many of the member being busy with something else. 
 
+----
 
-### Mobile Development Challenges and Communication
+### Mobile Development, Challenges and Communication
 We followed a plan where we do our weekly mobile meetings in between 2 weekly main group meetings. This way had 2 different pseudo deadlines for doing our works every week and keeped constant communication everyday through the "mobile development" whatsapp group for implementing features, discuss design choices. We also had mixed meetings with frontend team communicator @yukselerensen to decide on in app designs. 
-Here are the key challenges we encountered in our journey of developing the mobile version of our app:
+Here are the key challenges we encountered and development ideas we had in our journey of releasing the mobile version of our app:
 1. All 4 of the team members had no experience with developing any mobile app or coding process.
     - We all had to spend significant work hours to understand and get a start on coding/developing with react-native
     - We gathered documentations and tutorial videos/web pages in order to achieve this. Most of the learning process happened on the way.
 2. We had to keep a consistent UI/UX design with the frontend and had to always keep in touch to sustain that whenever a new feature/design is introduced.
-3. The requirements we wanted to implement before the deadline for our milestones were more than we could handle in time, mostly because of we were very new to developing mobile projects.
-4. Feature Specific Challenges:
+3. The main feature in our app that makes it stand out is waste logging and tracking feature and it's well and logical integration with the community.
+    - We had to do several meetings just to decide on whether we should implement the idea as 1) waste reduction log or 2) waste log and how to keep track of goals user friendly and intuitive for people to use our app. 
+4. The requirements we wanted to implement before the deadline for our milestones were more than we could handle in time, mostly because of we were very new to developing mobile projects.
+    - We did not give up on any important feature even though some of them take very long and effort consuming work hours. For example: like, commet, save, semantic search features. 
+5. Feature Specific Development and Challenges:
     - We had to re-implement the layouts and page hierarchy because of design choices we made through the development.
+    - We tried to make our welcome page as interactive as possible with several external APIs so that it attracts new users in.
+        - These could be found in 1.2.1.4 of this milestone 3 report.
+    - We implemented a "Dark Mode" for a better visuality and more attractive UI/UX design.
+    - The variable "user_id" was a problem for us. Starting the development the backend team did not pass us the variable and we did not need to use it either until the "save/unsave posts" feature was implemented. It took us some hours to redefine specific parts of the code to include user_id and pass it through pages. We still ended up with multiple errors yielding mishandling it. In the end we decided to revert the changes and asked backend team to re-implement relevant 5 endpoints with username, which is an error-free and easier approach. We saw the benefits of using different branches to implement features here since it did not take us much time to revert back to a working version. 
+    - Creating posts from the feed page under the navigation bar was in the process of implementation to make the app more user friendly. But after some testing and strict deadline for the implementation we had to stop the implementation for now and creating post feature is only in profile page in the current release.
     - Explore page was a difficult task by itself since it required too many different feature to sustain the requirements:
         - We had to change the way we implemented comment section: from a pop-up view to a resizeable/growing comment section.
         - Every new feature added such as: lile, save, comment, photo, editing posts, requires a better/new handlement for the page dependencies and other functions. So every new feature required us to re-do some page functions.
     - We had difficulties on sustaining page ui design consistency across devices, arranging margins, padders and other <view/> layouts took significantly more than we expected.
-5. Deployment Challenges: (We had no previous experience on deploying too. We had difficulties on nearly every step)
+6. Deployment Challenges: (We had no previous experience on deploying too. We had difficulties on nearly every step)
+    - We had an CORS-policy error when we changed the IP's for deoployment, even though it is very easily fixable since this was our first encounter with such a problem, it took 5 hours to find a solution for it searching online, asking pears, scaning documentations on expo page.
     - Re-deploying after fixing a bug takes more than we envisioned (around 3 hours for 1 re-build since we used expo's free builder options).
     - We had to do an extended (both as time and depth) research on why our .apk had network errors, it was a result of expo android build properties and certifiation processes.
-
 
 
 
