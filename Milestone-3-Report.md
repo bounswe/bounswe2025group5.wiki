@@ -24,8 +24,8 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 *   [1. Executive Summary](#1-executive-summary)
     *   [1.1 Project Description](#11-project-description)
     *   [1.2 Project Status](#12-project-status)
-        *   [1.2.1 Summary of Project Status](#a-summary-of-project-status)
-        *   [1.2.2. Status of Deliverables](#b-status-of-deliverables)
+        *   [1.2.1 Summary of Project Status](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#121-summary-of-project-status)
+        *   [1.2.2. Status of Deliverables](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-3-Report#122-status-of-deliverables)
     *   [1.3 Development Approach and Challenges](#13-development-approach-and-challenges)
     
 *   [2. Implementation Details](2#-implementation-details)
@@ -57,33 +57,34 @@ During the current milestone period, development efforts on the WasteLess platfo
 
 Specific advancements include the completion of the content management features, allowing users to create, share, and interact with posts now enriched with image upload capabilities, thereby fostering more dynamic community participation. User profile functionality was extended to include photo customization and an automated profile creation process post-registration, aiming for a more personalized user journey. The photos are saved in the secure cloud storage. The core waste tracking and goal management systems were implemented and stabilized to ensure a reliable experience for users monitoring their progress. The visualization of the waste tracking is provided to user for to make the tracking be pleasing to the eyes.
 Administrative controls for managing community challenges were developed, providing essential oversight tools. Furthermore, efforts were directed towards ensuring UI/UX parity between the web and mobile interfaces, contributing to a more cohesive and predictable user experience across different access points. Foundational work in backend containerization using Docker has also progressed, alongside the establishment of unit testing procedures. After the deployment part is ended, the releases also provided in the github with the tags "1.24.x". These developments collectively enhance the platform's interactivity, usability, and maintainability.
--  **Status of the Apps**  
+#### 1.2.1.1 **Status of the Apps**  
   - Client application is live on http://161.35.42.102:3000
   - The backend server is live on http://138.68.102.215:8000
   - Mobile application is present on the [expo](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0) as an `.apk` file
 
-- **Status of the DB**
-    - 200+ realistic users with their profiles
-    - 50+ posts for the forum part
-    - 600+ waste log
-    - 300+ waste goal
-    -  5+ challenge and leaderboard
-- **Status of the Releases**
-     - [1.24.9](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.9) - First release with the deployment
-     - [1.24.10](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.10) -Feed page for load more fix
-    - [1.24.11](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.11) - Mobile apk configuration files
-        - How to build and run the services inside a container is given in the releases. For the mobile application: 
-        - Download the APK from [here](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0)
-        - Enable "Installation from unknown sources" in your Android device settings if required.
-        - Open the downloaded APK file to install the application.
-- **Third Party APIs**
-    - Semantic search: [wikidata](https://www.wikidata.org)
-    - Motivational Quote: [zen-quotes](https://zenquotes.io/api/random)
-    - Air Quality : [geocoding-api](https://open-meteo.com/en/docs/geocoding-api)
-    - Number Service for User count [numbers-api](http://numbersapi.com)
-    - Energy Stats : [worldbank-api](https://api.worldbank.org/v2/country/TR/indicator/EG.FEC.RNEW.ZS?format=json&per_page=50)
-    - Weather Stats: [openweather-map](https://openweathermap.org/api)
-    - Forest Stats:  [worldbank-forest-api](https://api.worldbank.org/v2/country/WLD/indicator/AG.LND.FRST.K2?format=json&per_page=100)
+
+#### 1.2.1.2 **Status of the DB**  
+  - 200+ realistic users with their profiles
+  - 50+ posts for the forum part
+  - 600+ waste log
+  - 300+ waste goal
+  - 5+ challenge and leaderboard
+#### 1.2.1.3 **Status of the Releases**
+  - [1.24.9](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.9) - First release with the deployment
+  - [1.24.10](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.10) -Feed page for load more fix
+  - [1.24.11](https://github.com/bounswe/bounswe2025group5/releases/tag/1.24.11) - Mobile apk configuration files
+      - How to build and run the services inside a container is given in the releases. For the mobile application: 
+      - Download the APK from [here](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0)
+      - Enable "Installation from unknown sources" in your Android device settings if required.
+      - Open the downloaded APK file to install the application.
+#### 1.2.1.4 **Third Party APIs**
+  - Semantic search: [wikidata](https://www.wikidata.org)
+  - Motivational Quote: [zen-quotes](https://zenquotes.io/api/random)
+  - Air Quality : [geocoding-api](https://open-meteo.com/en/docs/geocoding-api)
+  - Number Service for User count [numbers-api](http://numbersapi.com)
+  - Energy Stats : [worldbank-api](https://api.worldbank.org/v2/country/TR/indicator/EG.FEC.RNEW.ZS?format=json&per_page=50)
+  - Weather Stats: [openweather-map](https://openweathermap.org/api)
+  - Forest Stats:  [worldbank-forest-api](https://api.worldbank.org/v2/country/WLD/indicator/AG.LND.FRST.K2?format=json&per_page=100)
 ### 1.2.2 Status of Deliverables
 
 | Deliverable                | Status | Related Link |
