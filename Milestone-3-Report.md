@@ -1,4 +1,5 @@
-# _DRAFT_
+# Milestone Report
+
 
 # Introduction
 
@@ -100,6 +101,23 @@ Administrative controls for managing community challenges were developed, provid
 | APK of the mobile app |  Done    |  [link](https://expo.dev/accounts/kerim.kasar/projects/mobile/builds/d26d6c32-f383-4845-a09d-a3a684b0ccc0)|
 
 ## 1.3 Development Approach and Challenges
+
+### Team Member Main Jobs
+| Team Member | Main Jobs|
+|-------------|---------------|
+| Kerim Kasar| Mobile Development|
+| Serdar Bahar | Mobile Development |
+| Yusuf Onur Öksüz   | Mobile Development|
+| Uygar Apan | Mobile Development |
+| Eren Şen| Frontend Development |
+| Abdurrahman Arslan | Frontend Development|
+| Ahmet Çağdaş Girit| Frontend Development |
+| Cengiz Bilal Sarı  | Backend Development|
+| Cengiz Bilal Sarı  | Deployment- Devops|
+|Ahmet Mert Balcı| Backend Development|
+| Osman Yusuf Tosun | Backend Development|
+| Ahmet Ege Tanrıverdi | Backend Development|
+
 
 The development process during this milestone continued to follow the established framework of parallel sub-teams for frontend (web), backend, and mobile components, as outlined in our initial project planning and detailed in previous milestone reports ([Milestone 1](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report) and [Milestone 2](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-2-Report)). This structure facilitated focused work on distinct platform areas. Regular inter-team coordination meetings, documented in our [Link to Meeting Notes], were maintained to ensure alignment, address dependencies, and integrate functionalities progressively. The team adhered to the agreed-upon version control practices, utilizing separate branches for feature development to maintain the stability of the main codebase until features were ready for group-approved merges. This structured approach enabled concurrent progress across the different parts of the **WasteLess** platform, contributing to the timely completion of planned features for this period, all of which are tracked within our [issues](https://github.com/bounswe/bounswe2025group5/milestone/3) for this milestone.
 
