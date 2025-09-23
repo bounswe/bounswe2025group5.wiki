@@ -5,7 +5,7 @@
 <code>WasteLess App</code>
 
 <details>
-<summary> ⌛ Old Wiki </summary>
+<summary> ⌛ 352 Sidebar </summary>
 
 ### 🏠 [Home](Home)
 
