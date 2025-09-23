@@ -5,16 +5,16 @@
 📝 Note Taker: Abdülkerim Kasar, 
 
 ## 👥 Attendees
-  - [ ] [Abdurrahman Arslan](Abdurrahman-Arslan)
-  - [ ] [Serdar Bahar](Serdar-Bahar)
-  - [ ] [Abdülkerim Kasar](Abdülkerim-Kasar)
-  - [ ] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-  - [ ] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-  - [ ] [Yüksel Eren Şen](Yüksel-Eren-Şen)
-  - [ ] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
-  - [ ] [Arda Yalçındağ]()
-  - [ ] [Ali Bartu Konca]()
-  - [ ] [Emre Kılıç]()
+  - [X] [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [X] [Serdar Bahar](Serdar-Bahar)
+  - [X] [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [X] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [X] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [X] [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [X] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+  - [X] [Arda Yalçındağ]()
+  - [X] [Ali Bartu Konca]()
+  - [X] [Emre Kılıç]()
 
 ## Agenda
 1. Introduction to new members
@@ -29,7 +29,7 @@
   - Ali Bartu Konca to Backend
   - Arda Yalçındağ to Frontend (web)
 - Old repository and wiki has been archived
-- 
+- Attendance has been taken.
 - 
 - 
 
