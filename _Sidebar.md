@@ -12,70 +12,70 @@
 <details>
 <summary> Abdurrahman Arslan</summary>
 
-- [Lab1](Lab1-AA.md)
+- [Lab1](Lab1-AA)
 
 </details>
 
 <details>
 <summary> Serdar Bahar</summary>
 
-- [Lab1](Lab1-SB.md)
+- [Lab1](Lab1-SB)
 
 </details>
 
 <details>
 <summary> Abdülkerim Kasar</summary>
 
-- [Lab1](Lab1-AK.md)
+- [Lab1](Lab1-AK)
 
 </details>
 
 <details>
 <summary> Yusuf Onur Öksüz</summary>
 
-- [Lab1](Lab1-YOO.md)
+- [Lab1](Lab1-YOO)
 
 </details>
 
 <details>
 <summary> Cengiz Bilal Sarı</summary>
 
-- [Lab1](Lab1-CBS.md)
+- [Lab1](Lab1-CBS)
 
 </details>
 
 <details>
 <summary> Yüksel Eren Şen</summary>
 
-- [Lab1](Lab1-YES.md)
+- [Lab1](Lab1-YES)
 
 </details>
 
 <details>
 <summary> Osman Yusuf Tosun</summary>
 
-- [Lab1](Lab1-OYT.md)
+- [Lab1](Lab1-OYT)
 
 </details>
 
 <details>
 <summary> Arda Yalçındağ</summary>
 
-- [Lab1](Lab1-AY.md)
+- [Lab1](Lab1-AY)
 
 </details>
 
 <details>
 <summary> Emre Kılıç</summary>
 
-- [Lab1](Lab1-EK.md)
+- [Lab1](Lab1-EK)
 
 </details>
 
 <details>
 <summary> Ali Bartu Konca</summary>
 
-- [Lab1](Lab1-ABK.md)
+- [Lab1](Lab1-ABK)
 
 </details>
 
