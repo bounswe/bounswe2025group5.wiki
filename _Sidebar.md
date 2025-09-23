@@ -13,7 +13,8 @@
   - [Meeting Notes Template](Meeting-notes-template)
 - [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
 
-<details>
+</details>
+
 <summary> ⌛ 352 Sidebar </summary>
 
 ### 🏠 [Home](Home)
