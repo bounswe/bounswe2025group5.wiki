@@ -6,6 +6,7 @@
 ## 🚀 Contributors
 <details>
   <summary>📌 Team Members and Contributions </summary>
+
   - [Abdurrahman Arslan](Abdurrahman-Arslan)
   - [Serdar Bahar](Serdar-Bahar)
   - [Abdülkerim Kasar](Abdülkerim-Kasar)
