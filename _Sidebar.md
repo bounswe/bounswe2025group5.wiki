@@ -4,7 +4,6 @@
 
 <code>WasteLess App</code>
 
-## 352
 <details>
 <summary> ⌛ Old Wiki </summary>
 
