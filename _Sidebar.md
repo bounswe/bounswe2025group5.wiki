@@ -6,16 +6,16 @@
 ## 🚀 Contributors
 <details>
   <summary>📌 Team Members and Contributions </summary>
-    - [Abdurrahman Arslan](Abdurrahman-Arslan)
-    - [Serdar Bahar](Serdar-Bahar)
-    - [Abdülkerim Kasar](Abdülkerim-Kasar)
-    - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-    - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-    - [Yüksel Eren Şen](Yüksel-Eren-Şen)
-    - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
-    - [Arda Yalçındağ](Arda-Yalçındağ)
-    - [Emre Kılıç](Emre-Kılıç)
-    - [Ali Bartu Konca](Ali-Bartu-Konca)
+  - [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [Serdar Bahar](Serdar-Bahar)
+  - [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+  - [Arda Yalçındağ](Arda-Yalçındağ)
+  - [Emre Kılıç](Emre-Kılıç)
+  - [Ali Bartu Konca](Ali-Bartu-Konca)
   
   
 </details>
