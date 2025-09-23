@@ -4,6 +4,9 @@
 
 <code>WasteLess App</code>
 
+## 352
+<details>
+<summary> ⌛ Old Wiki </summary>
 
 ### 🏠 [Home](Home)
 
@@ -149,5 +152,8 @@
 
   - [Meeting Notes Template](Meeting-notes-template)
 - [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
+
+</details>
+
 
 </details>
