@@ -3,11 +3,11 @@
 
 ## ✍️ Meeting Notes
   - [Meeting 1 (Lab)- (23.09.2025)          ](Meeting-1-of-451)
-## 🚀 Contributors
-<details>
-  <summary>📌 Team Members and Contributions </summary>
 
----
+## 📏 Plan
+- [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
+
+## 🚀 Contributors
 
 <details>
 <summary> Abdurrahman Arslan</summary>
@@ -78,11 +78,6 @@
 - [Lab1](Ali-Bartu-Konca/Lab1.md)
 
 </details>
-  
-</details>
-
-## 📏 Plan
-- [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 
 ## 📦 Templates
 
