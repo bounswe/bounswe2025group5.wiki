@@ -1,9 +1,25 @@
 ## BOUNSWE'25 - Group5
-
 <code>WasteLess App</code>
 
 ## ✍️ Meeting Notes
   - [Meeting 1 (Lab)- (23.09.2025)          ](Meeting-1-of-451)
+## 🚀 Contributors
+<details>
+  <summary>📌 Team Members and Contributions </summary>
+
+  - [Uygar Apan](Uygar-Apan)
+  - [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [Serdar Bahar](Serdar-Bahar)
+  - [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
+  - [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
+  - [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
+  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+
+</details>
 
 ## 📦 Templates
 
@@ -14,6 +30,10 @@
 - [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
 
 </details>
+
+
+
+<details>
 
 <summary> ⌛ 352 Sidebar </summary>
 
