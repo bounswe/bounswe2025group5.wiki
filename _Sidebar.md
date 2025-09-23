@@ -8,7 +8,6 @@
   <summary>📌 Team Members and Contributions </summary>
 
 ---
-- [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 
 <details>
 <summary> Abdurrahman Arslan</summary>
@@ -81,6 +80,9 @@
 </details>
   
 </details>
+
+## 📏 Plan
+- [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 
 ## 📦 Templates
 
