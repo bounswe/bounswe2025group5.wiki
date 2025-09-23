@@ -30,7 +30,7 @@
   - Arda Yalçındağ to Frontend (web)
 - Old repository and wiki has been archived
 - Attendance has been taken.
-- 
+- [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) has been created
 - 
 
 ## Action Items
