@@ -26,7 +26,7 @@
 
 <summary> ⌛ 352 Sidebar </summary>
 
-### 🏠 [Home](Home)
+### 🏠 [Home](Home352)
 
 ### 📑 [Communication Plan](Communication-Plan)
 
