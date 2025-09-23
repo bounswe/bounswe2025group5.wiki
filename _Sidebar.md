@@ -7,17 +7,77 @@
 <details>
   <summary>📌 Team Members and Contributions </summary>
 
-  - [Abdurrahman Arslan](Abdurrahman-Arslan)
-  - [Serdar Bahar](Serdar-Bahar)
-  - [Abdülkerim Kasar](Abdülkerim-Kasar)
-  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-  - [Yüksel Eren Şen](Yüksel-Eren-Şen)
-  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
-  - [Arda Yalçındağ](Arda-Yalçındağ)
-  - [Emre Kılıç](Emre-Kılıç)
-  - [Ali Bartu Konca](Ali-Bartu-Konca)
-  
+
+
+<details>
+<summary> Abdurrahman Arslan</summary>
+
+- [Lab1-AA.md](Abdurrahman-Arslan/Lab1.md)
+
+</details>
+
+<details>
+<summary> Serdar Bahar</summary>
+
+- [Lab1-SB.md](Serdar-Bahar/Lab1.md)
+
+</details>
+
+<details>
+<summary> Abdülkerim Kasar</summary>
+
+- [Lab1-AK.md](Abdülkerim-Kasar/Lab1.md)
+
+</details>
+
+<details>
+<summary> Yusuf Onur Öksüz</summary>
+
+- [Lab1-YOO.md](Yusuf-Onur-Oksuz/Lab1.md)
+
+</details>
+
+<details>
+<summary> Cengiz Bilal Sarı</summary>
+
+- [Lab1-CBS.md](Cengiz-Bilal-Sari/Lab1.md)
+
+</details>
+
+<details>
+<summary> Yüksel Eren Şen</summary>
+
+- [Lab1-YES.md](Yuksel-Eren-Sen/Lab1.md)
+
+</details>
+
+<details>
+<summary> Osman Yusuf Tosun</summary>
+
+- [Lab1-OYT.md](Osman-Yusuf-Tosun/Lab1.md)
+
+</details>
+
+<details>
+<summary> Arda Yalçındağ</summary>
+
+- [Lab1-AY.md](Arda-Yalcindag/Lab1.md)
+
+</details>
+
+<details>
+<summary> Emre Kılıç</summary>
+
+- [Lab1-EK.md](Emre-Kilic/Lab1.md)
+
+</details>
+
+<details>
+<summary> Ali Bartu Konca</summary>
+
+- [Lab1-ABK.md](Ali-Bartu-Konca/Lab1.md)
+
+</details>
   
 </details>
 
