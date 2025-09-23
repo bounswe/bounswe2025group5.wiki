@@ -54,7 +54,7 @@
 <details>
 <summary> Osman Yusuf Tosun</summary>
 
-- [Lab1](Lab1-OYT.md)
+- [Lab1](Lab1-OYT)
 
 </details>
 
