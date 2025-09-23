@@ -7,7 +7,7 @@
 <details>
   <summary>📌 Team Members and Contributions </summary>
 
-
+---
 
 <details>
 <summary> Abdurrahman Arslan</summary>
