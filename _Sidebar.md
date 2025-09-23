@@ -7,18 +7,7 @@
 <details>
   <summary>📌 Team Members and Contributions </summary>
 
-  - [Uygar Apan](Uygar-Apan)
-  - [Abdurrahman Arslan](Abdurrahman-Arslan)
-  - [Serdar Bahar](Serdar-Bahar)
-  - [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
-  - [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
-  - [Abdülkerim Kasar](Abdülkerim-Kasar)
-  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-  - [Yüksel Eren Şen](Yüksel-Eren-Şen)
-  - [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
-  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
-
+  
 </details>
 
 ## 📦 Templates
