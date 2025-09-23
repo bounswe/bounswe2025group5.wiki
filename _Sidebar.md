@@ -1,8 +1,17 @@
 ## BOUNSWE'25 - Group5
 
-
-
 <code>WasteLess App</code>
+
+## ✍️ Meeting Notes
+  - [Meeting 1 (Lab)- (23.09.2025)          ](Meeting-1-of-451)
+
+## 📦 Templates
+
+<details>
+  <summary>📌 Templates </summary>
+
+  - [Meeting Notes Template](Meeting-notes-template)
+- [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
 
 <details>
 <summary> ⌛ 352 Sidebar </summary>
