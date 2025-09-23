@@ -1,8 +1,8 @@
 ## Details
-📅 Date:    / /2025  
-📍 Location: BM B4 Lab
-🕐 Duration: 15.00 - 17.00 
-📝 Note Taker: Abdülkerim Kasar
+📅 Date: 23/09/2025     
+📍 Location: BM B4 Lab      
+🕐 Duration: 15.00 - 17.00     
+📝 Note Taker: Abdülkerim Kasar, 
 
 ## 👥 Attendees
   - [ ] [Abdurrahman Arslan](Abdurrahman-Arslan)
