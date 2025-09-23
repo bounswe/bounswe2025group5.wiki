@@ -24,9 +24,9 @@ Name/Bio | Contributions
 [Yüksel Eren Şen](Yüksel-Eren-Şen)|
 [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)|
 [Osman Yusuf Tosun](Osman-Yusuf-Tosun)|
-[Arda Yalçındağ]|
-[Ali Bartu Konca]|
-[Emre Kılıç]
+Arda Yalçındağ|
+Ali Bartu Konca|
+Emre Kılıç
 
 ## ✍️ Meeting Notes
 
