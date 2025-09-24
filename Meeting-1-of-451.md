@@ -20,7 +20,7 @@
 1. Introduction to new members
 2. Review the work done on CMPE352
 3. Organize Github (repository, wiki, pages etc.)
-4. 
+4. Create Lab reports
 
 ## Discussion Items
 
@@ -31,15 +31,16 @@
 - Old repository and wiki has been archived
 - Attendance has been taken.
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) has been created
-- 
+- Personal lab reports has been created.
+- Decided to deploy the app ASAP. 
+- Decided to revise the requirements ASAP.
 
 ## Action Items
-| # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
-|--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
-|  1     | 1       |        XXXX        | Every Team Member       |    .2025       |
-|       | 2       |                    |                          |    .2025       |
-|       | 3       |                    |                            |     .2025      |
-|       | 4       |                    |                              |     .2025      |
-|       | 5       |                    |                                |       .2025    |
+| # | Details  | Issue                                             | Assignee(s)                                                      | Deadline    |
+|---------|-----------|---------------|-----------------------|----------------------------------------------------------|
+| 1       | Revise the requirements | [#314](https://github.com/bounswe/bounswe2025group5/issues/314) | Every Team Member       |    30.09.2025       |
+| 2       | Deploy the app          | [#315](https://github.com/bounswe/bounswe2025group5/issues/315) | Every team Member       |    30.09.2025       |
+| 3       | Create general plan     | [#312](https://github.com/bounswe/bounswe2025group5/issues/312) | Every team Member       |    30.09.2025       |
+
  
 
