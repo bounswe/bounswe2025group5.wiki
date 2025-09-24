@@ -4,4 +4,4 @@
 | # | Contribution | Related Ref |
 |---|---------------------------------------|-------------|
 | 1 | Met with my team members, learned the last semester's project | |
-| 4 | Created the general plan, milestones and the related issues | [Issue](https://github.com/bounswe/bounswe2025group5/issues/312) |
+| 4 | Created the general plan, milestones and the related issues | [#312(closed)](https://github.com/bounswe/bounswe2025group5/issues/312) |
