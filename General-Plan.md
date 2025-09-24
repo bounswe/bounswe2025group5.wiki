@@ -16,6 +16,7 @@
 |--------------------------|----------------------------------------------------------------------------|
 | **Implementation of Main Functionalities** | - Implement the essential functionalities.<br>- Prepare tests to verify the implemented functionalities.|
 | **Deployment** | - Successfully deploy the application on Docker after implementing the essential functionalities. |
+| **Repository** | - Prepare the updated API documentation.<br>- Prepare the devops documentation. |
 | **Presentation** | - Prepare for the presentation. |
 
 ## 3rd Milestone due 16 December 
@@ -23,5 +24,6 @@
 |--------------------------|----------------------------------------------------------------------------|
 | **Finalization** | - Finish implementing the remaining functionalities on all aspects of the application i.e. backend, frontend, mobile.<br>- Prepare tests to verify the newly implemented functionalities.|
 | **Deployment** | - Succesfully deploy the application on Docker after implementing the remaining functionalities.<br>- Build an APK for the mobile version of the application. |
+| **Repository** | - Prepare the updated API documentation.<br>- Update the devops documentation if needed. |
 | **Presentation** | - Populate the application with data for the demo/presentation. <br>- Come up with a scenerio and prepare for the application according to that scenerio.|
 
