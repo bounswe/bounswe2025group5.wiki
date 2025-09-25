@@ -8,5 +8,12 @@
 | Slack | Formal communication platform | Anytime needed | Team members |
 | Whatsapp | Casual chit-chatting platform | Anytime needed | Team members |
 
+Session Structures:
+- Each week different person from the  group will take the notes.
+- The session will be started with discussing the questions and agenda.
+- The review for that week will be done.
+- The action items for next week will be discussed and written.
+
+
 
 
