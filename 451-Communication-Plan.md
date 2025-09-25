@@ -8,21 +8,21 @@
 | Slack | Formal communication platform | Anytime needed | Team members |
 | Whatsapp | Casual chit-chatting platform | Anytime needed | Team members |
 
-Session Structures:
-- Each week different person from the  group will take the notes.
-- The session will be started with discussing the questions and agenda.
-- The review for that week will be done.
-- The action items for next week will be discussed and written.
+Session Structure:
+- Each week, a different member from the group will take the notes.
+- The session will start with discussing the questions and agenda.
+- A review of that week’s work will be conducted.
+- The action items for the next week will be discussed and written.
 
 
 
-Rules about the documentation, usage and communication in Github:
+Rules for documentation, usage and communication in GitHub:
 
-- All meeting notes, project documents, and important resources will be stored in Github repository.
--  Meeting notes will be created (other than labs) with the name YYYY-MM-DD_Meeting-Notes.md
-- All significant decisions and their rationale will be documented in the meeting notes.
+- All meeting notes, project documents, and important resources will be stored in the GitHub repository.
+- Meeting notes (except labs) will be named YYYY-MM-DD_Meeting-Notes.md
+- All significant decisions and their rationales will be documented in the meeting notes.
 - GitHub Pull Request reviews should be completed within 12-24 business hours.
 - All development work for a new feature or bug fix should be done in a separate branch, not directly on the main branch.
-- Code will only be merged into the main branch via a Pull Request. At least one other team member must review and approve the PR before merging.
+- Code will be merged into the main branch only via a Pull Request. At least one other team member must review and approve the PR before merging.
 
 
