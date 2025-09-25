@@ -1,7 +1,7 @@
 ## Details
-📅 Date:    / /2025  
+📅 Date:  25/09/2025  
 📍 Location: Zoom  
-🕐 Duration: 20.00 - 21.40  
+🕐 Duration: 20.00 - 21.00  
 📝 Note Taker: TBA
 
 ## 👥 Attendees
@@ -10,7 +10,7 @@
   - [x] [Serdar Bahar](Serdar-Bahar)
   - [x] [Ali Bartu Konca](Ali-Bartu-Konca)
   - [x] [Arda Yalçındağ](Arda-Yalçındağ)
-  - [ ] [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [x] [Abdülkerim Kasar](Abdülkerim-Kasar)
   - [x] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
   - [x] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
   - [ ] [Yüksel Eren Şen](Yüksel-Eren-Şen)
