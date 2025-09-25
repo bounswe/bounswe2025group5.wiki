@@ -86,7 +86,8 @@
   <summary>📌 Templates </summary>
 
   - [Meeting Notes Template](Meeting-notes-template)
-- [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
+  - [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
+  - [Lab Report Template](Lab-Report-Template)
 
 </details>
 
