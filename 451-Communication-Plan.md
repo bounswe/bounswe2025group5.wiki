@@ -16,7 +16,7 @@ Session Structures:
 
 
 
-Rules about the documentation and usage of github:
+Rules about the documentation, usage and communication in Github:
 
 - All meeting notes, project documents, and important resources will be stored in Github repository.
 -  Meeting notes will be created (other than labs) with the name YYYY-MM-DD_Meeting-Notes.md
