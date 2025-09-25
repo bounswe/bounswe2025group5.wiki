@@ -4,81 +4,25 @@
 ## ✍️ Meeting Notes
   - [Meeting 1 (Lab)- (23.09.2025)          ](Meeting-1-of-451)
 
+## 🧪 Lab Reports
+- [Lab 1 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab1)
+
 ## 📏 Plan
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 - [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan)
 
-## 🚀 Contributors
+## 🚀 Team Members
 
-<details>
-<summary> Abdurrahman Arslan</summary>
-
-- [Lab1](Lab1-AA)
-
-</details>
-
-<details>
-<summary> Serdar Bahar</summary>
-
-- [Lab1](Lab1-SB)
-
-</details>
-
-<details>
-<summary> Abdülkerim Kasar</summary>
-
-- [Lab1](Lab1-AK)
-
-</details>
-
-<details>
-<summary> Yusuf Onur Öksüz</summary>
-
-- [Lab1](Lab1-YOO)
-
-</details>
-
-<details>
-<summary> Cengiz Bilal Sarı</summary>
-
-- [Lab1](Lab1-CBS)
-
-</details>
-
-<details>
-<summary> Yüksel Eren Şen</summary>
-
-- [Lab1](Lab1-YES)
-
-</details>
-
-<details>
-<summary> Osman Yusuf Tosun</summary>
-
-- [Lab1](Lab1-OYT)
-
-</details>
-
-<details>
-<summary> Arda Yalçındağ</summary>
-
-- [Lab1](Lab1-AY)
-
-</details>
-
-<details>
-<summary> Emre Kılıç</summary>
-
-- [Lab1](Lab1-EK)
-
-</details>
-
-<details>
-<summary> Ali Bartu Konca</summary>
-
-- [Lab1](Lab1-ABK)
-
-</details>
+- [Abdurrahman Arslan](Abdurrahman-Arslan)
+- [Abdülkerim Kasar <sub><sup>  (Communicator) </sup></sub> ](Abdülkerim-Kasar)
+- Ali Bartu Konca
+- [Arda Yalçındağ](Arda-Yalçındağ)
+- [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+- Emre Kılıç
+- [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+- [Serdar Bahar](Serdar-Bahar)
+- [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+- [Yüksel Eren Şen](Yüksel-Eren-Şen)
 
 ## 📦 Templates
 
