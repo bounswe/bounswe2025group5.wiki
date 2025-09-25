@@ -16,4 +16,13 @@ Session Structures:
 
 
 
+Rules about the documentation and usage of github:
+
+- All meeting notes, project documents, and important resources will be stored in Github repository.
+-  Meeting notes will be created (other than labs) with the name YYYY-MM-DD_Meeting-Notes.md
+- All significant decisions and their rationale will be documented in the meeting notes.
+- GitHub Pull Request reviews should be completed within 12-24 business hours.
+- All development work for a new feature or bug fix should be done in a separate branch, not directly on the main branch.
+- Code will only be merged into the main branch via a Pull Request. At least one other team member must review and approve the PR before merging.
+
 
