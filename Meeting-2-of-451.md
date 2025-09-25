@@ -20,10 +20,12 @@
 1. Github roadmap review
 2. Decide on what to do about project enhancement given this week
 3. Discuss about problems of current status of the app
+4. Milestone review
 
 ## Discussion Items
 
 - Github workflow integration with slack is explained by Cengiz Bilal Sarı.
+- Reviewed the milestones.
 - Talks over the project enhancement document and planing how to add it to weekly work.
 - Going over project demo video to understand what we have with new people and discuss shortcomings and potential improvements.
 - Discussed the logical improvements over challenge and point system. Shared ideas about what to do to improve it.
