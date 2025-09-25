@@ -4,6 +4,7 @@
 ## ✍️ Meeting Notes
   - [Meeting 1 (Lab)- (23.09.2025)          ](Meeting-1-of-451)
   - [Meeting 2 (Zoom)- (25.09.2025)         ](Meeting-2-of-451)
+  - [Meeting 3 (place)- (date)              ](Meeting-3-of-451)
 ## 🧪 Lab Reports
 - [Lab 1 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab1)
 
