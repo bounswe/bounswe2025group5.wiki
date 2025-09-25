@@ -5,16 +5,15 @@
 📝 Note Taker: TBA
 
 ## 👥 Attendees
-  - [ ] [Uygar Apan](Uygar-Apan)
+  - [ ] [Emre Kılıç](Emre-Kılıç)
   - [ ] [Abdurrahman Arslan](Abdurrahman-Arslan)
   - [ ] [Serdar Bahar](Serdar-Bahar)
-  - [ ] [Ahmet Mert Balcı](Ahmet-Mert-Balcı)
-  - [ ] [Ahmet Çağdaş Girit](Ahmet-Çağdaş-Girit)
+  - [ ] [Ali Bartu Konca](Ali-Bartu-Konca)
+  - [ ] [Arda Yalçındağ](Arda-Yalçındağ)
   - [ ] [Abdülkerim Kasar](Abdülkerim-Kasar)
   - [ ] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
   - [ ] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
   - [ ] [Yüksel Eren Şen](Yüksel-Eren-Şen)
-  - [ ] [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)
   - [ ] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
 
 ## Agenda
