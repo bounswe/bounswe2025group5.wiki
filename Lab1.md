@@ -33,6 +33,7 @@
 | 2 | Reviewed the old project | - |
 | 3 | Created a personal page | [Arda Yalçındağ](Arda-Yalçındağ) |
 | 4 | Reviewed the tasks of lab 1 and ensured they are done properly | [#313](https://github.com/bounswe/bounswe2025group5/issues/313) |
+| 5 | Created a lab report template according to the new format, created the Lab 1 Page, and revised Wiki sidebar accordingly | [#326](https://github.com/bounswe/bounswe2025group5/issues/326) |
 
 ## Cengiz Bilal Sarı
 
