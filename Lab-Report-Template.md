@@ -7,7 +7,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Abdülkerim Kasar
 
@@ -23,7 +23,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Arda Yalçındağ
 
@@ -32,7 +32,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Cengiz Bilal Sarı
 
@@ -41,7 +41,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+|| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Emre Kılıç
 
@@ -50,7 +50,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Osman Yusuf Tosun
 
@@ -59,7 +59,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Serdar Bahar
 
@@ -68,7 +68,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Yusuf Onur Öksüz
 
@@ -77,7 +77,7 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Yüksel Eren Şen
 
@@ -86,4 +86,4 @@
 | 1 | Organized wiki | [#7](link) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3](link) (closed) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
