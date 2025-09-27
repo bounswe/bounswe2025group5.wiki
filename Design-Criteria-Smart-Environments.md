@@ -31,6 +31,16 @@ In our project requirements:
 
 ## Community Health & Encouraging Dynamics
 
+This principle aims fostering collaboration and constructive dialogue, encouraging diverse participation and respect, and discouraging monopolization of discussions or resources.
+
+In our project requirements:
+
+- Posts and comments provide spaces for constructive dialogue and knowledge sharing.
+
+- Country-specific leaderboards prevent domination by users from regions with different waste-management policies, supporting fairness and diversity.
+
+> It is possible to add simple guidelines like short reminders about respectful communication or automatic prompts discouraging spam posting to provide respectful interaction.
+
 ## Detecting & Responding to Harmful Behavior
 
 ## Visibility of Community Impact
