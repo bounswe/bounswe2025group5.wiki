@@ -14,16 +14,21 @@
 
 ## 🚀 Team Members
 
-- [Abdurrahman Arslan](Abdurrahman-Arslan)
-- [Abdülkerim Kasar <sub><sup>  (Communicator) </sup></sub> ](Abdülkerim-Kasar)
-- Ali Bartu Konca
-- [Arda Yalçındağ](Arda-Yalçındağ)
-- [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-- Emre Kılıç
-- [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
-- [Serdar Bahar](Serdar-Bahar)
-- [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-- [Yüksel Eren Şen](Yüksel-Eren-Şen)
+<details>
+  <summary>📌 Team Members </summary>
+
+  - [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [Abdülkerim Kasar <sub><sup>  (Communicator) </sup></sub> ](Abdülkerim-Kasar)
+  - Ali Bartu Konca
+  - [Arda Yalçındağ](Arda-Yalçındağ)
+  - [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - Emre Kılıç
+  - [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+  - [Serdar Bahar](Serdar-Bahar)
+  - [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [Yüksel Eren Şen](Yüksel-Eren-Şen)
+
+</details>
 
 ## 📦 Templates
 
@@ -35,7 +40,6 @@
   - [Lab Report Template](Lab-Report-Template)
 
 </details>
-
 
 ## Standards for Our Project
 
