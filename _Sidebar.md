@@ -36,6 +36,19 @@
 
 </details>
 
+
+## Standards for Our Project
+
+<details>
+  <summary>📌 Standards </summary>
+
+  - [WC3 Standards](WC3-Standards)
+  - [Design Criteria: Smart Environments](Design-Criteria-Smart-Environments)
+  - [Principles: Ethics & Data Protection](Principles-Ethics-Data-Protection)
+
+</details>
+
+
 ## 🗂️ Archive
 
 <details>
