@@ -12,7 +12,7 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 - [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan)
 
-## 🚀 Team Members and Weekly Reports
+## 🚀 Weekly Reports
 
 <details>
   <summary> Abdurrahman Arslan </summary>
