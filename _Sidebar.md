@@ -38,6 +38,7 @@
   - [Meeting Notes Template](Meeting-notes-template)
   - [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
   - [Lab Report Template](Lab-Report-Template)
+  - [Weekly Report Template](Weekly-Report-Template)
 
 </details>
 
