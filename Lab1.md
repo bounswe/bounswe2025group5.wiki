@@ -51,9 +51,10 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Looked up the last semester project and introduced myself and meet team members | - |
-| 3 | Fixed sidebar page name conflicts | - |
+| 3 | Fixed sidebar page name conflicts | [#313](https://github.com/bounswe/bounswe2025group5/issues/313) |
 | 4 | Created personal folder and page | - |
 | 5 | Cleaned up the last semester issues and milestones | - |
+| 6 | Organized and scheduled weekly meetings on zoom | - |
 
 ## Osman Yusuf Tosun
 
