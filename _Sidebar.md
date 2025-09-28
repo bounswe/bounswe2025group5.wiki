@@ -17,61 +17,61 @@
 <details>
   <summary> Abdurrahman Arslan </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AbdurrahmanArslan)
+  - [09‐22‐AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AbdurrahmanArslan)
 
 </details>
 <details>
   <summary> Abdülkerim Kasar </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AbdülkerimKasar)
+  - [09‐22‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AbdülkerimKasar)
 
 </details>
 <details>
   <summary> Ali Bartu Konca </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AliBartuKonca)
+  - [09‐22‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AliBartuKonca)
 
 </details>
 <details>
   <summary> Arda Yalçındağ </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐ArdaYalçındağ)
+  - [09‐22‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐ArdaYalçındağ)
 
 </details>
 <details>
   <summary> Cengiz Bilal Sarı </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐CengizBilalSarı)
+  - [09‐22‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐CengizBilalSarı)
 
 </details>
 <details>
   <summary> Emre Kılıç </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐EmreKılıç)
+  - [09‐22‐EmreKılıç](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐EmreKılıç)
 
 </details>
 <details>
   <summary> Osman Yusuf Tosun </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐OsmanYusufTosun)
+  - [09‐22‐OsmanYusufTosun](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐OsmanYusufTosun)
 
 </details>
 <details>
   <summary> Serdar Bahar </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐SerdarBahar)
+  - [09‐22‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐SerdarBahar)
 
 </details>
 <details>
   <summary> Yusuf Onur Öksüz </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YusufOnurÖksüz)
+  - [09‐22‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YusufOnurÖksüz)
 
 </details>
 <details>
   <summary> Yüksel Eren Şen </summary>
 
-  - [09-22](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YükselErenŞen)
+  - [09‐22‐YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YükselErenŞen)
 
 </details>
 
