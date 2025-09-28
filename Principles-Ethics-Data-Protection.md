@@ -28,7 +28,7 @@ The waste types are pre-determined, so there is an assumption for the types of p
 ## Fairness & Non-Discrimination
 
 ### Avoid reinforcing biases in datasets, algorithms, or user interactions.  
-The database only contains the information for tracking the waste production and recycling, so there isa no information kept which could cause biases to occur. Moreover, the app doesn't engage with user based on any field which can result in biases.
+The database only contains the information for tracking the waste production and recycling, so there is no information kept which could cause biases to occur. Moreover, the app doesn't engage with user based on any field which can result in biases.
 
 ### Ensure equitable access across demographics, cultures, and abilities.  
 The language of the application is English. The language limitation might restrict the application from being popular in countries where English isn't widely spoken. Translation support might be added to the application.
