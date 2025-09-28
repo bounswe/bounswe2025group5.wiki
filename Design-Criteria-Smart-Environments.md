@@ -14,7 +14,7 @@ In our [project requirements](https://github.com/bounswe/bounswe2025group5/wiki/
 
 - Waste tracking with charts and bar graphs supports multiple modes of understanding, including historical data to show the progress, aiding users with different cognitive styles. **(Requirement 1.1.2.4, 1.1.2.5, 1.2.2.1, 1.2.2.3)** 
 
-> It is recommended to include multi-language support for posts, notifications, and the UI so that the app accommodates diverse cultural and linguistic backgrounds.
+> It is possible to include multi-language support for posts, notifications, and the UI so that the app accommodates diverse cultural and linguistic backgrounds.
 
 ---
 
