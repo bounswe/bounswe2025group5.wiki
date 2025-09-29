@@ -46,6 +46,8 @@ In our [project requirements](https://github.com/bounswe/bounswe2025group5/wiki/
 
 > It is possible to add simple guidelines like short reminders about respectful communication or automatic prompts discouraging spam posting to provide respectful interaction.
 
+> It is possible to implement an Inline Comment Assistant that gently pops up a non-blocking reminder (e.g., "Remember to be respectful and constructive!") if a user is typing a comment that contains certain high-intensity or negative language, promoting a healthier tone before submission. Or just a friendly reminder that is not dynamic that always says for example:"Be healty also in your language" 
+
 ---
 
 ## Detecting & Responding to Harmful Behavior
