@@ -30,6 +30,7 @@
   <summary> Ali Bartu Konca </summary>
 
   - [09‐22‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AliBartuKonca)
+  - [09‐29‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐AliBartuKonca)
 
 </details>
 <details>
