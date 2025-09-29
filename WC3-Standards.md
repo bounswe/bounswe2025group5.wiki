@@ -22,7 +22,7 @@
 - https://www.w3.org/TR/WCAG21
 - https://www.w3.org/WAI/standards-guidelines/wcag
 
-## 📑 2. Activity Streams 2.0 Overview  
+## 2. Activity Streams 2.0
 
 **Activity Streams 2.0 (AS2.0)** is a [W3C standard](https://www.w3.org/TR/activitystreams-core/) for describing social and user-driven actions in a consistent, machine-readable format.  
 It provides a simple data model for capturing **who did what, to what, and when** — for example, a user liking a post, creating content, or joining a challenge.  
