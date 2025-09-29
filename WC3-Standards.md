@@ -27,7 +27,6 @@
 **Activity Streams 2.0 (AS2.0)** is a [W3C standard](https://www.w3.org/TR/activitystreams-core/) for describing social and user-driven actions in a consistent, machine-readable format.  
 It provides a simple data model for capturing **who did what, to what, and when** — for example, a user liking a post, creating content, or joining a challenge.  
 
----
 
 ### 🔑 Core Concepts  
 - **Actor** → the entity performing the action (e.g., a user).  
@@ -35,7 +34,6 @@ It provides a simple data model for capturing **who did what, to what, and when*
 - **Object** → the target of the action (e.g., a post, challenge, or badge).  
 - **Resulting Context** → optional, like the collection or feed where the action belongs.  
 
----
 
 ### 🧩 Example Activities  
 
