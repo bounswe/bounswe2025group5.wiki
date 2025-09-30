@@ -4,10 +4,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | I explained the document I've written about Activity Streams 2.0 and discussed with team members |  |
+| 2 | Listened and read to other members documents and discussed | |
 
 ## Abdülkerim Kasar
 
