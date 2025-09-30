@@ -25,8 +25,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Reviewed the research and reports we have done previous week | - |
-| 2 | Explained the report I have written to my team members | [#330](https://github.com/bounswe/bounswe2025group5/issues/330) |
+| 1 | Reviewed and discussed about the research and reports my team members have made previous week. (We have done the researching and reporting parts of this lab previous week.)| - |
+| 2 | Explained the report I have written on WCAG 2.1 AA to my team members and discussed possible changes on project requirements. | [#330](https://github.com/bounswe/bounswe2025group5/issues/330) |
 
 ## Cengiz Bilal Sarı
 
