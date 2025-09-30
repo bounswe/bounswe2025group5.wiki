@@ -34,10 +34,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+|1| Explain the principles of data protection part. I researched it and wrote its report last week | - |
+|2| Discuss the requirements for backend side which could be changed. The main topic is for security. |- |
 
 ## Emre Kılıç
 
