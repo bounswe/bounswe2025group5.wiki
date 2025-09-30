@@ -41,10 +41,10 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Explained Design Criteria for Smart Environments |  |
+| 2 | Discussed about the findings from our research | |
+| 3 | Debated about the security issues that can possibly happen | |
+| 4 | Documented Lab2 Report | |
 
 ## Osman Yusuf Tosun
 
