@@ -12,6 +12,7 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | During the Lab 2 discussions, I contributed by sharing insights and experiences from last year regarding the mobile part. | |
+| 2 | Discussed new requirement opinions and initialized Requirement Revise | [#314](https://github.com/bounswe/bounswe2025group5/issues/314) |
 
 
 ## Ali Bartu Konca
