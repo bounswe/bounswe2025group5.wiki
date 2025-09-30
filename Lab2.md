@@ -20,10 +20,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | I have researched the Fairness & Non-Discrimination and the Security & Protection topics for the report before, so in the lab I have explained these topics | - |
+| 2 | I have taken notes during the Lab session | - |
 
 ## Arda Yalçındağ
 
