@@ -26,7 +26,7 @@ Name/Bio | Contributions
 [Osman Yusuf Tosun](Osman-Yusuf-Tosun)|
 [Arda Yalçındağ](Arda-Yalçındağ)|
 Ali Bartu Konca|
-Emre Kılıç
+[Emre Kılıç](Emre-Kılıç)
 
 ## ✍️ Meeting Notes
 
