@@ -42,7 +42,6 @@
 | 1 | Explained Design Criteria for Smart Environments |  |
 | 2 | Discussed about the findings from our research | |
 | 3 | Debated about the security issues that can possibly happen | |
-| 4 | Documented Lab2 Report | |
 
 ## Osman Yusuf Tosun
 
@@ -62,12 +61,12 @@
 
 ## Yusuf Onur Öksüz
 
+
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Explained Design Criteria: "Smart Environment" standarts to my teammates. | - |
+| 2 | Discussed requirements changes for the standards we need to implement. | - |
+| 3 | Searched and proposed solutions for security problems for admin page. | - |
 
 ## Yüksel Eren Şen
 
