@@ -46,6 +46,8 @@
   <summary> Cengiz Bilal Sarı </summary>
 
   - [09‐22‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐CengizBilalSarı)
+  - [09‐29‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐CengizBilalSarı)
+
 
 </details>
 <details>
