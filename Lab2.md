@@ -30,6 +30,7 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Reviewed the research and reports we have done previous week | - |
+| 2 | Explained the report I have written to my team members | [#330](https://github.com/bounswe/bounswe2025group5/issues/330) |
 
 ## Cengiz Bilal Sarı
 
