@@ -72,7 +72,6 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Explained the enhancements asked tht could affect frontend part | - |
+| 2 | Discussed the new feature and requirement opinions | - |
+| 3 | Debated about the possible security defects in data transfer between frontend backend and client | - |
