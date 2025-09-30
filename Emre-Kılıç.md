@@ -1,8 +1,8 @@
 <img src="https://github.com/bounswe/bounswe2024group11/assets/65127441/a5d5a2f1-10ad-460f-a567-1bb5394a3b1a" width=256>
 
 ## About
-* Insightful Computer Engineering student at Bogazici University
-* 3rd Grade
+* Computer Engineering student at Bogazici University
+* 5th Grade
 * Interested in Data Engineering and Streaming applications
 
 ## Skills
