@@ -45,12 +45,11 @@
 
 ## Osman Yusuf Tosun
 
+
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Reviewed and discussed the W3C standards and other topics with my teammates | - |
+| 2 | Searched JWT tokens and other web security protocols  | - |
 
 ## Serdar Bahar
 
