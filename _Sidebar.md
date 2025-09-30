@@ -13,6 +13,7 @@
 ## 📏 Plan
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 - [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan)
+- [(New) Requirements](https://github.com/bounswe/bounswe2025group5/wiki/451-Requirements)
 
 ## 🚀 Weekly Reports
 
