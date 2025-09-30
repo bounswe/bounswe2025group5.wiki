@@ -37,7 +37,7 @@
   <summary> Arda Yalçındağ </summary>
 
   - [09‐22‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐ArdaYalçındağ)
-  - [09‐29‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐AliYalçındağ)
+  - [09‐29‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐ArdaYalçındağ)
 
 </details>
 <details>
