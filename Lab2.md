@@ -13,7 +13,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 |  | |
+| 1 | During the Lab 2 discussions, I contributed by sharing insights and experiences from last year regarding the mobile part. | |
 
 
 ## Ali Bartu Konca
