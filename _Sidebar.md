@@ -66,6 +66,7 @@
   <summary> Serdar Bahar </summary>
 
   - [09‐22‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐SerdarBahar)
+  - [09‐29‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐SerdarBahar)
 
 </details>
 <details>
