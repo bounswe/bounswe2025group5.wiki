@@ -85,6 +85,18 @@
 
 </details>
 
+
+##  CMPE451 Project
+<details>
+  <summary>📌 Project Requirements, Scenarios, Elicitation Questions For CMPE451 </summary>
+
+  - [Requirements](Requirements-of-CMPE451)
+  - [Scenarios](Project-Scenarios-For-CMPE451)
+  - [Elicitation Questions](ElicitationQuestions-For-CMPE451)
+
+
+</details>
+
 ## 📦 Templates
 
 <details>
