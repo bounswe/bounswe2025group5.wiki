@@ -33,8 +33,8 @@
   - Decided to add notifications in accordance with Activity Streams 2.0.
   - Asked the assistant and came to the conclusion that we should log user activities.
 
-- **Smart Designs**  
-  - Discussed adding user notifications.  
+- **Web of Things**
+  - Discussed if we could add smart watch capabilites.  
 
 - **Internationalization**  
   - Considered adding translation capabilities.  
