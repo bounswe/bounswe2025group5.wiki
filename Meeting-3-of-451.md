@@ -61,12 +61,10 @@
   - Decided **2.1.4.1** should be removed.
 
 ## Action Items
-| # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
-|--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
-|  1     | 1       |        XXXX        | Every Team Member       |    .2025       |
-|       | 2       |                    |                          |    .2025       |
-|       | 3       |                    |                            |     .2025      |
-|       | 4       |                    |                              |     .2025      |
-|       | 5       |                    |                                |       .2025    |
+| # | Details                                                                 | Assignee(s)          | Deadline |
+|---|-------------------------------------------------------------------------|----------------------|----------|
+| 1 | Write unfinished reports                  | Every Team Member    | 02.10.2025    |
+| 2 | Update requirements                                             | Every Team Member   | 02.10.2025    |
+| 2 | Update the General Plan                                             | Every Team Member   | 02.10.2025    |
  
 
