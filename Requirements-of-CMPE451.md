@@ -32,7 +32,7 @@
 1.1.1.1 Users shall be able to register for the system using an email, a username and a password.  
 1.1.1.2 Registered users shall be able to log in to the system with valid credentials.  
 1.1.1.3 Registered users shall be able to reset their passwords via an email verification link.  
-1.1.1.4 Registered users shall be able to delete their accounts, removing all associated data.  
+1.1.1.4 Registered users shall be able to permanently delete their accounts through a clear and accessible interface. This action must trigger the irreversible removal of all personally identifiable information at related tables.\
 1.1.1.5 Registered users shall be able to log out from the system.  
 1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.  
 1.1.1.7 Registered users shall be able to edit their profile, including username and goals.  
@@ -61,12 +61,12 @@
 1.1.4.7 Registered users shall be able to comment on posts.  
 1.1.4.8 Registered users shall be able to share posts.  
 
-#### 1.1.5 Incentive and Reward Requirements
+#### 1.1.5 Incentive ,Reward and Feedback Requirements
 1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
 1.1.5.2 Registered users shall be able to view their points balance and transaction history.  
 1.1.5.3 Registered users shall be able to redeem rewards through a confirmation process.       
-1.1.5.4 Registered users shall be able to take rewards (such as points) from the forum activities automatically.
-
+1.1.5.4 Registered users shall be able to take rewards (such as points) from the forum activities automatically.\
+1.1.5.5 Users  shall  submit feedback, suggest improvements (e.g., new waste categories), and report system-level bugs or issues.
 ### 1.2 System Requirements
 
 #### 1.2.1 Performance and Storage
@@ -107,8 +107,8 @@
 #### 2.1.2 Usability Requirements  
 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.\
 2.1.2.2 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.\
-2.1.2.3 All form inputs shall include inline validation to prevent errors before submission. 
-
+2.1.2.3 All form inputs shall include inline validation to prevent errors before submission. \
+2.1.2.4 The system shall require users to confirm critical, irreversible actions (e.g., account deletion, deleting a post with comments) via a secondary confirmation dialog ( pop-up) to prevent accidental data loss.
 #### 2.1.3 Waste Tracking Requirements
 2.1.3.1 The system shall ensure waste tracking data is updated in real-time, reflecting the latest user inputs without requiring a page refresh.\
 2.1.3.2 The waste tracking module shall support batch data entry, enabling users to log multiple waste records at once.\
@@ -121,9 +121,10 @@
 
 ### 2.3 Security Requirements  
 2.3.1 User data shall be encrypted to prevent unauthorized access and data breaches.  
-2.3.2 System shall require a password with at least 6 characters that includes at least a number and a letter.  
+2.3.2 The system shall enforce strong password policies that new passwords must be at least 8 characters long and include a mix of at least three of the following: uppercase letters, lowercase letters, numbers, and special characters.   
 2.3.3 The platform should comply with Turkish KVKK, ensuring minimal, accurate data storage and robust security measures to prevent unauthorized access.   
-2.3.4 System shall ask user for KVKK approval to register.
+2.3.4 System shall ask user for KVKK approval to register.\
+2.3.5 During registration, the system shall only require the minimum data necessary to create an account: a username, a valid email address, and a password. All other profile information (e.g., biography, profile picture) shall be strictly optional.
 
 ### 2.4 Portability & Compatibility Requirements
 2.4.1 The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.\
