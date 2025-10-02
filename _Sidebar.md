@@ -2,9 +2,10 @@
 <code>WasteLess App</code>
 
 ## ✍️ Meeting Notes
-  - [Meeting 1 (Lab-1)- (23.09.2025)          ](Meeting-1-of-451)
-  - [Meeting 2 (Zoom)- (25.09.2025)         ](Meeting-2-of-451)
-  - [Meeting 3 (Lab-2)- (30.09.2025)              ](Meeting-3-of-451)
+  - [Meeting 1 (Lab-1) - (23.09.2025)          ](Meeting-1-of-451)
+  - [Meeting 2 (Zoom) - (25.09.2025)         ](Meeting-2-of-451)
+  - [Meeting 3 (Lab-2) - (30.09.2025)              ](Meeting-3-of-451)
+  - [Meeting 4 (Zoom) - (02.10.2025)              ](Meeting-4-of-451)
 
 ## 📋 Team Meeting Notes
 <details>
