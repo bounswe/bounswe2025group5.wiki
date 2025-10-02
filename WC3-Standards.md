@@ -128,10 +128,10 @@ The system must comply with standard internationalization best practices defined
 
 ---
 
-#### 4.2 Text Direction and Script Handling
+####  Text Direction and Script Handling
 
-- **4.2.1** The platform shall support both **Left-to-Right (LTR)** and **Right-to-Left (RTL)** scripts (e.g., Arabic, Hebrew) by applying appropriate text direction and layout adjustments.  
-- **4.2.2** All UI components, including forms, buttons, and modals, shall adjust automatically based on the selected text direction.
+-  The platform shall support both **Left-to-Right (LTR)** and **Right-to-Left (RTL)** scripts (e.g., Arabic, Hebrew) by applying appropriate text direction and layout adjustments.  
+-  All UI components, including forms, buttons, and modals, shall adjust automatically based on the selected text direction.
 
 ---
 
@@ -153,12 +153,12 @@ The system must comply with standard internationalization best practices defined
 
 ---
 
-#### 4.5 Accessibility and Compatibility
+####  Accessibility and Compatibility
 
 -  The system shall maintain accessibility compliance (**WCAG 2.1 AA**) across all supported languages, including screen reader compatibility for translated content.  
-  *(Linked to: 2.4.3, 4.1.2 Name, Role, Value)*  
+  
 - Text resizing up to **200%** shall remain functional and readable for all localized content.  
-  *(Linked to: 1.4.4 Resize Text)*
+  
 
 ---
 
