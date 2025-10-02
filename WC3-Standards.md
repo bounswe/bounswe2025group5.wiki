@@ -16,7 +16,7 @@
 | **2.1.2.8** Navigational components shall be placed consistently through web pages. | [**3.2.3 Consistent Navigation:**](https://www.w3.org/TR/WCAG21/#consistent-navigation) Navigational mechanisms that are repeated on multiple web pages within a set of web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user. |
 | **2.4 Portability & Compatibility Requirements** |
 | **2.4.3** The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. | [**4.1.2 Name, Role, Value:**](https://www.w3.org/TR/WCAG21/#name-role-value) For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies. |
-| **2.4.4** The platform shall upport text resizing up to 200% without loss of content or functionality. | [**1.4.4 Resize Text:**](https://www.w3.org/TR/WCAG21/#resize-text) Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality. |
+| **2.4.4** The platform shall support text resizing up to 200% without loss of content or functionality. | [**1.4.4 Resize Text:**](https://www.w3.org/TR/WCAG21/#resize-text) Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality. |
 
 #### Referance: 
 - https://www.w3.org/TR/WCAG21
