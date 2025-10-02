@@ -118,13 +118,13 @@ The system must comply with standard internationalization best practices defined
 
 ### ⚙️ Possible Functional Requirements 
 
-#### 4.1 Language and Locale Support
+#### Language and Locale Support
 
-- **4.1.1** The system shall use **BCP 47 language tags** (e.g., `"en-US"`, `"tr-TR"`, `"ar-SA"`) to identify supported locales across all user-facing and backend services.  
-- **4.1.2** The system shall support **multiple languages**, allowing all user interface elements (UI labels, navigation menus, tooltips, and messages) to be translated.  
-- **4.1.3** Registered and non-registered users shall be able to **select their preferred language** from the supported locales.  
+-  The system shall use **BCP 47 language tags** (e.g., `"en-US"`, `"tr-TR"`, `"ar-SA"`) to identify supported locales across all user-facing and backend services.  
+-  The system shall support **multiple languages**, allowing all user interface elements (UI labels, navigation menus, tooltips, and messages) to be translated.  
+-  Registered and non-registered users shall be able to **select their preferred language** from the supported locales.  
   *(Applicable to: User, Registered User, Non-registered User)*  
-- **4.1.4** The platform shall provide a **default language fallback** (e.g., English) if a translation is missing for a specific string.
+-  The platform shall provide a **default language fallback** (e.g., English) if a translation is missing for a specific string.
 
 ---
 
@@ -135,29 +135,29 @@ The system must comply with standard internationalization best practices defined
 
 ---
 
-#### 4.3 Locale-Aware Formatting
+#### Locale-Aware Formatting
 
-- **4.3.1** The system shall display **dates, times, numbers, and currencies** in a **locale-appropriate format** based on the selected language setting.  
-- **4.3.2** The system shall store all timestamps in **UTC** and convert them to the user’s **local timezone** during display.  
-- **4.3.3** All numeric inputs (e.g., waste amounts, points) shall accept localized number formats (e.g., `1,000.5` vs `1.000,5`).  
-- **4.3.4** Currency values displayed in eco-friendly rewards and points redemption shall reflect **locale-specific currency symbols** and **decimal separators**.
+-  The system shall display **dates, times, numbers, and currencies** in a **locale-appropriate format** based on the selected language setting.  
+-  The system shall store all timestamps in **UTC** and convert them to the user’s **local timezone** during display.  
+-  All numeric inputs (e.g., waste amounts, points) shall accept localized number formats (e.g., `1,000.5` vs `1.000,5`).  
+-  Currency values displayed in eco-friendly rewards and points redemption shall reflect **locale-specific currency symbols** and **decimal separators**.
 
 ---
 
-#### 4.4 Content Internationalization
+#### Content Internationalization
 
-- **4.4.1** The platform shall ensure all **dynamic content** (e.g., posts, challenges, achievements) can be localized or tagged with their language metadata.  
-- **4.4.2** Posts and forums shall display **language tags** or allow **filtering by language** to improve discoverability for multilingual users.  
+-  The platform shall ensure all **dynamic content** (e.g., posts, challenges, achievements) can be localized or tagged with their language metadata.  
+-  Posts and forums shall display **language tags** or allow **filtering by language** to improve discoverability for multilingual users.  
   *(Applicable to: Post, Forum)*  
-- **4.4.3** System-generated notifications, tooltips, and error messages shall be **translated** and **contextually accurate** for each supported language.
+-  System-generated notifications, tooltips, and error messages shall be **translated** and **contextually accurate** for each supported language.
 
 ---
 
 #### 4.5 Accessibility and Compatibility
 
-- **4.5.1** The system shall maintain accessibility compliance (**WCAG 2.1 AA**) across all supported languages, including screen reader compatibility for translated content.  
+-  The system shall maintain accessibility compliance (**WCAG 2.1 AA**) across all supported languages, including screen reader compatibility for translated content.  
   *(Linked to: 2.4.3, 4.1.2 Name, Role, Value)*  
-- **4.5.2** Text resizing up to **200%** shall remain functional and readable for all localized content.  
+- Text resizing up to **200%** shall remain functional and readable for all localized content.  
   *(Linked to: 1.4.4 Resize Text)*
 
 ---
