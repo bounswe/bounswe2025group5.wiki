@@ -24,11 +24,10 @@
 - [Github Profile](https://github.com/kerimkasar)
 
 ## 451 Contributions
-
-
-## 352 Contributions
+TBU
 
 <details>
+<summary> <h2>352 Contributions</h2> </summary>
 
 ### Week 1: 12 February – 19 February
 | Task | Effort | Actual Time | Related Issue |
