@@ -104,11 +104,16 @@
 #### 2.1.1 Performance Requirements
 2.1.1.1 The system shall provide a response time of under 2 seconds for 95% of user actions, including logging waste, viewing leaderboards, and interacting with the community.
 
-#### 2.1.2 Usability Requirements  
+#### 2.1.2 Usability and Accessibility Requirements  
 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.\
 2.1.2.2 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.\
 2.1.2.3 All form inputs shall include inline validation to prevent errors before submission. \
-2.1.2.4 The system shall require users to confirm critical, irreversible actions (e.g., account deletion, deleting a post with comments) via a secondary confirmation dialog ( pop-up) to prevent accidental data loss.
+2.1.2.4 The system shall require users to confirm critical, irreversible actions (e.g., account deletion, deleting a post with comments) via a secondary confirmation dialog (pop-up) to prevent accidental data loss.
+2.1.2.5 All non-text content (images, icons, charts) shall have meaningful text alternative or label. \
+2.1.2.6 Minimum color contrast ratio of 4.5:1 for text and 3:1 for large text/UI shall be maintained. \
+2.1.2.7 Interactive elements shall be fully operable via keyboard. \
+2.1.2.8 Visible focus indicators for all interactive elements (keyboard, mouse etc.) shall be provided for all interactive elements. \
+2.1.2.9 Navigational components shall be placed consistently through web pages.
 #### 2.1.3 Waste Tracking Requirements
 2.1.3.1 The system shall ensure waste tracking data is updated in real-time, reflecting the latest user inputs without requiring a page refresh.\
 2.1.3.2 The waste tracking module shall support batch data entry, enabling users to log multiple waste records at once.\
@@ -128,7 +133,9 @@
 
 ### 2.4 Portability & Compatibility Requirements
 2.4.1 The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.\
-2.4.2 The platform shall be responsive and function correctly on mobile devices, tablets, and desktop screens.
+2.4.2 The platform shall be responsive and function correctly on mobile devices, tablets, and desktop screens. \
+2.4.3 The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. \
+2.4.4 The platform shall support text resizing up to 200% without loss of content or functionality.
 
 ### 2.5 Eco-Requirements
 2.5.1 The platform shall prioritize hosting providers with certified renewable energy usage and low carbon footprints to align with sustainability goals.
