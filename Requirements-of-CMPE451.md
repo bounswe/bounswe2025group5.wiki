@@ -22,6 +22,11 @@
 - **Semantic Search** – A search functionality that goes beyond exact keyword matches by understanding the meaning of words and phrases to provide more relevant search results.
 - **Batch Data Entry** – A feature that allows users to input multiple waste logs at once instead of entering each record separately, improving efficiency.
 - **KVKK (Kişisel Verileri Koruma Kanunu)** – Turkey’s Personal Data Protection Law, which regulates how personal data is collected, stored, and processed, ensuring user privacy and security.
+- **Activity Streams 2.0 (AS2)** - A W3C standard for representing user actions and events in a consistent JSON-based format. 
+- **Activity** - A record of something that happens within the system (e.g., `Like`, `Comment`, `Follow`, `JoinChallenge`). Each activity typically has an `actor` (who performed it), an `object` (what it was performed on), and a `type` (the kind of action).  
+- **Actor** - The entity (usually a user) performing an activity.
+- **Object** - The target of an activity.
+- **Type** - The classification of an activity (e.g., `Like`, `Follow`, `Create`, `Join`). Defines the nature of the action being performed.  
 
 # ⚙️ Functional Requirements 
 
