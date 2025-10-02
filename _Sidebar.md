@@ -5,6 +5,26 @@
   - [Meeting 1 (Lab-1)- (23.09.2025)          ](Meeting-1-of-451)
   - [Meeting 2 (Zoom)- (25.09.2025)         ](Meeting-2-of-451)
   - [Meeting 3 (Lab-2)- (30.09.2025)              ](Meeting-3-of-451)
+
+## 📋 Team Meeting Notes
+<details>
+<summary> 🛠️ Backend Meeting Notes</summary>
+
+</details>
+
+<details>
+<summary>  💻 Frontend Meeting Notes </summary>
+
+  - [Frontend Meeting 1 - (15.04.2025)          ](https://github.com/bounswe/bounswe2025group5/wiki/Metting-1-of-352%E2%80%90Frontend)
+
+</details>
+
+<details>
+<summary> 📱 Mobile Meeting Notes </summary>  
+
+
+</details>
+
 ## 🧪 Lab Reports
 - [Lab 1 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab1)
 - [Lab 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab2)
