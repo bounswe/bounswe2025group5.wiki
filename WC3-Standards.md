@@ -104,3 +104,79 @@ As part of adopting Activity Streams 2.0, several potential changes and enhancem
 
 - **Custom Domain-Specific Activities:**  
   Certain app-specific actions, such as `LogWaste`, `RedeemReward`, or `AchieveBadge`, can be modeled as custom activity types while remaining compatible with Activity Streams 2.0.
+
+## 4. Internationalization (i18n) Standards – RELEVANT
+
+Internationalization (i18n) ensures that the platform can be easily adapted for users across different languages, regions, and cultures without requiring engineering changes.  
+The system must comply with standard internationalization best practices defined by W3C and BCP 47.
+
+### 🔹 Standard References
+- [W3C Internationalization Guidelines](https://www.w3.org/International/)
+- [BCP 47 Language Tags](https://tools.ietf.org/html/bcp47)
+
+---
+
+### ⚙️ Possible Functional Requirements 
+
+#### 4.1 Language and Locale Support
+
+- **4.1.1** The system shall use **BCP 47 language tags** (e.g., `"en-US"`, `"tr-TR"`, `"ar-SA"`) to identify supported locales across all user-facing and backend services.  
+- **4.1.2** The system shall support **multiple languages**, allowing all user interface elements (UI labels, navigation menus, tooltips, and messages) to be translated.  
+- **4.1.3** Registered and non-registered users shall be able to **select their preferred language** from the supported locales.  
+  *(Applicable to: User, Registered User, Non-registered User)*  
+- **4.1.4** The platform shall provide a **default language fallback** (e.g., English) if a translation is missing for a specific string.
+
+---
+
+#### 4.2 Text Direction and Script Handling
+
+- **4.2.1** The platform shall support both **Left-to-Right (LTR)** and **Right-to-Left (RTL)** scripts (e.g., Arabic, Hebrew) by applying appropriate text direction and layout adjustments.  
+- **4.2.2** All UI components, including forms, buttons, and modals, shall adjust automatically based on the selected text direction.
+
+---
+
+#### 4.3 Locale-Aware Formatting
+
+- **4.3.1** The system shall display **dates, times, numbers, and currencies** in a **locale-appropriate format** based on the selected language setting.  
+- **4.3.2** The system shall store all timestamps in **UTC** and convert them to the user’s **local timezone** during display.  
+- **4.3.3** All numeric inputs (e.g., waste amounts, points) shall accept localized number formats (e.g., `1,000.5` vs `1.000,5`).  
+- **4.3.4** Currency values displayed in eco-friendly rewards and points redemption shall reflect **locale-specific currency symbols** and **decimal separators**.
+
+---
+
+#### 4.4 Content Internationalization
+
+- **4.4.1** The platform shall ensure all **dynamic content** (e.g., posts, challenges, achievements) can be localized or tagged with their language metadata.  
+- **4.4.2** Posts and forums shall display **language tags** or allow **filtering by language** to improve discoverability for multilingual users.  
+  *(Applicable to: Post, Forum)*  
+- **4.4.3** System-generated notifications, tooltips, and error messages shall be **translated** and **contextually accurate** for each supported language.
+
+---
+
+#### 4.5 Accessibility and Compatibility
+
+- **4.5.1** The system shall maintain accessibility compliance (**WCAG 2.1 AA**) across all supported languages, including screen reader compatibility for translated content.  
+  *(Linked to: 2.4.3, 4.1.2 Name, Role, Value)*  
+- **4.5.2** Text resizing up to **200%** shall remain functional and readable for all localized content.  
+  *(Linked to: 1.4.4 Resize Text)*
+
+---
+
+### 🧩 Example Use Cases
+
+| User Action        | Description                                          | i18n Consideration                          |
+|--------------------|------------------------------------------------------|---------------------------------------------|
+| Viewing profile    | Registered user views their waste reduction stats    | Display numbers and dates per locale        |
+| Redeeming reward   | User redeems eco-friendly voucher                    | Currency symbol localized                   |
+| Joining challenge  | User joins a community challenge                     | Challenge name and description localized    |
+| Browsing forum     | Non-registered user reads posts                      | Posts filtered or tagged by language        |
+
+---
+
+### 🌍 Benefits
+
+- **Accessibility** for global users  
+- **Compliance** with W3C and BCP 47  
+- **Future readiness** for adding new languages  
+- **Enhanced user experience** with culturally appropriate formats
+
