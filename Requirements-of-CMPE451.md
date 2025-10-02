@@ -105,6 +105,11 @@
 1.2.6.1 The system shall model user interactions (e.g., Like, Comment, Share, Save, Join Challenge) using standardized vocabularies and data formats.  
 1.2.6.2 The system shall represent user actions following the W3C Activity Streams 2.0 specification where applicable, to ensure consistency, interoperability, and extensibility.
 
+#### 1.2.7 Localization Requirements
+
+1.2.7.1 The system shall provide locale support where users can switch between Turkish and English in the application interface.
+1.2.7.2 The system shall have a default locale set to English if no preference is provided by the user.
+
 # ⚡ Non-Functional Requirements
 
 ### 2.1 User Experience Requirements
