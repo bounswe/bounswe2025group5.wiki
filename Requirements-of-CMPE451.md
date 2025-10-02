@@ -99,7 +99,7 @@
 #### 1.2.5 Post Requirements 
 1.2.5.1 The system shall support text, image, and link attachments in shared posts.  
 1.2.5.2 The system shall include tagging and categorization features to help organize content by sustainability topics.  
-1.2.5.3 System shall provide semantic search over forum page.                   
+1.2.5.3 System shall provide semantic search over forum page. \
 1.2.5.4 The system shall display a reminder message encouraging kindness and respectful communication whenever a user creates a post or comment.
 
 #### 1.2.6 Standardization Requirements
@@ -108,7 +108,7 @@
 
 #### 1.2.7 Localization Requirements
 
-1.2.7.1 The system shall provide locale support where users can switch between Turkish and English in the application interface.
+1.2.7.1 The system shall provide locale support where users can switch between Turkish and English in the application interface. \
 1.2.7.2 The system shall have a default locale set to English if no preference is provided by the user.
 
 # ⚡ Non-Functional Requirements
