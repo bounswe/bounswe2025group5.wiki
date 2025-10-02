@@ -101,6 +101,9 @@
 1.2.5.2 The system shall include tagging and categorization features to help organize content by sustainability topics.  
 1.2.5.3 System shall provide semantic search over forum page.
 
+#### 1.2.6 Standardization Requirements
+1.2.6.1 The system shall model user interactions (e.g., Like, Comment, Share, Save, Join Challenge) using standardized vocabularies and data formats.  
+1.2.6.2 The system shall represent user actions following the W3C Activity Streams 2.0 specification where applicable, to ensure consistency, interoperability, and extensibility.
 
 # ⚡ Non-Functional Requirements
 
