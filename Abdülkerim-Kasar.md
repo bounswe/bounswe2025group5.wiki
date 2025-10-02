@@ -23,7 +23,13 @@
 - [abdulkerim.kasar@std.bogazici.edu.tr](mailto:abdulkerim.kasar@std.bogazici.edu.tr)
 - [Github Profile](https://github.com/kerimkasar)
 
-## Contributions
+## 451 Contributions
+
+
+## 352 Contributions
+
+<details>
+
 ### Week 1: 12 February – 19 February
 | Task | Effort | Actual Time | Related Issue |
 |------|--------|-------------|---------------|
@@ -238,7 +244,7 @@ For a detailed log of weekly contributions and time spent, please see [here.](ht
 
 
 
-
+</details>
 
 
 
