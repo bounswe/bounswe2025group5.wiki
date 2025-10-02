@@ -86,9 +86,9 @@
 </details>
 
 
-##  CMPE451 Project
+##  
 <details>
-  <summary>📌 Project Requirements, Scenarios, Elicitation Questions For CMPE451 </summary>
+  <summary> <h2>📌 CMPE451 Project </h2> </summary>
 
   - [Requirements](Requirements-of-CMPE451)
   - [Scenarios](Project-Scenarios-For-CMPE451)
@@ -97,10 +97,8 @@
 
 </details>
 
-## 📦 Templates
-
 <details>
-  <summary>📌 Templates </summary>
+  <summary> <h2> 📦 Templates </h2> </summary>
 
   - [Meeting Notes Template](Meeting-notes-template)
   - [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
@@ -109,10 +107,8 @@
 
 </details>
 
-## Standards for Our Project
-
 <details>
-  <summary>📌 Standards </summary>
+  <summary> <h2> 📌 Standards </h2> </summary>
 
   - [WC3 Standards](WC3-Standards)
   - [Design Criteria: Smart Environments](Design-Criteria-Smart-Environments)
@@ -264,10 +260,8 @@
 </details>
 
 
-## 📦 Templates
-
 <details>
-  <summary>📌 Templates </summary>
+  <summary> <h2> 📦 Templates </h2> </summary>
 
   - [Meeting Notes Template](Meeting-notes-template)
 - [Personal Work Done Page Template](Personal-Work-Done-Page-Template)
