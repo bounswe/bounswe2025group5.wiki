@@ -239,12 +239,4 @@ Unit tests for HomeScreen.test.tsx and PostItem.test.tsx are in `mobile/__tests_
 * All changes committed in [25c6333 on mobile-kerim branch](https://github.com/bounswe/bounswe2025group5/commit/25c6333) and documented in [issue #257](https://github.com/bounswe/bounswe2025group5/issues/257): backend service, controller, response model and mobile integration complete.  
 
 
-For a detailed log of weekly contributions and time spent, please see [here.](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar)
-
-
-
 </details>
-
-
-
-
