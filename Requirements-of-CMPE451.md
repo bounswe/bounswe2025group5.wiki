@@ -144,6 +144,7 @@
 2.3.3 The platform should comply with Turkish KVKK, ensuring minimal, accurate data storage and robust security measures to prevent unauthorized access.   
 2.3.4 System shall ask user for KVKK approval to register.\
 2.3.5 During registration, the system shall only require the minimum data necessary to create an account: a username, a valid email address, and a password. All other profile information (e.g., biography, profile picture) shall be strictly optional.
+2.3.6 System shall enable HTTPS access to the server in order to protect user data from being read while it is being transferred.
 
 ### 2.4 Portability & Compatibility Requirements
 2.4.1 The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.\
