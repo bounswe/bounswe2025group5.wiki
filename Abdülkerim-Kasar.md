@@ -24,7 +24,18 @@
 - [Github Profile](https://github.com/kerimkasar)
 
 ## 451 Contributions
-TBU
+
+### Member  
+Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
+
+### Responsibilities  
+Group Communicator, Mobile Developer, Documenter.
+
+### Main Contributions  
+
+#### Mobile Development
+#### Project Management 
+To be updated.
 
 <details>
 <summary> <h2>352 Contributions</h2> </summary>
