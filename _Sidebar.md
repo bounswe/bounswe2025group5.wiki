@@ -36,6 +36,16 @@
 - [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan)
 - [(New) Requirements](https://github.com/bounswe/bounswe2025group5/wiki/451-Requirements)
 
+##  
+<details>
+  <summary> <h2>📌 CMPE451 Project </h2> </summary>
+
+  - [Requirements](Requirements-of-CMPE451)
+  - [Scenarios](Project-Scenarios-For-CMPE451)
+  - [Elicitation Questions](ElicitationQuestions-For-CMPE451)
+
+</details>
+
 ## 🚀 Weekly Reports
 
 <details>
@@ -103,18 +113,6 @@
   <summary> Yüksel Eren Şen </summary>
 
   - [09‐22‐YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YükselErenŞen)
-
-</details>
-
-
-##  
-<details>
-  <summary> <h2>📌 CMPE451 Project </h2> </summary>
-
-  - [Requirements](Requirements-of-CMPE451)
-  - [Scenarios](Project-Scenarios-For-CMPE451)
-  - [Elicitation Questions](ElicitationQuestions-For-CMPE451)
-
 
 </details>
 
