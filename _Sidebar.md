@@ -74,6 +74,7 @@
 
   - [09‐22‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐ArdaYalçındağ)
   - [09‐29‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐ArdaYalçındağ)
+  - [10‐06‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/10-06‐ArdaYalçındağ)
 
 </details>
 <details>
