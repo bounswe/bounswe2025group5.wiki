@@ -1,4 +1,4 @@
-## Report of Week 2: 30 September- 6 October
+## Report of Week 2: 29 September- 5 October
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
