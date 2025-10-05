@@ -122,7 +122,7 @@
 2.1.2.1 The platform shall support multilingual functionality, allowing translation of all UI elements and content into multiple languages.\
 2.1.2.2 The system shall provide tooltips, tutorials, or onboarding guides for first-time users.\
 2.1.2.3 All form inputs shall include inline validation to prevent errors before submission. \
-2.1.2.4 The system shall require users to confirm critical, irreversible actions (e.g., account deletion, deleting a post with comments) via a secondary confirmation dialog (pop-up) to prevent accidental data loss.
+2.1.2.4 The system shall require users to confirm critical, irreversible actions (e.g., account deletion, deleting a post with comments) via a secondary confirmation dialog (pop-up) to prevent accidental data loss. \
 2.1.2.5 All non-text content (images, icons, charts) shall have meaningful text alternative or label. \
 2.1.2.6 Minimum color contrast ratio of 4.5:1 for text and 3:1 for large text/UI shall be maintained. \
 2.1.2.7 Interactive elements shall be fully operable via keyboard. \
