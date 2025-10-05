@@ -50,7 +50,7 @@
 
 ## Accessibility
 - What kind of interactive elements should be operable via which keys of the keyboard? Is toggling between buttons etc. via Tab button is enough?
-- How many and which languages should our application support?
 - What kind of assistive technologies our application support? Is support for some screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver enough or should there be a more general support for assistive technologies?
+- How many and which languages should our application support?
+- Should non-text content like images posted by users, buttons, or profile pictures have a text alternative such as a caption or label?
 - Should there be a high-contrast mode?
-- Should non-text content like profile picture or images posted by users have a label or text alternative?
