@@ -46,3 +46,11 @@
 - Which waste reduction statistics appear on the profile? 
 - How much "Waste Log Data Visualization" do we expect to see in profiles? 
 
+--- 
+
+## Accessibility
+- What kind of interactive elements should be operable via which keys of the keyboard? Is toggling between buttons etc. via Tab button is enough?
+- How many and which languages should our application support?
+- What kind of assistive technologies our application support? Is support for some screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver enough or should there be a more general support for assistive technologies?
+- Should there be a high-contrast mode?
+- Should non-text content like profile picture or images posted by users have a label or text alternative?
