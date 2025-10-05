@@ -1,6 +1,9 @@
 # Weekly Report of Cengiz Bilal Sarı covering the week of September 29- October 5
 
-| Work Done | Related Reference |
-|-----------|-------------------|
-| Explain the principles of data protection part. I wrote its report last week | - |
-| Discuss the requirements for backend side which could be changed |- |
+| Work Done | Related Reference | Working Time |
+|-----------|-------------------|---------------|
+| Explain the principles of data protection part. I wrote its report last week | - |15 min at lab |
+| Discuss the requirements for backend side which could be changed |-| 15 min at lab|
+|add jwt token authentication to the application |[#374](https://github.com/bounswe/bounswe2025group5/issues/374)  [PR](https://github.com/bounswe/bounswe2025group5/pull/376)|2.5h  |
+| revise the requirements for "principles of ethics and data protection standards |[#346](https://github.com/bounswe/bounswe2025group5/issues/346)|1h |
+| research REST API standard, modify the endpoints to obey "REST API URI Naming Conventions and Standards" |[373](https://github.com/bounswe/bounswe2025group5/issues/373) | 5h|
