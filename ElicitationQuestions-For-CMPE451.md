@@ -54,3 +54,10 @@
 - How many and which languages should our application support?
 - Should non-text content like images posted by users, buttons, or profile pictures have a text alternative such as a caption or label?
 - Should there be a high-contrast mode?
+
+# Security
+- We implemented jwt token for checking the sessions. The access token and refresh token are used. Is it enough for the security of transmission data or  do you want anything else for encrptyion of the transmitted data.
+
+
+# New Features
+Is the main focus this term on adding new features, or on complying with standards? Is there any specific feature expected to be added? Since following standards can’t really be shown in the demo (since they are not related with the user experience) , what changes will there be in demo besides the application from CMPE352. We are trying to provide REST standards, web standards etc but these things are about technical side.
