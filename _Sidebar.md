@@ -90,7 +90,8 @@
 <details>
   <summary> Emre Kılıç </summary>
 
-  - [09‐22‐EmreKılıç](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐EmreKılıç)
+  - [09‐22‐EmreKılıç](09‐22‐EmreKılıç)
+  - [09-29-EmreKılıç](09-29-EmreKılıç)
 
 </details>
 <details>
