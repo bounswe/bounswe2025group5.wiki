@@ -2,9 +2,10 @@
 
 ## Gamification and Badges
 - Last year our Challenge and Waste Log Logic was working in reverse order (The one with lowest minus points was the winner). Should we alter this logic? How should we rank the participants who join a specific challenge?   
+
 - Currently we have a reward system that are based on "Badges". Is it enough, or should we add additional ways to give user rewards?
-- 
-- 
+
+
 ---
 ## User Following
 - Should users be able to follow other users to see their activities (e.g., waste logs, shared tips, challenge participation)?    
