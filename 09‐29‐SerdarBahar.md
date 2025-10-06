@@ -1,2 +1,4 @@
-- Attended the discussion about integrating W3C standards and smart environments
-- Regarding _Smart Environments/Detecting & Responding to Harmful Behavior_ recommended deleting Requirement 2.1.4.1.
+* issues created
+  * [#377](https://github.com/bounswe/bounswe2025group5/issues/377)
+* reviewed PRs
+  * [#375](https://github.com/bounswe/bounswe2025group5/pull/375)
