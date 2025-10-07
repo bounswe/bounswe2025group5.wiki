@@ -38,10 +38,10 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-|| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Discussed the requirements and debate the security and communication issues between backend and client side|  |
+| 2 | Update requirements  | |
+| 3 | Create parent issue for reset password feature that all teams are going to implement as a sub issue| [#392](https://github.com/bounswe/bounswe2025group5/issues/392)|
+| 4 | Explain the change for backend deployment and merge the PR with test, merge the develop to main|[PR1](https://github.com/bounswe/bounswe2025group5/pull/399) [PR2](https://github.com/bounswe/bounswe2025group5/pull/381) |
 
 ## Emre Kılıç
 
