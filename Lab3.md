@@ -64,10 +64,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Attended discussion about challenge logging |  |
+| 2 | Attended discussion about general requirements revision |  |
+| 3 | Opened an issue for Milestone 1 regarding new API integration in mobile | [#395](https://github.com/bounswe/bounswe2025group5/issues/395) |
 
 ## Yusuf Onur Öksüz
 
