@@ -20,10 +20,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | I have organized the General Plan, set new iterations and ordered the issues according to their dates | [General Plan](https://github.com/orgs/bounswe/projects/123/views/4) |
+| 2 | Created new issues for the general plan and the milestone deliverables | [#390](https://github.com/bounswe/bounswe2025group5/issues/390), [#389](https://github.com/bounswe/bounswe2025group5/issues/389), [#388](https://github.com/bounswe/bounswe2025group5/issues/388), [#387](https://github.com/bounswe/bounswe2025group5/issues/387), [#386](https://github.com/bounswe/bounswe2025group5/issues/386), [#385](https://github.com/bounswe/bounswe2025group5/issues/385), [#384](https://github.com/bounswe/bounswe2025group5/issues/384) |
+| 3 | Closed one issue, and reviewed two pull requests. (More details in the comments) | [Issue](https://github.com/bounswe/bounswe2025group5/issues/380), [PR-1](https://github.com/bounswe/bounswe2025group5/pull/399), [PR-2](https://github.com/bounswe/bounswe2025group5/pull/381)  |
 
 ## Arda Yalçındağ
 
