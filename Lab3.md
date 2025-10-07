@@ -47,10 +47,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Discussed the requirements | [#7](link) |
+| 2 | Organized the project roadmap and assign iteration to all issues | [Roadmap](https://github.com/orgs/bounswe/projects/123/views/4) |
+| 3 | Created parent issue for waste reduction view that all teams are going to implement as a sub issue | [#391](https://github.com/bounswe/bounswe2025group5/issues/391) |
 
 ## Osman Yusuf Tosun
 
