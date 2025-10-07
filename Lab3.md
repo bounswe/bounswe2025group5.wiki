@@ -47,7 +47,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Discussed the requirements | [#7](link) |
+| 1 | Discussed the requirements | |
 | 2 | Organized the project roadmap and assign iteration to all issues | [Roadmap](https://github.com/orgs/bounswe/projects/123/views/4) |
 | 3 | Created parent issue for waste reduction view that all teams are going to implement as a sub issue | [#391](https://github.com/bounswe/bounswe2025group5/issues/391) |
 
