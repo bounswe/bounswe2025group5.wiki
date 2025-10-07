@@ -31,7 +31,7 @@
 |---|--------------|-------------------|
 | 1 | Revised and discussed [project requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) one by one, updated or deleted some of them. @abdarslan updated the page. | [#396](https://github.com/bounswe/bounswe2025group5/issues/396) |
 | 2 | Discussed the results of the customer meeting | [Customer Meeting](https://github.com/bounswe/bounswe2025group5/wiki/ElicitationQuestions-For-CMPE451) |
-| 3 | Opened the general issue for updating point system for recycling in challanges | [#400](https://github.com/bounswe/bounswe2025group5/issues/400) |
+| 3 | Opened the general issue for updating point system for recycling in challenges | [#400](https://github.com/bounswe/bounswe2025group5/issues/400) |
 
 ## Cengiz Bilal Sarı
 
