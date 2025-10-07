@@ -36,10 +36,10 @@
 
 1.1.1.1 Users shall be able to register for the system using an email, a username and a password.  
 1.1.1.2 Registered users shall be able to log in to the system with valid credentials.  
-1.1.1.3 Registered users shall be able to reset their passwords via an email verification link.  
+1.1.1.3 Registered users shall be able to reset their passwords.  
 1.1.1.4 Registered users shall be able to permanently delete their accounts through a clear and accessible interface. This action must trigger the irreversible removal of all personally identifiable information at related tables.\
 1.1.1.5 Registered users shall be able to log out from the system.  
-1.1.1.6 Registered users shall have a profile page displaying their waste reduction statistics.  
+1.1.1.6 Registered users shall be able to display their waste reduction statistics.  
 1.1.1.7 Registered users shall be able to edit their profile, including username and goals.  
 1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
@@ -54,7 +54,7 @@
 
 #### 1.1.3 Gamification and Challenge Requirements
 1.1.3.1 Registered users shall be able to join community sustainability challenges with a defined start and end date.  
-1.1.3.2 Registered users shall be able to earn points for logging waste reduction, with 10 points awarded per 500 grams reduced.   
+1.1.3.2 Registered users shall be able to earn points for logging recycling.
 
 #### 1.1.4 Post Requirements
 1.1.4.1 Registered users shall be able to create and share posts containing tips, eco-friendly product recommendations, and stories.  
@@ -67,11 +67,10 @@
 1.1.4.8 Registered users shall be able to share posts.  
 
 #### 1.1.5 Incentive ,Reward and Feedback Requirements
-1.1.5.1 Registered users shall be able to view available eco-friendly rewards that they can redeem using accumulated points.  
-1.1.5.2 Registered users shall be able to view their points balance and transaction history.  
-1.1.5.3 Registered users shall be able to redeem rewards through a confirmation process.       
-1.1.5.4 Registered users shall be able to take rewards (such as points) from the forum activities automatically.\
-1.1.5.5 Users  shall  submit feedback, suggest improvements (e.g., new waste categories), and report system-level bugs or issues.
+1.1.5.1 Registered users shall be able to view available badge that they receive that is visible to other users.
+1.1.5.2 Registered users shall be able to take badges from the forum activities automatically.\
+1.1.5.3 Users  shall  submit feedback, suggest improvements (e.g., new waste categories), and report system-level bugs or issues.
+
 ### 1.2 System Requirements
 
 #### 1.2.1 Performance and Storage
@@ -84,22 +83,21 @@
 1.2.2.3 The system shall generate graphs and charts for visualizing waste data.  
 
 #### 1.2.3 Gamification and Incentive Requirements
-1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed waste reduction goals per user.  
+1.2.3.1 The system shall maintain leaderboards displaying the top 10 users in each challenge, the ranking should be based on the number of completed recycling performance.  
 1.2.3.2 The system shall assign achievement badges when users reach predefined milestones (e.g., 5kg, 10kg, 20kg waste reduction).   
-1.2.3.3 The system shall provide a rewards catalog where each reward is described (e.g., discount vouchers, eco-friendly products, etc.)      
-1.2.3.4 The system shall grant the predetermined rewards automatically to users whenever they level up or achieve a top-three finish in a challenge.     
-1.2.3.5 The system shall create different leaderboards for different countries since the waste management politics about the countries are different.    
-1.2.3.6 The system shall assign achievement badges when users are in the first three places in the leaderboard for the end of the challenges.   
+1.2.3.3 The system shall provide a badge catalog where each badge is described.     
+1.2.3.4 The system shall assign achievement badges when users are in the first three places in the leaderboard for the end of the challenges.   
 
 #### 1.2.4 Notification System Requirements
 1.2.4.1 The system shall send notification to people for their progress about the goals as a warning.     
 1.2.4.2 The system shall send notification to people for the update of the leaderboard situation.
-
+1.2.4.3 The system shall send notifications for likes and comments to their posts.
+1.2.4.4 The system shall send notifications when users they follow share a post.
 
 #### 1.2.5 Post Requirements 
 1.2.5.1 The system shall support text, image, and link attachments in shared posts.  
 1.2.5.2 The system shall include tagging and categorization features to help organize content by sustainability topics.  
-1.2.5.3 System shall provide semantic search over forum page. \
+1.2.5.3 System shall provide semantic search over forum page.
 1.2.5.4 The system shall display a reminder message encouraging kindness and respectful communication whenever a user creates a post or comment.
 
 #### 1.2.6 Standardization Requirements
@@ -132,9 +130,6 @@
 2.1.3.1 The system shall ensure waste tracking data is updated in real-time, reflecting the latest user inputs without requiring a page refresh.\
 2.1.3.2 The waste tracking module shall support batch data entry, enabling users to log multiple waste records at once.\
 
-#### 2.1.4 Gamification and Challenge Requirements
-2.1.4.1 The system shall ensure fairness in leaderboards by preventing fraudulent activity (e.g., duplicate waste logs).
-
 ### 2.2 Scalability Requirements
 2.2.1 The platform should be designed for horizontal scalability, enabling the addition of more servers or cloud instances as user demand increases.
 
@@ -149,7 +144,7 @@
 ### 2.4 Portability & Compatibility Requirements
 2.4.1 The platform shall function correctly on modern web browsers, including Chrome, Firefox, and Edge, without layout or feature issues.\
 2.4.2 The platform shall be responsive and function correctly on mobile devices, tablets, and desktop screens. \
-2.4.3 The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. \
+2.4.3 The platform shall support at least one screen reader such as NonVisual Desktop Access (NVDA) or VoiceOver. \
 2.4.4 The platform shall support text resizing up to 200% without loss of content or functionality.
 
 ### 2.5 Eco-Requirements
