@@ -73,7 +73,7 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Documented meeting notes | [Lab 3 Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-5-of-451) |
-| 2 | Discussed on all the "unimplemented" reqirements and suggested solutions for "password reset", "notification", "challenge point system"| [#6](link) |
+| 2 | Discussed on all the "unimplemented" reqirements and suggested solutions for "password reset", "notification", "challenge point system"| [requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) |
 | 3 | Discussed customer meeting feedback. | [Customer Meeting](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Meeting-1-of-451) |
 | 4 | Distributed action items among team mates for opening issues (issues 389 to 400). My issue is in the reference | [#398 ](https://github.com/bounswe/bounswe2025group5/issues/398) |
 
@@ -83,5 +83,5 @@
 |---|--------------|-------------------|
 | 1 | Proposed new method for challenge logging |  |
 | 2 | Discussed about the manipulation of notification and logging |  |
-| 3 | Decided on how to place reporting on frontend | [#](https://github.com/bounswe/bounswe2025group5/issues/398) |
-| 4 | Decided on the reset password logic| [#](https://github.com/bounswe/bounswe2025group5/issues/392) |
+| 3 | Decided on how to place reporting on frontend | [#398](https://github.com/bounswe/bounswe2025group5/issues/398) |
+| 4 | Decided on the reset password logic| [#392](https://github.com/bounswe/bounswe2025group5/issues/392) |
