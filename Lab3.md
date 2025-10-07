@@ -29,10 +29,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Revised and discussed [project requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) one by one, updated or deleted some of them. @abdarslan updated the page. | [#396](https://github.com/bounswe/bounswe2025group5/issues/396) |
+| 2 | Discussed the results of the customer meeting | [Customer Meeting](https://github.com/bounswe/bounswe2025group5/wiki/ElicitationQuestions-For-CMPE451) |
+| 3 | Opened the general issue for updating point system for recycling in challanges | [#400](https://github.com/bounswe/bounswe2025group5/issues/400) |
 
 ## Cengiz Bilal Sarı
 
