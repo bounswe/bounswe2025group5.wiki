@@ -5,22 +5,21 @@
 📝 Note Taker: TBA
 
 ## 👥 Attendees
-  - [ ] [Emre Kılıç](Emre-Kılıç)
-  - [ ] [Abdurrahman Arslan](Abdurrahman-Arslan)
-  - [ ] [Serdar Bahar](Serdar-Bahar)
-  - [ ] [Ali Bartu Konca](Ali-Bartu-Konca)
-  - [ ] [Arda Yalçındağ](Arda-Yalçındağ)
-  - [ ] [Abdülkerim Kasar](Abdülkerim-Kasar)
-  - [ ] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
-  - [ ] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
-  - [ ] [Yüksel Eren Şen](Yüksel-Eren-Şen)
-  - [ ] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
+  - [x] [Emre Kılıç](Emre-Kılıç)
+  - [x] [Abdurrahman Arslan](Abdurrahman-Arslan)
+  - [x] [Serdar Bahar](Serdar-Bahar)
+  - [x] [Ali Bartu Konca](Ali-Bartu-Konca)
+  - [x] [Arda Yalçındağ](Arda-Yalçındağ)
+  - [x] [Abdülkerim Kasar](Abdülkerim-Kasar)
+  - [x] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)
+  - [x] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)
+  - [x] [Yüksel Eren Şen](Yüksel-Eren-Şen)
+  - [x] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)
 
 ## Agenda
-1. 
-2. 
-3. 
-4. 
+1. Requirements finalization
+2. Customer meeting feedback's discussion
+3. Gamification proccess discussion
 
 ## Discussion Items
 
