@@ -72,6 +72,6 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Explained the enhancements asked tht could affect frontend part | - |
+| 1 | Explained the enhancements asked that could affect frontend part | - |
 | 2 | Discussed the new feature and requirement opinions | - |
 | 3 | Debated about the possible security defects in data transfer between frontend backend and client | - |
