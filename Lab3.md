@@ -55,7 +55,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Discussed the requirements | - |
+| 1 | Discussed and revised  the requirements | - |
 | 2 | Create parent issue for the feature that allows the badges to be visible to other users all teams are going to implement as a sub issue| [#397](https://github.com/bounswe/bounswe2025group5/issues/397)|
 
 
