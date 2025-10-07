@@ -67,14 +67,15 @@
 | 2 | Attended discussion about general requirements revision |  |
 | 3 | Opened an issue for Milestone 1 regarding new API integration in mobile | [#395](https://github.com/bounswe/bounswe2025group5/issues/395) |
 
+
 ## Yusuf Onur Öksüz
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Documented meeting notes | [Lab 3 Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-5-of-451) |
+| 2 | Discussed on all the "unimplemented" reqirements and suggested solutions for "password reset", "notification", "challenge point system"| [#6](link) |
+| 3 | Discussed customer meeting feedback. | [Customer Meeting](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Meeting-1-of-451) |
+| 4 | Distributed action items among team mates for opening issues (issues 389 to 400). My issue is in the reference | [#398 ](https://github.com/bounswe/bounswe2025group5/issues/398) |
 
 ## Yüksel Eren Şen
 
