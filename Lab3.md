@@ -83,7 +83,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Proposed new method for challenge logging |  |
+| 2 | Discussed about the manipulation of notification and logging |  |
+| 3 | Decided on how to place reporting on frontend | [#](https://github.com/bounswe/bounswe2025group5/issues/398) |
+| 4 | Decided on the reset password logic| [#](https://github.com/bounswe/bounswe2025group5/issues/392) |
