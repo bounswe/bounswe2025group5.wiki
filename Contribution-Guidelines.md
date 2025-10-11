@@ -60,7 +60,7 @@ Use descriptive branch names to indicate purpose and type, and do not forget to 
 | Feature | feature/short-description | feature/add-user-profile |
 | Bug fix | fix/short-description | fix/login-redirect |
 | Documentation | docs/short-description | docs/api-guide |
-| Refactor | refactor/<short-description | refactor/job-service |
+| Refactor | refactor/short-description | refactor/job-service |
 
 > Avoid genering names like patch, update or temp
 ### Main, Develop and Feature Branches
