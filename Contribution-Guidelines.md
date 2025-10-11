@@ -63,6 +63,9 @@ Use descriptive branch names to indicate purpose and type, and do not forget to 
 | Refactor | refactor/<short-description | refactor/job-service |
 
 > Avoid genering names like patch, update or temp
+### Main, Develop and Feature Branches
+- The develop branch will merge to the main branch periodically with being sure about everything works as expected in develop.
+- The features branches will be opened from develop for all of the teams.
 
 
 ## PR workflow
