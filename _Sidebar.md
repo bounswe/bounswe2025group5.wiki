@@ -141,7 +141,7 @@
   - [WC3 Standards](WC3-Standards)
   - [Design Criteria: Smart Environments](Design-Criteria-Smart-Environments)
   - [Principles: Ethics & Data Protection](Principles-Ethics-Data-Protection)
-  - [Conventional Commits](Conventional-Commits)
+  - [Contribution Guidelines](Contribution-Guidelines)
 
 </details>
 
