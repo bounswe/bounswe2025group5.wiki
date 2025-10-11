@@ -1,6 +1,5 @@
 ``` mermaid
 
-%% Updated per NEW requirements (badges-focused incentives, feedback, notifications, localization, standardization/ActivityStreams, semantic search, kindness reminder cue, leaderboard metric change, logs with unit)
 classDiagram
 
 %% ---------------------------
@@ -16,7 +15,7 @@ class RegisteredUser {
   - goals: List~WasteGoal~
   + login(email: String, password: String): boolean
   + resetPassword(email: String): void
-  + deleteAccount(): boolean  %% 1.1.1.4 irreversible deletion handled by service layer
+  + deleteAccount(): boolean 
   + logout(): void
   + createWasteGoal(name: String, duration: double, type: String, amount: double, unit: String): void
   + logWaste(amount: double, type: String, unit: String): void
@@ -24,7 +23,7 @@ class RegisteredUser {
   + completeWasteGoal(goalId: int): Badge
   + viewChallenges(): List~Challenge~
   + selectChallenge(challengeId: int): Challenge
-  + follow(userId: int): boolean                 %% 1.2.4.4 follow to get notifications on posts
+  + follow(userId: int): boolean              
   + unfollow(userId: int): boolean
 }
 
@@ -53,7 +52,7 @@ class Profile {
   - photo: Image
   - biography: String
   - displayedBadges: List~Badge~
-  - locale: String  %% 1.2.7.1, 1.2.7.2 (e.g., "en", "tr")
+  - locale: String
   + getPhoto(): Image
   + setPhoto(photo: Image): boolean
   + getBiography(): String
@@ -72,7 +71,7 @@ class Post {
   - postId: int
   - content: String
   - attachments: List~String~
-  - tags: List~String~                 %% 1.2.5.2 tagging/categorization
+  - tags: List~String~    
   - timestamp: Date
   - authorUserId: int
   - likeCount: int
@@ -107,8 +106,8 @@ class ForumFeed {
   + savePost(userId: int, postId: int): boolean
   + sharePost(userId: int, postId: int): boolean
   + reportPost(postId: int, reason: String): void
-  + semanticSearch(prompt: String): List~Post~   %% 1.2.5.3 semantic search
-  + showKindnessReminder(): void                 %% 1.2.5.4 respectful communication reminder
+  + semanticSearch(prompt: String): List~Post~  
+  + showKindnessReminder(): void                 
 }
 
 Post "1" --> "*" Comment : has
@@ -136,7 +135,7 @@ class WasteGoal {
 class WasteLog {
   - logId: int
   - amount: double
-  - unit: String                         %% 1.1.2.1, 1.1.2.3 logs store units explicitly
+  - unit: String                        
   - wasteType: String                    %% Plastic, Organic, Paper, Metal, Glass
   - goalId: int
   - userId: int
@@ -162,10 +161,10 @@ class Report {
 class Feedback {
   - feedbackId: int
   - userId: int
-  - type: String          %% "bug", "improvement", "category-suggestion"
+  - type: String         
   - message: String
   - createdAt: Date
-  - status: String        %% "open","triaged","closed"
+  - status: String       
 }
 RegisteredUser --> "*" Report : submits
 RegisteredUser --> "*" Feedback : submits
@@ -177,22 +176,22 @@ class Challenge {
   - description: String
   - startDate: Date
   - endDate: Date
-  - status: String           %% Active, Requested, Ended
-  - participants: Map~int, double~  %% userId -> recyclingPerformance
+  - status: String           
+  - participants: Map~int, double~  
   + joinChallenge(challengeId: int): boolean
   + leaveChallenge(challengeId: int): boolean
   + requestChallenge(description: String, userId: int): int
   + getLoggedAmounts(userId: int, amount: double): void
   + updateLoggedAmounts(userId: int, loggedWaste: double): void
   + deleteUserProgress(userId: int): int
-  + rewardWinners(): void    %% assigns badges to top 3 at end per 1.2.3.4
+  + rewardWinners(): void    
   + viewLeaderboard(leaderboardId: int): Leaderboard
 }
 
 class Leaderboard {
   - leaderboardId: int
   - type: String            %% Plastic, Organic, Paper, Metal, Glass
-  - metric: String          %% "recyclingPerformance" (1.2.3.1 basis)
+  - metric: String         
   - rankedUsers: List~int~
   + updateRanking(userId: int): void
 }
@@ -209,17 +208,17 @@ class Badge {
   - badgeId: int
   - name: String
   - description: String
-  - criteria: String        %% e.g., "5kg reduced", "Top-3 finish", "Helpful commenter"
+  - criteria: String      
 }
 
 class BadgeCatalog {
   - badges: List~Badge~
-  + listBadges(): List~Badge~           %% 1.2.3.3 badge catalog
+  + listBadges(): List~Badge~          
   + getBadge(badgeId: int): Badge
 }
 
-WasteGoal --> Badge : awards                    %% milestone-based badges (1.2.3.2)
-Challenge --> Badge : awardsTop3                %% top-3 finish (1.2.3.4)
+WasteGoal --> Badge : awards                 
+Challenge --> Badge : awardsTop3            
 RegisteredUser --> "*" Badge : earns
 Profile --> "*" Badge : displays
 BadgeCatalog --> "*" Badge : contains
@@ -230,8 +229,8 @@ BadgeCatalog --> "*" Badge : contains
 class Notification {
   - notificationId: int
   - userId: int
-  - type: String        %% "progressWarning","leaderboardUpdate","like","comment","followedUserPost"
-  - sourceId: int       %% e.g., postId/challengeId
+  - type: String       
+  - sourceId: int      
   - message: String
   - timestamp: Date
   - read: Boolean
@@ -246,9 +245,9 @@ RegisteredUser --> "*" Notification : receives
 %% ---------------------------
 class Activity {
   - activityId: int
-  - type: String     %% "Create","Like","Announce(Share)","Add(Save)","Join","Follow","Comment"
+  - type: String     %% "Create","Like","Share","Add(Save)","Join","Follow","Comment"
   - actorId: int
-  - objectType: String  %% "Post","Comment","Challenge","Profile"
+  - objectType: String  
   - objectId: int
   - targetId: int
   - timestamp: Date
