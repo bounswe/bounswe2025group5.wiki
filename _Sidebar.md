@@ -64,6 +64,7 @@
 
   - [09‐22‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AbdülkerimKasar)
   - [09‐30‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/09‐30‐AbdülkerimKasar)
+  - [10‐06‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐AbdülkerimKasar)
 
 
 </details>
