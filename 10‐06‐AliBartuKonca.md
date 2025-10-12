@@ -1,0 +1,9 @@
+|   | Contribution | Related Reference |
+|---|--------------|-------------------|
+| 1 | During lab3, I have organized the General Plan, set new iterations and ordered the issues according to their dates | [General Plan](https://github.com/orgs/bounswe/projects/123/views/4) |
+| 2 | During lab3, I created new issues for the general plan and the milestone deliverables | [#390](https://github.com/bounswe/bounswe2025group5/issues/390), [#389](https://github.com/bounswe/bounswe2025group5/issues/389), [#388](https://github.com/bounswe/bounswe2025group5/issues/388), [#387](https://github.com/bounswe/bounswe2025group5/issues/387), [#386](https://github.com/bounswe/bounswe2025group5/issues/386), [#385](https://github.com/bounswe/bounswe2025group5/issues/385), [#384](https://github.com/bounswe/bounswe2025group5/issues/384) |
+| 3 | During lab3, I closed one issue, and reviewed two pull requests. (More details in the comments) | [Issue](https://github.com/bounswe/bounswe2025group5/issues/380), [PR-1](https://github.com/bounswe/bounswe2025group5/pull/399), [PR-2](https://github.com/bounswe/bounswe2025group5/pull/381)  |
+| 4 | I have reviewed a [PR](https://github.com/bounswe/bounswe2025group5/pull/404) (details in the comments) | - |
+| 5 | I reviewed a [PR](https://github.com/bounswe/bounswe2025group5/pull/416) (details in the comments) | [#413](https://github.com/bounswe/bounswe2025group5/issues/413) |
+| 6 | I opened a [PR](https://github.com/bounswe/bounswe2025group5/pull/417) (details in the comments) | [#393](https://github.com/bounswe/bounswe2025group5/issues/393) |
+| 7 | I reviewed a [PR](https://github.com/bounswe/bounswe2025group5/pull/409) | - |
