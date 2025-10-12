@@ -120,29 +120,40 @@ User --> "*" ForumFeed : views
 %% Package: Waste Tracking
 %% ---------------------------
 class WasteGoal {
-  - goalId: int
-  - startDate: Date
-  - unit: String                         %% e.g., "g","kg","item","L"
-  - wasteType: String                    %% Plastic, Organic, Paper, Metal, Glass
-  - percentOfProgress: double
-  - ownerId: int
-  - duration: double
-  - completed: boolean
+  - goalId: Integer
+  - date: LocalDateTime
+  - duration: int
+  - restrictionAmountGrams: double
+  - completed: Integer
+  - percentOfProgress: Double
   + visualize(): Image
   + checkCompletion(): boolean
 }
 
 class WasteLog {
   - logId: int
-  - amount: double
-  - unit: String                        
-  - wasteType: String                    %% Plastic, Organic, Paper, Metal, Glass
+  - quantity: int
+  - date: LocalDateTime                     
   - goalId: int
   - userId: int
-  + updateChallengeProgress(challengeId: int, amount: double, unit: String): void
-  + updateGoalProgress(): void
+ 
+}
+class WasteItem {
+  - id: Integer
+  - name: String
+  - displayName: String
+  - weightInGrams: double
 }
 
+class WasteType {
+  - id: Integer
+  - name: String
+}
+WasteGoal "1" -- "*" WasteLog : contains
+
+WasteLog "*" -- "1" WasteItem : of
+WasteGoal "*" -- "1" WasteType : has type
+WasteItem "*" -- "1" WasteType : has type
 RegisteredUser --> "*" WasteGoal : creates
 RegisteredUser --> "*" WasteLog : logs
 
@@ -322,7 +333,7 @@ User --> "*" Profile : views
 
 ## 8) Waste Tracking Precision
 - **Units captured explicitly:**
-  - `WasteLog.unit : String` and `WasteGoal.unit : String` (e.g., `g`, `kg`, `item`, `L`) (**1.1.2.1–1.1.2.3**).
+  - The waste goal and log classes are modified according to new implementation, waste item and  waste type classes created.
 ---
 
 ## 9) Challenges & Leaderboards
