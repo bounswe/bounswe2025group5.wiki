@@ -40,15 +40,16 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 - [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan)
 ##  
-<details>
-  <summary> <h2>📌 CMPE451 Project </h2> </summary>
+## 📌 CMPE451 Project
 
   - [Requirements](Requirements-of-CMPE451)
   - [Scenarios](Project-Scenarios-For-CMPE451)
   - [Elicitation Questions](ElicitationQuestions-For-CMPE451)
+  - [Use Case Diagrams](UseCaseDiagram-of-CMPE451)
+  - [Class UML Diagram](ClassUMLDiagram-of-CMPE451)
+  - [Sequence Diagrams](SequenceDiagrams-of-CMPE451)
 
-</details>
-
+##
 ## 🚀 Weekly Reports
 
 <details>
