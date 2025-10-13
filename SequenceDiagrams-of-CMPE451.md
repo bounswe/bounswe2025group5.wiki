@@ -32,7 +32,54 @@ deactivate Profile
 
 ![VP7TQiCm38Nl_HIYLnsqBn1OAUpdUdJi0RHO7GR7zYHvU_qvhfisQqakabWwvvCuteiYQnwymLuZmuSGcrHAhdS9Wy9ghC2JHv4Le5H1FSrLpwZuYK9LSpuOKytRtSNLmO6-d6Wfhsb0vpUGIo_WG1j8HV0RsJwCoxWVLBeQPwRVEOz9KWn2Zu0fSKpiYk-jaTONf46laxY38teX0-Mv](https://github.com/user-attachments/assets/837a9c6a-b68a-4974-a10f-ddd3c6c25a13)
 
+## "Follow" Sequence
 
+```mermaid
+sequenceDiagram
+    participant User
+    participant App as "Profile Page UI"
+    participant Database
+
+    User->>App: Clicks "Follow" button (on another user's profile)
+    activate App
+
+    App->>Database: Create Follow Relationship (followerId, followedId)
+    activate Database
+
+    Database-->>App: Confirmation (Success/Failure)
+    deactivate Database
+
+    alt Success
+        App-->>User: Update button to "Unfollow" and show success message
+    else Failure
+        App-->>User: Show error message "Could not follow user"
+    end
+    deactivate App
+```````   
+
+## "Unfollow" Sequence
+```mermaid
+sequenceDiagram
+    participant User
+    participant App as "Profile Page UI"
+    participant Database
+
+    User->>App: Clicks "Unfollow" button
+    activate App
+
+    App->>Database: Delete Follow Relationship (followerId, followedId)
+    activate Database
+
+    Database-->>App: Confirmation (Success/Failure)
+    deactivate Database
+
+    alt Success
+        App-->>User: Update button to "Follow" and show success message
+    else Failure
+        App-->>User: Show error message "Could not unfollow user"
+    end
+    deactivate App
+```````   
 
 ## "Moderate and Approve Challenge" Sequence
 
