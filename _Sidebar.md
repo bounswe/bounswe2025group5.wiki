@@ -120,6 +120,7 @@
   <summary> Yusuf Onur Öksüz </summary>
 
   - [09‐22‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YusufOnurÖksüz)
+  - [10-06-YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐YusufOnurÖksüz)
 
 </details>
 <details>
