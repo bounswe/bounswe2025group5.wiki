@@ -128,7 +128,7 @@
 
   - [09‐22‐YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YükselErenŞen)
   - [09‐29‐YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐YükselErenŞen)
-  - [10-06-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10-06-YükselErenŞen)
+  - [10-06-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9006%E2%80%90Y%C3%BCkselEren%C5%9Een)
 
 </details>
 
