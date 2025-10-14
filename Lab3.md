@@ -15,6 +15,7 @@
 |---|--------------|-------------------|
 | 1 | During discussions on project development, I contributed by summarizing the last Customer Meeting from my notes and shared my conclusions |  |
 | 2 | I uploaded answers to the elicitation questions page. |[#383](https://github.com/bounswe/bounswe2025group5/issues/383) |
+| 3 | Discussed requirements, challenge page logic, mobile implementations|
 
 ## Ali Bartu Konca
 
