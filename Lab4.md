@@ -4,10 +4,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Discussed frontend deliverables for demo | |
+| 2 | Discussed demo scenario and flow |  |
 
 ## Abdülkerim Kasar
 
