@@ -4,8 +4,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Discussed frontend deliverables for demo | |
-| 2 | Discussed demo scenario and flow |  |
+| 1 | Discussed frontend deliverables for demo |[demo scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario)|
+| 2 | Discussed demo scenario and flow | [demo scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
 
 ## Abdülkerim Kasar
 
