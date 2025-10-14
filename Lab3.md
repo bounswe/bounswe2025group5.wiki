@@ -13,8 +13,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | No specific contributions for this lab | |
-
+| 1 | During discussions on project development, I contributed by summarizing the last Customer Meeting from my notes and shared my conclusions |  |
+| 2 | I uploaded answers to the elicitation questions page. |[#383](https://github.com/bounswe/bounswe2025group5/issues/383) |
 
 ## Ali Bartu Konca
 
