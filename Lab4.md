@@ -72,7 +72,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Discussed on how to execute our demo scenario |  |
+| 1 | Discussed on how to execute our demo scenario | [#425](https://github.com/bounswe/bounswe2025group5/issues/425) |
 | 2 | Discussed on features to be implemented by the milestone 1 |  |
 | 3 | Divided work for who will take part in which deliverable for the milestone 1 | |
 
