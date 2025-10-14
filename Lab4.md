@@ -13,6 +13,7 @@
 |---|--------------|-------------------|
 | 1 | Discussed Mobile deliverables for demo | |
 | 2 | Discussed next week's presentation flow and related decisions                     | |
+| 3 | Checked mobile team's updates | |
 
 
 ## Ali Bartu Konca
