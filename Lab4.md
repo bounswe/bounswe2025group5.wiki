@@ -26,9 +26,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Discussed and written Milestone 1 Demo | [#425](https://github.com/bounswe/bounswe2025group5/issues/425), [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
+| 1 | Discussed and written milestone 1 demo scenario | [#425](https://github.com/bounswe/bounswe2025group5/issues/425), [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
 | 2 | Discussed and decided the features to present in demo | - |
-| 3 | Discussed the frontend implementation process | - |
+| 3 | Decided on who will do what in demo presentation | - |
 | 4 | Opened and closed a i18n PR with Yüksel Eren Şen | [#426](https://github.com/bounswe/bounswe2025group5/pull/426) |
 
 
