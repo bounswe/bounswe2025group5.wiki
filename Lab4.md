@@ -11,7 +11,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | No specific contributions for this lab | |
+| 1 | Discussed Mobile deliverables for demo | |
+| 2 | Discussed next week's presentation flow and related decisions                     | |
 
 
 ## Ali Bartu Konca
