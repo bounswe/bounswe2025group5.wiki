@@ -19,7 +19,7 @@
 ## Ali Bartu Konca
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | I gave ideas for the demo scenerio and volunteered to act in the scenerio. | - |
+| 1 | I gave ideas for the demo scenerio and volunteered to act in the scenerio. | [Demo Scenerio](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
 | 2 | I created two milestones to better track our progress through out the development stage. | [MS-Deployment](https://github.com/bounswe/bounswe2025group5/milestone/7), [MS-Functionalities](https://github.com/bounswe/bounswe2025group5/milestone/8) | 
 
 ## Arda Yalçındağ
@@ -35,7 +35,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Discussed backend deliverables for demo | |
+| 1 | Discussed backend deliverables for demo | [Demo Scenerio](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
 | 2 | Discussed demo scenario and flow |  |
 | 3| Discussed the release and deployment |  |
 
