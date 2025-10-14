@@ -80,7 +80,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Decided the features to present in demo | - |
+| 2 | Contributed to scenario creation for demo | - |
+| 3 | Reviewed the frontend implementation process | - |
+| 4 | Documented lab 4 meeting | [#](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-7-of-451) |
