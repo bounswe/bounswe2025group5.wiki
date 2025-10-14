@@ -46,10 +46,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Discussed and decided on how to execute our demo scenario | [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
+| 2 | Discussed on features to be implemented by the milestone 1 |  |
+| 3 | Divided the work on executing the demo in milestone day | |
 
 ## Osman Yusuf Tosun
 
