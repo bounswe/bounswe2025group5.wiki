@@ -65,7 +65,7 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Discussed Mobile deliverables for demo | |
-| 2 | Discussed the presentation flow and related decisions about Milestone 1 | |
+| 2 | Discussed about the presentation and related decisions about Milestone 1 | |
 
 ## Yusuf Onur Öksüz
 
