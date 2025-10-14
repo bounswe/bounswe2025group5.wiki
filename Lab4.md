@@ -17,13 +17,10 @@
 
 
 ## Ali Bartu Konca
-
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | I gave ideas for the demo scenerio and volunteered to join. | - |
+| 2 | I created two milestones to better track our progress through out the development stage. | [MS-Deployment](https://github.com/bounswe/bounswe2025group5/milestone/7), [MS-Functionalities](https://github.com/bounswe/bounswe2025group5/milestone/8) | 
 
 ## Arda Yalçındağ
 
