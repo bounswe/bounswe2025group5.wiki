@@ -9,6 +9,7 @@
   - [Customer Meeting 1 - (06.10.2025)              ](Customer-Meeting-1-of-451)
   - [Meeting 5 (Lab-3) - (07.10.2025)              ](Meeting-5-of-451)
   - [Meeting 6 (Zoom) - (09.10.2025)               ](Meeting-6-of-451)
+  - [Meeting 7 (Lab-4) - (14.10.2025)              ](Meeting-7-of-451)
 
 
 ## 📋 Team Meeting Notes
