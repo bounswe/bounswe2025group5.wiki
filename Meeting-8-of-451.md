@@ -76,16 +76,16 @@
 ## Action Items  
 | # | ## | Details | Assignee(s) | Deadline |  
 |----|----|----------|--------------|-----------|  
-| 1 | 1 | Add **delete account sequence diagram** | Yusuf | 17.10.2025 |  
-|  | 2 | Finalize **all UML diagrams** and close related GitHub issue | Yusuf, Osman, Eren | 18.10.2025 |  
-| 2 | 1 | Begin **frontend and mobile implementation** for waste goal and waste log | Frontend & Mobile Teams | 18.10.2025 |  
-|  | 2 | Clarify if **max goal (100%)** enforcement will be applied | Cengiz Bilal | 17.10.2025 |  
-| 3 | 1 | Define **challenge status logic** (“ended”, “completed”) | Cengiz Bilal | 17.10.2025 |  
-|  | 2 | Add **unit field** to challenge model | Cengiz Bilal | 18.10.2025 |  
-|  | 3 | Implement challenge endpoints (`create`, `attend`, `leave`, `getAll`, `getUser`, `getLeaderboard`) | Backend Team | 19.10.2025 |  
-| 4 | 1 | Set up **frontend–backend deployment** | Eren, Cengiz Bilal | 19.10.2025 |  
-|  | 2 | Obtain **domain** and finalize **HTTPS configuration** | Eren, Cengiz Bilal | 19.10.2025 |  
-|  | 3 | Configure **log storage** on DigitalOcean | Backend Team | 19.10.2025 |  
+| 1 | 1 | Add **delete account sequence diagram** | Yusuf | ASAP |  
+|  | 2 | Finalize **all UML diagrams** and close related GitHub issue | Yusuf, Osman, Eren | ASAP |  
+| 2 | 1 | Begin **frontend and mobile implementation** for waste goal and waste log | Frontend & Mobile Teams | ASAP |  
+|  | 2 | Clarify if **max goal (100%)** enforcement will be applied | Cengiz Bilal | |  
+| 3 | 1 | Define **challenge status logic** (“ended”, “completed”) | Cengiz Bilal |  |  
+|  | 2 | Add **unit field** to challenge model | Cengiz Bilal |  |  
+|  | 3 | Implement challenge endpoints (`create`, `attend`, `leave`, `getAll`, `getUser`, `getLeaderboard`) | Backend Team |  |  
+| 4 | 1 | Set up **frontend–backend deployment** | Eren, Cengiz Bilal |  |  
+|  | 2 | Obtain **domain** and finalize **HTTPS configuration** | Eren, Cengiz Bilal |  |  
+|  | 3 | Configure **log storage** on DigitalOcean | Backend Team |  |  
 | 5 | 1 | Conduct **mobile–frontend synchronization meeting** | Frontend & Mobile Teams | @17.10.2025 (22:00) |  
-| 6 | 1 | Populate **initial database data** for demo and testing | Backend Team | 19.10.2025 |  
+| 6 | 1 | Populate **initial database data** for demo and testing | Backend Team | |  
  
