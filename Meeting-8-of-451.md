@@ -59,7 +59,7 @@
     - `getLeaderboard` (with name–log quantity pairs).  
 
 - **Deployment & Domain Setup:** *(Assignees: Eren, Cengiz Bilal)*
-  - Planned **frontend–backend deployment on Saturday evening.  
+  - Planned frontend–backend deployment on Saturday evening.  
   - HTTPS setup is required, and an additional domain should be obtained.  
     - Possible tools: ngrok or nginx.  
   - Logs will be stored as files on **DigitalOcean**.  
