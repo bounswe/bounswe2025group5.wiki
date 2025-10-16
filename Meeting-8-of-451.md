@@ -46,7 +46,7 @@
     - Need clarification on whether the max goal (100%) will be enforced. *(Assignee: Cengiz)*  
 
 - **Challenge Module:**  
-  - Challenge statuses defined as:  
+  - Some of the Challenge statuses defined as:  
     - `"ended"` → when time expires.  
     - `"completed"` → when the goal is reached. *(Assignee: Cengiz)*
   - A unit field will be added. *(Assignee: Cengiz)*
