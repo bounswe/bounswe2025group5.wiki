@@ -1,7 +1,8 @@
 ## Details  
-📅 Date: 16.10.2025
-📍 Location: Zoom  
-🕐 Duration: 20.00 - 21.00 
+
+📅 Date: 16.10.2025 \
+📍 Location: Zoom \
+🕐 Duration: 20.00 - 21.00 \
 📝 Note Taker: Serdar Bahar  
 
 ---
