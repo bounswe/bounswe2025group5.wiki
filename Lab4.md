@@ -11,7 +11,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Discussed Mobile deliverables for demo | |
+| 1 | Discussed Mobile deliverables for demo | [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
 | 2 | Discussed next week's presentation flow and related decisions                     | |
 | 3 | Checked mobile team's updates | |
 
