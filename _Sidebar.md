@@ -29,6 +29,8 @@
 <details>
 <summary> 📱 Mobile Meeting Notes </summary>  
 
+  - [Mobile-Web Meeting 1 - (18.10.2025)          ](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-Mobile-451)
+
 
 </details>
 
