@@ -7,5 +7,3 @@
 | 3 | I closed the preparation issue as the mobile codebase is now development-ready. | [#360](https://github.com/bounswe/bounswe2025group5/issues/360) |
 | 4 | I merged the mobile work into the develop branch to track ongoing progress in real time.| [PR#414](https://github.com/bounswe/bounswe2025group5/pull/414)  |
 | 5 |  Started working on the mobile API layer to align with the new REST endpoint schema  |[#395](https://github.com/bounswe/bounswe2025group5/issues/395)|
-| 6 |  |
-| 7 | |
