@@ -18,3 +18,4 @@
 | 14 | I delivered the consolidated Milestone-1 mobile work under one comprehensive PR.                                                                                      | [PR #473](https://github.com/bounswe/bounswe2025group5/pull/473)                                                              |
 15 | I assigned mobile issues and distributed the tasks across the team for balanced workload management. | —
 16 | I reviewed many of my teammate’s pull requests. | [PR#463](https://github.com/bounswe/bounswe2025group5/pull/463) [PR#427](https://github.com/bounswe/bounswe2025group5/pull/427) [#PR469](https://github.com/bounswe/bounswe2025group5/pull/469)
+17 | | 457
