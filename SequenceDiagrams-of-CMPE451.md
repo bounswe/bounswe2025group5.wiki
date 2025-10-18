@@ -32,6 +32,42 @@ deactivate Profile
 
 ![VP7TQiCm38Nl_HIYLnsqBn1OAUpdUdJi0RHO7GR7zYHvU_qvhfisQqakabWwvvCuteiYQnwymLuZmuSGcrHAhdS9Wy9ghC2JHv4Le5H1FSrLpwZuYK9LSpuOKytRtSNLmO6-d6Wfhsb0vpUGIo_WG1j8HV0RsJwCoxWVLBeQPwRVEOz9KWn2Zu0fSKpiYk-jaTONf46laxY38teX0-Mv](https://github.com/user-attachments/assets/837a9c6a-b68a-4974-a10f-ddd3c6c25a13)
 
+
+
+## "Delete Account" Sequence
+```mermaid
+sequenceDiagram
+    actor User
+    participant ProfilePage as "UI: Profile Settings"
+    participant Database
+
+    User->>ProfilePage: Clicks "Delete Account" button
+    activate ProfilePage
+
+    ProfilePage->>User: Prompts for confirmation (e.g., enter password)
+    User->>ProfilePage: Confirms deletion
+
+    ProfilePage->>Database: Request to Delete Account (userId, password)
+    activate Database
+
+    alt Credentials are valid
+        Database->>Database: Deletes all data associated with userId
+        Database-->>ProfilePage: Success
+    else Credentials are invalid
+        Database-->>ProfilePage: Failure: Invalid Credentials
+    end
+    deactivate Database
+
+    alt Success
+        ProfilePage-->>User: "Your account has been successfully deleted."
+        Note over ProfilePage, User: User is logged out and redirected.
+    else Failure
+        ProfilePage-->>User: Error: "Invalid password. Account deletion failed."
+    end
+    deactivate ProfilePage
+```````   
+
+
 ## "Follow" Sequence
 
 ```mermaid
@@ -56,6 +92,7 @@ sequenceDiagram
     end
     deactivate App
 ```````   
+
 
 ## "Unfollow" Sequence
 ```mermaid
