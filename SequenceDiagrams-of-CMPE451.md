@@ -39,30 +39,32 @@ deactivate Profile
 sequenceDiagram
     actor User
     participant ProfilePage as "UI: Profile Settings"
+    participant AccountController as "Backend Controller"
     participant Database
 
-    User->>ProfilePage: Clicks "Delete Account" button
+    User->>ProfilePage: Clicks "Delete Account" and confirms
     activate ProfilePage
 
-    ProfilePage->>User: Prompts for confirmation (e.g., enter password)
-    User->>ProfilePage: Confirms deletion
+    ProfilePage->>AccountController: requestDeletion(userId, password)
+    activate AccountController
 
-    ProfilePage->>Database: Request to Delete Account (userId, password)
+    AccountController->>Database: verifyCredentialsAnddeleteUser(userId, password)
     activate Database
-
-    alt Credentials are valid
-        Database->>Database: Deletes all data associated with userId
-        Database-->>ProfilePage: Success
-    else Credentials are invalid
-        Database-->>ProfilePage: Failure: Invalid Credentials
-    end
+    Database-->>AccountController: Deletion Status (Success/Failure)
     deactivate Database
 
+    alt Deletion Status is Success
+        AccountController-->>ProfilePage: Success
+    else Deletion Status is Failure
+        AccountController-->>ProfilePage: Failure
+    end
+    deactivate AccountController
+
     alt Success
-        ProfilePage-->>User: "Your account has been successfully deleted."
+        ProfilePage-->>User: "Account successfully deleted."
         Note over ProfilePage, User: User is logged out and redirected.
     else Failure
-        ProfilePage-->>User: Error: "Invalid password. Account deletion failed."
+        ProfilePage-->>User: Error: "Deletion failed. Please check credentials."
     end
     deactivate ProfilePage
 ```````   
@@ -72,23 +74,29 @@ sequenceDiagram
 
 ```mermaid
 sequenceDiagram
-    participant User
+    actor User
     participant App as "Profile Page UI"
+    participant FollowController as "Backend Controller"
     participant Database
 
-    User->>App: Clicks "Follow" button (on another user's profile)
+    User->>App: Clicks "Follow" button
     activate App
 
-    App->>Database: Create Follow Relationship (followerId, followedId)
-    activate Database
+    App->>FollowController: createFollow(followerId, followedId)
+    activate FollowController
 
-    Database-->>App: Confirmation (Success/Failure)
+    FollowController->>Database: Insert Follow Relationship
+    activate Database
+    Database-->>FollowController: Confirmation (Success/Failure)
     deactivate Database
 
+    FollowController-->>App: Status (Success/Failure)
+    deactivate FollowController
+
     alt Success
-        App-->>User: Update button to "Unfollow" and show success message
+        App-->>User: Update button to "Unfollow"
     else Failure
-        App-->>User: Show error message "Could not follow user"
+        App-->>User: Show error message
     end
     deactivate App
 ```````   
@@ -97,23 +105,29 @@ sequenceDiagram
 ## "Unfollow" Sequence
 ```mermaid
 sequenceDiagram
-    participant User
+    actor User
     participant App as "Profile Page UI"
+    participant FollowController as "Backend Controller"
     participant Database
 
     User->>App: Clicks "Unfollow" button
     activate App
 
-    App->>Database: Delete Follow Relationship (followerId, followedId)
-    activate Database
+    App->>FollowController: deleteFollow(followerId, followedId)
+    activate FollowController
 
-    Database-->>App: Confirmation (Success/Failure)
+    FollowController->>Database: Delete Follow Relationship
+    activate Database
+    Database-->>FollowController: Confirmation (Success/Failure)
     deactivate Database
 
+    FollowController-->>App: Status (Success/Failure)
+    deactivate FollowController
+
     alt Success
-        App-->>User: Update button to "Follow" and show success message
+        App-->>User: Update button to "Follow"
     else Failure
-        App-->>User: Show error message "Could not unfollow user"
+        App-->>User: Show error message
     end
     deactivate App
 ```````   
