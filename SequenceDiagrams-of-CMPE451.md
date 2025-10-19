@@ -1,26 +1,31 @@
 ## "Updating Profile Picture" Sequence
 ```mermaid
 sequenceDiagram
-    actor Registered User
-    participant Profile
+    actor "Registered User"
+    participant Profile as "Profile Page UI"
+    participant ProfileController as "Backend Controller"
     participant Database
 
-    Registered User->>Profile: setPhoto(photo)
+    "Registered User"->>Profile: setPhoto(photo)
     activate Profile
 
+    Profile->>ProfileController: updateProfilePhoto(userId, photo)
+    activate ProfileController
 
-        Profile->>Database: update data
-      activate Database
-
-        Database-->>Profile: response
+    ProfileController->>Database: update(userId, photoData)
+    activate Database
+    Database-->>ProfileController: response (Success/Failure)
     deactivate Database
-    alt Response: response = True
-        Profile-->>Registered User: Your photo is changed !!
 
-    else Response : response = False
-        Profile-->>Registered User: Error: Photo does not meet requirements
+    alt response is Success
+        ProfileController-->>Profile: "Your photo is changed !!"
+    else response is Failure
+        ProfileController-->>Profile: "Error: Photo does not meet requirements"
     end
-deactivate Profile
+    deactivate ProfileController
+
+    Profile-->>"Registered User": Displays final message and updated photo
+    deactivate Profile
 
 
 ``````
@@ -37,34 +42,34 @@ deactivate Profile
 ## "Delete Account" Sequence
 ```mermaid
 sequenceDiagram
-    actor User
+    actor "Registered User"
     participant ProfilePage as "UI: Profile Settings"
-    participant AccountController as "Backend Controller"
+    participant Controller as "Registered User Controller"
     participant Database
 
-    User->>ProfilePage: Clicks "Delete Account" and confirms
+    "Registered User"->>ProfilePage: Clicks "Delete Account" and confirms
     activate ProfilePage
 
-    ProfilePage->>AccountController: requestDeletion(userId, password)
-    activate AccountController
+    ProfilePage->>Controller: deleteAccount(userId, password)
+    activate Controller
 
-    AccountController->>Database: verifyCredentialsAnddeleteUser(userId, password)
+    Controller->>Database: deleteByName(userId, password)
     activate Database
-    Database-->>AccountController: Deletion Status (Success/Failure)
+    Database-->>Controller: Deletion Status (Success/Failure)
     deactivate Database
 
     alt Deletion Status is Success
-        AccountController-->>ProfilePage: Success
+        Controller-->>ProfilePage: Success
     else Deletion Status is Failure
-        AccountController-->>ProfilePage: Failure
+        Controller-->>ProfilePage: Failure
     end
-    deactivate AccountController
+    deactivate Controller
 
     alt Success
-        ProfilePage-->>User: "Account successfully deleted."
-        Note over ProfilePage, User: User is logged out and redirected.
+        ProfilePage-->>"Registered User": "Account successfully deleted."
+        Note over ProfilePage, "Registered User": User is logged out and redirected.
     else Failure
-        ProfilePage-->>User: Error: "Deletion failed. Please check credentials."
+        ProfilePage-->>"Registered User": Error: "Deletion failed. Please check credentials."
     end
     deactivate ProfilePage
 ```````   
