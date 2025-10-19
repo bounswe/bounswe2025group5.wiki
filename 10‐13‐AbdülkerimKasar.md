@@ -17,7 +17,7 @@
 | 13 | I restored the unsave flow so posts can be properly removed from the Saved Posts section.                                                                             | [#453](https://github.com/bounswe/bounswe2025group5/issues/453)                                                           |
 | 14 | I delivered the consolidated Milestone-1 mobile work under one comprehensive PR.                                                                                      | [PR #473](https://github.com/bounswe/bounswe2025group5/pull/473)                                                              |
 15 | I assigned mobile issues and distributed the tasks across the team for balanced workload management. | —
-16 | I reviewed many of my teammate’s pull requests. | [PR#463](https://github.com/bounswe/bounswe2025group5/pull/463) [PR#427](https://github.com/bounswe/bounswe2025group5/pull/427) [#PR469](https://github.com/bounswe/bounswe2025group5/pull/469)
-17 | | 457
+16 | I reviewed many of my teammates’ pull requests. | [PR#463](https://github.com/bounswe/bounswe2025group5/pull/463) [PR#427](https://github.com/bounswe/bounswe2025group5/pull/427) [#PR469](https://github.com/bounswe/bounswe2025group5/pull/469)
+17 | Visual improvements added to mobile side to match consistency with web application| [#457](https://github.com/bounswe/bounswe2025group5/issues/457)
 18 |Custom waste logging button unresponsive until backend endpoints are ready| [#488](https://github.com/bounswe/bounswe2025group5/issues/488) , [#PR489](https://github.com/bounswe/bounswe2025group5/pull/489)
 19 | I conducted two more review for Milestone-1 preperations| [#PR490](https://github.com/bounswe/bounswe2025group5/pull/490) [#PR492](https://github.com/bounswe/bounswe2025group5/pull/492)
