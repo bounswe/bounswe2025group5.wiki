@@ -98,7 +98,7 @@
   - [09‐22‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐CengizBilalSarı)
   - [09‐29‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐CengizBilalSarı)
   - [10‐06‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐CengizBilalSarı)
-  - [10‐13‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐CengizBilalSarı)
+  - [10‐13‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐CengizBilalSarı)
 
 
 </details>
