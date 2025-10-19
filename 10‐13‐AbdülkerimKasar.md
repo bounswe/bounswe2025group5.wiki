@@ -20,3 +20,4 @@
 16 | I reviewed many of my teammate’s pull requests. | [PR#463](https://github.com/bounswe/bounswe2025group5/pull/463) [PR#427](https://github.com/bounswe/bounswe2025group5/pull/427) [#PR469](https://github.com/bounswe/bounswe2025group5/pull/469)
 17 | | 457
 18 |Custom waste logging button unresponsive until backend endpoints are ready| [#488](https://github.com/bounswe/bounswe2025group5/issues/488) , [#PR489](https://github.com/bounswe/bounswe2025group5/pull/489)
+19 | I conducted two more review for Milestone-1 preperations| [#PR490](https://github.com/bounswe/bounswe2025group5/pull/490) [#PR492](https://github.com/bounswe/bounswe2025group5/pull/492)
