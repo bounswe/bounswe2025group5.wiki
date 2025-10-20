@@ -1,20 +1,23 @@
 First Scenario
 
-A registered child is browsing the forum and gets excited. Meanwhile, his grandmother (unregistered) is taking out the trash, and he convinces her to install the mobile app.
+- A registered child is browsing the forum. Meanwhile, his granddad (unregistered) is throwing a plastic bottle in the trash.
 
-Now, the grandmother (unregistered) browses through the feed page, likes what she sees, and registers an account.
+- He asks why his granddad doesn't recycle, he says it is hard to keep track of it, therefore he doesn't see the point.
+
+- Child downloads the app on the granddad's phone.
+
+- Now, the granddad (unregistered) browses through the feed page, likes what he sees, and registers an account.
 At that moment, the child plans to make a post with a photo on the forum about it.
 
-Before the grandmother joins the forum, she tells her grandson that the interface is in English, so the child uses the language switcher to change it to Turkish.
+- Before the granddad joins the forum, he tells his grandson that the interface is in English, so the child uses the language switcher to change it to Turkish. (If it works)
 
-Then, the grandmother sees the post, likes it, comments on it, and optionally saves it.
-She goes to her profile page, uploads a profile picture, and writes in her bio that she joined because of her grandson’s encouragement.
+- Then, the granddad sees the post, likes it, comments on it, and optionally saves it. (If it works)
+- Granddad goes to his profile page, uploads a profile picture, and writes in his bio that he joined because of his grandson’s encouragement.
 
-The child follows his grandmother.
-Then, he searches the forum to see if there’s any challenge related to collecting bottles in the park.
-When he finds a related post, he gets inspired and creates a new challenge — “Plastic Bottle Collecting in the Park.”
+- Then, the child searches the forum to see if there’s any challenge related to collecting bottles in the park.
+- When the child finds a related post, he gets inspired and creates a new challenge — “Plastic Bottle Collecting in the Park.”
 
-The grandmother joins the challenge.
-The child takes her to the park, and together they collect two bottles and log them in the app.
+- The granddad joins the challenge.
+- They start by logging the plastic bottle granddad threw earlier.
 
-Since the grandmother really enjoys the experience, she creates her own waste-reduction goal later that day and logs the waste she reduces at home.
+- Since the granddad really enjoys the experience, he creates his own waste-reduction goal later that day and logs the waste he reduces at home.
