@@ -12,6 +12,10 @@ Overall, the presentation went smoothly without any technical issues, and both t
 
 **Internal Team Feedback:**
 
-* 
-* 
-* 
+* For example, after completing a Bottle Cap Challenge, the impact could be highlighted more clearly by showing a visual like “Challenge completed: a wheelchair has been donated with a picture.”
+* The impact section could be enhanced by designing mock data with before–and–after representations.
+* We had already planned to implement a Report feature — adding a structured form with categories and optional fields would make it more effective.
+* If we include a color-blind–friendly palette, it should not compromise functionality or visual hierarchy.
+* The importance of supporting both Turkish and English versions across all pages was emphasized.
+* We noted to stick with potential performance aspects to improve, such as server RAM usage and mobile loading time, which drew our attention before the presentation.
+
