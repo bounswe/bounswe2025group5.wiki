@@ -7,9 +7,11 @@ First Scenario
 
 - **He says it is hard to keep track of it, therefore he doesn't see the point.
 
+- --Child shows the feed and explains, granddad likes it.
+
 - --Child downloads the app on the granddad's phone.
 
-- **Now, the granddad (unregistered) browses through the feed page, likes what he sees, and registers an account.
+- **Granddad registers, browses through the feed page.
 
 - --At that moment, the child plans to make a post with a photo on the forum about it.
 
