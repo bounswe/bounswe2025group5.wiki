@@ -44,7 +44,13 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 
 
 # 5. Evaluation of tools and processes you have used to manage your team project
-
+- [Postman](https://www.postman.com/) : An API platform for building, testing, and documenting RESTful APIs. It allows developers to send HTTP requests, inspect responses, and automate API testing workflows.
+- [Figma](https://www.figma.com/) : A collaborative web-based design tool used for UI/UX design. It enables teams to create wireframes, prototypes, and interface mockups in real time.
+- [Docker](https://www.docker.com/) : A containerization platform that packages applications and their dependencies into lightweight containers, ensuring consistent behavior across different environments.
+- [Google-Cloud-SQL](https://cloud.google.com/sql?hl=en) : A fully managed relational database service by Google Cloud that supports MySQL, PostgreSQL, and SQL Server. It simplifies database management tasks like backups, patching, and scaling.
+- [DigitalOcean](https://www.digitalocean.com/?refcode=30c7a0ab06b6&gad_source=1&gad_campaignid=254319895&gbraid=0AAAAADsJEUFcnRIrAs-7mh3xqJje5ikf5&gclid=CjwKCAjw56DBBhAkEiwAaFsG-oe8Othc0FquR2vt40fYXi4Z8foJEEy9w9vAWbQHfes_7NRmR--FYxoCRIAQAvD_BwE) : A cloud infrastructure provider offering scalable virtual machines (droplets), managed databases, and other tools for deploying and managing applications.
+- [Expo](https://docs.expo.dev/build/setup/) is a framework and platform for universal React applications. It helps you develop, build, and deploy React Native apps quickly, often without needing to touch native code.   
+- [Android-Studio](https://developer.android.com/studio/run/emulator) is the official IDE for Android development, and it includes tools to test Android apps on virtual devices called emulators.
 # 6. The requirements addressed in this milestone
 
 # 7. Individual Contributions
