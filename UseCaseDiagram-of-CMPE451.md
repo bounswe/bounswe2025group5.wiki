@@ -1,18 +1,18 @@
 
-<img width="1597" height="2944" alt="use-case-diagram" src="https://github.com/user-attachments/assets/430a9b0c-d1a6-48e7-9eb0-9ca7f34f1677" />
+<img width="1646" height="3341" alt="use-case-diagram" src="https://github.com/user-attachments/assets/e8414d5f-bef6-4191-8ad5-1ed033bd9066" />
 
 
 <details> 
 <summary>The full code of Use Case Diagram: </summary>
-@startuml
+@startuml WasteReductionPlatformUseCases
 left to right direction
 
 ' ==== Actors ====
 actor User as "User"
 actor RegisteredUser as "Registered User"
 actor Moderator as "Moderator"
-actor Admin as "Admin"
-actor Wikidata as "Wikidata"
+ ' Admin removed per new scope
+ ' Wikidata removed; semantic search is system-provided
 
 ' ==== Styling ====
 skinparam usecase {
@@ -29,30 +29,23 @@ usecase UC11 as "Register"
 usecase UC12 as "Set Up Credentials"
 usecase UC21 as "Login"
 usecase UC22 as "Enter Username and Password"
-
-' New IAM bubbles from the page
-usecase adminLogin as "Admin Login"
-usecase verifyAccount as "Verify Account"
-
-' New additions
 usecase resetPassword as "Reset Password"
 usecase deleteAccount as "Delete Account (Irreversible)"
+usecase logout as "Logout"
+usecase kvkkConsent as "Accept KVKK (Data Protection) Consent"
+usecase validatePasswordPolicy as "Validate Password Policy"
 
 
 ' ==== Profile & Goals ====
 usecase viewProfile as "View Profile"
-usecase up as "Add/Change Profile Picture"
-usecase bio as "Add/Change Bio Section"
-usecase display as "Select Badges to Display"
-usecase addText as "Add/Change Descriptive Text"
-usecase set as "Set Waste Management Goals"
-usecase selectType as "Select the Goal Type"
-usecase select as "See Created Goal"
-usecase removeGoal as "Remove Goal"
+usecase up as "Upload Profile Picture (<=2MB)"
+usecase set as "Set/Update Weekly Waste Reduction Goal"
 usecase edit as "Edit Profile"
 usecase changePassword as "Change Password"
 usecase log as "Log Waste"
 usecase visualize as "Visualize Progress"
+usecase viewBadges as "View My Badges"
+usecase badgeCatalog as "View Badge Catalog"
 
 ' ==== Social / Following ====
 usecase followUser as "Follow User"
@@ -60,7 +53,7 @@ usecase unfollowUser as "Unfollow User"
 usecase viewFollowing as "View Following"
 usecase viewFollowers as "View Followers"
 
-' Waste tracking additions
+' Waste Tracking
 usecase categorizeWaste as "Categorize Waste"
 usecase viewHistory as "View Waste History (12+ months)"
 usecase bulkLog as "Bulk Log Waste (Batch Entry)"
@@ -68,20 +61,19 @@ usecase bulkLog as "Bulk Log Waste (Batch Entry)"
 usecase genReports as "Generate Weekly/Monthly Reports"
 ' system/internal
 usecase calcReduction as "Compute % Reduction Over Time"
+usecase calculateLeaderboard as "Calculate Leaderboard"
+usecase assignMilestoneBadges as "Assign Milestone Badges"
+usecase assignLeaderboardBadges as "Assign Leaderboard Badges"
 
-' ==== Admin & Moderator ====
-usecase createDefaultChallenges as "Create default challenges"
-usecase viewAppStats as "View statistics about app usage"
-usecase modReports as "View and Moderate Reported posts"
-usecase modChallengeRequests as "Verify challenge requests from registered users"
+' ==== Moderator ====
+usecase modReports as "Review Reports"
+usecase modDeletePost as "Delete Inappropriate Post"
 
 ' ==== Challenges / Leaderboard / Rewards ====
 usecase viewChallenges as "View Challenges"
-usecase selectCommunityChallenge as "Select a Community Challenge"
 usecase viewLeaderboard as "View Leaderboard"
 usecase joinChallenge as "Join a Challenge"
-
-' Rewards additions
+usecase createChallenge as "Create Challenge"
 usecase viewRewards as "View Rewards Catalog"
 usecase viewPoints as "View Points & Transactions"
 usecase redeemReward as "Redeem Reward"
@@ -95,88 +87,102 @@ usecase commentPost as "Comment on Post"
 usecase savePost as "Save Post"
 usecase sharePost as "Share Post"
 usecase reportPost as "Report a Post"
+usecase deletePosts as "Delete Own Post"
+usecase tagPost as "Tag Post"
+usecase attachToPost as "Attach Media/Links to Post"
 usecase accessForumViewOnly as "Access Forum (View Only Mode)"
 usecase viewOwnerProfile as "View Profile (of the Post Owner)"
 
 
 
-' ==== Notifications (your additions) ====
+' ==== Notifications ====
 usecase notifGoal as "Receive Goal Progress Notifications"
 usecase notifLeaderboard as "Receive Leaderboard Notifications"
+usecase notifEngagement as "Receive Post Engagement Notifications"
+usecase notifFollowedPost as "Receive Notifications from Followed Users' Posts"
 
-' ==== Missing use cases referenced in relationships ====
-usecase logout as "Logout"
-usecase deletePosts as "Delete Posts"
-usecase seePosts as "See Posts"
+' ==== Localization & Standardization ====
+usecase switchLanguage as "Switch Language (TR/EN)"
+' system/internal
+usecase kindnessReminder as "Show Kindness Reminder"
+' system/internal
+usecase confirmIrreversibleAction as "Confirm Irreversible Action"
+' system/internal
+usecase modelActivitiesAS2 as "Model Activities (AS2)"
+
 
 ' ==========================
-' Relationships (kept + new)
+' Relationships
 ' ==========================
 
-' IAM
+ ' IAM
 User --> UC11
 RegisteredUser --> UC21
 UC21 -.> UC22 : <<include>>
 UC11  -.> UC12 : <<include>>
-
-' Admin login + verification (from page)
-User --> adminLogin
-adminLogin -.> verifyAccount : <<extend>>
-
-' IAM additions
+UC11  -.> kvkkConsent : <<include>>
+UC12  -.> validatePasswordPolicy : <<include>>
 RegisteredUser --> resetPassword
 RegisteredUser --> deleteAccount
+deleteAccount -.> confirmIrreversibleAction : <<include>>
+RegisteredUser --> logout
 
 
-' Profile & Goals
+ ' Profile & Goals
 RegisteredUser --> viewProfile
 RegisteredUser --> log
 RegisteredUser --> edit
-RegisteredUser --> logout
-RegisteredUser --> deletePosts
-RegisteredUser --> seePosts
-RegisteredUser --> select
-RegisteredUser --> removeGoal
 RegisteredUser --> set
-
-bio <-. display : <<extend>>
-bio <-. addText : <<extend>>
-set -.> selectType : <<include>>
-select -.> visualize : <<include>>
-edit <-. bio : <<extend>>
+RegisteredUser --> changePassword
 edit <-. up : <<extend>>
-edit <-. changePassword : <<extend>>
+viewProfile -.> visualize : <<include>>
+RegisteredUser --> viewBadges
+RegisteredUser --> badgeCatalog
 
-' Waste tracking (additions)
+ ' Waste Tracking
 RegisteredUser --> categorizeWaste
 RegisteredUser --> viewHistory
 RegisteredUser --> bulkLog
 visualize -.> genReports   : <<include>>
 visualize -.> calcReduction: <<include>>
+log -.> assignMilestoneBadges : <<include>>
 
-' Challenges / Leaderboard / Rewards
+ ' Challenges / Leaderboard / Rewards
 RegisteredUser --> viewLeaderboard
 RegisteredUser --> viewChallenges
-viewChallenges <-. selectCommunityChallenge : <<extend>>
-selectCommunityChallenge <-. joinChallenge  : <<extend>>
+RegisteredUser --> joinChallenge
+RegisteredUser --> createChallenge
+viewLeaderboard -.> calculateLeaderboard : <<include>>
+viewLeaderboard -.> assignLeaderboardBadges : <<include>>
+viewChallenges <-. createChallenge : <<extend>>
 
-' Rewards (additions)
+ ' Rewards & Points
 RegisteredUser --> viewRewards
 RegisteredUser --> viewPoints
 RegisteredUser --> redeemReward
 log -.> viewPoints : <<include>>  ' points update triggered by logging waste
 
-' --- Social / Following ---
+ ' Social / Following
 RegisteredUser --> followUser
 RegisteredUser --> unfollowUser
 RegisteredUser --> viewFollowing
 RegisteredUser --> viewFollowers
+followUser -.> modelActivitiesAS2 : <<include>>
 
-' Notifications (additions)
+ ' Notifications
 RegisteredUser --> notifGoal
 RegisteredUser --> notifLeaderboard
+RegisteredUser --> notifEngagement
+RegisteredUser --> notifFollowedPost
+log -.> notifGoal : <<include>>
+viewLeaderboard -.> notifLeaderboard : <<include>>
+likePost -.> notifEngagement : <<include>>
+commentPost -.> notifEngagement : <<include>>
+sharePost -.> notifEngagement : <<include>>
+savePost -.> notifEngagement : <<include>>
+sharePost -.> notifFollowedPost : <<include>>
 
-' Forum / Posts
+ ' Forum / Posts
 RegisteredUser --> createPost
 RegisteredUser --> viewPost
 RegisteredUser --> sharePost
@@ -184,22 +190,45 @@ RegisteredUser --> savePost
 RegisteredUser --> commentPost
 RegisteredUser --> likePost
 RegisteredUser --> reportPost
+RegisteredUser --> deletePosts
+createPost -.> tagPost : <<include>>
+createPost -.> attachToPost : <<include>>
+createPost -.> kindnessReminder : <<include>>
+commentPost -.> kindnessReminder : <<include>>
+likePost -.> modelActivitiesAS2 : <<include>>
+commentPost -.> modelActivitiesAS2 : <<include>>
+sharePost -.> modelActivitiesAS2 : <<include>>
+savePost -.> modelActivitiesAS2 : <<include>>
+joinChallenge -.> modelActivitiesAS2 : <<include>>
+deletePosts -.> confirmIrreversibleAction : <<include>>
+' Moderator actions on posts
+Moderator --> modReports
+Moderator --> modDeletePost
 
 
-' Semantic search integration (kept)
+ ' Semantic search integration
 viewPost -.> semanticSearch : <<include>>
-Wikidata --> semanticSearch
+User --> semanticSearch
+RegisteredUser --> semanticSearch
 
-' View-only forum access (kept)
+ ' Access (Non-Registered)
 User --> accessForumViewOnly
+User --> viewPost
+User --> viewChallenges
+User --> viewLeaderboard
+User --> viewOwnerProfile
+' Localization
+User --> switchLanguage
+RegisteredUser --> switchLanguage
 
-' View owner's profile from a post (kept)
+ ' Feedback
+usecase submitFeedback as "Submit Feedback & Suggestions"
+User --> submitFeedback
+RegisteredUser --> submitFeedback
+
+ ' View owner's profile from a post
 viewPost <-. viewOwnerProfile : <<extend>>
 
 ' Inheritance
 RegisteredUser <|-- Moderator
-Admin --> createDefaultChallenges
-Admin --> viewAppStats
-Moderator --> modReports
-Moderator --> modChallengeRequests
 @enduml
