@@ -2,7 +2,7 @@
 <code>WasteLess App</code>
 
 ## ✍️ Meeting Notes
-  - [Meeting 1 (Lab-1) - (23.09.2025)          ](Meeting-1-of-451)
+  - [Meeting 1 (Lab-1) - (23.09.2025)          ](Meeting-1-of-451)https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451mil
   - [Meeting 2 (Zoom) - (25.09.2025)         ](Meeting-2-of-451)
   - [Meeting 3 (Lab-2) - (30.09.2025)              ](Meeting-3-of-451)
   - [Meeting 4 (Zoom) - (02.10.2025)              ](Meeting-4-of-451)
@@ -53,7 +53,7 @@
   - [Class UML Diagram](ClassUMLDiagram-of-CMPE451)
   - [Sequence Diagrams](SequenceDiagrams-of-CMPE451)
   - [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario)
-  - [Milestone-1-Report](Milestone-1-Report)
+  - [Milestone-1-Report](Milestone-1-Report-CMPE451)
 
 ##
 ## 🚀 Weekly Reports
