@@ -53,6 +53,7 @@
   - [Class UML Diagram](ClassUMLDiagram-of-CMPE451)
   - [Sequence Diagrams](SequenceDiagrams-of-CMPE451)
   - [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario)
+  - [Milestone-1-Report](Milestone-1-Report)
 
 ##
 ## 🚀 Weekly Reports
