@@ -1,4 +1,6 @@
-<img width="1597" height="2763" alt="use-case-diagram" src="https://github.com/user-attachments/assets/5684126e-f7e5-4356-9216-3ca51f7d49b9" />
+
+<img width="1597" height="2944" alt="use-case-diagram" src="https://github.com/user-attachments/assets/430a9b0c-d1a6-48e7-9eb0-9ca7f34f1677" />
+
 
 <details> 
 <summary>The full code of Use Case Diagram: </summary>
@@ -33,9 +35,9 @@ usecase adminLogin as "Admin Login"
 usecase verifyAccount as "Verify Account"
 
 ' New additions
-usecase resetPassword as "Reset Password (via email link)"
+usecase resetPassword as "Reset Password"
 usecase deleteAccount as "Delete Account (Irreversible)"
-usecase verifyEmail as "Verify Email"
+
 
 ' ==== Profile & Goals ====
 usecase viewProfile as "View Profile"
@@ -51,6 +53,12 @@ usecase edit as "Edit Profile"
 usecase changePassword as "Change Password"
 usecase log as "Log Waste"
 usecase visualize as "Visualize Progress"
+
+' ==== Social / Following ====
+usecase followUser as "Follow User"
+usecase unfollowUser as "Unfollow User"
+usecase viewFollowing as "View Following"
+usecase viewFollowers as "View Followers"
 
 ' Waste tracking additions
 usecase categorizeWaste as "Categorize Waste"
@@ -118,7 +126,7 @@ adminLogin -.> verifyAccount : <<extend>>
 ' IAM additions
 RegisteredUser --> resetPassword
 RegisteredUser --> deleteAccount
-UC11 -.> verifyEmail : <<extend>>
+
 
 ' Profile & Goals
 RegisteredUser --> viewProfile
@@ -157,6 +165,12 @@ RegisteredUser --> viewRewards
 RegisteredUser --> viewPoints
 RegisteredUser --> redeemReward
 log -.> viewPoints : <<include>>  ' points update triggered by logging waste
+
+' --- Social / Following ---
+RegisteredUser --> followUser
+RegisteredUser --> unfollowUser
+RegisteredUser --> viewFollowing
+RegisteredUser --> viewFollowers
 
 ' Notifications (additions)
 RegisteredUser --> notifGoal
