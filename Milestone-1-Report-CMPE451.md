@@ -489,7 +489,7 @@ Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 * Assigned mobile tasks to balance workload and tracked progress to develop.
 * Prepared and presented customer meeting summaries from personal notes (Lab 3 follow-up).
 
-This page is just a summary and extraction of the main parts of my contribution. For a detailed log of weekly contributions and time spent, please see my detailed weekly contribution pages. 
+This page is just a summary and extraction of the main parts of my contribution. For a detailed log of weekly contributions and time spent, please see my detailed weekly contribution pages.               
 [Week 1](https://github.com/bounswe/bounswe2025group5/wiki/09%E2%80%9022%E2%80%90Abd%C3%BClkerimKasar)           
 [Week 2](https://github.com/bounswe/bounswe2025group5/wiki/09%E2%80%9030%E2%80%90Abd%C3%BClkerimKasar)             
 [Week 3](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9006%E2%80%90Abd%C3%BClkerimKasar)                  
