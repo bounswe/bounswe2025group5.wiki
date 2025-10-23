@@ -386,7 +386,7 @@ Backend Engineer, Devops Engineer, DB Manager, Documenter.
 - Additional information
   - Notetaker in [Meeting 8](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-8-of-451
 
-## Arda Yalçındağ
+## 7.10 Arda Yalçındağ
 
 ### Responsibilities
 I am part of the frontend team and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the planning of the project, making necessary research and writing reports (documentation).
@@ -395,10 +395,25 @@ I am part of the frontend team and I am responsible for the development of the f
 For milestone 1, my main contribution was for the development of the frontend. In particular, I have coded the components related to challenges such as challenge card, create challenge, and leaderboard in addition to challenges page itself. Additionally, i18n implementation, existing page translations, and implementing language switch button were among my contributions. Since I am a newcomer to the team and a complete beginner to frontend development, a significant amount of my time was spent on learning frontend development and tools we use such as React, JavaScript, HTML etc. In addition to my contributions in the frontend team, I contributed significantly on designing and planning process of the project by being proactive in the discussions and meetings. I researched WCAG 2.1 AA, written a report about it and added new requirements to better conform to these guidelines. I also contributed to important documentations such as milestone 1 report and meeting notes.
 
 ### Code-Related Significant Issues
+* [#411](https://github.com/bounswe/bounswe2025group5/issues/411): Reviewed Yüksel Eren Şen's frontend implementation for api requests and new api folder in frontend
 * [#422](https://github.com/bounswe/bounswe2025group5/issues/422): Researched the implementation of i18n for the frontend and implemented it.
+* [#429](https://github.com/bounswe/bounswe2025group5/issues/429): Reviewed Yüksel Eren Şen's PR on implementation authorization protection, and merged it.
+* [#445](https://github.com/bounswe/bounswe2025group5/issues/445): Implemented challenge card, create challenge, and challenge page.
+* [#495](https://github.com/bounswe/bounswe2025group5/issues/495): Finished translation of remaining frontend pages and added a language switch button.
+* [#516](https://github.com/bounswe/bounswe2025group5/issues/516): Implemented leaderboards for challenge cards.
 
 ### Non-Code-Related Significant Issues
 * [#313](https://github.com/bounswe/bounswe2025group5/issues/313): Reviewed the tasks of lab 1 and ensured they are done properly.
+* [#320](https://github.com/bounswe/bounswe2025group5/issues/320): Reviewed the milestone 3 description.
+* [#326](https://github.com/bounswe/bounswe2025group5/issues/326): Created a lab report template according to the new format, created the Lab 1 Page, and revised Wiki sidebar accordingly.
+* [#329](https://github.com/bounswe/bounswe2025group5/issues/329): Reviewed the report about the ethics and data protection principles.
+# [#330](https://github.com/bounswe/bounswe2025group5/issues/330): Researched WCAG 2.1 AA standards and written a report about how we can improve our project complying with the standards.
+* [#331](https://github.com/bounswe/bounswe2025group5/issues/331): Created Weekly Report Template and organized wiki accordingly.
+* [#348](https://github.com/bounswe/bounswe2025group5/issues/348): Added new requirements complying with the WCAG 2.1 AA to our project requirements page.
+* [#377](https://github.com/bounswe/bounswe2025group5/issues/377): Added elicitation questions for the upcoming customer meeting.
+* [#405](https://github.com/bounswe/bounswe2025group5/issues/405): Written meeting notes for meeting 6.
+* [#527](https://github.com/bounswe/bounswe2025group5/issues/527): Taken notes during customer meeting and documented the notes.
+* [#529](https://github.com/bounswe/bounswe2025group5/issues/529): Written first section of the milestone report.
 
 ### Pull Requests
 
