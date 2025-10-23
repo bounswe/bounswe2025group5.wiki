@@ -62,13 +62,9 @@ Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
 ### Responsibilities  
 Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 
-Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue Tasks** section for entries without explicit issue/PR IDs.
+### Main Contributions
 
----
-
-# Main Contributions
-
-## Mobile Development
+#### Mobile Development
 
 * Unarchived and reactivated the mobile codebase, restoring DB connections and removing legacy modules: [#361](https://github.com/bounswe/bounswe2025group5/issues/361), [#362](https://github.com/bounswe/bounswe2025group5/issues/362), [PR #375](https://github.com/bounswe/bounswe2025group5/pull/375)
 * Updated API integrations to match new backend REST schema for milestone scope: [#395](https://github.com/bounswe/bounswe2025group5/issues/395)], [PR #442](https://github.com/bounswe/bounswe2025group5/pull/442)
@@ -84,7 +80,7 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 * Produced signed APK for demo and milestone handoff: [#322](https://github.com/bounswe/bounswe2025group5/pull/322), [PR #504](https://github.com/bounswe/bounswe2025group5/pull/504).
 * Generated authentic mock data for realistic demo population: [#505](https://github.com/bounswe/bounswe2025group5/issues/505)
 
-## Project Management & Documentation
+#### Project Management & Documentation
 
 * Created and updated the Communication Plan after team syncs: [#310](https://github.com/bounswe/bounswe2025group5/issues/310)]
 * Initialized and maintained the Meeting Notes page: [#309](https://github.com/bounswe/bounswe2025group5/issues/309)]
@@ -101,7 +97,7 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 
 ---
 
-# Code-Related Significant Issues
+#### Code-Related Significant Issues
 
 * [#361](https://github.com/bounswe/bounswe2025group5/issues/361) Unarchive project and reactivate mobile workspace
 * [#362](https://github.com/bounswe/bounswe2025group5/issues/362) DB connection review and cleanup
@@ -116,7 +112,7 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 
 ---
 
-# Management-Related Significant Issues
+#### Management-Related Significant Issues
 
 * [#309](https://github.com/bounswe/bounswe2025group5/issues/309) Meeting Notes page initialization
 * [#310](https://github.com/bounswe/bounswe2025group5/issues/310) Communication Plan creation
@@ -127,9 +123,9 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 
 ---
 
-# Pull Requests
+### Pull Requests
 
-## Created by Me
+#### Created by Me
 
 * [PR #375](https://github.com/bounswe/bounswe2025group5/pull/375) Reactivate mobile project and remove legacy modules
 * [PR #414](https://github.com/bounswe/bounswe2025group5/pull/414) Merge mobile developments into `develop`
@@ -138,7 +134,7 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 * [PR #489](https://github.com/bounswe/bounswe2025group5/pull/489) Fix custom waste logging button flow
 * [PR #504](https://github.com/bounswe/bounswe2025group5/pull/504) Signed APK for demo deployment
 
-## Reviewed / Merged by Me
+#### Reviewed / Merged by Me
 
 * [PR #427](https://github.com/bounswe/bounswe2025group5/pull/427) Review: mobile fixes and cleanups
 * [PR #463](https://github.com/bounswe/bounswe2025group5/pull/463) Mobile bug fixes and UI improvements
@@ -149,7 +145,7 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 
 ---
 
-# Non-Issue Tasks
+#### Non-Issue Tasks
 
 * Set up emulator configs and ensured smooth runs on both Web and Android VM for demos.
 * Welcomed newcomers to the mobile branch and helped with local environment setup.
