@@ -54,7 +54,7 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 
 # 7. Individual Contributions
 
-## 3.4 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) 
+## 7.1 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) 
 
 ### Member  
 Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
