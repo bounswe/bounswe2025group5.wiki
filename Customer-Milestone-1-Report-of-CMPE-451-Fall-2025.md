@@ -131,21 +131,21 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 
 ## Created by Me
 
-* [[PR #375](https://github.com/bounswe/bounswe2025group5/pull/375)](https://github.com/bounswe/bounswe2025group5/pull/375) Reactivate mobile project and remove legacy modules
-* [[PR #414](https://github.com/bounswe/bounswe2025group5/pull/414)](https://github.com/bounswe/bounswe2025group5/pull/414) Merge mobile developments into `develop`
-* [[PR #442](https://github.com/bounswe/bounswe2025group5/pull/442)](https://github.com/bounswe/bounswe2025group5/pull/442) Update API layer for new endpoint schema
-* [[PR #473](https://github.com/bounswe/bounswe2025group5/pull/473)](https://github.com/bounswe/bounswe2025group5/pull/473) Comprehensive Milestone-1 mobile delivery
-* [[PR #489](https://github.com/bounswe/bounswe2025group5/pull/489)](https://github.com/bounswe/bounswe2025group5/pull/489) Fix custom waste logging button flow
-* [[PR #504](https://github.com/bounswe/bounswe2025group5/pull/504)](https://github.com/bounswe/bounswe2025group5/pull/504) Signed APK for demo deployment
+* [PR #375](https://github.com/bounswe/bounswe2025group5/pull/375) Reactivate mobile project and remove legacy modules
+* [PR #414](https://github.com/bounswe/bounswe2025group5/pull/414) Merge mobile developments into `develop`
+* [PR #442](https://github.com/bounswe/bounswe2025group5/pull/442) Update API layer for new endpoint schema
+* [PR #473](https://github.com/bounswe/bounswe2025group5/pull/473) Comprehensive Milestone-1 mobile delivery
+* [PR #489](https://github.com/bounswe/bounswe2025group5/pull/489) Fix custom waste logging button flow
+* [PR #504](https://github.com/bounswe/bounswe2025group5/pull/504) Signed APK for demo deployment
 
 ## Reviewed / Merged by Me
 
-* [[PR #427](https://github.com/bounswe/bounswe2025group5/pull/427)](https://github.com/bounswe/bounswe2025group5/pull/427) Review: mobile fixes and cleanups
-* [[PR #463](https://github.com/bounswe/bounswe2025group5/pull/463)](https://github.com/bounswe/bounswe2025group5/pull/463) Mobile bug fixes and UI improvements
-* [[PR #469](https://github.com/bounswe/bounswe2025group5/pull/469)](https://github.com/bounswe/bounswe2025group5/pull/469) Post management flow review
-* [[PR #490](https://github.com/bounswe/bounswe2025group5/pull/490)](https://github.com/bounswe/bounswe2025group5/pull/490) Milestone-1 final reviews Part 1
-* [[PR #492](https://github.com/bounswe/bounswe2025group5/pull/492)](https://github.com/bounswe/bounswe2025group5/pull/492) Milestone-1 final reviews Part 2
-* [[PR #503](https://github.com/bounswe/bounswe2025group5/pull/503)](https://github.com/bounswe/bounswe2025group5/pull/503) Code review and merge approval
+* [PR #427](https://github.com/bounswe/bounswe2025group5/pull/427) Review: mobile fixes and cleanups
+* [PR #463](https://github.com/bounswe/bounswe2025group5/pull/463) Mobile bug fixes and UI improvements
+* [PR #469](https://github.com/bounswe/bounswe2025group5/pull/469) Post management flow review
+* [PR #490](https://github.com/bounswe/bounswe2025group5/pull/490) Milestone-1 final reviews Part 1
+* [PR #492](https://github.com/bounswe/bounswe2025group5/pull/492) Milestone-1 final reviews Part 2
+* [PR #503](https://github.com/bounswe/bounswe2025group5/pull/503) Code review and merge approval
 
 ---
 
