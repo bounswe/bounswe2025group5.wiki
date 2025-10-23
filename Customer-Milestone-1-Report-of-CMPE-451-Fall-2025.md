@@ -103,27 +103,27 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 
 # Code-Related Significant Issues
 
-* [[#361](https://github.com/bounswe/bounswe2025group5/issues/361)](https://github.com/bounswe/bounswe2025group5/issues/361) Unarchive project and reactivate mobile workspace
-* [[#362](https://github.com/bounswe/bounswe2025group5/issues/362)](https://github.com/bounswe/bounswe2025group5/issues/362) DB connection review and cleanup
-* [[#395](https://github.com/bounswe/bounswe2025group5/issues/395)](https://github.com/bounswe/bounswe2025group5/issues/395) Mobile API integration with new endpoints
-* [[#454](https://github.com/bounswe/bounswe2025group5/issues/454)](https://github.com/bounswe/bounswe2025group5/issues/454) Waste Goals restoration
-* [[#480](https://github.com/bounswe/bounswe2025group5/issues/480)](https://github.com/bounswe/bounswe2025group5/issues/480) Zoomable image viewer and UI polish
-* [[#481](https://github.com/bounswe/bounswe2025group5/issues/481)](https://github.com/bounswe/bounswe2025group5/issues/481) Async profile feed loading
-* [[#472](https://github.com/bounswe/bounswe2025group5/issues/472)](https://github.com/bounswe/bounswe2025group5/issues/472) Mock report actions and stats groundwork
-* [[#453](https://github.com/bounswe/bounswe2025group5/issues/453)](https://github.com/bounswe/bounswe2025group5/issues/453) Restore unsave flow
-* [[#488](https://github.com/bounswe/bounswe2025group5/issues/488)](https://github.com/bounswe/bounswe2025group5/issues/488) Custom waste logging button handling
-* [[#505](https://github.com/bounswe/bounswe2025group5/issues/505)](https://github.com/bounswe/bounswe2025group5/issues/505) Mock data generation
+* [#361](https://github.com/bounswe/bounswe2025group5/issues/361) Unarchive project and reactivate mobile workspace
+* [#362](https://github.com/bounswe/bounswe2025group5/issues/362) DB connection review and cleanup
+* [#395](https://github.com/bounswe/bounswe2025group5/issues/395) Mobile API integration with new endpoints
+* [#454](https://github.com/bounswe/bounswe2025group5/issues/454) Waste Goals restoration
+* [#480](https://github.com/bounswe/bounswe2025group5/issues/480) Zoomable image viewer and UI polish
+* [#481](https://github.com/bounswe/bounswe2025group5/issues/481) Async profile feed loading
+* [#472](https://github.com/bounswe/bounswe2025group5/issues/472) Mock report actions and stats groundwork
+* [#453](https://github.com/bounswe/bounswe2025group5/issues/453) Restore unsave flow
+* [#488](https://github.com/bounswe/bounswe2025group5/issues/488) Custom waste logging button handling
+* [#505](https://github.com/bounswe/bounswe2025group5/issues/505)Mock data generation
 
 ---
 
 # Management-Related Significant Issues
 
-* [[#309](https://github.com/bounswe/bounswe2025group5/issues/309)](https://github.com/bounswe/bounswe2025group5/issues/309) Meeting Notes page initialization
-* [[#310](https://github.com/bounswe/bounswe2025group5/issues/310)](https://github.com/bounswe/bounswe2025group5/issues/310) Communication Plan creation
-* [[#314](https://github.com/bounswe/bounswe2025group5/issues/314)](https://github.com/bounswe/bounswe2025group5/issues/314) Requirements revision and classification
-* [[#359](https://github.com/bounswe/bounswe2025group5/issues/359)](https://github.com/bounswe/bounswe2025group5/issues/359) Customer meeting organization
-* [[#458](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-bile-451)](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-bile-451) Cross-team meeting documentation
-* [[#527](https://github.com/bounswe/bounswe2025group5/issues/527)](https://github.com/bounswe/bounswe2025group5/issues/527) Milestone-1 customer observer notes
+* [#309](https://github.com/bounswe/bounswe2025group5/issues/309) Meeting Notes page initialization
+* [#310](https://github.com/bounswe/bounswe2025group5/issues/310) Communication Plan creation
+* [#314](https://github.com/bounswe/bounswe2025group5/issues/314) Requirements revision and classification
+* [#359](https://github.com/bounswe/bounswe2025group5/issues/359) Customer meeting organization
+* [#458](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-bile-451) Cross-team meeting documentation
+* [#527](https://github.com/bounswe/bounswe2025group5/issues/527) Milestone-1 customer observer notes
 
 ---
 
