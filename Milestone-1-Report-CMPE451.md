@@ -21,6 +21,9 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 
 # 1. A Summary of the Project Status and Any Changes That Are Planned for Moving Forward
 
+## Project Status
+For the milestone 1, our objective was to bring the application up again with enhanced requirements and new features. In defining the new features, W3C standards, smart environments, ethics and data protection, as well as feedback from the previous release of the project is taken into account. The [design diagrams]() are updated considering the these new features. We also decided to reimagine the frontend of our application, from scratch to offer a better user experience and ensure a more systematic development environment. 
+
 
 # 2. A Summary of the Customer Feedback and Reflections
 
