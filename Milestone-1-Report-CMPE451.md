@@ -41,6 +41,28 @@ The backend server is functional again with the new endpoints to address new req
 
 # 2. A Summary of the Customer Feedback and Reflections
 
+The Milestone 1 presentation proceeded smoothly and without any technical complications. Throughout the session, the client and their assistants appeared engaged and expressed visible satisfaction, as evidenced by their positive reactions and remarks. At the conclusion of the meeting, the client stated, *“Great, nice. The scenarios are good as well,”* which reflected overall approval of both the content and delivery of the presentation.
+
+## Customer Feedback
+
+The client provided constructive and insightful feedback that will guide subsequent iterations of the project:
+
+- **Challenge Creation Process:** The client emphasized the importance of fostering user-driven challenge creation, suggesting that new challenges should naturally emerge from community interactions. For instance, a user observing an environmental issue in Kilyos could initiate a related cleanup challenge. This suggestion aligns with our existing forum feature, where users can post messages such as “This place needs cleaning,” allowing others to convert these posts into formal challenges. This mechanism supports organic, community-driven challenge proposals.
+
+- **Impact Visibility:** The client highlighted that users are more motivated when they can observe the tangible outcomes of their contributions. They expressed particular interest in how the system could present long-term impact metrics, such as quantifying “What difference did my challenge make?” In response, we demonstrated the **Profile → Reduction Statistics (Mock)** section, noting that this component could be expanded in future milestones to include richer visualizations that display cumulative outcomes, such as total waste reduction, number of completed cleanups, or symbolic achievements that represent the broader impact of user actions (e.g., visual cues showing that collected bottle caps *could* contribute to a wheelchair donation initiative).
+
+- **Overall Assessment:** The client concluded by stating that we *“covered everything,”* indicating that all primary expectations were met and that the demonstrated functionalities aligned well with the intended project objectives.
+
+## Team Reflections
+
+Following the feedback session, the development team held an internal evaluation meeting to identify potential areas for improvement and refinement:
+
+- The **Impact Visualization** component will be enhanced through before-and-after comparisons and more engaging narrative-style progress indicators that visually convey the real-world outcomes of user efforts, helping to strengthen motivation and sense of purpose.
+- The team reaffirmed the importance of **robust bilingual support (Turkish and English)** across interfaces. This requirement followed directly from our scenario, which features a teen user and his Turkish-speaking grandfather; seamless language switching is essential for inclusivitiy.
+- **Performance-related aspects**, particularly server RAM consumption and mobile application loading times, were identified as areas for optimization in upcoming milestones. Although these caused minor latency during the presentation, the client did not comment on them, suggesting that the overall user experience remained satisfactory.
+
+In summary, the client’s feedback confirmed that the project is progressing in the right direction while providing valuable insights for improving usability, accessibility, and impact representation in future development phases.
+
 # 3. List and Status of All the Project Deliverables
 
 
