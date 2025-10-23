@@ -200,7 +200,7 @@ We classify the status of the requirements as follows:
 
 # 7. Individual Contributions
 
-## Abdurrahman Arslan
+## 7.1 Abdurrahman Arslan
 
 ### Member  
 Abdurrahman Arslan, Group 5, Frontend Team.
@@ -261,6 +261,80 @@ default user avatar image, general ui standardization with common buttons and gl
 - [PR1](https://github.com/bounswe/bounswe2025group5/pull/520) : I reviewed Arda's pr and resolved conflicts and merged.
 
 
+
+
+
+
+
+## 7.2 Cengiz Bilal Sarı
+
+### Member  
+Cengiz Bilal Sarı, Group 5, Backend Team
+
+### Responsibilities  
+Backend Engineer, Devops Engineer, DB Manager, Documenter.
+-  I was primarily responsible for the **Backend Development, Database Management, DevOps** and **project documentation**. My work focused on ensuring the all features of the milestone 1 (waste goal, waste log, authentication, challenge, login ,register, RestAPI standards, posts,forum, profile ) are working as desired and implementing them. Some part of the implementation comes from the CMPE352 (like login, register, post). I am also responsible for database management and deployment of the application. I worked with the machines for deployment of both code and database. 
+
+- Main contributions: For this milestone, my primary contributions involved end-to-end backend development, deployment and DB management. I architected and implemented core services like JWT authentication, the challenge feature, waste goal and log feature , while also standardizing all API endpoints and resolving numerous bugs. I was fully responsible for the infrastructure, setting up the virtual machine, deploying the application, and securing our domain with Nginx and HTTPS. Additionally, I handled CI/CD tasks by creating GitHub Actions for Slack notifications and contributed to key project documentation.
+
+#### Issues
+
+##### Code-Related Significant Issues  
+| Issue Explanation| Issue Link|
+|-------------|---------------|
+|add pr-to-slack github action ( creation of yaml file)  | [#325](https://github.com/bounswe/bounswe2025group5/issues/325)| 
+|add issue-to-slack github action (creation of yaml file) |  [#327](https://github.com/bounswe/bounswe2025group5/issues/327) |
+|arrange back-end side for new development of the CMPE451 |[#342](https://github.com/bounswe/bounswe2025group5/issues/342)|
+|modify the endpoints to obey "REST API URI Naming Conventions and Standards"|[#373](https://github.com/bounswe/bounswe2025group5/issues/373)| 
+|add jwt token authentication to the application |[#374](https://github.com/bounswe/bounswe2025group5/issues/374)|
+|update postman collections of the new endpoints and test each one of them| [#379](https://github.com/bounswe/bounswe2025group5/issues/379)|
+|improve the waste goal and waste log logic at the database and backend | [#413](https://github.com/bounswe/bounswe2025group5/issues/413)|
+|review the problem of sending  request to backend  | [#418](https://github.com/bounswe/bounswe2025group5/issues/418) |
+|modify the api requests that do not require authentication | [#423](https://github.com/bounswe/bounswe2025group5/issues/423)|
+|implement the challenge feature for backend |[#439](https://github.com/bounswe/bounswe2025group5/issues/439) |
+|solve the bug about the parameters of the endpoints of profile| [#449](https://github.com/bounswe/bounswe2025group5/issues/449) |
+|solve the bug  about the parameters of the endpoints of post and comment | [#462](https://github.com/bounswe/bounswe2025group5/issues/462) |
+
+### Deployment  Related Significant Issues  
+| Issue Explanation| Issue Link|
+|-------------|---------------|
+| create vm in digital ocean| [#332](https://github.com/bounswe/bounswe2025group5/issues/332) |
+|research how to use https for deployment | [#339](https://github.com/bounswe/bounswe2025group5/issues/339) |
+|implement nginx and https with a domain, deploy the application with it |[#486](https://github.com/bounswe/bounswe2025group5/issues/486)|
+|publish the release |[#526](https://github.com/bounswe/bounswe2025group5/issues/526)|
+|review dockerfile of frontend for deployment | [#467](https://github.com/bounswe/bounswe2025group5/issues/467)|
+### Database Related Significant Issues  
+| Issue Explanation| Issue Link|
+|-------------|---------------|
+| deploy tables to db  | [#333](https://github.com/bounswe/bounswe2025group5/issues/333) |
+|write the triggers of the waste goal and waste log relationship|[#436](https://github.com/bounswe/bounswe2025group5/issues/436)|
+|review the problem about challenge types at db |[#493](https://github.com/bounswe/bounswe2025group5/issues/493)|
+## Documentation and Management Related Significant Issues
+| Issue Explanation| Issue Link/Documentation Link|
+|-------------|---------------|
+|add description to milestone 1 and 2 | [#319](https://github.com/bounswe/bounswe2025group5/issues/319)|
+|add the session structure and rules for documentation and usage of github to communication plan   |[#324](https://github.com/bounswe/bounswe2025group5/issues/324) |
+|review lab reports update  |[#326](https://github.com/bounswe/bounswe2025group5/issues/326) | 
+|write a report on the ethics and data protection status of the backend|[#329](https://github.com/bounswe/bounswe2025group5/issues/329)|
+|revise and write the requirements for "principles of ethics and data protection standards"  |[#346](https://github.com/bounswe/bounswe2025group5/issues/346) |
+| write elicitation questions for the upcoming customer meeting| [#377](https://github.com/bounswe/bounswe2025group5/issues/377)|
+|writing meeting notes for 22.10.2025|  [#531](https://github.com/bounswe/bounswe2025group5/issues/531)|
+| write " List and status of all the project deliverables " part of milestone 1|[#533](https://github.com/bounswe/bounswe2025group5/issues/533)|
+| write " Evaluation of tools and processes you have used to manage your team project" part of milestone 1|[#534](https://github.com/bounswe/bounswe2025group5/issues/534)|
+| write " The requirements addressed in this milestone" part of milestone 1|[#535](https://github.com/bounswe/bounswe2025group5/issues/535)|
+|review   use case diagram and suggest necessary changes| [#378](https://github.com/bounswe/bounswe2025group5/issues/378)|
+|review and update class diagram|[#382](https://github.com/bounswe/bounswe2025group5/issues/382)|
+|review the sequence diagram and suggest necessary changes|[#388](https://github.com/bounswe/bounswe2025group5/issues/388)|
+
+### Pull Requests 
+#### Created by Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+
+#### Reviewed-Modified/Merged By Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+
 ## Serdar Bahar
 
 - Responsibilities: I was primarily responsible for the **mobile application development** and **project documentation**. My work focused on ensuring multilingual compatibility, maintaining code consistency, and improving user accessibility through design and localization standards. Additionally, I contributed to the preparation of milestone reports and customer meeting materials.
@@ -292,4 +366,6 @@ default user avatar image, general ui standardization with common buttons and gl
   - I resolved a significant amount of conflict in [PR#427](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-8-of-451). The PR was about migrating to i18n standards in Mobile, which required a significant amount of refactoring in the code. After I completed my changes, I opened the related PR and it was approved. However, the PR remained unmerged. In the meantime, Kerim merged his changes about modified endpoints. The most challenging part while resolving conflicts was managing displayed error texts which were related with API calls.
 
 - Additional information
-  - Notetaker in [Meeting 8](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-8-of-451)
+  - Notetaker in [Meeting 8](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-8-of-451
+
+
