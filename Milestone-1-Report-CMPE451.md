@@ -19,10 +19,24 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 - [Bartu Konca](Bartu-Link)Bartu Link
 
 
-# 1. A Summary of the Project Status and Any Changes That Are Planned for Moving Forward
+# 1. A Summary of The Project Status and Any Changes That Are Planned for Moving Forward
 
-## Project Status
-For the milestone 1, our objective was to bring the application up again with enhanced requirements and new features. In defining the new features, W3C standards, smart environments, ethics and data protection, as well as feedback from the previous release of the project is taken into account. The [design diagrams]() are updated considering the these new features. We also decided to reimagine the frontend of our application, from scratch to offer a better user experience and ensure a more systematic development environment. 
+## Project Status
+For the milestone 1, our objective was to bring the application up again with enhanced requirements and new features. In defining the new features, W3C standards, smart environments, ethics and data protection, as well as feedback from the previous release of the project is taken into account. It is decided to completely change the challenge system and separating waste log mechanism from it considering the feedback to the previous release. The SRS and design diagrams are updated considering these new features. It is also decided to reimagine the frontend of our application, from scratch, to offer a better user experience and ensure a more systematic development environment.
+
+The implementation of the features was bottlenecked by the development in the frontend. The essential features such as presenting a main page, profile page, feed page, waste goal page, and challenges page are implemented with a consistent UI design. Users are able to see new posts in feed page, (or in feed section in the main page), like posts, comment to posts, save posts to see them later on their profile page, search for them, and post a new one through the feed page. Users can create a waste goal, add log to achieve their goals, delete, and edit their goals through the goals page. Users are able to create challenges to accomplish a specific recycling goal in a limited time to specified amount, join one, and see their position on the challenge's leaderboard. Users can customize their profile page with a bio and profile picture, and view their shared and saved posts. The same features are implemented in the web application and the mobile application with a compatible user interface. Furthermore, a secure communication between the applications and the backend server can be made through the https protocol implemented by the backend team.
+
+The backend server is functional again with the new endpoints to address new requests required for the new features such as the reimagined challenges system. The frontend side of the project was developed from scratch and it was brought to a stage where it can provide all essential features in a visually consistent and appealing manner in a short timeframe for the first milestone. The mobile app was made fully functional and optimized to implement the new features, maintaining a consistent interface and user experience across web and mobile platforms.
+
+### Status of the Apps
+* Client application is live on https://waste-less.alibartukonca.org
+* The backend server is live on <"backend-adress">
+* Mobile application can be downloaded as an [.apk file](https://github.com/bounswe/bounswe2025group5/releases/download/customer-milestone-1_cmpe451-fall2025/WastelessApp.apk)
+
+### Status of the Release
+* [0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025): pre-release of the application
+
+## Moving Forward
 
 
 # 2. A Summary of the Customer Feedback and Reflections
