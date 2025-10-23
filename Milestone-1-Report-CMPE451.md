@@ -348,7 +348,11 @@ Backend Engineer, Devops Engineer, DB Manager, Documenter.
 #### Reviewed-Modified/Merged By Me
 | PR Explanation|PR Link|
 |-------------|---------------|
-
+|user deletion feature | [#417](https://github.com/bounswe/bounswe2025group5/pull/417)|
+|main frontend branch changes|[#460](https://github.com/bounswe/bounswe2025group5/pull/460)|
+|cors config at backend and dockerfile of frontend | [#464](https://github.com/bounswe/bounswe2025group5/pull/464)|
+|develop to main for configurations and  waste goal  | [#465](https://github.com/bounswe/bounswe2025group5/pull/465)|
+|adjustments for VM deployment|[#475](https://github.com/bounswe/bounswe2025group5/pull/475)|
 ## Serdar Bahar
 
 - Responsibilities: I was primarily responsible for the **mobile application development** and **project documentation**. My work focused on ensuring multilingual compatibility, maintaining code consistency, and improving user accessibility through design and localization standards. Additionally, I contributed to the preparation of milestone reports and customer meeting materials.
