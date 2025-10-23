@@ -70,32 +70,32 @@ Here it is in clean **Markdown**, same structure and tone — plus a **Non-Issue
 
 ## Mobile Development
 
-* Unarchived and reactivated the mobile codebase, restoring DB connections and removing legacy modules: [[#361](https://github.com/bounswe/bounswe2025group5/issues/361)](https://github.com/bounswe/bounswe2025group5/issues/361), [[#362](https://github.com/bounswe/bounswe2025group5/issues/362)](https://github.com/bounswe/bounswe2025group5/issues/362), [[PR #375](https://github.com/bounswe/bounswe2025group5/pull/375)](https://github.com/bounswe/bounswe2025group5/pull/375).
-* Updated API integrations to match new backend REST schema for milestone scope: [[#395](https://github.com/bounswe/bounswe2025group5/issues/395)](https://github.com/bounswe/bounswe2025group5/issues/395), [[PR #442](https://github.com/bounswe/bounswe2025group5/pull/442)](https://github.com/bounswe/bounswe2025group5/pull/442).
-* Implemented UI and functional improvements for platform consistency: [[#450](https://github.com/bounswe/bounswe2025group5/issues/457)](https://github.com/bounswe/bounswe2025group5/issues/457), [[#457](https://github.com/bounswe/bounswe2025group5/issues/457)](https://github.com/bounswe/bounswe2025group5/issues/457).
-* Added zoomable image viewer, publish timestamps, and stabilized language switch: [[#480](https://github.com/bounswe/bounswe2025group5/issues/480)](https://github.com/bounswe/bounswe2025group5/issues/480).
-* Reworked bio preview and update flow for proper visibility and sync: [[#452](https://github.com/bounswe/bounswe2025group5/issues/452)](https://github.com/bounswe/bounswe2025group5/issues/452).
-* Enabled async loading for profile posts to improve perceived performance: [[#481](https://github.com/bounswe/bounswe2025group5/issues/481)](https://github.com/bounswe/bounswe2025group5/issues/481).
-* Restored Waste Goals add–edit–delete–log after backend changes: [[#454](https://github.com/bounswe/bounswe2025group5/issues/454)](https://github.com/bounswe/bounswe2025group5/issues/454), [[#466](https://github.com/bounswe/bounswe2025group5/issues/466)](https://github.com/bounswe/bounswe2025group5/issues/466).
-* Introduced mock “Report” actions and groundwork for profile progress insights: [[#472](https://github.com/bounswe/bounswe2025group5/issues/472)](https://github.com/bounswe/bounswe2025group5/issues/472).
-* Fixed comment edit/delete verification and deletion flows to align with backend params: [[#452](https://github.com/bounswe/bounswe2025group5/issues/452)](https://github.com/bounswe/bounswe2025group5/issues/452), [[#462](https://github.com/bounswe/bounswe2025group5/issues/462)](https://github.com/bounswe/bounswe2025group5/issues/462).
-* Restored unsave flow for Saved Posts: [[#453](https://github.com/bounswe/bounswe2025group5/issues/453)](https://github.com/bounswe/bounswe2025group5/issues/453).
-* Delivered consolidated Milestone-1 mobile work: [[PR #473](https://github.com/bounswe/bounswe2025group5/pull/473)](https://github.com/bounswe/bounswe2025group5/pull/473).
-* Produced signed APK for demo and milestone handoff: [[#322](https://github.com/bounswe/bounswe2025group5/pull/322)](https://github.com/bounswe/bounswe2025group5/pull/322), [[PR #504](https://github.com/bounswe/bounswe2025group5/pull/504)](https://github.com/bounswe/bounswe2025group5/pull/504).
-* Generated authentic mock data for realistic demo population: [[#505](https://github.com/bounswe/bounswe2025group5/issues/505)](https://github.com/bounswe/bounswe2025group5/issues/505).
+* Unarchived and reactivated the mobile codebase, restoring DB connections and removing legacy modules: [#361](https://github.com/bounswe/bounswe2025group5/issues/361), [#362](https://github.com/bounswe/bounswe2025group5/issues/362), [PR #375](https://github.com/bounswe/bounswe2025group5/pull/375)
+* Updated API integrations to match new backend REST schema for milestone scope: [#395](https://github.com/bounswe/bounswe2025group5/issues/395)], [PR #442](https://github.com/bounswe/bounswe2025group5/pull/442)
+* Implemented UI and functional improvements for platform consistency: [#450](https://github.com/bounswe/bounswe2025group5/issues/457), [#457](https://github.com/bounswe/bounswe2025group5/issues/457).
+* Added zoomable image viewer, publish timestamps, and stabilized language switch: [#480](https://github.com/bounswe/bounswe2025group5/issues/480)
+* Reworked bio preview and update flow for proper visibility and sync: [#452](https://github.com/bounswe/bounswe2025group5/issues/452)
+* Enabled async loading for profile posts to improve perceived performance: [#481](https://github.com/bounswe/bounswe2025group5/issues/481)
+* Restored Waste Goals add–edit–delete–log after backend changes: [#454](https://github.com/bounswe/bounswe2025group5/issues/454), [#466](https://github.com/bounswe/bounswe2025group5/issues/466)
+* Introduced mock “Report” actions and groundwork for profile progress insights: [#472](https://github.com/bounswe/bounswe2025group5/issues/472)
+* Fixed comment edit/delete verification and deletion flows to align with backend params: [#452](https://github.com/bounswe/bounswe2025group5/issues/452), [#462](https://github.com/bounswe/bounswe2025group5/issues/462).
+* Restored unsave flow for Saved Posts: [#453](https://github.com/bounswe/bounswe2025group5/issues/453).
+* Delivered consolidated Milestone-1 mobile work: [PR #473](https://github.com/bounswe/bounswe2025group5/pull/473).
+* Produced signed APK for demo and milestone handoff: [#322](https://github.com/bounswe/bounswe2025group5/pull/322), [PR #504](https://github.com/bounswe/bounswe2025group5/pull/504).
+* Generated authentic mock data for realistic demo population: [#505](https://github.com/bounswe/bounswe2025group5/issues/505)
 
 ## Project Management & Documentation
 
-* Created and updated the Communication Plan after team syncs: [[#310](https://github.com/bounswe/bounswe2025group5/issues/310)](https://github.com/bounswe/bounswe2025group5/issues/310).
-* Initialized and maintained the Meeting Notes page: [[#309](https://github.com/bounswe/bounswe2025group5/issues/309)](https://github.com/bounswe/bounswe2025group5/issues/309).
+* Created and updated the Communication Plan after team syncs: [#310](https://github.com/bounswe/bounswe2025group5/issues/310)]
+* Initialized and maintained the Meeting Notes page: [#309](https://github.com/bounswe/bounswe2025group5/issues/309)]
 * Organized the 352 wiki sidebar and improved navigation.
 * Led onboarding for newcomers to the mobile branch.
-* Scheduled and organized the first customer meeting as communicator: [[#359](https://github.com/bounswe/bounswe2025group5/issues/359)](https://github.com/bounswe/bounswe2025group5/issues/359).
-* Revised last year’s requirements and categorized by status and scope changes: [[#314](https://github.com/bounswe/bounswe2025group5/issues/314)](https://github.com/bounswe/bounswe2025group5/issues/314).
-* Uploaded Milestone-1 Customer Observer notes: [[#527](https://github.com/bounswe/bounswe2025group5/issues/527)](https://github.com/bounswe/bounswe2025group5/issues/527).
-* Published Mobile × Web joint meeting notes: [[#458](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-bile-451)](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-bile-451).
-* Contributed to elicitation materials: [[#377](https://github.com/bounswe/bounswe2025group5/issues/377)](https://github.com/bounswe/bounswe2025group5/issues/377), [[#383](https://github.com/bounswe/bounswe2025group5/issues/383)](https://github.com/bounswe/bounswe2025group5/issues/383).
-* Closed the mobile preparation issue once dev-ready: [[#360](https://github.com/bounswe/bounswe2025group5/issues/360)](https://github.com/bounswe/bounswe2025group5/issues/360).
+* Scheduled and organized the first customer meeting as communicator: [#359](https://github.com/bounswe/bounswe2025group5/issues/359)]
+* Revised last year’s requirements and categorized by status and scope changes: [#314](https://github.com/bounswe/bounswe2025group5/issues/314)]
+* Uploaded Milestone-1 Customer Observer notes: [#527](https://github.com/bounswe/bounswe2025group5/issues/527)]
+* Published Mobile × Web joint meeting notes: [#458](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-bile-451)]
+* Contributed to elicitation materials: [#377](https://github.com/bounswe/bounswe2025group5/issues/377)], [#383](https://github.com/bounswe/bounswe2025group5/issues/383)]
+* Closed the mobile preparation issue once dev-ready: [#360](https://github.com/bounswe/bounswe2025group5/issues/360)
 * Participated in Lab 2–4 sessions, summarizing customer meeting outcomes and demo planning.
 * Assigned and distributed mobile issues across the team for balanced workload.
 
