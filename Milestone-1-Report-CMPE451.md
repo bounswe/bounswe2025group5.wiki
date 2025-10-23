@@ -389,14 +389,16 @@ Backend Engineer, Devops Engineer, DB Manager, Documenter.
 ## Arda Yalçındağ
 
 ### Responsibilities
-* Frontend Development
-* Documentation
+I am part of the frontend team and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the planning of the project, making necessary research and writing reports (documentation).
 
 ### Main Contributions
+For milestone 1, my main contribution was for the development of the frontend. In particular, I have coded the components related to challenges such as challenge card, create challenge, and leaderboard in addition to challenges page itself. Additionally, i18n implementation, existing page translations, and implementing language switch button were among my contributions. Since I am a newcomer to the team and a complete beginner to frontend development, a significant amount of my time was spent on learning frontend development and tools we use such as React, JavaScript, HTML etc. In addition to my contributions in the frontend team, I contributed significantly on designing and planning process of the project by being proactive in the discussions and meetings. I researched WCAG 2.1 AA, written a report about it and added new requirements to better conform to these guidelines. I also contributed to important documentations such as milestone 1 report and meeting notes.
 
 ### Code-Related Significant Issues
+* [#422](https://github.com/bounswe/bounswe2025group5/issues/422): Researched the implementation of i18n for the frontend and implemented it.
 
 ### Non-Code-Related Significant Issues
+* [#313](https://github.com/bounswe/bounswe2025group5/issues/313): Reviewed the tasks of lab 1 and ensured they are done properly.
 
 ### Pull Requests
 
