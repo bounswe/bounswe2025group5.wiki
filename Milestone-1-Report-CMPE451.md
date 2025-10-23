@@ -123,7 +123,7 @@ We classify the status of the requirements as follows:
 | 1.1.3.2 | Registered users shall be able to earn points for logging recycling. | 3️⃣ Milestone 3 |
 | **1.1.4** | **Post Requirements** | |
 | 1.1.4.1 | Registered users shall be able to create and share posts containing tips... | ✅ Done |
-| 1.1.4.2 | Registered users shall be able to delete their own posts. | ✅ Done |
+| 1.1.4.2 | Registered users shall be able to delete their own posts. | ✅ Done (🔜 Milestone 2 for Web) |
 | 1.1.4.3 | Moderator shall be able to see reports that are sent by users about a post. | 🔜 Milestone 2 |
 | 1.1.4.4 | Moderator shall be able to delete a post if it includes inappropriate words... | 🔜 Milestone 2 |
 | 1.1.4.5 | Registered users shall be able to save posts. | ✅ Done |
