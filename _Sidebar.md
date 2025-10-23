@@ -130,7 +130,6 @@
   - [09‐29‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐SerdarBahar)
   - [10‐06‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐SerdarBahar)
   - [10‐13‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐SerdarBahar)
-  - [Contributions-Mil1-SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/Contributions-Mil1-SerdarBahar)
 
 </details>
 <details>
