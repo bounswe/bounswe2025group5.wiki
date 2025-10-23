@@ -19,12 +19,12 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 - [Bartu Konca](Bartu-Link)Bartu Link
 
 
-# 1. A summary of the project status and any changes that are planned for moving forward
+# 1. A Summary of the Project Status and Any Changes That Are Planned for Moving Forward
 
 
-# 2.  A summary of the customer feedback and reflections
+# 2. A Summary of the Customer Feedback and Reflections
 
-# 3.List and status of all the project deliverables
+# 3. List and Status of All the Project Deliverables
 
 
 | Deliverable                | Status | Related Link |
@@ -40,10 +40,10 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 |Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report-CMPE451#7-individual-contributions)|
 |Pre-Release Of The Software |Done      |[0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025)|
 
-# 4. Evaluation of the status of deliverables and its impact on your project plan (reflection)
+# 4. Evaluation of the Status of Deliverables and Its Impact on Your Project Plan (reflection)
 
 
-# 5. Evaluation of tools and processes you have used to manage your team project
+# 5. Evaluation of Tools and Processes You Have Used to Manage Your Team Project
 - [Postman](https://www.postman.com/) : An API platform for building, testing, and documenting RESTful APIs. It allows developers to send HTTP requests, inspect responses, and automate API testing workflows.
 - [Figma](https://www.figma.com/) : A collaborative web-based design tool used for UI/UX design. It enables teams to create wireframes, prototypes, and interface mockups in real time.
 - [Docker](https://www.docker.com/) : A containerization platform that packages applications and their dependencies into lightweight containers, ensuring consistent behavior across different environments.
@@ -51,7 +51,7 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 - [DigitalOcean](https://www.digitalocean.com/?refcode=30c7a0ab06b6&gad_source=1&gad_campaignid=254319895&gbraid=0AAAAADsJEUFcnRIrAs-7mh3xqJje5ikf5&gclid=CjwKCAjw56DBBhAkEiwAaFsG-oe8Othc0FquR2vt40fYXi4Z8foJEEy9w9vAWbQHfes_7NRmR--FYxoCRIAQAvD_BwE) : A cloud infrastructure provider offering scalable virtual machines (droplets), managed databases, and other tools for deploying and managing applications.
 - [Expo](https://docs.expo.dev/build/setup/) is a framework and platform for universal React applications. It helps you develop, build, and deploy React Native apps quickly, often without needing to touch native code.   
 - [Android-Studio](https://developer.android.com/studio/run/emulator) is the official IDE for Android development, and it includes tools to test Android apps on virtual devices called emulators.
-# 6. The requirements addressed in this milestone
+# 6. The Requirements Addressed in This Milestone
 ### Requirements Status
 
 We classify the status of the requirements as follows:
