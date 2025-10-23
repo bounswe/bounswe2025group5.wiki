@@ -368,4 +368,29 @@ Backend Engineer, Devops Engineer, DB Manager, Documenter.
 - Additional information
   - Notetaker in [Meeting 8](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-8-of-451
 
+## Arda Yalçındağ
 
+### Responsibilities
+* Frontend Development
+* Documentation
+
+### Main Contributions
+
+### Code-Related Significant Issues
+
+### Non-Code-Related Significant Issues
+
+### Pull Requests
+
+#### Created
+* [#426](https://github.com/bounswe/bounswe2025group5/pull/426)
+* [#477](https://github.com/bounswe/bounswe2025group5/pull/477)
+* [#491](https://github.com/bounswe/bounswe2025group5/pull/491)
+* [#498](https://github.com/bounswe/bounswe2025group5/pull/498)
+* [#520](https://github.com/bounswe/bounswe2025group5/pull/520)
+
+#### Reviewed and Merged
+* [#430](https://github.com/bounswe/bounswe2025group5/pull/430)
+* [#433](https://github.com/bounswe/bounswe2025group5/pull/433)
+
+### Additional Information
