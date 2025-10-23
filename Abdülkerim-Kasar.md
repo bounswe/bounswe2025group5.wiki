@@ -28,14 +28,77 @@
 ### Member  
 Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
 
-### Responsibilities  
-Group Communicator, Mobile Developer, Documenter.
 
-### Main Contributions  
+## Report of Week 1: 22-28 September
 
-#### Mobile Development
-#### Project Management 
-To be updated.
+|   | Contribution | Related Reference |
+|---|--------------|-------------------|
+| 1 | Initialized Meeting Notes page | [#309](https://github.com/bounswe/bounswe2025group5/issues/309) |
+| 2 | Created Communication Plan after verbally discussing with teammates | [#310](https://github.com/bounswe/bounswe2025group5/issues/310) |
+| 3 | Organized and refined the 352 Sidebar | - |
+| 4 | Welcomed newcomers to the Mobile branch | - |
+
+
+## Report of Week 2: 29 September- 5 October
+
+|   | Contribution | Related Reference |
+|---|--------------|-------------------|
+| 1 | During the Lab 2 discussions on project development, I contributed by sharing insights and experiences from last year regarding the mobile part. |  |
+| 2 | I contributed to elicitation questions page. |[#377](https://github.com/bounswe/bounswe2025group5/issues/377) |
+| 3 | I unarchived the project and ran it to make the mobile codebase development-ready.  |[#361](https://github.com/bounswe/bounswe2025group5/issues/361) [PR#375](https://github.com/bounswe/bounswe2025group5/pull/375) |
+| 4 |I removed unneeded features from the mobile codebase and reviewed the database connections to confirm they work.  |[#362](https://github.com/bounswe/bounswe2025group5/issues/362) [PR#375](https://github.com/bounswe/bounswe2025group5/pull/375) |
+| 5 | I organized a customer meeting as a group communicator. |[#359](https://github.com/bounswe/bounswe2025group5/issues/359) |
+| 6 | I revised the last years' requirements and filtered them into pieces depending on if we achieved them, had a different approach etc.  |[#314](https://github.com/bounswe/bounswe2025group5/issues/314) |
+
+
+## Report of Week 3: 6 October - 12 October
+
+|   | Contribution | Related Reference |
+|---|--------------|-------------------|
+| 1 | During the Lab 3 discussions on project development, I contributed by summarizing the last Customer Meeting from my notes and shared my conclusions |  |
+| 2 | I uploaded answers to the elicitation questions page. |[#383](https://github.com/bounswe/bounswe2025group5/issues/383) |
+| 3 | I closed the preparation issue as the mobile codebase is now development-ready. | [#360](https://github.com/bounswe/bounswe2025group5/issues/360) |
+| 4 | I merged the mobile work into the develop branch to track ongoing progress in real time.| [PR#414](https://github.com/bounswe/bounswe2025group5/pull/414)  |
+| 5 |  Started working on the mobile API layer to align with the new REST endpoint schema  |[#395](https://github.com/bounswe/bounswe2025group5/issues/395)|
+
+
+## Report of Week 4: 13 October - 19 October
+
+|   | Contribution | Related Reference |
+|---|--------------|-------------------|
+| 1 | During Lab 4, discussed Mobile deliverables for demo | [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario) |
+| 2 | During Lab 4, discussed next week's presentation flow and related decisions                     | |
+| 3 | During Lab 4, checked mobile team's updates | |
+| 4 | I updated  mobile api integrations to match new backend endpoints | [#395](https://github.com/bounswe/bounswe2025group5/issues/395)    [#PR442](https://github.com/bounswe/bounswe2025group5/pull/442) | 
+| 5 | I did some improvements on mobile side to enhance feature availability and design consistency before the first milestone. | [#450](https://github.com/bounswe/bounswe2025group5/issues/457)
+| 6 | We held a meeting with web team as a mobile team and I uploaded the notes. | [#458](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-bile-451)
+| 7  | I implemented a zoomable image viewer, added a publish timestamp under posts, improved language-switch stability, and ensured smooth runs on both web and Android VM. | [#480](https://github.com/bounswe/bounswe2025group5/issues/480)                                                               |
+| 8  | I reworked the bio preview and update flow to ensure proper visibility and synchronization.                                                                           | [#452](https://github.com/bounswe/bounswe2025group5/issues/452)                                                                 |
+| 9  | I exposed the profile posts feed with asynchronous loading for faster perceived performance.                                                                          | [#481](https://github.com/bounswe/bounswe2025group5/issues/481)                                                                |
+| 10 | I refreshed Waste Goals controls and restored add, edit, delete, and log actions after recent backend endpoint changes.                                               | [#454](https://github.com/bounswe/bounswe2025group5/issues/454) [#466](https://github.com/bounswe/bounswe2025group5/issues/466) |
+| 11 | I added mock “Report” actions for posts/comments and introduced mock profile progress statistics as groundwork for upcoming insights.                                 | [#472](https://github.com/bounswe/bounswe2025group5/issues/472)                                                                |
+| 12 | I fixed deletion flows and aligned comment edit/delete API calls with backend parameters; verification completed.                                                     | [#452](https://github.com/bounswe/bounswe2025group5/issues/452) [#462](https://github.com/bounswe/bounswe2025group5/issues/462) |
+| 13 | I restored the unsave flow so posts can be properly removed from the Saved Posts section.                                                                             | [#453](https://github.com/bounswe/bounswe2025group5/issues/453)                                                           |
+| 14 | I delivered the consolidated Milestone-1 mobile work under one comprehensive PR.                                                                                      | [PR #473](https://github.com/bounswe/bounswe2025group5/pull/473)                                                              |
+15 | I assigned mobile issues and distributed the tasks across the team for balanced workload management. | —
+16 | I reviewed many of my teammates’ pull requests. | [PR#463](https://github.com/bounswe/bounswe2025group5/pull/463) [PR#427](https://github.com/bounswe/bounswe2025group5/pull/427) [#PR469](https://github.com/bounswe/bounswe2025group5/pull/469)
+17 | Visual improvements added to mobile side to match consistency with web application| [#457](https://github.com/bounswe/bounswe2025group5/issues/457)
+18 |Custom waste logging button unresponsive until backend endpoints are ready| [#488](https://github.com/bounswe/bounswe2025group5/issues/488) , [#PR489](https://github.com/bounswe/bounswe2025group5/pull/489)
+19 | I conducted two more review for Milestone-1 preperations| [#PR490](https://github.com/bounswe/bounswe2025group5/pull/490) [#PR492](https://github.com/bounswe/bounswe2025group5/pull/492)
+
+
+## Report of Week 5: 20 October - 27 October
+
+|   | Contribution | Related Reference |
+|---|--------------|-------------------|
+1 | Created an APK file to conclude Mobile/Milestone1 preperations | [#322](https://github.com/bounswe/bounswe2025group5/pull/322) [#PR504](https://github.com/bounswe/bounswe2025group5/pull/504)
+2 | Reviewed and merged a PR. | [#PR503](https://github.com/bounswe/bounswe2025group5/pull/503)
+3 | I generated authentic mock data to populate the application realistically | [#505](https://github.com/bounswe/bounswe2025group5/issues/505)
+4 | I uploaded Milestone 1 Customer Observer notes | [#527](https://github.com/bounswe/bounswe2025group5/issues/527)
+
+
+
+
 
 <details>
 <summary> <h2>352 Contributions</h2> </summary>
