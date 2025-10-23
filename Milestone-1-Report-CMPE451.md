@@ -406,14 +406,14 @@ For milestone 1, my main contribution was for the development of the frontend. I
 * [#313](https://github.com/bounswe/bounswe2025group5/issues/313): Reviewed the tasks of lab 1 and ensured they are done properly.
 * [#320](https://github.com/bounswe/bounswe2025group5/issues/320): Reviewed the milestone 3 description.
 * [#326](https://github.com/bounswe/bounswe2025group5/issues/326): Created a lab report template according to the new format, created the Lab 1 Page, and revised Wiki sidebar accordingly.
-* [#329](https://github.com/bounswe/bounswe2025group5/issues/329): Reviewed the report about the ethics and data protection principles.
-# [#330](https://github.com/bounswe/bounswe2025group5/issues/330): Researched WCAG 2.1 AA standards and written a report about how we can improve our project complying with the standards.
-* [#331](https://github.com/bounswe/bounswe2025group5/issues/331): Created Weekly Report Template and organized wiki accordingly.
-* [#348](https://github.com/bounswe/bounswe2025group5/issues/348): Added new requirements complying with the WCAG 2.1 AA to our project requirements page.
-* [#377](https://github.com/bounswe/bounswe2025group5/issues/377): Added elicitation questions for the upcoming customer meeting.
-* [#405](https://github.com/bounswe/bounswe2025group5/issues/405): Written meeting notes for meeting 6.
-* [#527](https://github.com/bounswe/bounswe2025group5/issues/527): Taken notes during customer meeting and documented the notes.
-* [#529](https://github.com/bounswe/bounswe2025group5/issues/529): Written first section of the milestone report.
+* [#329](https://github.com/bounswe/bounswe2025group5/issues/329): Reviewed the report about the ethics and data protection principles.
+* [#330](https://github.com/bounswe/bounswe2025group5/issues/330): Researched WCAG 2.1 AA standards and written a report about how we can improve our project complying with the standards.
+* [#331](https://github.com/bounswe/bounswe2025group5/issues/331): Created Weekly Report Template and organized wiki accordingly.
+* [#348](https://github.com/bounswe/bounswe2025group5/issues/348): Added new requirements complying with the WCAG 2.1 AA to our project requirements page.
+* [#377](https://github.com/bounswe/bounswe2025group5/issues/377): Added elicitation questions for the upcoming customer meeting.
+* [#405](https://github.com/bounswe/bounswe2025group5/issues/405): Written meeting notes for meeting 6.
+* [#527](https://github.com/bounswe/bounswe2025group5/issues/527): Taken notes during customer meeting and documented the notes.
+* [#529](https://github.com/bounswe/bounswe2025group5/issues/529): Written first section of the milestone report.
 
 ### Pull Requests
 
