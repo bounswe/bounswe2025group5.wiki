@@ -27,18 +27,18 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 # 3.List and status of all the project deliverables
 
 
-| **Deliverable** | **Link** |
-|------------------|----------|
-| Requirements | [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) |
-| Use Case Diagram | [Use Case Diagram](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagram-of-CMPE451) |
-| Class Diagram | [Class Diagram](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLDiagram-of-CMPE451) |
-| Sequence Diagram | [Sequence Diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451) |
-| Project Plan | [RoadMap](https://github.com/orgs/bounswe/projects/123/views/4) [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan) |
-| Git Contribution Plan/Standards | [Contribution Guidelines](https://github.com/bounswe/bounswe2025group5/wiki/Contribution-Guidelines) |
-| Communication Plan | [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) |
-| Meeting Notes| put-link-to-notes links in this report|
-|Individual Contributions |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report-CMPE451#7-individual-contributions)|
-|Pre-Release Of The Software |[0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025)|
+| Deliverable                | Status | Related Link |
+|----------------------------|--------|--------------|
+| Requirements |Done       | [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) |
+| Use Case Diagram |Done      | [Use Case Diagram](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagram-of-CMPE451) |
+| Class Diagram |Done      | [Class Diagram](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLDiagram-of-CMPE451) |
+| Sequence Diagram |Done      | [Sequence Diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451) |
+| Project Plan |Done      | [RoadMap](https://github.com/orgs/bounswe/projects/123/views/4) [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan) |
+| Git Contribution Plan/Standards |Done      | [Contribution Guidelines](https://github.com/bounswe/bounswe2025group5/wiki/Contribution-Guidelines) |
+| Communication Plan |Done      | [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) |
+| Meeting Notes |Done      | put-link-to-notes links in this report|
+|Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report-CMPE451#7-individual-contributions)|
+|Pre-Release Of The Software |Done      |[0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025)|
 
 # 4. Evaluation of the status of deliverables and its impact on your project plan (reflection)
 
