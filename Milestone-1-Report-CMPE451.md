@@ -330,7 +330,21 @@ Backend Engineer, Devops Engineer, DB Manager, Documenter.
 #### Created by Me
 | PR Explanation|PR Link|
 |-------------|---------------|
-
+|merge backend which is configured in develop to main  |[#343](https://github.com/bounswe/bounswe2025group5/pull/343)|
+|jwt token imlpementation |[#376](https://github.com/bounswe/bounswe2025group5/pull/376)|
+|Dependency problems for deployment|[#381](https://github.com/bounswe/bounswe2025group5/pull/381) |
+|merge  develop to main for tested features| [#399](https://github.com/bounswe/bounswe2025group5/pull/399) [#407](https://github.com/bounswe/bounswe2025group5/pull/407)  [#461](https://github.com/bounswe/bounswe2025group5/pull/461)  [#476](https://github.com/bounswe/bounswe2025group5/pull/476)  [#510](https://github.com/bounswe/bounswe2025group5/pull/510)  [#524](https://github.com/bounswe/bounswe2025group5/pull/524)|
+|endpoint changes for REST standards|[#404](https://github.com/bounswe/bounswe2025group5/pull/404)|
+|improve the endpoints and service functions with new logic of waste goal and log |[#416](https://github.com/bounswe/bounswe2025group5/pull/416)|
+| add the triggers for waste goal and waste log|[#437](https://github.com/bounswe/bounswe2025group5/pull/437)|
+| addition of the endpoints to non-jwt list|[#438](https://github.com/bounswe/bounswe2025group5/pull/438)|
+|backend challenge implementation |[#441](https://github.com/bounswe/bounswe2025group5/pull/441)|
+|bug(backend) an issue at the parameters about profile endpoints|[#450](https://github.com/bounswe/bounswe2025group5/pull/450)|
+|bug(backend) an issue at the path of endpoints about comme…|[#463](https://github.com/bounswe/bounswe2025group5/pull/463)|
+|feature(backend) endpoint for getting waste items for specific waste goal |[#468](https://github.com/bounswe/bounswe2025group5/pull/468)|
+| refactor(backend)/give the password at body  |[#485](https://github.com/bounswe/bounswe2025group5/pull/485)|
+|configuration(frontend/backend): the files are configured for the deployment |[#490](https://github.com/bounswe/bounswe2025group5/pull/490)|
+|feature(backend)  modify implementation of search|[#508](https://github.com/bounswe/bounswe2025group5/pull/508)|
 #### Reviewed-Modified/Merged By Me
 | PR Explanation|PR Link|
 |-------------|---------------|
