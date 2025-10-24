@@ -606,6 +606,73 @@ Backend Engineer, Devops Engineer, DB Manager, Documenter.
 
 ## 7.8 Yüksel Eren Şen
 
+### Member  
+Yüksel Eren Şen, Group 5, Frontend Team
+
+### Responsibilities  
+Frontend Developer, Documenter
+-  I was responsible for the general leadership of the frontend team. I have been guiding our new member towards our standards and goals, developing cooperated tasks with backend like authentication system. Contributing to decisions via meetings and developing frontend with other team members, backend and DevOps integrations have been part of my responsibilites.
+
+### Main Contributions
+- For this milestone, my key contributions involved initializing the frontend architecture, implementing core pages (main page, profile page, authentication, protected routes), and ensuring backend integration through secure token management. I also improved DevOps integration by preparing Dockerfiles, adjusting project settings for deployment on the VM, and handling API updates. Furthermore, I played an active role in team communication, research, and documentation efforts.  
+
+---
+
+#### Issues
+
+##### Code-Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Fixed frontend layout bug | [#410](https://github.com/bounswe/bounswe2025group5/issues/410) |
+| Fixed backend integration issue on frontend | [#401](https://github.com/bounswe/bounswe2025group5/issues/401) |
+| Fixed gitignore configuration bug for the team | [#402](https://github.com/bounswe/bounswe2025group5/issues/402) |
+| Created and updated API folder for modular structure | [#411](https://github.com/bounswe/bounswe2025group5/issues/411) |
+| Updated API handling according to new backend changes | [#447](https://github.com/bounswe/bounswe2025group5/issues/447) |
+| Implemented scroll panel component for main page | [#435](https://github.com/bounswe/bounswe2025group5/issues/435) |
+| Added shadcn component library for unified UI design | [#412](https://github.com/bounswe/bounswe2025group5/issues/412) |
+
+##### Deployment and Configuration Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Created VM for deployment | [#332](https://github.com/bounswe/bounswe2025group5/issues/332) |
+| Deployed backend on VM | [#334](https://github.com/bounswe/bounswe2025group5/issues/334) |
+| Created another VM for database | [#333](https://github.com/bounswe/bounswe2025group5/issues/333) |
+| Created whitelist in deployed DB for team members | [#364](https://github.com/bounswe/bounswe2025group5/issues/364) |
+| Deployed full application in VM | [#315](https://github.com/bounswe/bounswe2025group5/issues/315) |
+
+##### Documentation and Management Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Created Slack workspace for team communication | [#311](https://github.com/bounswe/bounswe2025group5/issues/311) |
+| Changed wiki sidebar to include team meetings | [#351](https://github.com/bounswe/bounswe2025group5/issues/351) |
+| Documented internalization (i18n) process | [#349](https://github.com/bounswe/bounswe2025group5/issues/349) |
+| Conducted research about frontend testing tools | [#353](https://github.com/bounswe/bounswe2025group5/issues/353) |
+| Wrote and submitted lab report | [#431](https://github.com/bounswe/bounswe2025group5/issues/431) |
+| Reviewed and updated use-case diagram according to new requirements | [#378](https://github.com/bounswe/bounswe2025group5/issues/378) |
+
+---
+
+### Pull Requests  
+
+#### Created by Me  
+| PR Explanation | PR Link |
+|-------------|---------------|
+| Initialized frontend project with routing, layout, API setup, and CSS library | [#409](https://github.com/bounswe/bounswe2025group5/pull/409) |
+| Planned and implemented frontend folder structure | [#365](https://github.com/bounswe/bounswe2025group5/pull/365), [#368](https://github.com/bounswe/bounswe2025group5/pull/368), [#369](https://github.com/bounswe/bounswe2025group5/pull/369) |
+| Implemented profile page and protected routes | [#430](https://github.com/bounswe/bounswe2025group5/pull/430) |
+| Implemented main page with scroll panel | [#432](https://github.com/bounswe/bounswe2025group5/pull/432) |
+| Added Dockerfile and updated docker-compose for frontend deployment | [#464](https://github.com/bounswe/bounswe2025group5/pull/464) |
+| Implemented delete and edit account functionality | [#460](https://github.com/bounswe/bounswe2025group5/pull/460) |
+| Fixed deployment configuration for VM | [#461](https://github.com/bounswe/bounswe2025group5/pull/461) |
+
+#### Reviewed / Modified / Merged by Me  
+| PR Explanation | PR Link |
+|-------------|---------------|
+| Reviewed frontend structure and implementations by Arslan | - |
+| Reviewed and explained internalization system to teammates | - |
+| Led and documented frontend team meetings | [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-Frontend-451) |
+
+
 ## 7.9 Osman Yusuf Tosun
 
 
