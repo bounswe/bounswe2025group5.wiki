@@ -513,8 +513,11 @@ This page is just a summary and extraction of the main parts of my contribution.
 
 ## 7.10 Arda Yalçındağ
 
+### Member  
+Arda Yalçındağ, Group 5, Frontend Team
+
 ### Responsibilities
-I am part of the frontend team and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the planning of the project, making necessary research and writing reports (documentation).
+I am part of the frontend team and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the planning of the project, making necessary research and writing reports and documentations.
 
 ### Main Contributions
 For milestone 1, my main contribution was for the development of the frontend. In particular, I have coded the components related to challenges such as challenge card, create challenge, and leaderboard in addition to challenges page itself. Additionally, i18n implementation, existing page translations, and implementing language switch button were among my contributions. Since I am a newcomer to the team and a complete beginner to frontend development, a significant amount of my time was spent on learning frontend development and tools we use such as React, JavaScript, HTML etc. In addition to my contributions in the frontend team, I contributed significantly on designing and planning process of the project by being proactive in the discussions and meetings. I researched WCAG 2.1 AA, written a report about it and added new requirements to better conform to these guidelines. I also contributed to important documentations such as milestone 1 report and meeting notes.
@@ -543,14 +546,21 @@ For milestone 1, my main contribution was for the development of the frontend. I
 ### Pull Requests
 
 #### Created
-* [#426](https://github.com/bounswe/bounswe2025group5/pull/426)
-* [#477](https://github.com/bounswe/bounswe2025group5/pull/477)
-* [#491](https://github.com/bounswe/bounswe2025group5/pull/491)
-* [#498](https://github.com/bounswe/bounswe2025group5/pull/498)
-* [#520](https://github.com/bounswe/bounswe2025group5/pull/520)
+* [#426](https://github.com/bounswe/bounswe2025group5/pull/426): Implenented the i18n for English-Turkish translation and translated the login page.
+* [#477](https://github.com/bounswe/bounswe2025group5/pull/477): Implemented challenge cards, challenge page, and started create challenge modal.
+* [#491](https://github.com/bounswe/bounswe2025group5/pull/491): Finished implementing challenge page, create challenge, and enhanced challenge cards.
+* [#498](https://github.com/bounswe/bounswe2025group5/pull/498): Implemented language switcher button and translated remaining pages and components.
+* [#520](https://github.com/bounswe/bounswe2025group5/pull/520): Implemented leaderboard feature in challenge cards.
 
 #### Reviewed and Merged
-* [#430](https://github.com/bounswe/bounswe2025group5/pull/430)
-* [#433](https://github.com/bounswe/bounswe2025group5/pull/433)
+* [#430](https://github.com/bounswe/bounswe2025group5/pull/430): Reviewed Yüksel Eren Şen's initial profile page and protection implementation and merged it (no conflict).
+* [#433](https://github.com/bounswe/bounswe2025group5/pull/433): Reviewed Yüksel Eren Şen's scroll-panel implementation and merged it (no conflict).
 
 ### Additional Information
+* I studied frontend development from scratch by learning frameworks, tools, and languages such as React, JavaScript, HTML, CSS etc.
+* Taken notes during the meeting 6 and documented the [meeting notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-6-of-451).
+* Attended [mobile-frontend common meeting](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-Mobile-451) for consistency in UI/UX.
+* Attended [customer meeting](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Meeting-1-of-451).
+* Attended customer presentation for milestone 1 and taken notes during the presentations.
+* Attended all of the weekly meetings and actively contributed to the discussion topics and taken responsibility.
+* I was proactive during the discussion on our communication channels such as Slack, supported any team member who needed help, and expressed my opinions about the all processes of the project.
