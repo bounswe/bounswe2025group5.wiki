@@ -30,7 +30,7 @@ The backend server is redesigned with REST API standards and has new endpoints t
 
 ### Status of the Apps
 * Client application is live on https://waste-less.alibartukonca.org
-* The backend server is live on <"backend-adress">
+* The backend server is live on https://waste-less.alibartukonca.org/api
 * Mobile application can be downloaded as an [.apk file](https://github.com/bounswe/bounswe2025group5/releases/download/customer-milestone-1_cmpe451-fall2025/WastelessApp.apk)
 
 ### Status of the Release
