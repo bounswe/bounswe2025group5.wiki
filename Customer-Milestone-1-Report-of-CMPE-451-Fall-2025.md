@@ -574,6 +574,52 @@ I have also helped Cengiz Bilal Sarı while setting up https and arranging a dom
 
 ## 7.6 Yusuf Onur Öksüz
 
+### Responsibilities
+Mobile Developer, Documenter, Presenter
+
+I was primarily responsible for the Mobile Implementation, Documentation and Presenter. I implemented the Delete account functionality and its necessary features. I also ensured i18n coverage for Turkish and English. I was a tester for the mobile development PR's. I reviewed most of my teammate's codes and gave feedback through "pr reviews" on existing problems. I was one of the main diagram creators, i handled the UML diagrams with Yüksel Eren Şen. I also was responsible for the demo for the milestone 1 as a main performer alongside with Ali Bartu Konca and I also created the scenario for the demo. Besides the main contributions, I also contributed the design part of the project and task distribution. I proposed inclusive design ideas for all and proposed several solutions to our existing problems/new features, especially in the lab sessions. I was also the responsible team member for helping our new teammates, via teaching them our notations, standarts we have in the team and the documentations; helping them navigating in our repository; teaching them our already existing code, what we did, how we did, and why we followed specific design choices last semester.
+
+
+### Code-related significant issues
+
+| Task name | Issue | Related PR |
+|---|---|---|
+| Remove custom waste logging until backend support | [#488](https://github.com/bounswe/bounswe2025group5/issues/488) | [#489](https://github.com/bounswe/bounswe2025group5/pull/489) |
+| leaderboard in challenges do not show statistics | [#455](https://github.com/bounswe/bounswe2025group5/issues/455) | [#484](https://github.com/bounswe/bounswe2025group5/pull/484) |
+| Delete account and challenge log entry api integration | [#459](https://github.com/bounswe/bounswe2025group5/issues/459) | [#469](https://github.com/bounswe/bounswe2025group5/pull/469) [#483](https://github.com/bounswe/bounswe2025group5/pull/483)|
+| Version Upgrade | [#482](https://github.com/bounswe/bounswe2025group5/issues/482) | for milestone 2 |
+
+
+### Non-code-related significant issues
+
+| Task name | Issue |
+|---|---|
+| Weekly report template| [#331](https://github.com/bounswe/bounswe2025group5/issues/331) |
+| Meeting notes template | [#328](https://github.com/bounswe/bounswe2025group5/issues/328) |
+| Creating a scenario for the milestone 1 | [#425](https://github.com/bounswe/bounswe2025group5/issues/425) |
+| Updating sequence diagrams | [#388](https://github.com/bounswe/bounswe2025group5/issues/388) |
+| mobile app codebase setup and cleanup | [#360](https://github.com/bounswe/bounswe2025group5/issues/360) |
+| Revise the requirements for “design criteria for smart environments standards” | [#347](https://github.com/bounswe/bounswe2025group5/issues/347) |
+| Make a research about design criteria for smart environments | [#337](https://github.com/bounswe/bounswe2025group5/issues/337) |
+| UML Diagrams | [#316](https://github.com/bounswe/bounswe2025group5/issues/316) |
+
+### PRs I created
+
+| Task name | PR |
+|---|---|
+| Delete account button and its functionalities | [#483](https://github.com/bounswe/bounswe2025group5/pull/483) |
+
+
+### PRs I reviewed or merged
+
+| Task name | PR |
+|---|---|
+| feature: challenge page mobile | [#469](https://github.com/bounswe/bounswe2025group5/pull/469) |
+| mobile consistency and other improvements | [#473](https://github.com/bounswe/bounswe2025group5/pull/473) |
+| fix(mobile): leaderboard show statistics | [#484](https://github.com/bounswe/bounswe2025group5/pull/484) |
+| remove custom waste logging until backend support | [#489](https://github.com/bounswe/bounswe2025group5/pull/489) |
+| frontend language switcher and page translation | [#498](https://github.com/bounswe/bounswe2025group5/pull/498) |
+
 ## 7.7 Cengiz Bilal Sarı
 
 ### Member  
