@@ -1,6 +1,6 @@
 # 4. Evaluation of the Status of Deliverables and Its Impact on Your Project Plan (reflection)
 ## Revised Software Requirements Specification (SRS)
-We have revised the requirements based on the new expectations on adhering to W3C Standards, Smart Environments and Ethics & Data Protection. We added requirements to make our application more accessible to users by adding multi-language support, adding color contrast & keyboard navigation etc. We have also made the application more engaging and community driven through challenges and leaderboards. Lastly, for data protection, we configured HTTPS to keep the users' data secure, and as a principle, we started collecting less data as well.
+We have revised the requirements based on the new expectations on adhering to W3C Standards, Smart Environments and Ethics & Data Protection. We added requirements to make our application more accessible to users by adding multi-language support, adding color contrast & keyboard navigation etc. We have also made the application more engaging and community driven through challenges, leaderboards and social interaction features such as following other users. Lastly, for data protection, we configured HTTPS to keep the users' data secure, added account deletion to delete all user data, and as a principle, we started collecting less data overall.
 
 While working on revising the requirements, we had new questions regarding them which needed customer feedback. Therefore, we had a customer meeting where we refined our requirements even more. After the meeting, we prepared our final requirements specification which serves as a solid foundation to our project.
 
@@ -20,12 +20,22 @@ Before starting on developing the application, we needed to plan our steps caref
 ## Weekly reports and any additional meeting notes
 To stay organized and to prepare the deliverables, we had weekly meetings and lab sessions. During the lab sessions, we prepared and planned the deliverables, and we also documented our discussions during these sessions. During the weekly meetings, we shared tasks among us, discussed implementation details and planned our next steps. These sessions and meetings helped us get quickly organized and be aware of each other's tasks and progresses.
 
+## Milestone Review
+For the milestone, we prepared the milestone review. While writing it we were able to reflect the progress we have made and the lessons we have learned. It has helped us to see how our planning in the early stages enabled us to finish the deliverables and the tasks in time.
+
 
 ## A pre-release version of your software
 Before the milestone, in order to show the current status of the project, we created its pre-release version. Before this release, we finished up the remaining functionalities needed for the milestone which helped each subteam get organized better. During the demo we showed this version of the application that worked as intended which showed us the benefits of meticulous planning and organization.
 
 
 ## (Extra) Deployment Milestone
+While creating the project plan, we saw the need for extra milestones in order to organize better and check our current status. Therefore, before the first milestone, we created the Deployment Milestone. We specified the deliverables as web deployment and mobile deployment. Even though the mobile deployment was 1 day late, it still helped us concentrate on these tasks and deal with them without being burdened with all of the tasks on the last day of the first milestone.
 
-## (Extra) Postman
+## (Extra) Postman Collectibles
+For testing the backend, we used Postman extensively. It helped us test the endpoints and be able to work on the backend as a team.
+
+## Evaluation
+For the milestone, we were able to finish all deliverables in time thanks to planning beforehand. We were able to finish them without being burdened with too many tasks at the same time. Moreover, we didn't need to change the dates of the tasks we have created in the project plan which showed that we obeyed the plan and we were careful while creating it.  
+
+
 
