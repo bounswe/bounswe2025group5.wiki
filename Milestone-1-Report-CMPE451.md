@@ -18,7 +18,21 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 - [Arda Yalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/Arda-Yal%C3%A7%C4%B1nda%C4%9F)
 - [Bartu Konca](Bartu-Link)Bartu Link
 
-
+# Table of Contents
+* [1. A Summary of The Project Status and Any Changes That Are Planned for Moving Forward](#1-a-summary-of-the-project-status-and-any-changes-that-are-planned-for-moving-forward)
+    * [1.1 Project Status](#project-status)
+        * [1.1.1 Status of the Apps](#status-of-the-apps)
+        * [1.1.2 Status of the Release](#status-of-the-release)
+    * [1.2 Moving Forward](#moving-forward)
+* [2. A Summary of the Customer Feedback and Reflections](#2-a-summary-of-the-customer-feedback-and-reflections)
+    * [2.1 Customer Feedback](#customer-feedback)
+    * [2.2 Team Reflections](#team-reflections)
+* [3. List and Status of All the Project Deliverables](#3-list-and-status-of-all-the-project-deliverables)
+* [4. Evaluation of the Status of Deliverables and Its Impact on Your Project Plan (reflection)](#4-evaluation-of-the-status-of-deliverables-and-its-impact-on-your-project-plan-reflection)
+* [5. Evaluation of Tools and Processes You Have Used to Manage Your Team Project](#5-evaluation-of-tools-and-processes-you-have-used-to-manage-your-team-project)
+* [6. The Requirements Addressed in This Milestone](#6-the-requirements-addressed-in-this-milestone)
+    * [6.1 Requirements Status](#requirements-status)
+* [7. Individual Contributions](#7-individual-contributions)
 # 1. A Summary of The Project Status and Any Changes That Are Planned for Moving Forward
 
 ## Project Status
