@@ -25,7 +25,7 @@ Name/Bio | Contributions
 [Ahmet Ege Tanrıverdi](Ahmet-Ege-Tanrıverdi)|
 [Osman Yusuf Tosun](Osman-Yusuf-Tosun)|
 [Arda Yalçındağ](Arda-Yalçındağ)|
-Ali Bartu Konca|
+[Ali Bartu Konca](https://github.com/bounswe/bounswe2025group5/wiki/Ali-Bartu-Konca)|
 [Emre Kılıç](Emre-Kılıç)
 
 
