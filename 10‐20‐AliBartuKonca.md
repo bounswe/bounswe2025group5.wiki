@@ -1,41 +1,56 @@
-# 4. Evaluation of the Status of Deliverables and Its Impact on Your Project Plan (reflection)
-## Revised Software Requirements Specification (SRS)
-We have revised the requirements based on the new expectations on adhering to W3C Standards, Smart Environments and Ethics & Data Protection. We added requirements to make our application more accessible to users by adding multi-language support, adding color contrast & keyboard navigation etc. We have also made the application more engaging and community driven through challenges, leaderboards and social interaction features such as following other users. Lastly, for data protection, we configured HTTPS to keep the users' data secure, added account deletion to delete all user data, and as a principle, we started collecting less data overall.
+### Responsibilities
+I was generally responsible for the backend related tasks, namely adding functionality and reviewing/testing code. I also worked on security related aspects of the backend such as writing reports and researching. Lastly, I was responsible for the Project Plan, opening issues related to it and setting the correct times for the issues. I also created 2 milestones in addition to the ones given to structure the Project Plan better.
 
-While working on revising the requirements, we had new questions regarding them which needed customer feedback. Therefore, we had a customer meeting where we refined our requirements even more. After the meeting, we prepared our final requirements specification which serves as a solid foundation to our project.
-
-
-## Revised software design (UML diagrams)
-Based on the revised requirements specification, we needed to update the UML diagrams to reflect the changes. After clearly defining the revised requirements, we have updated the Use Case, Class and Sequence diagrams. In their current state, they correctly reflect the requirements. 
-
-
-## Team development policies: communication plan, Git development policies (e.g., branching, committing)
-Before we started the development, we needed to have a solid planning regarding the methods we would use during development. Namely, we needed to clarify how we would communicate throughout the development phase, and we needed to define the policies we should follow during coding in order to stay coordinated and consistent. These plans helped us organize more efficiently which helped us throughout development.
+### Main Contributions
+- Adding functionality to the backend
+- Reviewing code related to backend development
+- Helping with domain and https related tasks
+- Demo presentation
+- Project Plan Creation, Issue Scheduling for the Project Plan, Opening Milestones.
+- Milestone 1 Documentation
 
 
-## Project plan
-Before starting on developing the application, we needed to plan our steps carefully in order to not fall behind deadlines and get flooded with tasks. Therefore, we created the project plan where we specified the clearly defined tasks and milestones to come. However, after revising the requirements, we updated the project plan to reflect the new requirements and their planning. Moreover, while planning, we realized the need of our own milestones which would help us organize before the actual milestones. This planning helped us stay organized, and carefully manage the last days of the milestone without being flooded with work. 
+### Code-related significant issues
+| Issues | PRs and Commits |
+| - | - |
+| [arrange back-end side for new development of the CMPE451 #342](https://github.com/bounswe/bounswe2025group5/issues/342) | [PR](https://github.com/bounswe/bounswe2025group5/pull/343) |
+| [modify the endpoints to obey "REST API URI Naming Conventions and Standards" #373](https://github.com/bounswe/bounswe2025group5/issues/373) | [PR](https://github.com/bounswe/bounswe2025group5/pull/404) [Commit-1](https://github.com/bounswe/bounswe2025group5/commit/4703b3d2d3f0f731efde0a17990cfb88d4c301a0), [Commit-2](https://github.com/bounswe/bounswe2025group5/commit/50aa8cd3f481f5e8b7028c58d7cff2bd1d2b5273), [Commit-3](https://github.com/bounswe/bounswe2025group5/commit/3d8310ab9ed5a381343486e4458f89fc1c45b085), [Commit-4](https://github.com/bounswe/bounswe2025group5/commit/5e9678043eb9d3edee215394480d5d287cf829c3) |
+| [add jwt token authentication to the application #374](https://github.com/bounswe/bounswe2025group5/issues/374) | [PR](https://github.com/bounswe/bounswe2025group5/pull/376) |
+| [deployment with docker file is not working for backend #380](https://github.com/bounswe/bounswe2025group5/issues/380) | [PR](https://github.com/bounswe/bounswe2025group5/pull/381) |
+| [implement account deletion functionality #393](https://github.com/bounswe/bounswe2025group5/issues/393) | [PR](https://github.com/bounswe/bounswe2025group5/pull/417) |
+| [improve the waste goal and waste log logic at the database and backend #413](https://github.com/bounswe/bounswe2025group5/issues/413) | [PR](https://github.com/bounswe/bounswe2025group5/pull/416) |
+| [determine api requests that do not require authentication #423](https://github.com/bounswe/bounswe2025group5/issues/423) | [PR](https://github.com/bounswe/bounswe2025group5/pull/438) |
+|  [triggers of the waste goal and waste log relationship #436](https://github.com/bounswe/bounswe2025group5/issues/436)  |[PR](https://github.com/bounswe/bounswe2025group5/pull/437) |
+| [challenge implementation for backend #439](https://github.com/bounswe/bounswe2025group5/issues/439) | [PR](https://github.com/bounswe/bounswe2025group5/pull/441) |
+| [[Bug] "hide the comments" button disappearing #517](github.com/bounswe/bounswe2025group5/issues/517) | [PR](https://github.com/bounswe/bounswe2025group5/pull/519) |
+
+### Non Code Related significant issues
+- [Test if the pictures can be correctly uploaded using Postman](https://github.com/bounswe/bounswe2025group5/issues/332)
+- [Checked the correctness of the database tables](https://github.com/bounswe/bounswe2025group5/issues/333)
+- [Populating the application with data before presentation](https://github.com/bounswe/bounswe2025group5/issues/505)
+- [Test the new triggers of the database](https://github.com/bounswe/bounswe2025group5/issues/341)
+- [Creating the scenerio for the demo presentation](https://github.com/bounswe/bounswe2025group5/issues/425)
+- [Publishing the Release](https://github.com/bounswe/bounswe2025group5/issues/526)
+- [Wrote the section 4 of the 1st Milestone Report](https://github.com/bounswe/bounswe2025group5/issues/532)
 
 
-## Weekly reports and any additional meeting notes
-To stay organized and to prepare the deliverables, we had weekly meetings and lab sessions. During the lab sessions, we prepared and planned the deliverables, and we also documented our discussions during these sessions. During the weekly meetings, we shared tasks among us, discussed implementation details and planned our next steps. These sessions and meetings helped us get quickly organized and be aware of each other's tasks and progresses.
+### Pull Requests
+- [Checked the project after initial arrangement](https://github.com/bounswe/bounswe2025group5/pull/343)
+- [Reviewed new URI names for endpoints](https://github.com/bounswe/bounswe2025group5/pull/404)
+- [Reviewed the new tokens](https://github.com/bounswe/bounswe2025group5/pull/376)
+- [Dependency hell solved](https://github.com/bounswe/bounswe2025group5/pull/381)
+- [Added account deletion](https://github.com/bounswe/bounswe2025group5/pull/417)
+- [Waste Goal Review](https://github.com/bounswe/bounswe2025group5/pull/416)
+- [Reviewed triggers](https://github.com/bounswe/bounswe2025group5/pull/437)
+- [Backend Code](https://github.com/bounswe/bounswe2025group5/pull/399)
+- [Reviewed challenges](https://github.com/bounswe/bounswe2025group5/pull/441)
+- [Frontend Code](https://github.com/bounswe/bounswe2025group5/pull/409)
+- [Small Backend Change/ Postman Testing](https://github.com/bounswe/bounswe2025group5/pull/438)
+- [Backend Search Functionality](https://github.com/bounswe/bounswe2025group5/pull/508)
+- [Fixed the fields of an object in the backend so that frontend could use it easier](https://github.com/bounswe/bounswe2025group5/pull/509)
+- [Backend Changes](https://github.com/bounswe/bounswe2025group5/pull/510)
+- [Frontend Update](https://github.com/bounswe/bounswe2025group5/pull/513)
+- [More frontend Changes](https://github.com/bounswe/bounswe2025group5/pull/515)
 
-## Milestone Review
-For the milestone, we prepared the milestone review. While writing it we were able to reflect the progress we have made and the lessons we have learned. It has helped us to see how our planning in the early stages enabled us to finish the deliverables and the tasks in time.
-
-
-## A pre-release version of your software
-Before the milestone, in order to show the current status of the project, we created its pre-release version. Before this release, we finished up the remaining functionalities needed for the milestone which helped each subteam get organized better. During the demo we showed this version of the application that worked as intended which showed us the benefits of meticulous planning and organization.
-
-
-## (Extra) Deployment Milestone
-While creating the project plan, we saw the need for extra milestones in order to organize better and check our current status. Therefore, before the first milestone, we created the Deployment Milestone. We specified the deliverables as web deployment and mobile deployment. Even though the mobile deployment was 1 day late, it still helped us concentrate on these tasks and deal with them without being burdened with all of the tasks on the last day of the first milestone.
-
-## (Extra) Postman Collectibles
-For testing the backend, we used Postman extensively. It helped us test the endpoints and be able to work on the backend as a team.
-
-## Evaluation
-For the milestone, we were able to finish all deliverables in time thanks to planning beforehand. We were able to finish them without being burdened with too many tasks at the same time. Moreover, we didn't need to change the dates of the tasks we have created in the project plan which showed that we obeyed the plan and we were careful while creating it.  
-
-
-
+### Additional Information
+I have also helped Cengiz Bilal Sarı while setting up https and arranging a domain. I planned the Project Plan and created many issues regarding those tasks. I presented the application during the 1st demo. Lastly, I worked on [Logging User activities](https://github.com/bounswe/bounswe2025group5/issues/456) however I haven't made any commits yet.
