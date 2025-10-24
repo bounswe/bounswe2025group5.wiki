@@ -457,6 +457,61 @@ This page is just a summary and extraction of the main parts of my contribution.
 
 ## 7.4 Emre Kılıç
 
+### Responsibilities
+Mobile Developer, Documenter
+
+I was primarily responsible for the Mobile Implementation and Deployment. I implemented the end-to-end Challenge page, this includes creation, progress visualization, attending/leaving challenges, leaderboard, logging challenge contributions. I also ensured i18n coverage for Turkish and English. I coordinated APK generation, publishing the release. 
+
+Besides the main contributions, I also contributed the design part of the project. I documented design criteria article, proposed inclusive design ideas for all and REST API standardization for the backend, reviewed the modernizations implemented by the backend developers. I also found critical bugs in various contexts. I followed and reviewed these bugs to gracefully resolve.
+
+
+### Code-related significant issues
+
+| Task name | Issue | Related PR |
+|---|---|---|
+| Implement Challenge Page for Mobile | [#406](https://github.com/bounswe/bounswe2025group5/issues/406) | [#469](https://github.com/bounswe/bounswe2025group5/pull/469) |
+| Delete account button missing | [#506](https://github.com/bounswe/bounswe2025group5/issues/506) | [#514](https://github.com/bounswe/bounswe2025group5/pull/514) |
+| Unexpected text in the success box after registration | [#507](https://github.com/bounswe/bounswe2025group5/issues/507) | [#514](https://github.com/bounswe/bounswe2025group5/pull/514) |
+| Add tr/en locales to the challenge page buttons | [#474](https://github.com/bounswe/bounswe2025group5/issues/474) | [#469](https://github.com/bounswe/bounswe2025group5/pull/469) |
+| Create a pipeline for deployment (CI/CD) | [#370](https://github.com/bounswe/bounswe2025group5/issues/370) | [#372](https://github.com/bounswe/bounswe2025group5/pull/372) |
+| Deployment with Docker file is not working for backend | [#380](https://github.com/bounswe/bounswe2025group5/issues/380) | [#381](https://github.com/bounswe/bounswe2025group5/pull/381) |
+| mobile/ leaderboard in challenges do not show statistics | [#455](https://github.com/bounswe/bounswe2025group5/issues/455) | [#484](https://github.com/bounswe/bounswe2025group5/pull/484) |
+
+
+### Non-code-related significant issues
+
+| Task name | Issue |
+|---|---|
+| Publish the release | [#526](https://github.com/bounswe/bounswe2025group5/issues/526) |
+| Generate the APK file after the new revisions | [#525](https://github.com/bounswe/bounswe2025group5/issues/525) |
+| Cleanup closed branches | [#371](https://github.com/bounswe/bounswe2025group5/issues/371) |
+| Research and documentation about RESTful APIs | [#357](https://github.com/bounswe/bounswe2025group5/issues/357) |
+| Revise the requirements for “design criteria for smart environments standards” | [#347](https://github.com/bounswe/bounswe2025group5/issues/347) |
+| Make a research about design criteria for smart environments | [#337](https://github.com/bounswe/bounswe2025group5/issues/337) |
+| Create git development policies | [#389](https://github.com/bounswe/bounswe2025group5/issues/389) |
+
+### PRs I created
+
+| Task name | PR |
+|---|---|
+| fix/resolve mobile | [#514](https://github.com/bounswe/bounswe2025group5/pull/514) |
+| fix(mobile): leaderboard show statistics | [#484](https://github.com/bounswe/bounswe2025group5/pull/484) |
+| feature: challenge page mobile | [#469](https://github.com/bounswe/bounswe2025group5/pull/469) |
+| feature: added CI/CD pipeline for the deployment (draft) | [#372](https://github.com/bounswe/bounswe2025group5/pull/372) |
+
+
+### PRs I reviewed or merged
+
+| Task name | PR |
+|---|---|
+| Turkish translation consistency | [#497](https://github.com/bounswe/bounswe2025group5/pull/497) |
+| Delete account button and its functionalities are added | [#483](https://github.com/bounswe/bounswe2025group5/pull/483) |
+| refactor(backend): give the password at body | [#485](https://github.com/bounswe/bounswe2025group5/pull/485) |
+| feature: mobile initial additions for i18n standards | [#427](https://github.com/bounswe/bounswe2025group5/pull/427) |
+| merge mobile-develop into develop to unify branches and integrate mobile work | [#414](https://github.com/bounswe/bounswe2025group5/pull/414) |
+| extract mobile to development branch and remove unnecessary features | [#375](https://github.com/bounswe/bounswe2025group5/pull/375) |
+| Dependency problems for deployment | [#381](https://github.com/bounswe/bounswe2025group5/pull/381) |
+
 ## 7.5 Ali Bartu Konca
 
 ## 7.6 Yusuf Onur Öksüz
