@@ -16,7 +16,7 @@ This is the milestone report for our group project, **bounswe2025group5**. We ar
 - [Osman Yusuf Tosun](https://github.com/bounswe/bounswe2025group5/wiki/Osman-Yusuf-Tosun)
 - [Emre Kılıç](https://github.com/bounswe/bounswe2025group5/wiki/Emre-K%C4%B1l%C4%B1%C3%A7)
 - [Arda Yalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/Arda-Yal%C3%A7%C4%B1nda%C4%9F)
-- [Bartu Konca](Bartu-Link)Bartu Link
+- [Bartu Konca](https://github.com/bounswe/bounswe2025group5/wiki/Ali-Bartu-Konca)
 
 # Table of Contents
 * [1. A Summary of The Project Status and Any Changes That Are Planned for Moving Forward](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report-CMPE451#1-a-summary-of-the-project-status-and-any-changes-that-are-planned-for-moving-forward)
