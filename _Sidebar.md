@@ -2,7 +2,7 @@
 <code>WasteLess App</code>
 
 ## Milestones
-  - [Milestone-1-Report](Milestone-1-Report-CMPE451)
+  - [Milestone-1-Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
 ## ✍️ Meeting Notes
   - [Meeting 1 (Lab-1) - (23.09.2025)          ](Meeting-1-of-451)
