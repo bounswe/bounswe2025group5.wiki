@@ -48,6 +48,7 @@
 ## 📏 Plan
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 - [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan)
+- [Contribution Guidelines](Contribution-Guidelines)
 ##  
 ## 📌 CMPE451 Project
 
@@ -169,7 +170,6 @@
   - [WC3 Standards](WC3-Standards)
   - [Design Criteria: Smart Environments](Design-Criteria-Smart-Environments)
   - [Principles: Ethics & Data Protection](Principles-Ethics-Data-Protection)
-  - [Contribution Guidelines](Contribution-Guidelines)
 
 </details>
 
