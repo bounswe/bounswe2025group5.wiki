@@ -255,62 +255,64 @@ We classify the status of the requirements as follows:
 ## 7.1 Abdurrahman Arslan
 
 ### Member  
-Abdurrahman Arslan, Group 5, Frontend Team.
+Abdurrahman Arslan, Group 5, Frontend Team  
 
 ### Responsibilities  
-Frontend Developer, Documenter.
+Frontend Developer, Documenter, UI Designer  
+- I was primarily responsible for the frontend implementation, UI/UX design and consistency, standardization across the project. My work involves developing major pages such as the feed, homepage, and post interaction features, while ensuring API integrations and reusable component design.
 
-### Main Contributions  
-#### Web Development  
-* Attended to frontend meeting, explained concepts to new member and make decisions to start from scratch. [Meeting](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-1-of-Frontend-451) 
-* Made a research about frontend testing tools and discussed them with Eren [#353](https://github.com/bounswe/bounswe2025group5/issues/353)
-* Planned and initialized the frontend folder structure with Eren [issue](https://github.com/bounswe/bounswe2025group5/issues/354), Prs [368](https://github.com/bounswe/bounswe2025group5/pull/368), [369](https://github.com/bounswe/bounswe2025group5/pull/369), [365](https://github.com/bounswe/bounswe2025group5/pull/365)
-* Prepared and shared copilot-intructions.md file [issue](https://github.com/bounswe/bounswe2025group5/issues/355) 
-* Fixed a backend error with Eren while we were in a meeting [issue](https://github.com/bounswe/bounswe2025group5/issues/401)
-* Implemented homepage [PR](https://github.com/bounswe/bounswe2025group5/pull/419), [issue](https://github.com/bounswe/bounswe2025group5/issues/421)
-* Implemented navbar [PR](https://github.com/bounswe/bounswe2025group5/pull/419),[issue](https://github.com/bounswe/bounswe2025group5/issues/420)
-* Implemented feed page and post viewing with pagination [pr](https://github.com/bounswe/bounswe2025group5/pull/487),[commit](https://github.com/bounswe/bounswe2025group5/pull/487/commits/21ee543d5e27b2aa0a8fb09d3f507b3dada31f58),[issue](https://github.com/bounswe/bounswe2025group5/issues/443)
-* Implemented like, unlike, save, unsave post interactions [pr](https://github.com/bounswe/bounswe2025group5/pull/487),[commit](https://github.com/bounswe/bounswe2025group5/pull/487/commits/21ee543d5e27b2aa0a8fb09d3f507b3dada31f58),[issue](https://github.com/bounswe/bounswe2025group5/issues/412) 
-* Implemented creat post, edit post [pr](https://github.com/bounswe/bounswe2025group5/pull/487),[issue](https://github.com/bounswe/bounswe2025group5/issues/500)
-* Implemented comment functionality [pr](https://github.com/bounswe/bounswe2025group5/pull/487),[issue](https://github.com/bounswe/bounswe2025group5/issues/502) 
-* Worked on general design. Picked color pallete and created assets for ui.  [pr](https://github.com/bounswe/bounswe2025group5/pull/487),[issue](https://github.com/bounswe/bounswe2025group5/issues/501) 
-* Had a meeting with mobile team to talk over cross platform ui consistency and shared my assets
-* Apply consistent ui choices according to new decisions and assets  [pr](https://github.com/bounswe/bounswe2025group5/pull/487) 
-* Fixed post schemas for correct api use  [pr](https://github.com/bounswe/bounswe2025group5/pull/487) 
-* Enhance i18n folder for feed page  [pr](https://github.com/bounswe/bounswe2025group5/pull/487) 
-* Added search functionality to feed page  [pr](https://github.com/bounswe/bounswe2025group5/pull/519),[issue](https://github.com/bounswe/bounswe2025group5/issues/512) 
-* Reviewed, handled conflicts and closed the pr [pr](https://github.com/bounswe/bounswe2025group5/pull/520)
-* Fix the disappearing hide comments button bug  [pr](https://github.com/bounswe/bounswe2025group5/pull/519),[issue](https://github.com/bounswe/bounswe2025group5/issues/517) 
-* Some design fixes and updates to challenge card and page  [pr](https://github.com/bounswe/bounswe2025group5/pull/519),[issue](https://github.com/bounswe/bounswe2025group5/issues/512) 
+- **Main contributions:** 
+ For this milestone, I focused on implementing user-facing functionalities (feed, post, comment, search, like/save systems) and ensuring consistent UI design with outputs like assets and color palette to share with people. I also contributed to frontend structure initialization and project documentation. In addition, I played an active role in reviewing PRs, resolving conflicts, and maintaining cross-team collaboration and design uniformity.  
+- I contributed to frontend architecture planning, cross-platform coordination with the mobile team, and documentation efforts including technical research and adaptation of web standards (Activity Streams 2.0 and WCAG 2.1 AA).  
 
-#### Project Management & Documentation  
-* Take notes and prepare meeting notes of meeting  [Meeting 2](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-2-of-451) 
- *  Made a research about "Activity Streams 2.0" and document it with a section for relevance of this standard for our project and suggested steps, changes for adaptation  [#336](https://github.com/bounswe/bounswe2025group5/issues/336), [document](https://github.com/bounswe/bounswe2025group5/wiki/WC3-Standards#:~:text=%)
-*  Reviewed Arda's task of revising the requirements for "WCAG 2.1 AA" [#348](https://github.com/bounswe/bounswe2025group5/issues/348) 
-*  Revised requirements according to my section of standard documentation "Activity Streams 2.0"  [#350](https://github.com/bounswe/bounswe2025group5/issues/350) 
-*  Reviewed Emre's task of revising the requirements for "design criteria for smart environments standards" [#347](https://github.com/bounswe/bounswe2025group5/issues/347) 
-*  Reviewed following issue and closed it.  [issue](https://github.com/bounswe/bounswe2025group5/issues/448) 
-*  Reviewed following issue and closed it. [issue](https://github.com/bounswe/bounswe2025group5/issues/447) 
-*  Reviewed following issue and closed it.  [issue](https://github.com/bounswe/bounswe2025group5/issues/434) 
-*  Reviewed and commented waiting for final answer [issue](https://github.com/bounswe/bounswe2025group5/issues/428) 
+---
 
+#### Issues  
 
-### Pull Requests 
+##### Code-Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Conducted research about frontend testing tools with Eren | [#353](https://github.com/bounswe/bounswe2025group5/issues/353) |
+| Planned and initialized frontend folder structure | [#354](https://github.com/bounswe/bounswe2025group5/issues/354) |
+| Prepared and shared "copilot-instructions.md" file | [#355](https://github.com/bounswe/bounswe2025group5/issues/355) |
+| Fixed backend-related error with Eren during integration | [#401](https://github.com/bounswe/bounswe2025group5/issues/401) |
+| Implemented homepage and navbar components | [#420](https://github.com/bounswe/bounswe2025group5/issues/420), [#421](https://github.com/bounswe/bounswe2025group5/issues/421) |
+| Implemented feed page with post viewing and pagination | [#443](https://github.com/bounswe/bounswe2025group5/issues/443) |
+| Implemented post creation and editing functionality | [#500](https://github.com/bounswe/bounswe2025group5/issues/500) |
+| Added comment functionality to posts | [#502](https://github.com/bounswe/bounswe2025group5/issues/502) |
+| Worked on UI consistency and color palette creation | [#501](https://github.com/bounswe/bounswe2025group5/issues/501) |
+| Fixed post schema errors for correct API usage | [#412](https://github.com/bounswe/bounswe2025group5/issues/412) |
+| Added search functionality to feed page | [#512](https://github.com/bounswe/bounswe2025group5/issues/512) |
+| Fixed disappearing “Hide Comments” button bug | [#517](https://github.com/bounswe/bounswe2025group5/issues/517) |
 
-#### Created
-- [PR1](https://github.com/bounswe/bounswe2025group5/pull/369) : I created initial folder structure and initialized the tools to develop the fronted from scratch with Eren.
-- [PR2](https://github.com/bounswe/bounswe2025group5/pull/419) : Floating navbar, glass-card ui component,
-fixes for navigation links,
-new background images, homepage carousel.
-- [PR3](https://github.com/bounswe/bounswe2025group5/pull/487) : 
-Added feed page with post viewing, post creation, like-unlike, save-unsave, comment, edit post functionalities.
-Added wide animations, color palette for ui consistency, new background image, 
-default user avatar image, general ui standardization with common buttons and global color palette use, pagination for posts.
-- [PR4](https://github.com/bounswe/bounswe2025group5/pull/519) : Added search functionality to feed page, fix for ui bug that causes hide comments button to disappear, ui updates for challenge page and challenge cards.
+##### Documentation and Management Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Took meeting notes and documented results | [Meeting 2](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-2-of-451) |
+| Researched “Activity Streams 2.0” and documented adaptation plan | [#336](https://github.com/bounswe/bounswe2025group5/issues/336) |
+| Revised requirements according to Activity Streams 2.0 section | [#350](https://github.com/bounswe/bounswe2025group5/issues/350) |
+| Reviewed and approved WCAG 2.1 AA standard revision | [#348](https://github.com/bounswe/bounswe2025group5/issues/348) |
+| Reviewed and approved smart environments standards revision | [#347](https://github.com/bounswe/bounswe2025group5/issues/347) |
+| Reviewed and closed resolved issues | [#434](https://github.com/bounswe/bounswe2025group5/issues/434), [#447](https://github.com/bounswe/bounswe2025group5/issues/447), [#448](https://github.com/bounswe/bounswe2025group5/issues/448) |
+| Reviewed and commented on pending issue | [#428](https://github.com/bounswe/bounswe2025group5/issues/428) |
 
+---
 
-#### Reviewed / Merged
-- [PR1](https://github.com/bounswe/bounswe2025group5/pull/520) : I reviewed Arda's pr and resolved conflicts and merged.
+### Pull Requests  
+
+#### Created by Me  
+| PR Explanation | PR Link |
+|-------------|---------------|
+| Initialized frontend folder structure and development tools | [#369](https://github.com/bounswe/bounswe2025group5/pull/369) |
+| Implemented homepage, floating navbar, and carousel UI | [#419](https://github.com/bounswe/bounswe2025group5/pull/419) |
+| Added feed page with post creation, edit, comment, like/unlike, and save/unsave functionalities. Included animations, color palette, and consistent UI standards | [#487](https://github.com/bounswe/bounswe2025group5/pull/487) |
+| Added search functionality to feed page and fixed UI bugs including disappearing “Hide Comments” button. Updated challenge page visuals | [#519](https://github.com/bounswe/bounswe2025group5/pull/519) |
+
+#### Reviewed / Modified / Merged by Me  
+| PR Explanation | PR Link |
+|-------------|---------------|
+| Reviewed Arda’s PR, resolved merge conflicts, and finalized merge. There were challenge card and challenge page ui code conflicts since i was on another branch fixing and updating ui aspect of those. I manually edited them to comply with my changes while accepting Arda's merge. | [#520](https://github.com/bounswe/bounswe2025group5/pull/520) |
+
 
 
 ## 7.2 Serdar Bahar
