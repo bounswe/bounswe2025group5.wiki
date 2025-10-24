@@ -91,7 +91,6 @@ In summary, the client’s feedback confirmed that the project is progressing in
 | Meeting Notes |Done      | [Lab Reports](https://github.com/bounswe/bounswe2025group5/wiki#-lab-reports) [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki#%EF%B8%8F-meeting-notes) [Team Meeting Notes](github.com/bounswe/bounswe2025group5/wiki#-team-meeting-notes) |
 |Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report-CMPE451#7-individual-contributions)|
 |Pre-Release Of The Software |Done      |[0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025)|
-
 | (Extra) Deployment Milestone | Done | [Link to Milestone](https://github.com/bounswe/bounswe2025group5/milestone/7) |
 | (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
 
