@@ -615,8 +615,7 @@ Yüksel Eren Şen, Group 5, Frontend Team
 Frontend Developer, Documenter
 -  I was responsible for the general leadership of the frontend team. I have been guiding our new member towards our standards and goals, developing cooperated tasks with backend like authentication system. Contributing to decisions via meetings and developing frontend with other team members, backend and DevOps integrations have been part of my responsibilites.
 
-### Main Contributions
-- For this milestone, my key contributions involved initializing the frontend architecture, implementing core pages (main page, profile page, authentication, protected routes), and ensuring backend integration through secure token management. I also improved DevOps integration by preparing Dockerfiles, adjusting project settings for deployment on the VM, and handling API updates. Furthermore, I played an active role in team communication, research, and documentation efforts.  
+- Main Contributions: For this milestone, my key contributions involved initializing the frontend architecture, implementing core pages (main page, profile page, authentication, protected routes), and ensuring backend integration through secure token management. I also improved DevOps integration by preparing Dockerfiles, adjusting project settings for deployment on the VM, and handling API updates. Furthermore, I played an active role in team communication, research, and documentation efforts.  
 
 ---
 
