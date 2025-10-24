@@ -92,6 +92,9 @@ In summary, the client’s feedback confirmed that the project is progressing in
 |Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Milestone-1-Report-CMPE451#7-individual-contributions)|
 |Pre-Release Of The Software |Done      |[0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025)|
 
+| (Extra) Deployment Milestone | Done | [Link to Milestone](https://github.com/bounswe/bounswe2025group5/milestone/7) |
+| (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
+
 # 4. Evaluation of the Status of Deliverables and Its Impact on Your Project Plan (reflection)
 ## Revised Software Requirements Specification (SRS)
 We have revised the requirements based on the new expectations on adhering to W3C Standards, Smart Environments and Ethics & Data Protection. We added requirements to make our application more accessible to users by adding multi-language support, adding color contrast & keyboard navigation etc. We have also made the application more engaging and community driven through challenges, leaderboards and social interaction features such as following other users. Lastly, for data protection, we configured HTTPS to keep the users' data secure, added account deletion to delete all user data, and as a principle, we started collecting less data overall.
