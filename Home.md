@@ -89,6 +89,7 @@ You can find any information about the app here!
 ##  Project
 
 ## :books: Resources
+- [Qdrant Script For Vector Embeddings](https://github.com/bounswe/bounswe2025group5/wiki/Qdrant)
 
 
 ## :mag: Research
