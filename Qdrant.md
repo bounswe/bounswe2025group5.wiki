@@ -1,4 +1,4 @@
-- just provide the mysql password, for installation: 
+- just provide the mysql password at the configuration part in the  code , for installation: 
    - Install  asset for your pc from assets part of the [link](https://github.com/qdrant/qdrant/releases)   (v1.15.5 assets)
     - Extract the zip and  from your terminal go to the path you have Qdrant exe
     - run qdrant exe  ./qdrant , now it is running on your local
