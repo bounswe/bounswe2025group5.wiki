@@ -160,7 +160,7 @@
   - [10-06-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9006%E2%80%90Y%C3%BCkselEren%C5%9Een)
   - [10-13-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9013%E2%80%90Y%C3%BCkselEren%C5%9Een)
   - [10-20-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9020%E2%80%90YukselErenSen)
-  - [10-27-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10-27-YükselErenŞen)
+  - [10-27-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9027%E2%80%90Y%C3%BCkselEren%C5%9Een)
 
 
 
