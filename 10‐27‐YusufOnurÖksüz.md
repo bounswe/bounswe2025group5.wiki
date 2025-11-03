@@ -2,4 +2,6 @@
 
 | Work Done | Related Reference |
 |-----------|-------------------|
-| Attended to the weekly project meeting and reviewed meeting notes | [#547](https://github.com/bounswe/bounswe2025group5/issues/547) |
+| Attended to the weekly meeting, got updated on backend developments| [Meeting 10](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-10-of-451) |
+| Reviewed meeting notes and gave feedback| [#547](https://github.com/bounswe/bounswe2025group5/issues/547) |
+
