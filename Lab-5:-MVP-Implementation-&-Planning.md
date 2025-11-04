@@ -9,8 +9,10 @@
 
 * After the customer presentation for milestone 1, it is decided that emphasizing the **impact** of the application and effort of users using the application is important for the customer. Therefore showing the impact of the application on environment became one of the most important aspects of the MVP. In particular, features such as showing waste goal statistics and closed challenges are among our most crucial features for the upcoming milestone.
 
-#### 2.2 Issue Tracking:
+* Accessibility features are among the most important aspects for MVP as well. In the first milestone, implementation of necessary accessibility features such as keyboard navigation and maintaining a color contrast ratio were postponed to following milestones. Complying accessibility guidelines is an important aspect of this project and it is needed to be implemented in a large extent for the MVP.
 
+#### 2.2 Issue Tracking:
+* 
 
 #### 2.3 Execution Practice:
 
