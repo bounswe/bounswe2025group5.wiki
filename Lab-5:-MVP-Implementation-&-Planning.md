@@ -7,6 +7,8 @@
 
 #### 2.1 Critical Points:
 
+* After the customer presentation for milestone 1, it is decided that emphasizing the **impact** of the application and effort of users using the application is important for the customer. Therefore showing the impact of the application on environment became one of the most important aspects of the MVP. In particular, features such as showing waste goal statistics and closed challenges are among our most crucial features for the upcoming milestone.
+
 #### 2.2 Issue Tracking:
 
 
