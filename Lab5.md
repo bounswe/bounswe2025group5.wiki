@@ -26,6 +26,8 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | I have written sections 2.1 and 2.2 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | [2.1](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning#21-critical-points), [2.2](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning#22-issue-tracking) |
+| 2 | Opened an issue for implementing accessibility features for frontend | [#562](https://github.com/bounswe/bounswe2025group5/issues/562) |
+| 3 | Actively discussed what to achieve for MVP and content of [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) report | [Lab 5: MVP Implementation & Planning](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) |
 
 
 
