@@ -60,6 +60,28 @@ These bullet points validate that our tests are targeting real-world scenarios a
 ---
 
 ### 5. Acceptance Test Plan
+This plan outlines the user acceptance testing criteria to validate that the Minimum Viable Product (MVP) meets its core business goals and is acceptable for an initial stakeholder/user perspective.
+
+---
+
+#### Acceptance Criteria Overview:
+
+The MVP will be considered acceptable when a user (or stakeholder proxy) can successfully and intuitively complete the core user journeys defined below, and the system demonstrably meets the primary business goal of **[State Primary Business Goal, e.g., "allowing users to successfully book a service"]**.
+
+| **User Story / Feature** | **Acceptance Criteria** | **Validation Method** |
+|--------------------------|-------------------------|------------------------|
+| **Profile Management** | 1. Users can upload a profile picture up to 2MB.<br> 2. Users can create bio, they can permanently delete their account. | Unit test |
+| **Waste Tracking (Daily Logging)** | 1. Users can log daily waste in different unit items .<br>2. Waste can be categorized into at least 5 predefined types.<br> 3. Analytics update within 5 seconds. | Functional testing using test accounts. |
+| **Waste History Visualization** | 1. Users can view historical data for at least 12 months.<br>2. Data is displayed through charts or graphs.| UI test from Mobile with Expo Jest Library |
+| **Community Challenges** | 1. Users can join sustainability challenges.<br>2. Leaderboards update based on challenge results. | End-to-end testing using multiple user accounts. |
+| **Post Creation & Interaction** | 1. Users can create posts with text, image, and link attachments.<br>2. Users can like, save, comment, and share posts.<br>3. Posts can be deleted by their owner.<br>4. Moderator can delete inappropriate posts.<br>5. Reported posts appear in moderator panel.<br>6. Reminder message encouraging kindness is displayed. | UI functional testing and moderator role testing. |
+| **Semantic Search (Forum)** | 1. Searching returns relevant posts based on content meaning.<br>2. Search ignores stopwords.<br>3. Typo-tolerance is applied. | Prompt-based query testing with expected results. |
+| **Notification System** | 1. Users receive notifications for likes and comments.<br>2. Users receive goal progress updates.<br>3. Users are notified on leaderboard updates.<br>4. Users receive notifications when followed accounts post. | Backend event simulation. |
+| **Localization** | 1. System supports Turkish and English.<br>2. Default locale is English.<br>3. Language switch doesn’t break UI. | UI language toggling validation. |
+| **Accessibility & UX** | 1. Visible focus indicators exist for interactive elements.<br>2. Keyboard navigation works everywhere.<br>3. Non-text content has meaningful alternative text.<br>4. Color contrast ratio meets 4.5:1 minimum.<br>5. Tooltips and onboarding guides appear where necessary. | Accessibility-standard audit (WCAG). |
+| **Security & Compliance** | 1. Passwords must be at least 8 characters and securely stored.<br>2. HTTPS enforced.<br>3. KVKK policies are accepted.<br>4. Encryption prevents unauthorized access.<br>5. Minimal data collected. | testing the HTTPS, KVKK, password and encryption by developer. |
+| **Performance** | 1. 95% of user actions respond under 4 seconds.<br>2. Dashboard loads under **[Number]** seconds.<br>3. Analytics update within 5 seconds.<br>4. Database queries remain performant at scale. | Load and stress tests. |
+| **Scalability** | 1. Horizontal scaling supported at the service level.<br>2. User growth does not degrade platform functionality. | Cloud environment scaling simulation. |
 
 
 ### Deliverables
