@@ -69,4 +69,5 @@
 ## Yüksel Eren Şen
 
 |   | Contribution | Related Reference |
-|---| Discussed about the milestone 1 part of frontend and what to change |-------------------|
+|---|--------------|-------------------|
+| 1 | Discussed about the frontend part of milestone 1  and what to change | |
