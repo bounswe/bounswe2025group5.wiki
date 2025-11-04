@@ -66,7 +66,7 @@ This plan outlines the user acceptance testing criteria to validate that the Min
 
 #### Acceptance Criteria Overview:
 
-The MVP will be considered acceptable when a user (or stakeholder proxy) can successfully and intuitively complete the core user journeys defined below, and the system demonstrably meets the primary business goal of **[State Primary Business Goal, e.g., "allowing users to successfully book a service"]**.
+The MVP will be considered acceptable when the core user journeys defined below can successfully and intuitively complete, and the system demonstrably meets the primary goals.
 
 | **User Story / Feature** | **Acceptance Criteria** | **Validation Method** |
 |--------------------------|-------------------------|------------------------|
