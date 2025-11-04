@@ -4,6 +4,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Discussed about what we learned from milestone 1 and things we are planning, struggling with for mvp report. | |
 
 ## Abdülkerim Kasar
 
