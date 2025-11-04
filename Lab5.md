@@ -22,6 +22,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | I have written sections 2.1 and 2.2 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | [2.1](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning#21-critical-points), [2.2](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning#22-issue-tracking) |
 
 
 
