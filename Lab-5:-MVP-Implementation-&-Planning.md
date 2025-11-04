@@ -38,21 +38,20 @@ This report outlines the current status of our unit test coverage for the projec
 
 #### Quantity:
 
-- **Total Tests:** We currently have no unit tests implemented, we have unit tests that implemented at CMPE352 which has the main features, for these term, we will implement the unit tests for the main functionalities that we implement at Milestone 2.
-- ** Reviewer Test From Postman" We did the tests from the postman by developer and reviewer, all collections (endpoints) with the  **%100** coverage are at the postman, and our PR reviewers use postman as test tool and tried the implementation.
-- **Code Coverage:** Our unit test suite achieves **10%** line coverage across the core application logic (at the archive, we delete them for the new project), our reviewer and developer test from postman achieves **%100** coverage, since it is not a automated test, we will increase the unit tests for this milestone.
+- **Total Tests:** We currently have no unit tests implemented, we have unit tests that implemented at CMPE352 which has the main features. For these term, we will implement the unit tests for the main functionalities that we will implement at Milestone 2.
+- ** Reviewer Test From Postman** We did the tests from the postman by developer and reviewer, all collections (endpoints) with the  **%100** coverage are at the postman, and our PR reviewers use postman as test tool and tried the implementation.
+- **Code Coverage:** Our unit test achieves **10%** line coverage across the core application logic (at the archive, we delete them for the new project), our reviewer and developer test from postman achieves **%100** coverage for backend. Since it is not a automated test, we will increase the unit tests for this milestone.
 
 ---
 #### Quality:
 -  The quality of the tests at postman are valuable for us since it uses the real db and the reviewer tries all the possible issues.
 - The automation of the codes for our project is not as good as unit tests, so we need to focus on that part.
-We have all the 
 
 - **Meaningful Tests:** Our testing philosophy emphasizes the checking of all possible issues,errors . Tests are designed to validate specific edge cases, and integration points between services.
 
 - **Effectiveness:** The effectiveness should be the main goal of the testing structure for us at milestone 2 since testing from postman by reviewer is not a automated system.
 
-This validates that our tests are targeting real-world scenarios and potential failure points.
+These bullet points validate that our tests are targeting real-world scenarios and potential failure points.
 
 ---
 
