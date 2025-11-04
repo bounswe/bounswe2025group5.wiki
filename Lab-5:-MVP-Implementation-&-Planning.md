@@ -51,7 +51,7 @@ These improvements will ensure that the platform evolves into a mature, secure, 
 * Accessibility features are among the most important aspects for MVP as well. In the first milestone, implementation of necessary accessibility features such as keyboard navigation and maintaining a color contrast ratio were postponed to following milestones. Complying accessibility guidelines is an important aspect of this project and it is needed to be implemented in a large extent for the MVP.
 
 #### 2.2 Issue Tracking:
-* 
+* We are most frequently using [issues page](https://github.com/bounswe/bounswe2025group5/issues) in our repository in GitHub to track issues and manage our workflow. As is [communication plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan), we utilize Slack as our main communication platform, therefore, we have included a [.yml file](https://github.com/bounswe/bounswe2025group5/blob/main/.github/workflows/issues-to-slack.yml) to direct issue activity to Slack to get noticed instantly. In addition, WhatsApp is also utilized for urgent topics time to time when an issue is needed to be opened, closed, or reviewed.
 
 #### 2.3 Execution Practice:
 
