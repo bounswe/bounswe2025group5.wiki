@@ -80,7 +80,8 @@ By combining regular communication, systematic issue management, and consistent 
 
 The most important lesson we learned was the dual value of direct customer feedback.
 
-First, the overwhelmingly positive response validated that our current development is perfectly aligned with the customer's expectations. So we could finalize our product and implementations based on what we showed in the demo.
+First, the positive response validated that our current development is aligned with the customer's expectations. So we could finalize our product and implementations based on what we showed in the demo.
+
 But more importantly, the feedback wasn't just simple validation; the customer provided a clear direction for future improvement on our app. By suggesting the "positive environmental impact" feature based on historical data, the customer interaction gave us our next concrete, high-value target and showed us a clear way forward.
 
 
@@ -94,7 +95,7 @@ First, on the infrastructure side, we identified a critical performance bottlene
 
 * The Mitigation: We've addressed this directly by upgrading our server infrastructure to a more powerful system. This has resolved the latency issues and ensures the application can handle the required load.
 
-Second, on the process side, we addressed a significant workload imbalance.
+Second, on the workflow side, we addressed a significant workload imbalance.
 
 * The Issue: Our frontend team was overloaded due to the heavy task of implementing the entire UI from scratch within a very tight schedule.
 
