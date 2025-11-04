@@ -9,6 +9,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Created two lab report pages | |
+| 2 | I wrote down Section 2 in Lab 5: MVP page |      |
 
 
 ## Ali Bartu Konca
