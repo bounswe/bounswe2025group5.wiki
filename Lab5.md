@@ -29,6 +29,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | I wrote down Section 4 in Lab 5: Acceptance of Test Page | [here](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning#4-testing-strategy)|
+| 2 | I wrote down Section 5 in Lab 5: Test page |   [here](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning#5-acceptance-test-plan)   |
 
 
 
