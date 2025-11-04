@@ -16,6 +16,7 @@
 ## Ali Bartu Konca
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 |  Wrote the 1.1 and 1.2 sections in the MVP Report      |             |
 
 
 ## Arda Yalçındağ
