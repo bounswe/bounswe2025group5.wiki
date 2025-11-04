@@ -51,6 +51,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | I have written Goal 3 and 4 in Section 1 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | [link](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning)|
 
 
 ## Yusuf Onur Öksüz
