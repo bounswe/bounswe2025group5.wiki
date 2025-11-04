@@ -63,8 +63,8 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | I have written 3.1 and 3.2 in Section 3 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | [link](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) |
-| 2 | I opened the follow logic sub-issue for 2.1 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | |
-
+| 2 | I opened the follow logic sub-issue for 2.1 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | [#559](https://github.com/bounswe/bounswe2025group5/issues/559) |
+| 3 | Distributed the work on who will complete which part of the [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | |
 
 ## Yüksel Eren Şen
 
