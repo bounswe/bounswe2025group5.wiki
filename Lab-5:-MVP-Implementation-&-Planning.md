@@ -60,9 +60,13 @@ These improvements will ensure that the platform evolves into a mature, secure, 
 
 #### 2.2 Issue Tracking:
 
+* We are opening issues according to our [templates](https://github.com/bounswe/bounswe2025group5/tree/main/.github/ISSUE_TEMPLATE) which ensures them to be well-defined and detailed. We are using labels, milestone effectively and actively communicate on issue comments section.
+
 * Here are some examples of our well-defined, assigned issues:
   * [#538](https://github.com/bounswe/bounswe2025group5/issues/538)
   * [#556](https://github.com/bounswe/bounswe2025group5/issues/556)
+  * [#562](https://github.com/bounswe/bounswe2025group5/issues/562)
+  * [#453](https://github.com/bounswe/bounswe2025group5/issues/453)
 
 * We are most frequently using [issues page](https://github.com/bounswe/bounswe2025group5/issues) in our repository in GitHub to track issues and manage our workflow. As is [communication plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan), we utilize Slack as our main communication platform, therefore, we have included a [.yml file](https://github.com/bounswe/bounswe2025group5/blob/main/.github/workflows/issues-to-slack.yml) to direct issue activity to Slack to get noticed instantly. In addition, WhatsApp is also utilized for urgent topics time to time when an issue is needed to be opened, closed, or reviewed.
 
