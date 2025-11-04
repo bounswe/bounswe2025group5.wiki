@@ -42,7 +42,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | I have written 3.2 and 3.3 in Section 3 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | [link](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) |
+| 1 | Wrote the 3.2 and 3.3 in Section 3 in [Lab 5: MVP](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) page | [link](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) |
 
 
 ## Osman Yusuf Tosun
