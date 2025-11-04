@@ -80,7 +80,7 @@ The MVP will be considered acceptable when the core user journeys defined below 
 | **Localization** | 1. System supports Turkish and English.<br>2. Default locale is English.<br>3. Language switch doesn’t break UI. | UI language toggling validation. |
 | **Accessibility & UX** | 1. Visible focus indicators exist for interactive elements.<br>2. Keyboard navigation works everywhere.<br>3. Non-text content has meaningful alternative text.<br>4. Color contrast ratio meets 4.5:1 minimum.<br>5. Tooltips and onboarding guides appear where necessary. | Accessibility-standard audit (WCAG). |
 | **Security & Compliance** | 1. Passwords must be at least 8 characters and securely stored.<br>2. HTTPS enforced.<br>3. KVKK policies are accepted.<br>4. Encryption prevents unauthorized access.<br>5. Minimal data collected. | testing the HTTPS, KVKK, password and encryption by developer. |
-| **Performance** | 1. 95% of user actions respond under 4 seconds.<br>2. Dashboard loads under **[Number]** seconds.<br>3. Analytics update within 5 seconds.<br>4. Database queries remain performant at scale. | Load and stress tests. |
+| **Performance** | 1. 95% of user actions respond under 4 seconds<br>2. Analytics update within 5 seconds.<br>4. Database queries remain performant at scale. | Load and stress tests. |
 | **Scalability** | 1. Horizontal scaling supported at the service level.<br>2. User growth does not degrade platform functionality. | Cloud environment scaling simulation. |
 
 
