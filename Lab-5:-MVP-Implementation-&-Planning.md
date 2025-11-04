@@ -69,7 +69,43 @@ We rely heavily on GitHub issue tracking and milestones to monitor progress. Eac
 By combining regular communication, systematic issue management, and consistent testing, we ensure that we’re meeting milestones and maintaining a cohesive workflow throughout the project.
 
 
+
 ### 3. Lessons Learned & Mitigation
+
+#### 3.1 What was the most important lesson learned from your previous milestone?
+
+The most important lesson we learned was the dual value of direct customer feedback.
+
+First, the overwhelmingly positive response validated that our current development is perfectly aligned with the customer's expectations. So we could finalize our product and implementations based on what we showed in the demo.
+But more importantly, the feedback wasn't just simple validation; the customer provided a clear direction for future improvement on our app. By suggesting the "positive environmental impact" feature based on historical data, the customer interaction gave us our next concrete, high-value target and showed us a clear way forward.
+
+
+#### How are you addressing or mitigating issues from previous work?
+
+We've focused our efforts on mitigating the key implementation challenges we identified in our previous work, which we've broken down into infrastructure and process improvements.
+
+First, on the infrastructure side, we identified a critical performance bottleneck.
+
+* The Issue: We found that server limitations were causing significant delays in loading data from the database, leading to poor application responsiveness.
+
+* The Mitigation: We've addressed this directly by upgrading our server infrastructure to a more powerful system. This has resolved the latency issues and ensures the application can handle the required load.
+
+Second, on the process side, we addressed a significant workload imbalance.
+
+* The Issue: Our frontend team was overloaded due to the heavy task of implementing the entire UI from scratch within a very tight schedule.
+
+* The Mitigation: To prevent burnout and ensure high-quality work, we re-evaluated and adjusted our project timeline. We've restructured the frontend workload into more manageable phases with more flexible deadlines for the initial milestones. This gives the team the time they need to build a robust foundation without being rushed.
+
+#### 3.3 What changes have you made to your process based on these lessons?
+
+Based on those lessons, we've made a significant change to our development process and design priorities.
+Our core process change was to pivot our feature roadmap to prioritize community impact and user motivation. We learned that simply providing a service isn't enough; users are highly motivated by seeing their personal and collective positive impact on the environment.
+Operationally, this meant we formally updated our project design and implementation plan to include a new stream of work focused on "Impact Visibility."
+This has resulted in three specific new features being prioritized:
+* Visual contribution graphs to give users tangible, personal feedback.
+* Notifications for completed challenges to actively celebrate user achievements.
+* Community statistics prominently on the main page, showing collective wins like "X plastic bottles recycled," to reinforce the value of their participation.
+
 
 
 ### 4. Testing Strategy
