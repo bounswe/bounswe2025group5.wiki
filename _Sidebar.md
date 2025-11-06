@@ -17,6 +17,7 @@
   - [Meeting 8 (Zoom) - (16.10.2025)               ](Meeting-8-of-451)
   - [Meeting 9 (Zoom) - (22.10.2025)               ](Meeting-9-of-451)
   - [Meeting 10 (Zoom) - (30.10.2025)              ](Meeting-10-of-451)
+  - [Meeting 11 (Zoom) - (30.10.2025)              ](Meeting-11-of-451)
 
 
 ## 📋 Team Meeting Notes
