@@ -44,6 +44,9 @@
 1.1.1.8 Registered users shall be able to set and update their waste reduction goals in grams or kilograms per week.  
 1.1.1.9 Registered users shall be able to upload a profile picture up to 2MB in size.  
 1.1.1.10 Unregistered users shall have limited, read-only access to the application. This includes the ability to view posts, community challenges and read the forums, but excludes any interactive or posting capabilities.  
+1.1.1.11 Registered users shall be able to follow/unfollow the users.  
+1.1.1.12 Registered users shall be able to see other users' profiles.  
+
 
 #### 1.1.2 Waste Tracking Requirements
 1.1.2.1 Registered users shall be able to log their daily waste generation in grams or kilograms.  
@@ -90,8 +93,8 @@
 
 #### 1.2.4 Notification System Requirements
 1.2.4.1 The system shall send notification to people for their progress about the goals as a warning.     
-1.2.4.2 The system shall send notification to people for the update of the leaderboard situation.
-1.2.4.3 The system shall send notifications for likes and comments to their posts.
+1.2.4.2 The system shall send notification to people for the update of the leaderboard situation.       
+1.2.4.3 The system shall send notifications for likes and comments to their posts.       
 1.2.4.4 The system shall send notifications when users they follow share a post.
 
 #### 1.2.5 Post Requirements 
