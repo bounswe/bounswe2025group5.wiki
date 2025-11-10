@@ -9,4 +9,4 @@
 | Added new assets for the language toggle button and re-imagined the button in frontend. | [issue](https://github.com/bounswe/bounswe2025group5/issues/571), [PR](https://github.com/bounswe/bounswe2025group5/pull/572) (same links with the previous one) |
 | Checked to whole frontend code and added text alternatives for non-text content and their translations wherever needed. | [issue](https://github.com/bounswe/bounswe2025group5/issues/573), [PR](https://github.com/bounswe/bounswe2025group5/pull/574) |
 | Reviewed and closed the issue about [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) updates related to follow feature. | [#569](https://github.com/bounswe/bounswe2025group5/issues/569) |
-| Reviewed and tested Abdurrahman Arslan's PR on UI updated related to challenge cards and written a review (comment) | [#575](https://github.com/bounswe/bounswe2025group5/pull/575) |
+| Reviewed and tested Abdurrahman Arslan's PR on UI updates related to challenge cards and written a review (comment) | [#575](https://github.com/bounswe/bounswe2025group5/pull/575) |
