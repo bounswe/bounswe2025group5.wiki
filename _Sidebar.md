@@ -155,7 +155,7 @@
   - [10‐13‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐SerdarBahar)
   - [10‐20‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐SerdarBahar)
   - [10‐27‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐SerdarBahar)
-  - [11-3‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11-3‐SerdarBahar)
+  - [11-3‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐3‐SerdarBahar)
 
 </details>
 <details>
