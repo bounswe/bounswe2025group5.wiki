@@ -1,71 +1,67 @@
 ## Details  
-
-📅 Date: 6.11.2025 \
-📍 Location: Zoom \
-🕐 Duration: 20.00 - 20.50 \
-📝 Note Taker: Serdar Bahar  
+📅 Date:  05 / 11 / 2025  
+📍 Location: Lab Session  
+🕐 Duration: 15.00-16.30
+📝 Note Taker: Yusuf Onur Öksüz
 
 ---
 
 ## 👥 Attendees  
-- [x] [Serdar Bahar](Serdar-Bahar)  
-- [x] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)  
-- [x] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)  
-- [x] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)  
-- [x] [Yüksel Eren Şen](Yüksel-Eren-Şen)  
-- [x] [Abdülkerim Kasar](Abdülkerim-Kasar)  
-- [x] [Arda Yalçındağ](Arda-Yalçındağ)  
-- [x] [Ali Bartu Konca](Ali-Bartu-Konca)  
-- [x] [Emre Kılıç](Emre-Kılıç)  
-- [x] [Abdurrahman Arslan](Abdurrahman-Arslan)  
+  - [x] [Emre Kılıç](Emre-Kılıç)  
+  - [x] [Abdurrahman Arslan](Abdurrahman-Arslan)  
+  - [x] [Serdar Bahar](Serdar-Bahar)  
+  - [x] [Ali Bartu Konca](Ali-Bartu-Konca)  
+  - [x] [Arda Yalçındağ](Arda-Yalçındağ)  
+  - [x] [Abdülkerim Kasar](Abdülkerim-Kasar)  
+  - [x] [Yusuf Onur Öksüz](Yusuf-Onur-Öksüz)  
+  - [x] [Cengiz Bilal Sarı](Cengiz-Bilal-Sarı)  
+  - [x] [Yüksel Eren Şen](Yüksel-Eren-Şen)  
+  - [ ] [Osman Yusuf Tosun](Osman-Yusuf-Tosun)  
 
 ---
 
 ## Agenda  
-1. Going over Requirements for the upcoming MVP deadline and creating Action Items accordingly
+1. Goals/Objectives for MVP  
+2. Implementation Plan  
+3. Lessons Learned & Mitigation 
+4. Testing Strategy and Accepting Testing Strategy
 
 ---
 
 ## Discussion Items  
 
-- **Waste Reduction Statistics and Visualization**  
-  - Requirements 1.1.1.6, 1.1.2.4, 1.1.2.5 should be completed *(Assignee from Frontend: Eren, Assignee from Mobile: TBD)*  
+### 1. Goals/Objectives for MVP  
+- Emphasized that environmental impact visualization and user motivation are now primary objectives for MVP.  
+- Team agreed that analytics and data visualization are priority tasks to highlight progress and encourage engagement.  
+- Discussed community engagement upgrades, focusing on notifications, reporting system, and moderation tools** to create a safer and more interactive platform.  
+- Reaffirmed that usability and accessibility are not optional—keyboard navigation, color contrast, and screen-reader compatibility must be implemented for the MVP.  
+- Agreed to ensure security, scalability, and sustainability principles are respected in infrastructure planning.  
 
-- **Post Deletion**  
-  - Requirement 1.1.4.2 should be completed this week *(only for web, mobile side completed)*
+### 2. Implementation Plan
+- Noted that accessibility features previously postponed (e.g., focus indicators, keyboard operability) will be integrated in this milestone.
+- Confirmed that GitHub issue tracking and Slack integration remain effective; no major process changes required.
+- Backend, web, and mobile subteams will maintain separate sub-groups for focused progress tracking and troubleshooting.
+- Discussed importance of real-time waste tracking updates and ensuring synchronization across user devices.
 
-- **Waste Categorization**  
-  - Categories for wastes are ready in backend. It should be implemented in web and mobile (Requirement 1.2.2.2 and 1.2.2.3)
+### 3. Lessons Learned & Mitigation  
+- Highlighted two critical learnings from the previous milestone:  
+  - (a) The necessity of customer-driven development — integrating feedback early improves alignment and feature relevance.  
+  - (b) The need for balanced workloads — front-end teams were overburdened last cycle.  
+- Improvements made: upgraded server infrastructure, distributed UI workload more evenly, and introduced flexible deadlines.  
+- Impact Visibility features (user contribution graphs, challenge completion notifications, community statistics) will be developed early in this cycle.  
 
-- **Friendly Post Reminder**
-  - Requirement 1.2.5.4, should be completed this week
-
-- **Accessibility Requirements**
-  - Most of the accessibility requirements are partially completed. This week, the completed ones should be confirmed and the missing ones should be completed (Requirements 2.1.2.2 through 2.1.2.9)
-  - Note: No need for focus indicators (Requirement 2.1.2.8) is needed for mobile
-
-- **Strong Password**  
-  - Requirement 2.3.2, should be completed this week
-
-- **Actions for Backend**
-  - Unit tests
-  - Follow functionality
-  - Logging, complying with the related standards
+### 4. Testing Strategy & Acceptance Test Plan  
+- Discussed current lack of unit tests; Postman testing provides 100% endpoint coverage, but it’s not automated.  
+- Decided to begin implementing unit and integration tests to improve automation and reliability.  
+- Will prioritize test coverage for:  
+  - Waste tracking  
+  - Post creation/moderation  
+  - Notification system  
+  - Accessibility checks (WCAG compliance)  
+- Acceptance criteria reviewed and confirmed as comprehensive. Each subteam will validate their components against respective user stories.  
 
 ---
 
 ## Action Items  
 | # | ## | Details | Assignee(s) | Deadline |  
 |----|----|----------|--------------|-----------|  
-| 1 | 1 | Implement **waste reduction statistics & visualization** on web | Eren (Frontend) | 13.11.2025 |
-|   | 2 | Implement **waste reduction statistics & visualization** on mobile | Mobile Team (Assignee TBD) | 13.11.2025 |
-| 2 | 1 | Implement **post deletion** on web (Requirement 1.1.4.2) | Frontend Team | 13.11.2025 |
-| 3 | 1 | Integrate **waste categorization** into web waste logging flow | Frontend Team | 13.11.2025 |
-|   | 2 | Integrate **waste categorization** into mobile waste logging flow | Mobile Team | 13.11.2025 |
-| 4 | 1 | Implement **friendly post reminder** feature (Requirement 1.2.5.4) | Frontend & Mobile Teams | 13.11.2025 |
-| 5 | 1 | Verify and complete **accessibility requirements** (2.1.2.2 → 2.1.2.9) | Frontend & Mobile Teams | 13.11.2025 |
-|   | 2 | Confirm **no focus indicators required on mobile** | Mobile Team | 13.11.2025 |
-| 6 | 1 | Implement **strong password requirement** (Requirement 2.3.2) on all platforms | Backend, Frontend & Mobile Teams | 13.11.2025 |
-| 7 | 1 | Add/Update **backend unit tests** | Backend Team | 13.11.2025 |
-|   | 2 | Implement **follow functionality** | Backend Team | 13.11.2025 |
-|   | 3 | Finalize **logging** to comply with standards | Backend Team | 13.11.2025 |
