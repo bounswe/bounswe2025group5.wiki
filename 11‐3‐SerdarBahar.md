@@ -6,4 +6,4 @@ issues created:
  - [#565](https://github.com/bounswe/bounswe2025group5/issues/565) (closed as not planned)
 
 other:
- - Note taker in [Meeting 11](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-11-of-451)
+ - Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-12-of-451)
