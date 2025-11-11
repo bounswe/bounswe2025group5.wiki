@@ -9,7 +9,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Took notes of this lab. | [Link](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-13-of-451)|
+| 1 | Took the meeting notes of this lab. | [Link](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-13-of-451)|
 
 
 
