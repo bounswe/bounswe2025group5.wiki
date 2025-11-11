@@ -28,7 +28,10 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | We decided to use vitest for unit tests, and researched vitest. We will continue to research how to use vitest. | [vitest guide](https://vitest.dev/guide/) |
+| 1 | We decided to use vitest for unit tests, and researched it. I have tried to implement unit tests with vitest but we decided to research it first and learn how to do it properly. | [vitest guide](https://vitest.dev/guide/) |
+| 2 | Talked about how we can use Selenium in frontend, inspected the document in Moodle , decided to focus on unit tests first | - |
+| 3 | Created a parent issue for unit tests in frontend | [#590](https://github.com/bounswe/bounswe2025group5/issues/590) |
+| 4 | Created sub-issues for components I have written | [#592](https://github.com/bounswe/bounswe2025group5/issues/592), [#609](https://github.com/bounswe/bounswe2025group5/issues/609), [#611](https://github.com/bounswe/bounswe2025group5/issues/611), [#612](https://github.com/bounswe/bounswe2025group5/issues/612) |
 
 
 ## Cengiz Bilal Sarı
