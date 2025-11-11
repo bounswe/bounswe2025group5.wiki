@@ -10,6 +10,8 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Took the meeting notes of this lab. | [Link](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-13-of-451)|
+| 2 | Discussed about the APK of the mobile app with TAs | | 
+| 3 | Opened and assigned issues | [#602](https://github.com/bounswe/bounswe2025group5/issues/602),[#603](https://github.com/bounswe/bounswe2025group5/issues/603) and [#604](https://github.com/bounswe/bounswe2025group5/issues/604)
 
 
 
