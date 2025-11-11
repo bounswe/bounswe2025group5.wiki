@@ -84,3 +84,6 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Discussed and decided on the testing tools coverage for frontend | [issue](https://github.com/bounswe/bounswe2025group5/issues/614) |
+| 2 | Opened unit test issues for the components I implemented | [issue](https://github.com/bounswe/bounswe2025group5/issues/613) [issue](https://github.com/bounswe/bounswe2025group5/issues/608) [issue](https://github.com/bounswe/bounswe2025group5/issues/607) [issue](https://github.com/bounswe/bounswe2025group5/issues/606) |
+| 3 | Made research about the test tools vitest, playwright and selenium | [issue](https://github.com/bounswe/bounswe2025group5/issues/614) |
