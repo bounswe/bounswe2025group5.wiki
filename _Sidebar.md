@@ -49,6 +49,8 @@
 - [Lab 4 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab4)
 - [Lab 5 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab5)
 - [Lab 5 MVP Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning)
+- [Lab 6](https://github.com/bounswe/bounswe2025group5/wiki/Lab5)
+
 
 ## 📏 Plan
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
