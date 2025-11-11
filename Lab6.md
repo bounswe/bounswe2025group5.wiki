@@ -1,4 +1,4 @@
-# Lab 5 report
+# Lab 6 report
 
 ## Abdurrahman Arslan
 
