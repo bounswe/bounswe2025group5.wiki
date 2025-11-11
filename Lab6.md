@@ -40,7 +40,7 @@
 | 3 | write unit tests for waste log controller| [#588](https://github.com/bounswe/bounswe2025group5/issues/602)|
 | 4 | review unit tests for challenge controller |[#579](https://github.com/bounswe/bounswe2025group5/issues/579) | 
 | 5 | write unit tests for post  controller |[#582](https://github.com/bounswe/bounswe2025group5/issues/582) | 
-| 6 | open the PR |[#610](https://github.com/bounswe/bounswe2025group5/pulls/610) | 
+| 6 | open the PR |[#610](https://github.com/bounswe/bounswe2025group5/pull/610) | 
 
 
 
