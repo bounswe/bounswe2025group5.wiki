@@ -1,7 +1,7 @@
 ## Details  
 📅 Date:  05 / 11 / 2025  
 📍 Location: Lab Session  
-🕐 Duration: 15.00-16.30
+🕐 Duration: 15.00-16.30  
 📝 Note Taker: Yusuf Onur Öksüz
 
 ---
