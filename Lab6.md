@@ -47,11 +47,12 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 
-
 ## Serdar Bahar
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Opened issues for unit test coverage for mobile | [#596](https://github.com/bounswe/bounswe2025group5/issues/596), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#600](https://github.com/bounswe/bounswe2025group5/issues/600) |
+| 2 | Created PR regarding enforcing color contrast in mobile app | [#605](https://github.com/bounswe/bounswe2025group5/pull/605) |
 
 ## Yusuf Onur Öksüz
 
