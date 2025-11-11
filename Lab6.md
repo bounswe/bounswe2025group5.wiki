@@ -55,6 +55,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Opened issues for unit test covereges in mobile team | [#598](https://github.com/bounswe/bounswe2025group5/issues/598) [#597](https://github.com/bounswe/bounswe2025group5/issues/597) [#595](https://github.com/bounswe/bounswe2025group5/issues/595) [#594](https://github.com/bounswe/bounswe2025group5/issues/594) [#591](https://github.com/bounswe/bounswe2025group5/issues/591) |
+| 2 | Learned about how the tests are expected from the customer | - |
+
 
 
 ## Yüksel Eren Şen
