@@ -39,7 +39,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-
+| 1 | Assigned issues about testing | [#591](https://github.com/bounswe/bounswe2025group5/issues/591), [#595](https://github.com/bounswe/bounswe2025group5/issues/595), [#598](https://github.com/bounswe/bounswe2025group5/issues/598) |
+| 2 | Discussed about the APK of the mobile app with TAs | | 
+| 3 | Opened PR for fixing challenge unit | [#601](https://github.com/bounswe/bounswe2025group5/pull/601) |
 
 
 ## Osman Yusuf Tosun
