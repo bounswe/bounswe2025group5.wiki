@@ -20,18 +20,22 @@
 
 ---
 
-## Agenda  
-1. 
-2. 
-3. 
-4. 
+## Agenda
 
----
+1. Drive MVP implementation forward with a focus on testing depth and standards compliance.
+2. Finalize build and deployment path: APK generation, environment setup, and reproducible local runs.
+3. Define action items for closing remaining compliance gaps before the Milestone 2 delivery.
 
-## Discussion Items  
+## Discussion Items
 
+1. Environment and Build: TAs joined the lab session and provided clear build instructions for Milestone 2. Anyone should be able to run the app locally, generate the APK, and deploy. Use of environment variables instead of hard-coded values is emphasised.
+2. Testing Strategy: Increase unit-test coverage across all teams. 
+3. Team Decisions and Assignments: Front-end web adopted the v-TEST package and opened issues for implementation. Mobile aligned with TAs to write Jest unit tests, created issues, and assigned owners. Next steps include expanding scenario coverage, executing remaining standards checks, and tracking closure of compliance gaps to reach MVP readiness.
 
 
 ## Action Items  
 | # | ## | Details | Assignee(s) | Deadline |  
 |----|----|----------|--------------|-----------|  
+| 1 |   | Mobile team unit tests parent issue [#560](https://github.com/bounswe/bounswe2025group5/issues/560)| Mobile team| MS2
+| 2 |   | Frontend team unit tests parent issue [#590](https://github.com/bounswe/bounswe2025group5/issues/590)| Frontend team| MS2
+| 3 |   | Backend team unit tests parent issue [#577](https://github.com/bounswe/bounswe2025group5/issues/577)| Backend team | MS2
