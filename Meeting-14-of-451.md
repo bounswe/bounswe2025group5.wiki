@@ -32,9 +32,9 @@
 - General brief ideas about next demo. What to show, ideal point of status of the app.
 
 ## Action Items
-| # | ## | Details                                               | Assignee(s)                                                      | Deadline    |
-|--------|-----------|-------------------------------------------------------|------------------------------------------------------------------|-------------|
-|  1     | 1  | Dockerfile for assistants    | Emre Kılıç, Yüksel Eren Şen, Cengiz Bilal Sarı |   16.11.2025       |
-|  2     | 2  | Notification Implementation on frontend   | Abdurrahman Arslan, Arda Yalçındağ, Yüksel Eren Şen |   16.11.2025       |
-|  3     | 3  | Find some ideas for milestone demo  | All Team |   16.11.2025       |
+| # | Details | Assignee(s) | Deadline |
+|---|---------|-------------|----------|
+| 1 | Dockerfile for assistants    | Emre Kılıç, Yüksel Eren Şen, Cengiz Bilal Sarı |   16.11.2025       |
+| 2 | Notification Implementation on frontend   | Abdurrahman Arslan, Arda Yalçındağ, Yüksel Eren Şen |   16.11.2025       |
+| 3 | Find some ideas for milestone demo  | All Team |   16.11.2025       |
 
