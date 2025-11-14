@@ -92,6 +92,8 @@
   - [10‐13‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐AbdülkerimKasar)
   - [10‐20‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐AbdülkerimKasar)
   - [11‐03‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐03‐AbdülkerimKasar)
+  - [11‐10‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐AbdülkerimKasar)
+
 
 
 
