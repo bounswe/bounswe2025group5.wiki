@@ -132,6 +132,7 @@
   - [10‐20‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐CengizBilalSarı)
   - [10‐27‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐CengizBilalSarı)
   - [11‐03‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/11‐03‐CengizBilalSarı)
+  - [11‐10‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐CengizBilalSarı)
 
 
 </details>
