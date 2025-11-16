@@ -7,3 +7,4 @@
 | Attended to the weekly meeting and discussed the current state of the application and MVP deliverables | [Meeting Notes](link) |
 | Implemented strong password enforcement for frontend | [issue (#621)](https://github.com/bounswe/bounswe2025group5/issues/621), [PR (#633)](https://github.com/bounswe/bounswe2025group5/pull/633) |
 | Started implementing follow feature for frontend | [#636](https://github.com/bounswe/bounswe2025group5/issues/636) |
+| Fixed leaderboard bug in challenge page for frontend | [issue (#635)](https://github.com/bounswe/bounswe2025group5/issues/635), [PR (#639)](https://github.com/bounswe/bounswe2025group5/pull/639) | 
