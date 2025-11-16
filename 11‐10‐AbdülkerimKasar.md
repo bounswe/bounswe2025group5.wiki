@@ -3,7 +3,11 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | During Lab hours, ook the meeting notes of this lab. | [Link](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-13-of-451)|
-| 2 | During Lab hours, discussed about the APK of the mobile app with TAs | | 
-| 3 | During Lab hours, opened and assigned issues | [#602](https://github.com/bounswe/bounswe2025group5/issues/602),[#603](https://github.com/bounswe/bounswe2025group5/issues/603) and [#604](https://github.com/bounswe/bounswe2025group5/issues/604)
-| 4 | Reviewed a PR. | [#PR601](https://github.com/bounswe/bounswe2025group5/pull/601) 
+| 1 | During Lab hours, ook the meeting notes of this lab. | [Notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-13-of-451)|
+| 2 | During Lab hours, discussed the APK of the mobile app with TAs | | 
+| 3 | During Lab hours, opened and assigned issues to my fellow mobile developer friends| [#602](https://github.com/bounswe/bounswe2025group5/issues/602),[#603](https://github.com/bounswe/bounswe2025group5/issues/603) and [#604](https://github.com/bounswe/bounswe2025group5/issues/604)
+| 4 | Reviewed a PR regarding an issue on challenge page unit types. | [PR601](https://github.com/bounswe/bounswe2025group5/pull/601) 
+| 5 | For [561](https://github.com/bounswe/bounswe2025group5/issues/561), I implemented "Report to admins" functionality in mobile | [PR623](https://github.com/bounswe/bounswe2025group5/pull/623) |
+| 6 |For [624](https://github.com/bounswe/bounswe2025group5/issues/624), I implemented "Permanently deleting an account" functionality in mobile | [PR626](https://github.com/bounswe/bounswe2025group5/pull/626)|
+| 7 | I solved two of the chronic mobile-side bugs that we encountered, which are mainly about page refreshes and UI refactoring around it. Now the app "remembers" where the user is left on the Explore page and infinite scrolling is possible. For more info: [Issues 629](https://github.com/bounswe/bounswe2025group5/issues/629) amd [453](https://github.com/bounswe/bounswe2025group5/issues/453) | [PR632](https://github.com/bounswe/bounswe2025group5/pull/632) |
+| 8 | One week before Milestone 2, my last PR focused on enhancing the user experience and preparing for upcoming features. I implemented a mock banner for notifications while awaiting backend finalization, and integrated a real-time password strength meter, ensuring consistency with the web-frontend team's specifications. Additionally, I refactored the 'Continue as Guest' flow to resolve a bug and prevent potential data leaks. Finally, I deployed several UI/UX improvements to the forum module, such as displaying profile pictures in comments and adding different Feed options (Friends vs. Global), to increase visual appeal and user engagement.  [620](https://github.com/bounswe/bounswe2025group5/issues/620) [630](https://github.com/bounswe/bounswe2025group5/issues/630) [628](https://github.com/bounswe/bounswe2025group5/issues/628)  | [PR631](https://github.com/bounswe/bounswe2025group5/pull/631)|
