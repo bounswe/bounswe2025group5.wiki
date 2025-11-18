@@ -58,9 +58,9 @@ Organic usage increases authenticity and helps us observe real user flows before
 
 ## Demo Case and Plan
 
-We are planning to deliver the whole demo in a single, comprehensive scenario. The goal of our scenario is emphasizing all our new and key features on action in a realistic scenario. Our scenario is the next chapter of the story we started in the first milestone demo, consisting of granddad and his grandson.
+We are planning to deliver the whole demo in a single, comprehensive scenario. The goal of our scenario is emphasizing all our new and key features on action in a realistic scenario. Our scenario is the next chapter of the story we started in the first milestone demo, consisting of granddad and his grandson. The actors will remain the same, granddad for Yusuf Onur Öksüz and the child for Ali Bartu Konca.
 
-The first 10 minutes of the presentation is planned to be spent on scenario presentation, which will deliver all content and features. The remaining 5 minutes is saved for questions from the customers and constructive feedback on our progress.
+The first 10 minutes of the presentation is planned to be spent on scenario presentation, which will deliver all content and features. The remaining 5 minutes is saved for questions from the customers and constructive feedback on our progress. The customer's reaction throughout the demo will be observed by our team members so that we can get clues from non-verbal actions.
 
 Here we have our detailed and step by step demo that we will perform for ~10mins for the MVP: [MVP Scenario](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario)
 
