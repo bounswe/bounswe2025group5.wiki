@@ -1,4 +1,3 @@
-# Lab 7: Milestone 2 Demo Preparation
 
 ## Demo data strategy
 
@@ -64,3 +63,32 @@ Organic usage increases authenticity and helps us observe real user flows before
 
 
 ## Status of software requirements compliance
+
+The project is currently in the implementation stage. Group members are actively working within their respective branches. Code is being merged into the develop branch after dedicated testing, with the final merge into the main branch scheduled upon completion of implementation and comprehensive testing. Unit tests are being implemented concurrently with code development.
+
+The estimated goal is to finish the implementation and testing phase at least 2.5 days prior to the deployment stage, allowing sufficient time for compliance checks and the final release push.
+
+### Key Deliverables Status
+
+#### RELEASE
+Status: The team is not yet ready to create a tag or pre-release, as implementation and testing are still in progress.
+Next Steps: Following the completion of implementation, it is estimated to take a few hours to build the mobile APK and push the final release.
+#### SUBMISSION
+readme.md: The project root is missing a complete readme.md file. Both the frontend and mobile teams are required to contribute their respective sections, including necessary information regarding relevant .env files.
+Estimated Completion: Approximately 2 days to finalize the complete readme.md.
+#### DELIVERABLES
+**1.** Web Deliverables
+
+   - Docker Compose: A draft Docker Compose file is awaiting review and finalization by the frontend and backend teams.
+   - Environment Files: The frontend is currently missing a .env.example file.
+   - Estimated Completion: Finalizing the Docker Compose file, creating the .env.example file, and completing the readme.mdsection are estimated to take approximately 2-3 days.
+
+**2.** Mobile Deliverables
+
+   - Current Build Environment: APK files are currently generated using an external build provider (Expo). The codebase connects to a remote machine for all backend requests.
+   - Environment Files: The mobile group is missing a .env.example file.
+   - Estimated Completion: Providing and integrating the .env.examplefile is a short task, planned for completion within the implementation stage (a few hours).
+
+   - Dockerfile: A working Dockerfile is not yet available.
+   - Next Steps: Switching to a new building environment and providing a dedicated, fully working Dockerfile.
+   - Estimated Completion: Roughly 2 days.
