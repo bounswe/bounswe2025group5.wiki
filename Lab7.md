@@ -40,7 +40,7 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Wrote status of software section of Milestone 2 Demo Preparation report | [report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation); commits [cd16c47](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation/cd16c473a302bf8cbe24bd80d15099877e2a5c79), [429f25f](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation/429f25f07ca1d3d6a7038b7cde658369b13d6771), [880b161](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation/880b16197b092ca32f7eb6672c1becbb2f3c9b9d)|
-| 2 | Solved the conflict and merged PRs | commit [a512fd7](https://github.com/bounswe/bounswe2025group5/commit/a512fd738ea5b01e7121ef99ce84abe38f1167b9), [#631](https://github.com/bounswe/bounswe2025group5/pull/631), [#632](https://github.com/bounswe/bounswe2025group5/pull/632)|
+| 2 | Solved the conflict and merged PRs | [a512fd7](https://github.com/bounswe/bounswe2025group5/commit/a512fd738ea5b01e7121ef99ce84abe38f1167b9), [#631](https://github.com/bounswe/bounswe2025group5/pull/631), [#632](https://github.com/bounswe/bounswe2025group5/pull/632)|
 
 
 
