@@ -62,6 +62,8 @@ We are planning to deliver the whole demo in a single, comprehensive scenario. T
 
 The first 10 minutes of the presentation is planned to be spent on scenario presentation, which will deliver the all content and features. The remaining 5 minutes is saved for questions from the customers. 
 
+Here we have our detailed and step by step demo for the MVP: [MVP Scenario](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario)
+
 ## Status of software requirements compliance
 
 The project is currently in the implementation stage. Group members are actively working within their respective branches. Code is being merged into the develop branch after dedicated testing, with the final merge into the main branch scheduled upon completion of implementation and comprehensive testing. Unit tests are being implemented concurrently with code development.
