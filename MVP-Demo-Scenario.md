@@ -1,32 +1,8 @@
 First Scenario
 
-- --A registered child is browsing the forum. 
-- **Meanwhile, his granddad (unregistered) is throwing a plastic bottle in the trash.
+-- The kid is on profile page, the granddad enters, peeks a little to the pc, sees follower count, tells "wow too many followers, how did you do that." the kid answers " i would have one more follower if you followwed me back this morning, why didnt you?" gdad says " oh i havent checked my notifications yet, let me see, oh i  have a lot of new notifications, ayşe commented on my post, this and that liked my post, this guy followed me too ah i see you followed me. let me return the favor." the kid now has a new follower the follower count increases, it checks the followers again yes i can see you now, to answer your questiıns i am very active and always post about new things. you can see for syourself." gdad goes to the his feed, since he now followed the kid, he sees his posts more often in the feed, clicls on the profile and goes to the kids profile page checks the posts, at the end sees the post where he first entered (bartu yusuf demoda çekinillip koyujlan foto). and points it out. 
 
-- --He asks why his granddad doesn't recycle
 
-- **He says it is hard to keep track of it, therefore he doesn't see the point.
+çocuk profil page de dede desin ki oo çok takipçin varmı çocuk diyor dede benim isteğimi niye kabul etmedin hala atmıştım sabah, od da çocuğum bern dah abildirimlere bakmamıştım, görelim bakalım, sonra bildirimlerine bir sürü bildirim var bunlar neymiş a bu bebnim şuyumu beğenmiş zart utt çocuğa sonra geri istek atıyo, çocuk bildirimi görsün profiline girsin ş follower liste bakıp dedeyi görsün,  soı
 
-- --Child shows the feed and explains, granddad likes it.
-
-- --Child downloads the app on the granddad's phone.
-
-- **Granddad registers, browses through the feed page.
-
-- --At that moment, the child plans to make a post with a photo on the forum about it.
-
-- **Before the granddad joins the forum, he tells his grandson that the interface is in English (If language switcher works)
-
-- --So the child uses the language switcher to change it to Turkish. (If language switcher works)
-
-- **Then, the granddad sees the post, likes it, comments on it, and optionally saves it. (If it works)
-
-- **Granddad goes to his profile page, uploads a profile picture, and writes in his bio that he joined because of his grandson’s encouragement.
-
-- --Then, the child searches the forum to see if there’s any challenge related to collecting bottles in the park.
-- --When the child finds a related post, he gets inspired and creates a new challenge — “Plastic Bottle Collecting in the Park.”
-
-- **The granddad joins the challenge.
-- --Child logs the plastic bottle granddad threw earlier.
-
-- **Since the granddad really enjoys the experience, he creates his own waste-reduction goal later that day and logs the waste he reduces at home.
+granddad child, çocuk sorsun grandad naptın nasıl gidiyore app kullanışlı mı ne düşünüyosun, grandad geçen ay katıldığım challenge baya iyidii lider board,  sahile gidip çöp topladık bak burada benim challenge historym sen ne durumdasın neler yaotın desin o da profile girip cahrtlaro gösterip bak bak bunları yapmışım desin sonra da impact gösterin vay be baştaki düşüncem yanlışmış 
