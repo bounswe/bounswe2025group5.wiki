@@ -70,7 +70,8 @@
   - [Use Case Diagrams](UseCaseDiagram-of-CMPE451)
   - [Class UML Diagram](ClassUMLDiagram-of-CMPE451)
   - [Sequence Diagrams](SequenceDiagrams-of-CMPE451)
-  - [Demo Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario)
+  - [Demo Scenario - MS1](https://github.com/bounswe/bounswe2025group5/wiki/Demo%E2%80%90scenario)
+  - [Demo Sceanrio - MVP](MVP-Demo-Scenario)
 
 ##
 ## 🚀 Weekly Reports
