@@ -4,6 +4,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Wrote status of software section of milestone 2 demo report | [report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation) |
 
 
 ## Abdülkerim Kasar
