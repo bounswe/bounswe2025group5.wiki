@@ -8,7 +8,7 @@ The application should be populated with a reasonable amount of high-quality dat
 
 #### Quality
 
-For **demonstration purposes**, the data should be **high quality** and should showcase realistic, meaningful interactions that align with the app’s sustainability mission. This includes:
+For demonstration purposes, the data should be **high quality** and should show realistic, meaningful interactions that align with the app’s sustainability mission. This includes:
 
 - Users actively interacting about **waste reduction**, recycling tips, and eco-friendly habits through the **forum**.  
 - **Challenges** with good titles and descriptions, along with populated and competitive **leaderboards**.  
@@ -27,23 +27,25 @@ For **testing**, the dataset should include enough volume to push system limits:
 
 - **50–100 posts**, each containing interactions (likes/comments/saves), with some posts highly active and others less active.  
 - **~3 personal waste goals** per test user where applicable.  
-- **~10 challenges**, each with description, duration, and a populated leaderboard.  
-- **100–200 users**, each following **at least 1–10 people**, ensuring the follow network is realistic and not empty.
+- **~10 challenges**, each with a description, duration, and a leaderboard with many competitors within.  
+- **100–200 users**, each following **at least 1–10 people**, ensuring the follow network graph is realistic and not empty.
 
 These quantities ensure the system can be demonstrated meaningfully while also being stressed enough to uncover bugs and performance issues.
 
 ### Data Population
 
+To facilitate data generation, we frequently sought insights from communities like Reddit that align with our objectives. Since we had previously analyzed similar communities in our research [linked here](https://github.com/bounswe/bounswe2025group5/wiki/An-Analysis-of-Zero%E2%80%90Waste-Communities-Across-The-Web), we encountered no difficulties in generating synthetic part of our data. We implemented the following steps to incorporate both synthetic and organic data:
+
 #### Postman
 
-In the first stage, a curated set of **meaningful and high-quality seed data** will be generated (with the help of AI tools where appropriate).  
-This chunk of well-structured data will be inserted into the database using **Postman** and the associated backend endpoints.  
+In the first stage, a curated set of meaningful and high-quality seed data will be generated (with the help of AI tools where appropriate).  
+This chunk of well structured data will be inserted into the database using Postman and the associated backend endpoints.  
 The goal is to ensure that the app opens with a realistic, populated environment from the very first load.
 
 #### Friends & Organic New User Interaction
 
 Parallel to the Postman population, we will recommend the app to friends and close network groups to gather **organic usage** for at least one week.  
-This will naturally increase both the **amount** and **quality** of data, especially in areas such as:
+This will naturally increase both the amount and quality of data, especially in areas such as:
 
 - post interactions (likes/comments/saves)  
 - following/unfollowing  
