@@ -4,9 +4,9 @@
 
 -- The Grandfather realizes he hasn't checked his phone recently. He says, "Oh, I haven't checked my notifications yet. Let me see." He checks his device and notices he has many new alerts. "Ayşe commented on my post... this person and that person liked my post... this guy followed me too. Ah, I see you followed me! Let me return the favor."
 
--- The Grandfather follows the Grandson back. On the computer screen, the Grandson's follower count immediately increases. The Grandson checks their follower list and confirms, "Yes, I can see you now." Answering the Grandfather's earlier question, the Grandson explains, "To answer your question, I am very active and always post about new things. You can see for yourself."
+-- The Grandfather follows the Grandson back. On the computer screen, the Grandson's follower count immediately increases. And the notification is explicitly shown. The Grandson checks their follower list and confirms, "Yes, I can see you now." Answering the Grandfather's earlier question, the Grandson explains, "To answer your question, I am very active and always post about new things. You can see for yourself."
 
--- The Grandfather refreshes his own feed. Since he is now following the Grandson, he sees the Grandson's posts appearing more frequently. He clicks on the Grandson's name to visit their profile page and scrolls through the posts. Finally, he reaches the bottom and points out a specific image: the photo taken and posted during his first day using the app.
+-- The Grandfather refreshes his own feed. Since he is now following the Grandson, he sees the Grandson's posts appearing more frequently. He clicks on the Grandson's name to visit their profile page and scrolls through the posts. Finally, he reaches the bottom and points out a specific image: the photo taken and posted during his first day using the app. Grandfather likes the post and a notification is generated.
 
 -- The Grandson asks the Grandfather if he has been using the app during the last month.
 
