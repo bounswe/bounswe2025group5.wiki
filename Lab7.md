@@ -31,8 +31,10 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-
-
+| 1 | helping to creation of demo scenario | [#document](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation)|
+| 2 | creating new machine and deploy the application | [#643](https://github.com/bounswe/bounswe2025group5/issues/643)| 
+| 3 | reviewed and merged PR | [PR](https://github.com/bounswe/bounswe2025group5/pull/622)
+| 4 | create a space object for profile and post and new machine| [#644](https://github.com/bounswe/bounswe2025group5/issues/644)
 
 
 ## Emre Kılıç
