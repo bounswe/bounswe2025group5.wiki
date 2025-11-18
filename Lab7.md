@@ -12,6 +12,7 @@
 |---|--------------|-------------------|
 | 1 | Data generation part in Lab 7 Milestone Presentation Report | commit [c01ff94](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation/c01ff94a296f3656c2367b1d0b01858bf94d47d9) |
 | 2 | Helped the backend team claim a free account on DigitalOcean by providing my sensitive credit card information | | 
+| 3 | Merged a PR | [PR](https://github.com/bounswe/bounswe2025group5/pull/601)
 
 
 
