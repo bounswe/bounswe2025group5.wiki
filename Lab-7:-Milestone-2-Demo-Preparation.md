@@ -71,11 +71,11 @@ The estimated goal is to finish the implementation and testing phase at least 2.
 ### Key Deliverables Status
 
 #### RELEASE
-Status: The team is not yet ready to create a tag or pre-release, as implementation and testing are still in progress.
-Next Steps: Following the completion of implementation, it is estimated to take a few hours to build the mobile APK and push the final release.
+ - Status: The team is not yet ready to create a tag or pre-release, as implementation and testing are still in progress.
+ - Next Steps: Following the completion of implementation, it is estimated to take a few hours to build the mobile APK and push the final release.
 #### SUBMISSION
-readme.md: The project root is missing a complete readme.md file. Both the frontend and mobile teams are required to contribute their respective sections, including necessary information regarding relevant .env files.
-Estimated Completion: Approximately 2 days to finalize the complete readme.md.
+ - `README.md`: The project root is missing a complete README.md file. Both the frontend and mobile teams are required to contribute their respective sections, including necessary information regarding relevant .env files.
+ - Estimated Completion: Approximately 2 days to finalize the complete README.md.
 #### DELIVERABLES
 **1.** Web Deliverables
 
