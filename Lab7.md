@@ -25,6 +25,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Created the demo scenario and the demo flow. | [#646](https://github.com/bounswe/bounswe2025group5/issues/646) [MVP Scenario](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario) |
+| 2 | Documented the "Demo Plan and Demo Cases" section for the Lab 7 report.| [Lab 7 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation) |
 
 
 ## Cengiz Bilal Sarı
@@ -61,6 +63,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | Created the demo scenario and the demo flow. | [#646](https://github.com/bounswe/bounswe2025group5/issues/646) [MVP Scenario](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario) |
+| 2 | Documented the "Demo Plan and Demo Cases" section for the Lab 7 report.| [Lab 7 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation) |
 
 
 ## Yüksel Eren Şen
