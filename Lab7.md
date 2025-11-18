@@ -47,6 +47,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
+| 1 | writing test/demo data strategy in M2 demo preparation | commit [578de22](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation/578de2209f38cdc57b70c28ba9468fba22cba569)|
 
 ## Yusuf Onur Öksüz
 
