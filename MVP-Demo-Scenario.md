@@ -10,7 +10,7 @@
 
 -- The Child asks the Grandfather if he has been using the app during the last month.
 
-The Grandfather responds confidently, "Of course I've been using it. I have completed a couple of challenges; take a look at them." He navigates to the Challenge Page and clicks on "Challenge History." The screen displays two or three completed challenges. He opens one specifically—"Collecting garbage from a shore."
+-- The Grandfather responds confidently, "Of course I've been using it. I have completed a couple of challenges; take a look at them." He navigates to the Challenge Page and clicks on "Challenge History." The screen displays two or three completed challenges. He opens one specifically—"Collecting garbage from a shore."
 
 -- He then pulls up the leaderboard for this specific challenge to show off his performance: he is ranked 6th.
 
