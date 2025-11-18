@@ -52,6 +52,7 @@
 - [Lab 5 MVP Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning)
 - [Lab 6 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab6)
 - [Lab 7 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab7)
+- [Lab 7 MVP Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 
 
 ## 📏 Plan
