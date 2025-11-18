@@ -22,7 +22,7 @@
 |---|--------------|-------------------|
 | 1 | Reviewed and merged a PR | [PR](https://github.com/bounswe/bounswe2025group5/pull/645) |
 | 2 | Closed an issue | [Issue](https://github.com/bounswe/bounswe2025group5/issues/644) | 
-| 3 | Reviewed and gave feedback to the MVP scenerio | [Scenerio](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario) |
+| 3 | Reviewed and gave feedback to the MVP scenerio | [Scenerio](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario), [Issue](https://github.com/bounswe/bounswe2025group5/issues/646) |
 | 4 | Helped @CengizBilalSari migrate the server to a new machine on DigitalOcean | [Issue](https://github.com/bounswe/bounswe2025group5/issues/643) |
 
 ## Arda Yalçındağ
