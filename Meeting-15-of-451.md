@@ -43,12 +43,3 @@
    A new DigitalOcean machine was created, and the backend application was deployed.  
    Server migration tasks were completed, including creation of necessary space objects and verification of system stability.
 
-4. **PR Reviews & Issue Management:**  
-   Multiple PRs were reviewed, merged, and cleaned up. Various issues related to the demo preparation and deployment were closed.  
-   Contributions included conflict resolution, review feedback, and code quality improvements.
-
-5. **Team Coordination:**  
-   Lab report sections were distributed to ensure parallel work.  
-   Backend, frontend, and scenario teams collaborated to finalize all necessary items before demo day.
-
-
