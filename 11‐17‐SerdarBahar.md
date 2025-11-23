@@ -1,8 +1,6 @@
-- issues
-  - 
-
 - authored PR
   - unit tests covering post comment, waste goal, and create post interactions in mobile [PR#677](https://github.com/bounswe/bounswe2025group5/pull/677) (merged by Kerim Kasar)
+    - closing issues [#597](https://github.com/bounswe/bounswe2025group5/issues/597), [#600](https://github.com/bounswe/bounswe2025group5/issues/600), [#602](https://github.com/bounswe/bounswe2025group5/issues/602)
 
 - reviewed/merged PRs
   - mobile/ report modal functionality [PR#623](https://github.com/bounswe/bounswe2025group5/pull/623) (authored by Kerim Kasar)
