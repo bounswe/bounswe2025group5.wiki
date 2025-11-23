@@ -2,7 +2,7 @@
 
 | Work Done | Related Reference |
 |--------------|-------------------|
-| Attended Lab 7 and rote status of software section of Milestone 2 Demo Preparation report | [Milestone 2 Demo Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation) [Lab 7](https://github.com/bounswe/bounswe2025group5/wiki/Lab7) |
+| Attended Lab 7 and wrote status of software section of Milestone 2 Demo Preparation report | [Milestone 2 Demo Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation) [Lab 7](https://github.com/bounswe/bounswe2025group5/wiki/Lab7) |
 | Documented Lab 7 Meeting Notes | [#691](https://github.com/bounswe/bounswe2025group5/issues/691) |
 | Implemented the waste log visualization screen | [#557](https://github.com/bounswe/bounswe2025group5/issues/557) [#661](https://github.com/bounswe/bounswe2025group5/pull/661) |
 | Created unit test for the index, challenge and profile pages | [#591](https://github.com/bounswe/bounswe2025group5/issues/591) [#595](https://github.com/bounswe/bounswe2025group5/issues/595) [#598](https://github.com/bounswe/bounswe2025group5/issues/598) [#690](https://github.com/bounswe/bounswe2025group5/pull/690) |
