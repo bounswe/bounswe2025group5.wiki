@@ -118,6 +118,7 @@
   - [10‐27‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐AliBartuKonca)
   - [11‐03‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/11‐03‐AliBartuKonca)
   - [11‐10‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐AliBartuKonca)
+  - [11‐17‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐AliBartuKonca)
 
 </details>
 <details>
