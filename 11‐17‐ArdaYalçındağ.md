@@ -14,4 +14,4 @@
 | Reviewed and tested Abdurrahman Arslan's notifications - profile dialog integration implementation, merged and closed the PR. | [PR (#687)](https://github.com/bounswe/bounswe2025group5/pull/687) |
 | Reviewed the PR about getPost endpoint and merged it to the main branch. | [PR (#660)](https://github.com/bounswe/bounswe2025group5/pull/660) |
 | Reviewed the feed page related unit tests and closed their issue. | [issue (#615)](https://github.com/bounswe/bounswe2025group5/issues/615), [issue (#669)](https://github.com/bounswe/bounswe2025group5/issues/669), [issue (#670)](https://github.com/bounswe/bounswe2025group5/issues/670), [issue (#671)](https://github.com/bounswe/bounswe2025group5/issues/671) |
-| Had a meeting with Yusuf Onur Öküz and I explained the implementation of follow feature on the web application, so that he can implement the feature in the mobile | - |-
+| Had a meeting with Yusuf Onur Öküz and I explained the implementation of follow feature on the web application, so that he can implement the feature in the mobile. | - |-
