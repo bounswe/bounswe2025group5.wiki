@@ -1,0 +1,6 @@
+## Report of Week 10: 24 November - 30 November
+
+
+|   | Contribution | Related Reference |
+|---|--------------|-------------------|
+| 1 | Send TAs en e-mail about Milestone-1 Feedback as a Group communicator | [#694](https://github.com/bounswe/bounswe2025group5/issues/694)
