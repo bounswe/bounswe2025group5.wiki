@@ -14,7 +14,7 @@
 | 9 | Add full image viewing option with clickable post images that triggers full image in dialog. | [pr](https://github.com/bounswe/bounswe2025group5/pull/675)|
 | 10 | Enhance the notification system to use profile dialog to show relevant profile for follow notifications. | [pr](https://github.com/bounswe/bounswe2025group5/pull/687)|
 | 11 | Reviewed and tested waste chart pr, made changes and fixed for ui look and merged | [pr](https://github.com/bounswe/bounswe2025group5/pull/679)|
-| 12 | Reviewed and tested follow and profile dialog pr, asked for change, merged | [pr](https://github.com/bounswe/bounswe2025group5/pull/678)|
+| 12 | Reviewed and tested follow and profile dialog pr, asked for change, merged | [issue](https://github.com/bounswe/bounswe2025group5/issues/636),[pr](https://github.com/bounswe/bounswe2025group5/pull/678)|
 
 
 
