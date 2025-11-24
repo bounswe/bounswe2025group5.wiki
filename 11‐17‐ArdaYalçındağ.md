@@ -1,6 +1,17 @@
-# Weekly Report of Arda Yalçındağ covering the week of September 17-23
+# Weekly Report of Arda Yalçındağ covering the week of November 17-23
 
 | Work Done | Related Reference |
 |-----------|-------------------|
 | Attended to our weekly lab session. | [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-15-of-451) |
-| Created a demo scenario with Yusuf Onur Öksüz and completed the "Demo Plan and Demo Cases" section of the Lab 7 report. | [#646](https://github.com/bounswe/bounswe2025group5/issues/646), [MVP Scenario](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario), [Lab 7 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation#demo-case-and-plan) |
+| Created a demo scenario with Yusuf Onur Öksüz and completed the "Demo Plan and Demo Cases" section of the Lab 7 report. | [issue (#646)](https://github.com/bounswe/bounswe2025group5/issues/646), [MVP Scenario](https://github.com/bounswe/bounswe2025group5/wiki/MVP-Demo-Scenario), [Lab 7 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation#demo-case-and-plan) |
+| Attended to our weekly meeting and contributed to discussion on Milestone 2. | [Meeting Notes]() |
+| Implemented follow feature and profile modal. | [issue (#636)](https://github.com/bounswe/bounswe2025group5/issues/636), [PR (#678)](https://github.com/bounswe/bounswe2025group5/pull/678) |
+| Had a short meeting with Yüksel Eren Şen and resolved the first part of the register page bug happening when used email/username is entered while registering. Later, reviewed the PR and closed the issue. | [issue (#634)](https://github.com/bounswe/bounswe2025group5/issues/634), [PR (#656)](https://github.com/bounswe/bounswe2025group5/pull/656) |
+| Created unit tests for challenge related components and challenge page, run the test cases, and fixed minor bugs in the components. | [issue (#592)](https://github.com/bounswe/bounswe2025group5/issues/592), [issue (#609)](https://github.com/bounswe/bounswe2025group5/issues/609), [issue (#611)](https://github.com/bounswe/bounswe2025group5/issues/611), [PR (#683)](https://github.com/bounswe/bounswe2025group5/pull/683) |
+| Created unit tests for language toggle button and run the test cases. | [issue (#612)](https://github.com/bounswe/bounswe2025group5/issues/612), [PR (#692)](https://github.com/bounswe/bounswe2025group5/pull/692) |
+| Reviewed and tested Abdurrahman Arslan's notification implementation, gave feedback on PR, and closed the issue. | [issue (#647)](https://github.com/bounswe/bounswe2025group5/issues/647), [PR (#668)](https://github.com/bounswe/bounswe2025group5/pull/668) |
+| Reviewed and tested Abdurrahman Arslan's full post image view implementation, closed the PR and issue. | [issue (#676)](https://github.com/bounswe/bounswe2025group5/issues/676), [PR (#675)](https://github.com/bounswe/bounswe2025group5/pull/675) |
+| Reviewed and tested Abdurrahman Arslan's notifications - profile dialog integration implementation, merged and closed the PR. | [PR (#687)](https://github.com/bounswe/bounswe2025group5/pull/687) |
+| Reviewed the PR about getPost endpoint and merged it to the main branch. | [PR (#660)](https://github.com/bounswe/bounswe2025group5/pull/660) |
+| Reviewed the feed page related unit tests and closed their issue. | [issue (#615)](https://github.com/bounswe/bounswe2025group5/issues/615), [issue (#669)](https://github.com/bounswe/bounswe2025group5/issues/669), [issue (#670)](https://github.com/bounswe/bounswe2025group5/issues/670), [issue (#671)](https://github.com/bounswe/bounswe2025group5/issues/671) |
+| Had a meeting with Yusuf Onur Öküz and I explained the implementation of follow feature on the web application, so that he can implement the feature in the mobile | - |-
