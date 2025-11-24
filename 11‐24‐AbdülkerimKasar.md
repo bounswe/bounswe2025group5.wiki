@@ -5,3 +5,4 @@
 |---|--------------|-------------------|
 | 1 | Send TAs en e-mail about Milestone-1 Feedback as a Group communicator | [#694](https://github.com/bounswe/bounswe2025group5/issues/694)
 | 2 | Reviewed a PR | [#691](https://github.com/bounswe/bounswe2025group5/pull/697)
+| 3 | Merged a PR on unit tests on profile | [PR706](https://github.com/bounswe/bounswe2025group5/graphs/contributors)
