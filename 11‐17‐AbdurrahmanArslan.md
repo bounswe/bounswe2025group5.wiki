@@ -11,5 +11,10 @@
 | 6 | Added tests for feedpage | [issue](https://github.com/bounswe/bounswe2025group5/issues/671), [pr](https://github.com/bounswe/bounswe2025group5/pull/672)|
 | 7 | Tested bug fix pr and completed it with error display implementation | [issue](https://github.com/bounswe/bounswe2025group5/issues/640), [pr](https://github.com/bounswe/bounswe2025group5/pull/656)|
 | 8 | Fixed navbar items fit under windows resize | [pr](https://github.com/bounswe/bounswe2025group5/pull/668)|
+| 9 | Add full image viewing option with clickable post images that triggers full image in dialog. | [pr](https://github.com/bounswe/bounswe2025group5/pull/675)|
+| 10 | Enhance the notification system to use profile dialog to show relevant profile for follow notifications. | [pr](https://github.com/bounswe/bounswe2025group5/pull/687)|
+| 11 | Reviewed and tested waste chart pr, made changes and fixed for ui look and merged | [pr](https://github.com/bounswe/bounswe2025group5/pull/679)|
+| 12 | Reviewed and tested follow and profile dialog pr, asked for change, merged | [pr](https://github.com/bounswe/bounswe2025group5/pull/678)|
+
 
 
