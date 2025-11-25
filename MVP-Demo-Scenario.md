@@ -38,7 +38,7 @@
 
 **Bartu:** *(Checking notifications)* "Look, I have the notification of your your post when you posted it since I already follow you."
 
-*Action: Bartu navigates to the post, likes it, and starts typing a comment: "These people has to be educted".*
+*Action: Bartu navigates to the post zooms in to the picture to see it, likes it, and starts typing a comment: "These people has to be educted".*
 
 **Bartu:** *(Noticing the typo)* "Whoops, let me fix that."
 
@@ -67,7 +67,7 @@
 
 *The Grandfather shares his success in the app's challenges feature.*
 
-**Grandfather:** "Of course, I've been using it! I have completed a few challenges. See my attended challenges; I am proud of myself with the Central Park Challenge!"
+**Grandfather:** "Of course, I've been using it! I have completed a few challenges. See my attended challenges; I am proud of myself with the Central Train Station Challenge!"
 
 *Action: Grandfather shows his Challenge Page and filters to 'Attended Challenges'. Bartu opens the Challenge Page on his screen, finds the Central Park Challenge, and checks the Leaderboard.*
 
