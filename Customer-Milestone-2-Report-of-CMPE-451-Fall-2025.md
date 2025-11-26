@@ -14,16 +14,16 @@
 - [Bartu Konca](https://github.com/bounswe/bounswe2025group5/wiki/Ali-Bartu-Konca)
 
 # Table of Contents
-* [1. A Summary of the Customer Feedback and Reflections](https://github.com/bounswe/bounswe2025group5/wiki/_new#1-a-summary-of-the-customer-feedback-and-reflections)
-* [2. List and Status of All the Project Deliverables](https://github.com/bounswe/bounswe2025group5/wiki/_new#2-list-and-status-of-all-the-project-deliverables)
-* [3. Evaluation of the Status of Deliverables and its Impact on the Project Plan](https://github.com/bounswe/bounswe2025group5/wiki/_new#3-evaluation-of-the-status-of-deliverables-and-its-impact-on-the-project-plan)
-* [4. Evaluation of Tools and Processes Used to Manage the Team Project](https://github.com/bounswe/bounswe2025group5/wiki/_new#4-evaluation-of-tools-and-processes-used-to-manage-the-team-project)
-* [5. The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/_new#5-the-requirements-addressed-in-this-milestone)
-* [6. Planning and Team Process](https://github.com/bounswe/bounswe2025group5/wiki/_new#6-planning-and-team-process)
-* [7. Utilized Standards](https://github.com/bounswe/bounswe2025group5/wiki/_new#7-utilized-standards)
-* [8. UX Design](https://github.com/bounswe/bounswe2025group5/wiki/_new#8-ux-design)
-* [9. Testing](https://github.com/bounswe/bounswe2025group5/wiki/_new#9-testing)
-* [10. Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/_new#9-testing)
+* [1. A Summary of the Customer Feedback and Reflections](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections)
+* [2. List and Status of All the Project Deliverables](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#2-list-and-status-of-all-the-project-deliverables)
+* [3. Evaluation of the Status of Deliverables and its Impact on the Project Plan](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#3-evaluation-of-the-status-of-deliverables-and-its-impact-on-the-project-plan)
+* [4. Evaluation of Tools and Processes Used to Manage the Team Project](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#4-evaluation-of-tools-and-processes-used-to-manage-the-team-project)
+* [5. The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
+* [6. Planning and Team Process](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#6-planning-and-team-process)
+* [7. Utilized Standards](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#7-utilized-standards)
+* [8. UX Design](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#8-ux-design)
+* [9. Testing](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
+* [10. Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
 
 # 1. A Summary of the Customer Feedback and Reflections
 
