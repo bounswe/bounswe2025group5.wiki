@@ -6,11 +6,11 @@
 ](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
 
 ## ✍️ Meeting Notes
-  - [Meeting 1 (Lab-1) - (23.09.2025)          ](Meeting-1-of-451)
-  - [Meeting 2 (Zoom) - (25.09.2025)         ](Meeting-2-of-451)
+  - [Meeting 1 (Lab-1) - (23.09.2025)              ](Meeting-1-of-451)
+  - [Meeting 2 (Zoom) - (25.09.2025)               ](Meeting-2-of-451)
   - [Meeting 3 (Lab-2) - (30.09.2025)              ](Meeting-3-of-451)
-  - [Meeting 4 (Zoom) - (02.10.2025)              ](Meeting-4-of-451)
-  - [Customer Meeting 1 - (06.10.2025)              ](Customer-Meeting-1-of-451)
+  - [Meeting 4 (Zoom) - (02.10.2025)               ](Meeting-4-of-451)
+  - [Customer Meeting 1 - (06.10.2025)             ](Customer-Meeting-1-of-451)
   - [Meeting 5 (Lab-3) - (07.10.2025)              ](Meeting-5-of-451)
   - [Meeting 6 (Zoom) - (09.10.2025)               ](Meeting-6-of-451)
   - [Meeting 7 (Lab-4) - (14.10.2025)              ](Meeting-7-of-451)
@@ -18,11 +18,12 @@
   - [Meeting 9 (Zoom) - (22.10.2025)               ](Meeting-9-of-451)
   - [Meeting 10 (Zoom) - (30.10.2025)              ](Meeting-10-of-451)
   - [Meeting 11 (Lab-5) - (05.11.2025)             ](Meeting-11-of-451)
-  - [Meeting 12 (Zoom) - (6.11.2025)              ](Meeting-12-of-451)
+  - [Meeting 12 (Zoom) - (6.11.2025)               ](Meeting-12-of-451)
   - [Meeting 13 (Lab-6) - (11.11.2025)             ](Meeting-13-of-451)
   - [Meeting 14 (Zoom) - (13.11.2025)              ](Meeting-14-of-451)
   - [Meeting 15 (Lab-7) - (18.11.2025)             ](Meeting-15-of-451)
   - [Meeting 16 (Zoom) - (20.11.2025)              ](Meeting-16-of-451)
+  - [Meeting 17 (Zoom) - (26.11.2025)              ](Meeting-17-of-451)
 
 
 ## 📋 Team Meeting Notes
