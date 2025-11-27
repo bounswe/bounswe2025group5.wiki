@@ -81,7 +81,111 @@ For this milestone, we were able to deliver a working product by completing the 
 # 4. Evaluation of Tools and Processes Used to Manage the Team Project
 
 # 5. The Requirements Addressed in This Milestone
+### Requirements Status
 
+We classify the status of the requirements as follows:
+- ✅ Milestone 1 : Requirements that we finished at milestone 1.
+- ☑️ Milestone 2: Requirements that we finished at milestone 2.
+- 🔜  Milestone 3: Requirements that will be implemented in the milestone 3.
+
+| Requirement Number | Description | Status |
+| :--- | :--- | :--- |
+| **1.1** | **User Requirements** | |
+| **1.1.1** | **Account Requirements** | |
+| 1.1.1.1 | Users shall be able to register for the system using an email, a username and a password. | ✅ Milestone 1 |
+| 1.1.1.2 | Registered users shall be able to log in to the system with valid credentials. |✅ Milestone 1 |
+| 1.1.1.3 | Registered users shall be able to reset their passwords. | 🔜 Milestone 3 |
+| 1.1.1.4 | Registered users shall be able to permanently delete their accounts... | ✅ Milestone 1|
+| 1.1.1.5 | Registered users shall be able to log out from the system. | ✅ Milestone 1|
+| 1.1.1.6 | Registered users shall be able to display their waste reduction statistics. | ☑️ Milestone 2 |
+| 1.1.1.7 | Registered users shall be able to edit their profile, including username and goals. | ✅ Milestone 1 |
+| 1.1.1.8 | Registered users shall be able to set and update their waste reduction goals... | ✅ Milestone 1 |
+| 1.1.1.9 | Registered users shall be able to upload a profile picture up to 2MB in size. | ✅ Milestone 1|
+| 1.1.1.10 | Unregistered users shall have limited, read-only access to the application... | ✅ Milestone 1 |
+| **1.1.2** | **Waste Tracking Requirements** | |
+| 1.1.2.1 | Registered users shall be able to log their daily waste generation in grams or kilograms. | ✅ Milestone 1 |
+| 1.1.2.2 | Registered users shall be able to categorize waste into at least five predefined types... | ✅ Milestone 1 |
+| 1.1.2.3 | Categorized waste shall be tracked using different units based on the type... | ✅ Milestone 1|
+| 1.1.2.4 | Registered users shall be able to view historical waste data for at least the past 12 months. | ☑️ Milestone 2 |
+| 1.1.2.5 | Registered users shall be able to visualize historical waste data through charts and bar graphs. | ☑️ Milestone 2 |
+| **1.1.3** | **Gamification and Challenge Requirements** | |
+| 1.1.3.1 | Registered users shall be able to join community sustainability challenges... | ✅ Milestone 1 |
+| 1.1.3.2 | Registered users shall be able to earn points for logging recycling. |  🔜  Milestone 3 |
+| **1.1.4** | **Post Requirements** | |
+| 1.1.4.1 | Registered users shall be able to create and share posts containing tips... | ✅ Milestone 1 |
+| 1.1.4.2 | Registered users shall be able to delete their own posts. | ✅ Milestone 1 / ☑️ Milestone 2 (web)  |
+| 1.1.4.3 | Moderator shall be able to see reports that are sent by users about a post. |  🔜  Milestone 3 |
+| 1.1.4.4 | Moderator shall be able to delete a post if it includes inappropriate words... |  🔜  Milestone 3 |
+| 1.1.4.5 | Registered users shall be able to save posts. | ✅ Milestone 1 |
+| 1.1.4.6 | Registered users shall be able to like posts. | ✅ Milestone 1 |
+| 1.1.4.7 | Registered users shall be able to comment on posts. |✅ Milestone 1 |
+| 1.1.4.8 | Registered users shall be able to share posts. | ✅ Milestone 1|
+| **1.1.5** | **Incentive ,Reward and Feedback Requirements** | |
+| 1.1.5.1 | Registered users shall be able to view available badge that they receive... |  🔜  Milestone 3 |
+| 1.1.5.2 | Registered users shall be able to take badges from the forum activities automatically. |  🔜  Milestone 3|
+| 1.1.5.3 | Users shall submit feedback, suggest improvements... |  🔜  Milestone 3|
+| **1.2** | **System Requirements** | |
+| **1.2.1** | **Performance and Storage** | |
+| 1.2.1.1 | The system shall store user data, including waste logs... for a minimum of 3 years. |✅ Milestone 1 |
+| 1.2.1.2 | The system shall process and update waste reduction analytics within 5 seconds... | ✅ Milestone 1 |
+| **1.2.2** | **Waste Tracking Requirements** | |
+| 1.2.2.1 | The system shall generate weekly and monthly visual reports summarizing waste data. | ☑️ Milestone 2 |
+| 1.2.2.2 | The system shall calculate and display the percentage reduction in waste over time. | ☑️ Milestone 2 |
+| 1.2.2.3 | The system shall generate graphs and charts for visualizing waste data. | ☑️ Milestone 2 |
+| **1.2.3** | **Gamification and Incentive Requirements** | |
+| 1.2.3.1 | The system shall maintain leaderboards displaying the top 10 users in each challenge... | ✅ Milestone 1 |
+| 1.2.3.2 | The system shall assign achievement badges when users reach predefined milestones... | 🔜  Milestone 3 |
+| 1.2.3.3 | The system shall provide a badge catalog where each badge is described. |  🔜  Milestone 3|
+| 1.2.3.4 | The system shall assign achievement badges when users are in the first three places... | 🔜  Milestone 3 |
+| **1.2.4** | **Notification System Requirements** | |
+| 1.2.4.1 | The system shall send notification to people for their progress about the goals... | ☑️ Milestone 2 |
+| 1.2.4.2 | The system shall send notification to people for the update of the leaderboard situation. |  🔜  Milestone 3|
+| 1.2.4.3 | The system shall send notifications for likes and comments to their posts. | ☑️ Milestone 2 |
+| 1.2.4.4 | The system shall send notifications when users they follow share a post. | ☑️ Milestone 2|
+| **1.2.5** | **Post Requirements** | |
+| 1.2.5.1 | The system shall support text, image, and link attachments in shared posts. | ✅ Milestone 1 |
+| 1.2.5.2 | The system shall include tagging and categorization features... |  🔜  Milestone 3|
+| 1.2.5.3 | System shall provide semantic search over forum page. |☑️ Milestone 2 |
+| 1.2.5.4 | The system shall display a reminder message encouraging kindness... | ☑️ Milestone 2 |
+| **1.2.6** | **Standardization Requirements** | |
+| 1.2.6.1 | The system shall model user interactions... using standardized vocabularies... | ☑️ Milestone 2|
+| 1.2.6.2 | The system shall represent user actions following the W3C Activity Streams 2.0... | ☑️ Milestone 2 |
+| **1.2.7** | **Localization Requirements** | |
+| 1.2.7.1 | The system shall provide locale support where users can switch between Turkish and English... |✅ Milestone 1|
+| 1.2.7.2 | The system shall have a default locale set to English... | ✅ Milestone 1|
+| **2** | **Non-Functional Requirements** | |
+| **2.1** | **User Experience Requirements** | |
+| **2.1.1** | **Performance Requirements** | |
+| 2.1.1.1 | The system shall provide a response time of under 2 seconds for 95% of user actions... | ✅ Milestone 1|
+| **2.1.2** | **Usability and Accessibility Requirements** | |
+| 2.1.2.1 | The platform shall support multilingual functionality... |✅ Milestone 1 |
+| 2.1.2.2 | The system shall provide tooltips, tutorials, or onboarding guides... | ☑️ Milestone 2 |
+| 2.1.2.3 | All form inputs shall include inline validation to prevent errors before submission. | ☑️ Milestone 2 |
+| 2.1.2.4 | The system shall require users to confirm critical, irreversible actions... | ☑️ Milestone 2 |
+| 2.1.2.5 | All non-text content (images, icons, charts) shall have meaningful text alternative... | ☑️ Milestone 2 |
+| 2.1.2.6 | Minimum color contrast ratio of 4.5:1 for text... | ☑️ Milestone 2|
+| 2.1.2.7 | Interactive elements shall be fully operable via keyboard. | ☑️ Milestone 2 |
+| 2.1.2.8 | Visible focus indicators for all interactive elements... | ☑️ Milestone 2 |
+| 2.1.2.9 | Navigational components shall be placed consistently through web pages. | ☑️ Milestone 2|
+| **2.1.3** | **Waste Tracking Requirements** | |
+| 2.1.3.1 | The system shall ensure waste tracking data is updated in real-time... | ☑️ Milestone 2|
+| 2.1.3.2 | The waste tracking module shall support batch data entry... | ☑️ Milestone 2 |
+| **2.2** | **Scalability Requirements** | |
+| 2.2.1 | The platform should be designed for horizontal scalability... | 🔜 Milestone 2 |
+| **2.3** | **Security Requirements** | |
+| 2.3.1 | User data shall be encrypted to prevent unauthorized access and data breaches. |✅ Milestone 1 |
+| 2.3.2 | The system shall enforce strong password policies that new passwords must be at least 8 characters long... | ☑️ Milestone 2 |
+| 2.3.3 | The platform should comply with Turkish KVKK... | ✅ Milestone 1 |
+| 2.3.4 | System shall ask user for KVKK approval to register. |✅ Milestone 1 |
+| 2.3.5 | During registration, the system shall only require the minimum data necessary... | ✅ Milestone 1 |
+| 2.3.6 | System shall enable HTTPS access to the server... | ✅ Milestone 1 |
+| **2.4** | **Portability & Compatibility Requirements** | |
+| 2.4.1 | The platform shall function correctly on modern web browsers... | ✅ Milestone 1 |
+| 2.4.2 | The platform shall be responsive and function correctly on mobile devices... | ☑️ Milestone 2|
+| 2.4.3 | The platform shall support at least one screen reader... | 🔜  Milestone 3 |
+| 2.4.4 | The platform shall support text resizing up to 200%... | ✅ Milestone 1 |
+| **2.5** | **Eco-Requirements** | |
+| 2.5.1 | The platform shall prioritize hosting providers with certified renewable energy usage... | 🔜 Milestone 2 |
 # 6. Planning and Team Process
 
 # 7. Utilized Standards
