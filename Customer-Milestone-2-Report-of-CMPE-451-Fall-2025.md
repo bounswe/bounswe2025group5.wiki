@@ -336,6 +336,17 @@ In our project, all activity logs and notifications are serialized as JSON objec
 - [Main PR](https://github.com/bounswe/bounswe2025group5/pull/622): In this PR, the functionality of sending notifications were added.
 - [Last PR](https://github.com/bounswe/bounswe2025group5/pull/655): Before this PR, the notifications were sent as a message. In this PR, they were changed so that they sent the relevant fields, and the message would be constructed in the frontend.
 
+### 7.2.3 Log Examples
+Here are some examples logs
+The first one is the log created when a comment has been created.
+```
+{"@context":"https://www.w3.org/ns/activitystreams","type":"Create","actor":{"type":"User","id":"Cengiz Bilal"},"object":{"type":"Comment","id":48},"target":{"type":"User","id":"CuriousBartu"},"published":"2025-11-08T13:59:49.423450Z"}
+```
+The second one is the log created when a post has been liked.
+```
+{"@context":"https://www.w3.org/ns/activitystreams","type":"Like","actor":{"type":"User","id":"Cengiz Bilal"},"object":{"type":"Post","id":46},"target":{"type":"User","id":"CuriousBartu"},"published":"2025-11-08T15:28:12.363020Z"}
+```
+
 ## 7.3 Internationalization (i18n) Standards
 
 **Internationalization (i18n)** is the design and development process that ensures an application can be adapted to various languages, regions, and cultures without engineering changes. In our design phase, we referenced the [**W3C Internationalization Guidelines**](https://www.w3.org/International/) and the [**BCP 47 (Best Current Practice 47)**](https://tools.ietf.org/html/bcp47) standard for language tags to build a scalable architecture.
@@ -343,7 +354,6 @@ In our project, all activity logs and notifications are serialized as JSON objec
 The goal of our current implementation is to provide an infrastructure for multilingual support, specifically targeting English and Turkish. While the W3C guidelines cover a broad spectrum of requirements—including text direction (RTL/LTR), locale-specific currency formatting, and complex calendar systems—our project currently focuses on the fundamental requirements listed in our milestone report: Language/Locale Support and Content Internationalization. Advanced features such as RTL script handling and locale-aware numeric formatting are not yet implemented.
 
 ### 7.3.1 Requirements
-
 In this section, we detail the specific i18n standards we adhered to during development. We prioritized the core architectural requirements needed to support a multi-language environment.
 
 #### 7.3.1.1 Language and Locale Support
