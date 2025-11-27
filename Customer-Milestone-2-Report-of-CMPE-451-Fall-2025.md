@@ -195,6 +195,40 @@ We classify the status of the requirements as follows:
 | 2.5.1 | The platform shall prioritize hosting providers with certified renewable energy usage... | 🔜 Milestone 2 |
 # 6. Planning and Team Process
 
+This section summarizes how customer feedback influenced our decisions during Milestone 2, what process changes we used to stay on track, and the next steps toward completing the Main Functionalities milestone and final delivery.
+
+## How customer feedback shaped our work
+- Notification context (Activity Stream)
+  - Feedback: Notifications like “User X liked your post” lacked context.
+  - Decision: Add a frontend preview snippet (first few words of the post body) to notifications and show an image preview when a post has an image. This gives users immediate context without changing the post data model.
+
+- Impact Visibility and demo data
+  - Feedback: Impact Visibility was implemented but not visible in the live demo because the demo account lacked historical data.
+  - Decision: Prepare pre-populated demo accounts with rich historical activity so statistical and visualization features are immediately visible during demos.
+
+- Challenge standardization & unit logic
+  - Feedback: Challenge specifications were text-based and logged as generic amounts without units.
+  - Decision: Refactor Challenge logic to match Waste Logging: define a unit pool per recycling type, assign weighted points based on impact, and make the leaderboard score use standardized points rather than raw counts.
+
+## Main Functionalities milestone and prioritization
+- We created a "Main Functionalities" milestone to capture the minimal, customer-facing feature set required before handover (e.g., data visualization, notifications).
+- In weekly meetings and lab sessions we agreed which issues to complete for Milestone 2 and explicitly prioritized tasks that block other work.
+- Roadmap use: prioritized tasks are reflected on our Project page roadmap so blocking tasks are scheduled earlier, reducing dependency stalls and improving planning clarity.
+
+## Team practices that supported delivery
+- Weekly meetings and lab sessions for task assignment, backlog triage, and decision documentation.
+- Feature-branch workflow, PRs linked to issues/milestones, and basic CI + code review checks before merging.
+- Pre-release preparation including backend unit tests, Postman collections for E2E/integration testing, and frontend component tests.
+- Improved deployment instructions since Milestone 1 to ensure reproducible builds.
+
+## Plan moving forward
+1. Implement notification previews and optional image previews for posts with images.
+2. Refactor Challenge logic to use standardized units and weighted points; update leaderboard calculations.
+3. Create and maintain pre-populated demo accounts for future demos.
+4. Finish remaining Milestone 2 items required for the Main Functionalities milestone, then complete integration, validation, and release preparations.
+5. Continue weekly meetings and lab sessions; keep using roadmap + issue↔milestone linking to preserve transparency and minimize blocking.
+
+
 # 7. Utilized Standards
 
 In the design phase of our application, we took some of the **W3C standards** into consideration to achieve a standardized and more accessible web/mobile application. The research about the standards and their relevance to our project is documented in a [W3C Standards Report](https://github.com/bounswe/bounswe2025group5/wiki/WC3-Standards) in our repository wiki. The key standards we have followed in practice are WCAG 2.1 AA, Activity Streams 2.0, and i18n.
