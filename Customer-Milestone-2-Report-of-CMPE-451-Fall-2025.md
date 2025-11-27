@@ -263,6 +263,9 @@ In frontend, the whole code is revised and added alternative texts for image com
 *
 
 ##### Mobile
+[#558](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for all accessibility features for frontend
+* [#563](https://github.com/bounswe/bounswe2025group5/issues/563): Non-text Content
+* [#564](https://github.com/bounswe/bounswe2025group5/issues/563): Contrast (Minimum)
 
 #### 7.1.2.2 Pull Requests
 ##### Frontend
@@ -271,9 +274,8 @@ In frontend, the whole code is revised and added alternative texts for image com
 *
 
 ##### Mobile
-*
-*
-*
+* [#566](https://github.com/bounswe/bounswe2025group5/pull/566): Non-text Content
+* [#605](https://github.com/bounswe/bounswe2025group5/pull/605): Contrast (Minimum)
 
 ## 7.2 Activity Streams 2.0
 Activity Streams 2.0 defines a JSON data model for describing social activities, such as liking posts, following other users or any other action performed by an actor on an object.
