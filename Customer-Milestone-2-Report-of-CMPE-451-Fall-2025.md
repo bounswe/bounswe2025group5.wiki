@@ -349,7 +349,7 @@ The second one is the log created when a post has been liked.
 
 **Internationalization (i18n)** is the design and development process that ensures an application can be adapted to various languages, regions, and cultures without engineering changes. In our design phase, we referenced the [**W3C Internationalization Guidelines**](https://www.w3.org/International/) and the [**BCP 47 (Best Current Practice 47)**](https://tools.ietf.org/html/bcp47) standard for language tags to build a scalable architecture.
 
-The goal of our current implementation is to provide an infrastructure for multilingual support, specifically targeting English and Turkish. While the W3C guidelines cover a broad spectrum of requirements—including text direction (RTL/LTR), locale-specific currency formatting, and complex calendar systems—our project currently focuses on the fundamental requirements listed in our milestone report: Language/Locale Support and Content Internationalization. Advanced features such as RTL script handling and locale-aware numeric formatting are not yet implemented.
+The goal of our current implementation is to provide an infrastructure for multilingual support, specifically targeting English and Turkish. While the W3C guidelines cover a broad spectrum of requirements—including text direction (RTL/LTR), locale-specific currency formatting, and complex calendar systems—our project currently focuses on the fundamental requirements listed in our milestone report: Language/Locale Support and Content Internationalization. Advanced features such as RTL script handling and locale-aware numeric formatting will not be implemented.
 
 ### 7.3.1 Requirements
 In this section, we detail the specific i18n standards we adhered to during development. We prioritized the core architectural requirements needed to support a multi-language environment.
@@ -361,7 +361,7 @@ In our project, we implemented a centralized locale management system that allow
 *   **BCP 47 Compliance:** We utilize standard language tags to define our supported locales (English and Turkish).
 *   **Language Selection:** The system supports dynamic switching between languages. This preference is maintained across the user session.
 *   **Fallback Mechanism:** To prevent UI errors or empty states, the system includes a default language fallback (English). If a specific translation string is missing for the selected locale, the system automatically reverts to the default string.
-
+de
 #### 7.3.1.2 Content Internationalization
 Content internationalization ensures that text is not hard-coded into the UI components but is instead referenced via identifiers, allowing for easy translation and maintenance.
 
@@ -381,7 +381,6 @@ In our implementation, changing the application language updates the context pro
 ##### Mobile
 * [#424](https://github.com/bounswe/bounswe2025group5/issues/424) Initial internationalization
   * Since all **implementation** and **enhancement** related issues include new language key additions after initial implementation, we only provide the initial implementation of the locales and i18n integration.
-* [#594](https://github.com/bounswe/bounswe2025group5/issues/594), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#600](https://github.com/bounswe/bounswe2025group5/issues/600), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604), [#681](https://github.com/bounswe/bounswe2025group5/issues/681), [#682](https://github.com/bounswe/bounswe2025group5/issues/682), [#684](https://github.com/bounswe/bounswe2025group5/issues/684), [#685](https://github.com/bounswe/bounswe2025group5/issues/685) Unit tests covering content internationalization
 
 #### 7.3.2.2 PRs
 
@@ -389,7 +388,7 @@ In our implementation, changing the application language updates the context pro
 
 ##### Mobile
 * [#427](https://github.com/bounswe/bounswe2025group5/pull/427) Initial internationalization
-* [#680](https://github.com/bounswe/bounswe2025group5/pull/680) Unit tests covering content internationalization
+* [#680](https://github.com/bounswe/bounswe2025group5/pull/680) Unit tests covering content internationalization, verifying dynamic content
 
 # 8. UX Design
 
