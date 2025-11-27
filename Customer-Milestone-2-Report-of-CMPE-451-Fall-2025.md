@@ -552,7 +552,7 @@ I was generally responsible for the backend related tasks, namely adding functio
 ### Non Code Related significant issues
 | # | Issues |
 | - | - |
-| 1 | [I have migrated the server to the new machine and ran it with HTTPS](https://github.com/bounswe/bounswe2025group5/issues/736) |
+| 1 | [I have migrated the server to the new machine and made it accessible from the same domain with HTTPS](https://github.com/bounswe/bounswe2025group5/issues/736) |
 | 2 | [I helped with the creation of the demo scenerio and presented the app with Yusuf Onur Öksüz](https://github.com/bounswe/bounswe2025group5/issues/646) |
 | 3 | [I populated the app with realistic data for the presentation in accordance with the demo scenerio](https://github.com/bounswe/bounswe2025group5/issues/723)| 
 
