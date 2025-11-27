@@ -357,23 +357,21 @@ In this section, we detail the specific i18n standards we adhered to during deve
 #### 7.3.1.1 Language and Locale Support
 To comply with standard practices, the system must identify languages using **BCP 47 language tags** (e.g., `"en-US"`, `"tr-TR"`).
 
-In our project, we implemented a centralized locale management system that allows the application to switch contexts dynamically:
-*   **BCP 47 Compliance:** We utilize standard language tags to define our supported locales (English and Turkish).
-*   **Language Selection:** The system supports dynamic switching between languages. This preference is maintained across the user session.
-*   **Fallback Mechanism:** To prevent UI errors or empty states, the system includes a default language fallback (English). If a specific translation string is missing for the selected locale, the system automatically reverts to the default string.
-de
-#### 7.3.1.2 Content Internationalization
-Content internationalization ensures that text is not hard-coded into the UI components but is instead referenced via identifiers, allowing for easy translation and maintenance.
+In our implementation, we utilized specific libraries to handle locale management efficiently across platforms:
+*   **Library Integration:** For the web frontend, we integrated the **`react-i18next`** package, while the mobile application utilizes the compatible **`i18next`** library for React Native. These libraries handle the active locale state and content loading in a centralized way.
+*   **Fallback Mechanism:** We configured the i18n initialization options to include a `fallbackLng: 'en'`. This ensures that if a specific translation key is missing in the Turkish configuration, the system automatically renders the English equivalent, preventing system crashes.
 
-In our application, we utilize translation keys (e.g., `navbar.home`, `post.create`) rather than raw text:
-*   **Dynamic Resolution:** UI components request the string associated with a specific key, and the i18n engine returns the text corresponding to the current active locale.
-*   **Interpolation:** The system supports dynamic content injection within translations (e.g., "Hello, {{name}}"). This allows us to construct grammatically correct sentences regardless of the language structure.
-*   **Verification:** We have implemented unit tests specifically to verify that these keys resolve correctly and that the content internationalization logic remains stable during updates.
+#### 7.3.1.2 Content Internationalization
+Content internationalization ensures that text is not hard-coded into the UI components but is instead referenced via identifiers.
+
+*   **Resource Structure:** We created dedicated JSON files for each supported language (e.g., `en.json` and `tr.json`). These files contain key-value pairs where the key acts as the structural identifier (e.g., `"navbar.home"`, `"post.create"`) and the value contains the actual translated text.
+*   **Implementation in Code:** Instead of hardcoding strings, our components use the translation function provided by the libraries (the `t` function). For example, a button label is rendered programmatically using `{t('button.submit')}` rather than the raw string "Submit".
+*   **Verification:** To ensure reliability, we implemented unit tests that specifically verify dynamic content rendering. These tests assert that passing a specific key results in the expected string output for a given locale and verify that dynamic variables (e.g., `{{name}}`) are correctly interpolated within the text.
 
 #### 7.3.1.3 Accessibility and Compatibility
 Internationalization is closely tied to accessibility. To satisfy **WCAG 2.1** requirements alongside i18n standards, the application must communicate the current language to assistive technologies.
 
-In our implementation, changing the application language updates the context provided to screen readers. This ensures that tools like VoiceOver or NVDA utilize the correct phonetic rules for the selected language (e.g., reading Turkish text with Turkish pronunciation rules rather than English ones).
+In our implementation, changing the application language via the i18n packages updates the context provided to screen readers. This ensures that tools like VoiceOver utilize the correct phonetic rules for the selected language (e.g., reading Turkish text with Turkish pronunciation rules rather than English ones).
 
 ### 7.3.2 Relevant Development Artifacts
 #### 7.3.2.1 Issues
