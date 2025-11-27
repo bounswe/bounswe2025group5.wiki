@@ -713,19 +713,23 @@ Mobile developer, documenter, database populator, presenter.
 
 ### Responsibilities
 
+I am part of the frontend team and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the planning of the project, making necessary research and writing reports and documentations.
+
 ### Main contributions
+
+For milestone 2, my main contribution was for the development of the frontend. In particular, I have implemented follow feature and profile modal. The implementation of follow feature incorporated implementation of client side API for follow endpoints, adding follow/unfollow buttons, showing following/follower counts, and showing follower following lists in the profile page. In order to see other users' profile pages, profile modal is implemented which is similar to the profile page and opens when users click other users' names in various locations such as posts, comments etc. 
 
 ### Significant issues
 
 #### Code-related
-*
-*
-*
+* [#636](https://github.com/bounswe/bounswe2025group5/issues/636): Implementation of follow feature and profile modal in frontend
+* [#590](https://github.com/bounswe/bounswe2025group5/issues/590): Parent issue for all unit tests in frontend for milestone 2. I have also opened sub-issues for unit tests I have implemented.
+* [#562](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for accessibility implementations. I have also opened sub-issues for some of the accessibility features.
 
 #### Non-code-related
-*
-*
-*
+* [#646](https://github.com/bounswe/bounswe2025group5/issues/646): Written a demo scenario with Yusuf Onur Öksüz for the milestone 2 demo presentation.
+* [#723](https://github.com/bounswe/bounswe2025group5/issues/723): Populated data for the application for the the milestone 2 demo presentation.
+* [#547](https://github.com/bounswe/bounswe2025group5/issues/547): Taken notes during a weekly meeting and documented it on our wiki.
 
 #### Pull requests created, merged, or reviewed
 
