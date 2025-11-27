@@ -187,7 +187,6 @@
   - [11-10‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐SerdarBahar)
   - [11-17‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐SerdarBahar)
   - [11-24‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐SerdarBahar)
-  - [temp‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/temp‐SerdarBahar)
 
 </details>
 <details>
