@@ -10,6 +10,7 @@ You can find any information about the app here!
 
 ##  ⛳️ Milestones
 * [Customer Milestone 1 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025)
+* [Customer Milestone 2 Report of CMPE 451 Fall 2025](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)
 
 ##  Status of Deliverables
 | Deliverable                | Status | Related Link |
