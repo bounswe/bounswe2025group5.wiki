@@ -242,6 +242,8 @@ In the frontend, just like in the text alternatives, we revised the UI manually 
 #### 7.1.1.3 Keyboard
 > 2.1.1 Keyboard: All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes.
 
+In the frontend, the application is revised comprehensively and tested manually whether keyboard navigation is supported or not. According to our revision, our web application can be navigable and operable through keyboard. The frontend code is written in a way that it supports keyboard navigation inherently. This standard is not applicable for the mobile app.
+
 #### 7.1.1.4 Focus Visible
 > 2.4.7 Focus Visible: Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible.
 
