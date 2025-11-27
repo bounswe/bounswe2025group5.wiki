@@ -27,6 +27,33 @@
 
 # 1. A Summary of the Customer Feedback and Reflections
 
+The Milestone 2 presentation was executed successfully, adhering to the planned demonstration strategy and flow that was approved by the customer in the Milestone 1. The session concluded with a discussion where both the development team and the client expressed satisfaction with the project's current trajectory. The client validated our progress, particularly noting the effective integration of feedback from the previous milestone, though specific areas regarding user notification context and demonstration data management were highlighted for further refinement.
+
+## Customer Feedback
+
+The client provided constructive and insightful feedback that will guide our next iterations of the project:
+
+- **Activity Stream:** During the discussion the client raised a question regarding the Activity Stream in our project, regarding the specificity of notifications. The feedback emphasized that a notification such as “User X liked your post” is insufficient for a good user experience. The client suggested that users must understand exactly which event triggered the notification (e.g., “User X liked your post P”).
+    - Current State: Although our backend logs the exact event history, the frontend notification UI was not displaying the specific post reference.
+
+    - Agreed Solution: As discussed during the demo, since our posts do not utilize headers or titles, we plan to implement a solution where the first few words of the post body are included in the notification to serve as a context indicator.
+
+- **Impact Visibility Follow-up:** The client inquired about the status of "Impact Visibility," a key feedback that was carried over from Milestone 1. We confirmed that the feature has been implemented across the mobile application logic. However, the full demonstration of this feature in our scenario was constrained by the specific test user chosen for the live demo.
+
+- **Challenge Standardization & Unit Logic:** The customer questioned the current lack of strict type specification within the Challenge system. Currently, when a challenge is created, specifications are text-based, and user logs are recorded as generic "amounts" without defined units. The client emphasized the need for precision here.
+    -Agreed Solution: We will align the Challenge system with the structured logic currently used in our "Waste Logging" feature. This involves implementing a rich, predefined unit pool for every recycling type. Furthermore, we will assign weighted "points" to these items based on their weight or volume. Consequently, the Challenge Leaderboard will be refactored to depend on these standardized points rather than raw counts, ensuring a fairer and more accurate gamification system.
+
+- **Overall Assessment:** 
+
+## Team Reflections
+
+- **Enhancing Notification Granularity:** 
+
+- **Demo Data Preparation Strategy:** 
+
+- **Overall Assessment:** 
+
+
 # 2. List and Status of All the Project Deliverables
 
 # 3. Evaluation of the status of deliverables and its impact on our project plan (reflection)
