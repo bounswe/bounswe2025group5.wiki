@@ -79,7 +79,15 @@ For this milestone, we were able to deliver a working product by completing the 
 
 
 # 4. Evaluation of Tools and Processes Used to Manage the Team Project
-
+- [Postman](https://www.postman.com/) : An API platform for building, testing, and documenting RESTful APIs. It allows developers to send HTTP requests, inspect responses, and automate API testing workflows. We continue to use postman to track our endpoints and do  integration tests from it by reviewers.
+- [Figma](https://www.figma.com/) : A collaborative web-based design tool used for UI/UX design. It enables teams to create wireframes, prototypes, and interface mockups in real time. The frontend team continue to use it for tracking design easily.
+- [Docker](https://www.docker.com/) : A containerization platform that packages applications and their dependencies into lightweight containers.  It ensures consistent behavior across different environments.**IT IS THE MOST IMPORTANT ADDITION OF TOOL FOR THIS MILESTONE** that is used to **create reproducible build environments for generating Android APKs, eliminating the need for complex local setup.**
+- [DigitalOcean](https://www.digitalocean.com/?refcode=30c7a0ab06b6&gad_source=1&gad_campaignid=254319895&gbraid=0AAAAADsJEUFcnRIrAs-7mh3xqJje5ikf5&gclid=CjwKCAjw56DBBhAkEiwAaFsG-oe8Othc0FquR2vt40fYXi4Z8foJEEy9w9vAWbQHfes_7NRmR--FYxoCRIAQAvD_BwE) : A cloud infrastructure provider offering scalable virtual machines (droplets), managed databases, and other tools for deploying and managing applications. We continue to use it for our application services (db, backend, frontend ,vector db etc.).
+- [Expo](https://docs.expo.dev/build/setup/) : A framework and platform for universal React applications. It helps you develop, build, and deploy React Native apps quickly, often without needing to touch native code. The mobile team used it for creating APK fast, but the **DOCKER** is used for the release of APK.
+- [Android-Studio](https://developer.android.com/studio/run/emulator) : The official IDE for Android development, which includes tools to test Android apps on virtual devices called emulators.
+- [Cursor](https://cursor.com) & [Copilot](https://github.com/features/copilot) : AI agents and helpers for coding that assist in code generation, debugging, and refactoring.
+- [Jest](https://jestjs.io/) : A comprehensive JavaScript testing framework used for unit and integration testing. It is the standard choice for testing **React Native mobile applications** and provides built-in support for mocking and snapshot testing.
+- [Vitest](https://vitest.dev/) : Aunit test framework powered by Vite. It is optimized for modern web development and is used for efficiently **testing frontend applications**, offering a faster alternative compatible with the Jest API.
 # 5. The Requirements Addressed in This Milestone
 ### Requirements Status
 
