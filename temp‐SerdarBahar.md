@@ -18,7 +18,7 @@
 
 #### Pull requests created, merged, or reviewed
 
-* [#566:][(https://github.com/bounswe/bounswe2025group5/pull/566)
+* [#566:](https://github.com/bounswe/bounswe2025group5/pull/566)
 * [#605:](https://github.com/bounswe/bounswe2025group5/pull/605)
 * [#623:](https://github.com/bounswe/bounswe2025group5/pull/623)
 * [#626:](https://github.com/bounswe/bounswe2025group5/pull/626)
