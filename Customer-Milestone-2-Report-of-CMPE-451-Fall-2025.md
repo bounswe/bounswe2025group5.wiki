@@ -336,6 +336,50 @@ In our project, all activity logs and notifications are serialized as JSON objec
 
 ## 7.3 Internationalization (i18n) Standards
 
+**Internationalization (i18n)** is the design and development process that ensures an application can be adapted to various languages, regions, and cultures without engineering changes. In our design phase, we referenced the [**W3C Internationalization Guidelines**](https://www.w3.org/International/) and the [**BCP 47 (Best Current Practice 47)**](https://tools.ietf.org/html/bcp47) standard for language tags to build a scalable architecture.
+
+The goal of our current implementation is to provide an infrastructure for multilingual support, specifically targeting English and Turkish. While the W3C guidelines cover a broad spectrum of requirements—including text direction (RTL/LTR), locale-specific currency formatting, and complex calendar systems—our project currently focuses on the fundamental requirements listed in our milestone report: Language/Locale Support and Content Internationalization. Advanced features such as RTL script handling and locale-aware numeric formatting are not yet implemented.
+
+### 7.3.1 Requirements
+
+In this section, we detail the specific i18n standards we adhered to during development. We prioritized the core architectural requirements needed to support a multi-language environment.
+
+#### 7.3.1.1 Language and Locale Support
+To comply with standard practices, the system must identify languages using **BCP 47 language tags** (e.g., `"en-US"`, `"tr-TR"`).
+
+In our project, we implemented a centralized locale management system that allows the application to switch contexts dynamically:
+*   **BCP 47 Compliance:** We utilize standard language tags to define our supported locales (English and Turkish).
+*   **Language Selection:** The system supports dynamic switching between languages. This preference is maintained across the user session.
+*   **Fallback Mechanism:** To prevent UI errors or empty states, the system includes a default language fallback (English). If a specific translation string is missing for the selected locale, the system automatically reverts to the default string.
+
+#### 7.3.1.2 Content Internationalization
+Content internationalization ensures that text is not hard-coded into the UI components but is instead referenced via identifiers, allowing for easy translation and maintenance.
+
+In our application, we utilize translation keys (e.g., `navbar.home`, `post.create`) rather than raw text:
+*   **Dynamic Resolution:** UI components request the string associated with a specific key, and the i18n engine returns the text corresponding to the current active locale.
+*   **Interpolation:** The system supports dynamic content injection within translations (e.g., "Hello, {{name}}"). This allows us to construct grammatically correct sentences regardless of the language structure.
+*   **Verification:** We have implemented unit tests specifically to verify that these keys resolve correctly and that the content internationalization logic remains stable during updates.
+
+#### 7.3.1.3 Accessibility and Compatibility
+Internationalization is closely tied to accessibility. To satisfy **WCAG 2.1** requirements alongside i18n standards, the application must communicate the current language to assistive technologies.
+
+In our implementation, changing the application language updates the context provided to screen readers. This ensures that tools like VoiceOver or NVDA utilize the correct phonetic rules for the selected language (e.g., reading Turkish text with Turkish pronunciation rules rather than English ones).
+
+### 7.3.2 Relevant Development Artifacts
+#### 7.3.2.1 Issues
+##### Frontend
+##### Mobile
+* [#424](https://github.com/bounswe/bounswe2025group5/issues/424) Initial internationalization
+* [#594](https://github.com/bounswe/bounswe2025group5/issues/594), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#600](https://github.com/bounswe/bounswe2025group5/issues/600), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604), [#681](https://github.com/bounswe/bounswe2025group5/issues/681), [#682](https://github.com/bounswe/bounswe2025group5/issues/682), [#684](https://github.com/bounswe/bounswe2025group5/issues/684), [#685](https://github.com/bounswe/bounswe2025group5/issues/685) Unit tests covering content internationalization
+
+#### 7.3.2.2 PRs
+
+##### Frontend
+
+##### Mobile
+* [#427](https://github.com/bounswe/bounswe2025group5/pull/427) Initial internationalization
+* [#680](https://github.com/bounswe/bounswe2025group5/pull/680) Unit tests covering content internationalization
+
 # 8. UX Design
 
 # 9. Testing
