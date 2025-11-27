@@ -454,23 +454,32 @@ In our project, all activity logs and notifications are serialized as JSON objec
 
 ## 10.6 Yusuf Onur Öksüz
 
-### Responsibilities
 
+### Responsibilities
+Mobile developer, documenter, database populator, presenter.
 ### Main contributions
+
+* Implementation Responsibilities: As a member of the mobile development team, my primary objective was delivering the features scheduled for the MVP release. My technical focus was on enhancing user-to-user interactions. I implemented a comprehensive User Profile architecture, which allows users to navigate to any profile by clicking a username within the app. This interface aims to enable visitors to view a user's post history, interact with content, and manage "follow/unfollow" relationships. Additionally, I integrated follower and following lists directly into the profile page to ensure seamless accessibility. Beyond individual contributions, I actively participated in quality assurance by reviewing my teammates' code and testing their implementations to ensure overall system concreteness, by giving them feedback on their work.
+
+* Non-Implementation Responsibilities: Outside of coding, my efforts were concentrated on the MVP demonstration strategy. I analyzed our development progress to create a cohesive presentation narrative that effectively showcased our new features. This required frequent updates to the demo scenario to align with the evolving state of our mobile and web implementations. Furthermore, I was responsible for ensuring the demonstration was immersive and realistic. I populated the database with mock data that specifically aligned with the environmental context described in our user scenarios, ensuring a consistent and convincing presentation flow.
 
 ### Significant issues
 
 #### Code-related
-*
-*
-*
+* [Follow Logic Accross the App & User Profile](https://github.com/bounswe/bounswe2025group5/issues/559)
+* [User Profile / Testing](https://github.com/bounswe/bounswe2025group5/issues/699)
+* [Follow Logic / Testing](https://github.com/bounswe/bounswe2025group5/issues/699)
 
 #### Non-code-related
-*
-*
-*
+* [MVP Demo Scenario](https://github.com/bounswe/bounswe2025group5/issues/646)
 
-#### Pull requests created, merged, or reviewed
+#### Pull requests created, merged, or reviewed 
+[#700](https://github.com/bounswe/bounswe2025group5/pull/700)
+[#689](https://github.com/bounswe/bounswe2025group5/pull/689)
+[#690](https://github.com/bounswe/bounswe2025group5/pull/690)
+[#660](https://github.com/bounswe/bounswe2025group5/pull/660)
+[#566](https://github.com/bounswe/bounswe2025group5/pull/566)
+
 
 #### Additional information
 
