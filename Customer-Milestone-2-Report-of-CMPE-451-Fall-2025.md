@@ -395,6 +395,9 @@ In our implementation, changing the application language via the i18n packages u
 ### 7.3.2 Relevant Development Artifacts
 #### 7.3.2.1 Issues
 ##### Frontend
+***NOTE:*** This section only covers the initialization and translation of some initial pages and components. The translation is performed throughout all development process when a text to be translated appears in the implementation.
+* [#422](https://github.com/bounswe/bounswe2025group5/issues/422): i18n initialization
+* [#495](https://github.com/bounswe/bounswe2025group5/issues/495): language toggle button and some translations
 ##### Mobile
 * [#424](https://github.com/bounswe/bounswe2025group5/issues/424) Initial internationalization
   * Since all **implementation** and **enhancement** related issues include new language key additions after initial implementation, we only provide the initial implementation of the locales and i18n integration.
@@ -402,6 +405,9 @@ In our implementation, changing the application language via the i18n packages u
 #### 7.3.2.2 PRs
 
 ##### Frontend
+***NOTE:*** This section only covers the initialization and translation of some initial pages and components. The translation is performed throughout all development process when a text to be translated appears in the implementation.
+* [#426](https://github.com/bounswe/bounswe2025group5/pull/426): i18n initialization
+* [#498](https://github.com/bounswe/bounswe2025group5/pull/498): language toggle button and some translations
 
 ##### Mobile
 * [#427](https://github.com/bounswe/bounswe2025group5/pull/427) Initial internationalization
