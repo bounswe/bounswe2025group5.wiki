@@ -224,7 +224,7 @@ In this section, we will go over the intended WCAG 2.1 standards one by one and 
 #### 7.1.1.1 Non-text Content
 > 1.1.1 Non-text Content: All non-text content that is presented to the user has a text alternative that serves the equivalent purpose.
 
-In frontend, the whole code is revised and added alternative texts for image components or components that contain image somehow such as avatars in posts. Text alternatives were generally provided for non-text content while revising the code (provided while writing the code), but we also enhanced the text alternatives by providing variables in the text alternatives such as user names an including translations for text alternatives. Including a text alternative for a non-text item is done by adding a `alt='text alternative'` or `aria-label='text alternative'`, generally with a translation. Here is an example, text alternative for application logo:
+In frontend, the whole code is revised and added alternative texts for image elements or components that contain image somehow such as avatars in posts. Text alternatives had been already provided generally for non-text content while the code was revised (provided while writing the code), but we also enhanced the text alternatives by providing variables in the text alternatives such as user names an including translations for text alternatives. Including a text alternative for a non-text item is done by adding a `alt='text alternative'` or `aria-label='text alternative'`, generally with a translation. Here is an example, text alternative for application logo:
 
 ```jsx
 <img
@@ -262,9 +262,9 @@ In frontend, the whole code is revised and added alternative texts for image com
 *
 
 ##### Mobile
-[#558](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for all accessibility features for frontend
+[#558](https://github.com/bounswe/bounswe2025group5/issues/558): Parent issue for all accessibility features for mobile
 * [#563](https://github.com/bounswe/bounswe2025group5/issues/563): Non-text Content
-* [#564](https://github.com/bounswe/bounswe2025group5/issues/563): Contrast (Minimum)
+* [#564](https://github.com/bounswe/bounswe2025group5/issues/564): Contrast (Minimum)
 
 #### 7.1.2.2 Pull Requests
 ##### Frontend
