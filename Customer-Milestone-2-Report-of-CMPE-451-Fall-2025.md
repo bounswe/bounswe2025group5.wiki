@@ -39,13 +39,13 @@
 
 # 7. Utilized Standards
 
-In the design phase of our application, we took some of the **W3C standards** into consideration to achieve a standardized and more accessible web/mobile application. The research about the standards and their relevance to our project is documented in a [W3C Standards Report](https://github.com/bounswe/bounswe2025group5/wiki/WC3-Standards) in our repository Wiki. The key standards we have followed in practice are WCAG 2.1 AA, Activity Streams 2.0, and i18n.
+In the design phase of our application, we took some of the **W3C standards** into consideration to achieve a standardized and more accessible web/mobile application. The research about the standards and their relevance to our project is documented in a [W3C Standards Report](https://github.com/bounswe/bounswe2025group5/wiki/WC3-Standards) in our repository wiki. The key standards we have followed in practice are WCAG 2.1 AA, Activity Streams 2.0, and i18n.
 
 ## 7.1 Web Content Accessibility Guidelines (WCAG) 2.1 AA
 
-**The Web Content Accessibility Guidelines (WCAG)** is an international standard developed by **World Wide Web Consortium (W3C)** to achieve a single shared standard for **web content accessibility**. It aims to ensure that web content is accessible for all people, especially the people with disabilities. The guidelines are for the need of individuals, developers, and international governments.
+**The Web Content Accessibility Guidelines (WCAG)** is an international standard developed by the **World Wide Web Consortium (W3C)** to achieve a single shared standard for web content accessibility. It aims to ensure that web content is accessible for all people, especially people with disabilities. The guidelines address the needs of individuals, developers, and international governments.
 
-In our project, we aim to conform AA level standards in the [WCAG 2.1 guidelines](https://www.w3.org/TR/WCAG21/) document. Although we have several guidelines covered, we don't plan to achieve a full coverage due to very large range of guidelines in the document. However, we are covering the fundamental ones that are needed to have an accessible application. The full table of covered standards in WCAG 2.1 AA document is the following (Requirement section refers to requirements in the [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451), and WCAG 2.1 Standard section refers to standards inn the original document):
+In our project, we aim to conform to AA-level standards in the [WCAG 2.1 guidelines](https://www.w3.org/TR/WCAG21/) document. Although we have several guidelines covered, we don't plan to achieve full coverage due to the very large range of guidelines in the document. However, we are covering the fundamental ones that are needed to have an accessible application. The full table of covered standards in the WCAG 2.1 AA document is the following (the Requirement section refers to requirements in the [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451), and the WCAG 2.1 Standard section refers to standards in the original document):
 
 | Requirement | WCAG 2.1 Standard |
 |-------------|-------------------|
@@ -59,7 +59,19 @@ In our project, we aim to conform AA level standards in the [WCAG 2.1 guidelines
 | **2.4.3** The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. | [**4.1.2 Name, Role, Value:**](https://www.w3.org/TR/WCAG21/#name-role-value) For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies. |
 | **2.4.4** The platform shall support text resizing up to 200% without loss of content or functionality. | [**1.4.4 Resize Text:**](https://www.w3.org/TR/WCAG21/#resize-text) Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality. |
 
-# 7.1.1 Requirements
+### 7.1.1 Requirements
+
+### 7.1.2 Relevant Development Artifacts
+
+#### 7.1.2.1 Issues
+*
+*
+*
+
+#### 7.1.2.2 Pull Requests
+*
+*
+*
 
 ## 7.2 Activity Streams 2.0
 Activity Streams 2.0 defines a JSON data model for describing social activities, such as liking posts, following other users or any other action performed by an actor on an object.
