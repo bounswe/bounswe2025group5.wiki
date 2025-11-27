@@ -1,12 +1,12 @@
 ## "Updating Profile Picture" Sequence
 ```mermaid
 sequenceDiagram
-    actor "Registered User"
-    participant Profile as "Profile Page UI"
-    participant ProfileController as "Backend Controller"
+    actor Registered User
+    participant Profile as Profile
+    participant ProfileController as Backend Controller
     participant Database
 
-    "Registered User"->>Profile: setPhoto(photo)
+    Registered User->>Profile: setPhoto(photo)
     activate Profile
 
     Profile->>ProfileController: updateProfilePhoto(userId, photo)
@@ -24,7 +24,7 @@ sequenceDiagram
     end
     deactivate ProfileController
 
-    Profile-->>"Registered User": Displays final message and updated photo
+    Profile-->>Registered User: Displays final message and updated photo
     deactivate Profile
 
 
@@ -34,23 +34,17 @@ sequenceDiagram
 ## "Register" Sequence
 
 
-
 ![VP7TQiCm38Nl_HIYLnsqBn1OAUpdUdJi0RHO7GR7zYHvU_qvhfisQqakabWwvvCuteiYQnwymLuZmuSGcrHAhdS9Wy9ghC2JHv4Le5H1FSrLpwZuYK9LSpuOKytRtSNLmO6-d6Wfhsb0vpUGIo_WG1j8HV0RsJwCoxWVLBeQPwRVEOz9KWn2Zu0fSKpiYk-jaTONf46laxY38teX0-Mv](https://github.com/user-attachments/assets/837a9c6a-b68a-4974-a10f-ddd3c6c25a13)
-
 
 
 ## "Delete Account" Sequence
 ```mermaid
 sequenceDiagram
-    actor "Registered User"
-    participant ProfilePage as "UI: Profile Settings"
-    participant Controller as "Registered User Controller"
+    actor Registered User
+    participant Controller as Registered User
     participant Database
 
-    "Registered User"->>ProfilePage: Clicks "Delete Account" and confirms
-    activate ProfilePage
-
-    ProfilePage->>Controller: deleteAccount(userId, password)
+    Registered User->>Controller: deleteAccount(userId, password)
     activate Controller
 
     Controller->>Database: deleteByName(userId, password)
@@ -59,19 +53,12 @@ sequenceDiagram
     deactivate Database
 
     alt Deletion Status is Success
-        Controller-->>ProfilePage: Success
+        Controller-->>Registered User: Success
     else Deletion Status is Failure
-        Controller-->>ProfilePage: Failure
+        Controller-->>Registered User: Failure
     end
     deactivate Controller
 
-    alt Success
-        ProfilePage-->>"Registered User": "Account successfully deleted."
-        Note over ProfilePage, "Registered User": User is logged out and redirected.
-    else Failure
-        ProfilePage-->>"Registered User": Error: "Deletion failed. Please check credentials."
-    end
-    deactivate ProfilePage
 ```````   
 
 
@@ -79,9 +66,9 @@ sequenceDiagram
 
 ```mermaid
 sequenceDiagram
-    actor User
-    participant App as "Profile Page UI"
-    participant FollowController as "Backend Controller"
+    actor User as Registered User
+    participant App as Registered User
+    participant FollowController as Backend Controller
     participant Database
 
     User->>App: Clicks "Follow" button
@@ -110,9 +97,9 @@ sequenceDiagram
 ## "Unfollow" Sequence
 ```mermaid
 sequenceDiagram
-    actor User
-    participant App as "Profile Page UI"
-    participant FollowController as "Backend Controller"
+    actor User as Registered User
+    participant App as Registered User
+    participant FollowController as Backend Controller
     participant Database
 
     User->>App: Clicks "Unfollow" button
@@ -143,7 +130,7 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     actor Moderator
-    participant ModeratorClass as Moderator Class
+    participant ModeratorClass as Moderator
     participant Database
 
     Moderator->>ModeratorClass: approveRequestedChallenge(challengeId)
@@ -166,12 +153,11 @@ sequenceDiagram
 
 ## "Join a Challenge" Sequence
 
-
 ```mermaid
 sequenceDiagram
-    participant User
-    participant App
-    participant Challenge
+    actor User as Registered User
+    participant App as Registered User
+    participant Challenge as Challenge
     participant Database
 
     User ->> App: Request to Join Challenge (challengeId)
@@ -191,8 +177,8 @@ sequenceDiagram
 ## "Log a Challenge" Sequence
 ```mermaid
 sequenceDiagram
-    participant User
-    participant App
+    actor User as Registered User
+    participant App as Registered User
     participant Challenge
     participant Database
 
@@ -220,31 +206,35 @@ sequenceDiagram
 
 ![image](https://github.com/user-attachments/assets/3a35b9e1-967c-418f-965a-5b9ca16b9c16)
 
-## "Set Waste Management Goals" Sequence by Ahmet Mert Balcı
-
-``` mermaid
+## "Set Waste Goal" Sequence
+```mermaid
 sequenceDiagram
     actor U as User
     participant RU as RegisteredUser
     participant WG as WasteGoal
+    participant DB as Database
 
-    U ->> RU: viewGoals(userId)
-    activate RU
-    RU -->> U: return List<WasteGoal>
-    deactivate RU
-
-    U ->> RU: createWasteGoal(name, duration, type, amount)
+    %% Create Goal Section
+    U->>RU: createWasteGoal(name, duration, type, amount)
     activate RU
 
-    RU ->> WG: new WasteGoal(...)
+    RU->>WG: new WasteGoal(...)
     activate WG
-    WG -->> RU: return instance
+    WG-->>RU: instance
     deactivate WG
 
-    RU -->> U: return "Goal created successfully"
-    deactivate RU
+    RU->>DB: save(wasteGoal)
+    activate DB
+    DB-->>RU: response (Success/Failure)
+    deactivate DB
 
-```
+    alt response is Success
+        RU-->>U: "Goal created successfully"
+    else response is Failure
+        RU-->>U: "Error: Could not save goal"
+    end
+    deactivate RU
+``````` 
 
 ## "Semantic Search" sequence 
 ```mermaid
