@@ -48,7 +48,7 @@ In the first phase of project development, i.e. the planning phase, we thought a
 For End to End and Integration tests, we used Postman which helped us easily tests if the endpoints work as intended together. Our Postman Collection could be visited [here](https://www.postman.com/cmpe352-backend/zero-waste/overview).
 
 ## Evaluation
-For this milestone, we were able to deliver a working product by completing the deliverables in time and as expected. Thanks to testing, our application works well and satisfies the requirements for a Minimum Viable Product. Moreover, by organizing efficiently, we delivered the product in time without delay. We also believe we were able to address the feedback given in the first milestone i.e. making the instructions more clear, dockerizing the mobile app, updating the sequence diagrams, making the roadmap more specific etc.
+For this milestone, we were able to deliver a working product by completing the deliverables in time and as expected. Thanks to testing, our application works well and satisfies the requirements for a Minimum Viable Product. Moreover, by organizing efficiently, we delivered the product in time without delay. We also believe we were able to address the feedback given in the first milestone i.e. writing the deployment instructions more clearly, dockerizing the mobile app, updating the sequence diagrams, making the roadmap more specific etc.. Overall, our planning helped us stay on track and we mostly adhered to it.
 
 
 # 4. Evaluation of Tools and Processes Used to Manage the Team Project
