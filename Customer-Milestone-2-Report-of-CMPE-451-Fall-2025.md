@@ -436,24 +436,36 @@ Our backend testing philosophy prioritizes isolated logic verification and real-
 ## 10.2 Serdar Bahar
 
 ### Responsibilities
+I was a Mobile Developer with a focus on Application Accessibility. My responsibilities included ensuring the mobile application complied with WCAG 2.1 AA standards, implementing unit testing frameworks for core features, and helping out with APK generation and mobile dockerization.
 
 ### Main contributions
+My main contributions for Milestone 2 was on making the mobile application into an accessible product. I worked on accessibility violations such as non-text content and color contrast issues. I improved code coverage by writing unit tests for commenting, post creation, and waste goal interactions. In preparation for Milestone 2, I helped data population to ensure a successful demo and helped with the configuration required to build the final APK release for mobile.
 
 ### Significant issues
 
 #### Code-related
-*
-*
-*
+* [mobile/ text alternatives for non-text content #563:](https://github.com/bounswe/bounswe2025group5/issues/563) Identified that various UI components (icons, images) lacked descriptive text, making them inaccessible to screen readers, and fixed them by adding text alternatives.
+* [mobile/ enforce sufficient color contrast #564:](https://github.com/bounswe/bounswe2025group5/issues/564) Enforced contrast ratio in several with the required 4.5:1 standard.
+* [mobile/ unit tests for comments #602:](https://github.com/bounswe/bounswe2025group5/issues/602) Implemented unit tests using JEST covering post comment functionalities
 
 #### Non-code-related
-*
-*
-*
+* [mobile/ apk generation for milestone 2 #710:](https://github.com/bounswe/bounswe2025group5/issues/710) Helped with APK generation for the mobile application
+* [data population before Milestone 2 #723:](https://github.com/bounswe/bounswe2025group5/issues/723) Contributed to data population of the application before Milestone presentation
+* [configurations of mobile for prod and build #729:](https://github.com/bounswe/bounswe2025group5/issues/729) Helped with establishing the necessary environment variables and build configurations for mobile
 
 #### Pull requests created, merged, or reviewed
 
+* [#566:](https://github.com/bounswe/bounswe2025group5/pull/566) Added semantic labels and text alternatives to mobile image components to fix accessibility issues. (Created)
+* [#605:](https://github.com/bounswe/bounswe2025group5/pull/605) Refactored the application color theme to ensure all text meets WCAG contrast standards. (Created)
+* [#623:](https://github.com/bounswe/bounswe2025group5/pull/623) Reviewed the modal report functionality. (Reviewed)
+* [#626:](https://github.com/bounswe/bounswe2025group5/pull/626) Reviewed account deletion feature. (Reviewed)
+* [#651:](https://github.com/bounswe/bounswe2025group5/pull/651) Reviewed and contributed with a commit of notification API connection. (Reviewed)
+* [#677:](https://github.com/bounswe/bounswe2025group5/pull/677) Unit tests covering post comment, create post and waste goal functionalities. (Created)
+* [#716:](https://github.com/bounswe/bounswe2025group5/pull/716) Helped reviewing merging development code to main for Milestone 2. (Reviewed)
+* [#718:](https://github.com/bounswe/bounswe2025group5/pull/718) Reviewed .env variable integration. (Reviewed)
+
 #### Additional information
+Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-12-of-451).
 
 ## 10.3 Abdülkerim Kasar
 
