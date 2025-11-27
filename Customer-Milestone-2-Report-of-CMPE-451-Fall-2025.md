@@ -354,7 +354,7 @@ Our backend testing philosophy prioritizes isolated logic verification and real-
     * **Methodology:** We utilize comprehensive Postman collections that are shared between developers and code reviewers. These serve as our Integration and End-to-End (E2E) validation layers. It is inherently integration test since the reviewer or developer did it by  log in , create , delete etc endpoints in a flow. The same copy of real db is used for these.
     * **Reasoning & Scenarios:**
         * **Full Lifecycle Validation:** Unlike unit tests, these requests hit the running application, verifying the entire stack from the Controller down to the Database persistence and back.
-        * **Workflow Simulation:** We test chained user scenarios (e.g., *User Registration, Login , Get Token, Create Post) to ensure state is maintained correctly across transactions.
+        * **Workflow Simulation:** We test chained user scenarios (e.g., User Registration, Login , Get Token, Create Post) to ensure state is maintained correctly across transactions.
         * **Quality Assurance:** A feature is considered "complete" only when the developer provides a Postman collection that the reviewer can successfully execute against the test environment.
 
 # 10. Individual Contributions
