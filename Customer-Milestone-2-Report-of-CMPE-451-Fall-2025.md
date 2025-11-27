@@ -757,16 +757,16 @@ Mobile developer, documenter, database populator, presenter.
 
 ### Responsibilities
 
-I am part of the frontend team and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the planning of the project, making necessary research and writing reports and documentations.
+I am part of the frontend team, and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the project planning, conducting necessary research, and writing reports and documentation.
 
 ### Main contributions
 
-For milestone 2, my main contribution was for the development of the frontend. In particular, I have implemented follow feature and profile modal. The implementation of follow feature incorporated implementation of client side API for follow endpoints, adding follow/unfollow buttons, showing following/follower counts, and showing follower following lists in the profile page. In order to see other users' profile pages, profile modal is implemented which is similar to the profile page and opens when users click other users' names in various locations such as posts, comments etc. 
+For milestone 2, my main contribution was the development of the frontend. In particular, I implemented the follow feature and the profile modal. The implementation of the follow feature included developing the client-side API for follow endpoints, adding follow/unfollow buttons, showing follower/following counts, and displaying follower and following lists on the profile page. To allow users to view other users’ profile pages, the profile modal was implemented; it is similar to the profile page and opens when users click other users’ names in various locations such as posts or comments. Additionally, I implemented some accessibility features, such as ensuring contrast ratios and providing text alternatives for non-text content. Furthermore, I implemented strong password enforcement, wrote unit tests for the parts I developed, and fixed several bugs. I also reviewed my teammates’ work, discussed it with them, reviewed and tested their PRs, and merged them. Aside from my tasks in the frontend team, I proactively discussed important decisions for our project, attended all meetings and labs, and collaborated with my teammates about the project throughout the process.
 
 ### Significant issues
 
 #### Code-related
-* [#636](https://github.com/bounswe/bounswe2025group5/issues/636): Implementation of follow feature and profile modal in frontend
+* [#636](https://github.com/bounswe/bounswe2025group5/issues/636): Implementation of follow feature and profile modal in the frontend.
 * [#590](https://github.com/bounswe/bounswe2025group5/issues/590): Parent issue for all unit tests in frontend for milestone 2. I have also opened sub-issues for unit tests I have implemented.
 * [#562](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for accessibility implementations. I have also opened sub-issues for some of the accessibility features.
 
@@ -777,4 +777,29 @@ For milestone 2, my main contribution was for the development of the frontend. I
 
 #### Pull requests created, merged, or reviewed
 
+##### Created
+* [#572](https://github.com/bounswe/bounswe2025group5/pull/572): Implementation of ensuring desired contrast ratios and new language toggle button.
+* [#574](https://github.com/bounswe/bounswe2025group5/pull/574): Implementation of text alternatives for non-text content.
+* [#633](https://github.com/bounswe/bounswe2025group5/pull/633): Implementation of strong password enforcement in register page.
+* [#639](https://github.com/bounswe/bounswe2025group5/pull/639): Fix of leaderboards UI bug.
+* [#656](https://github.com/bounswe/bounswe2025group5/pull/656): Fix of used email/username bug.
+* [#678](https://github.com/bounswe/bounswe2025group5/pull/678): Implementation of follow feature and profile modal.
+* [#683](https://github.com/bounswe/bounswe2025group5/pull/683): Implementation of unit tests for challenge components and challenge page.
+* [#692](https://github.com/bounswe/bounswe2025group5/pull/692): Implementation of unit tests for language toggle button.
+* [#721](https://github.com/bounswe/bounswe2025group5/pull/721): Implementation of kindness remainder while creating a post or commenting to a post. 
+* [#728](https://github.com/bounswe/bounswe2025group5/pull/728): Fix of invalid credentials in login page bug.
+
+##### Merged or Reviewed
+
+* [#545](https://github.com/bounswe/bounswe2025group5/pull/545): Reviewed and merged configuration changes for vector Database.
+* [#575](https://github.com/bounswe/bounswe2025group5/pull/575): Commented on the PR with a detailed review.
+* [#668](https://github.com/bounswe/bounswe2025group5/pull/668): Commented on the PR with a detailed review and requested changes.
+* [#675](https://github.com/bounswe/bounswe2025group5/pull/675): Reviewed the PR, requested changes, and merged it when it is finished.
+* [#687](https://github.com/bounswe/bounswe2025group5/pull/687): Reviewed and merged the PR on notifications - profile dialog integration.
+* [#722](https://github.com/bounswe/bounswe2025group5/pull/722): Reviewed and merged the PR on profile pictures not showing on avatars bug.
+* [#730](https://github.com/bounswe/bounswe2025group5/pull/730): Reviewed and merged the PR on UI makeover.
+* [#732](https://github.com/bounswe/bounswe2025group5/pull/732): Reviewed and merged the PR on notifications messages.
+
 #### Additional information
+
+I have written the [UX Design](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025/_edit#8-ux-design) and [Utilized Standards](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#7-utilized-standards) part in the [Milestone 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025).
