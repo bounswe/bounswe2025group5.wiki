@@ -189,7 +189,7 @@ We classify the status of the requirements as follows:
 | **2.4** | **Portability & Compatibility Requirements** | |
 | 2.4.1 | The platform shall function correctly on modern web browsers... | ✅ Milestone 1 |
 | 2.4.2 | The platform shall be responsive and function correctly on mobile devices... | ☑️ Milestone 2|
-| 2.4.3 | The platform shall support at least one screen reader... | 🔜  Milestone 3 |
+| 2.4.3 | The platform shall support at least one screen reader... | 🔜  Milestone 3/ ☑️ Milestone 2 (partially done) |
 | 2.4.4 | The platform shall support text resizing up to 200%... | ✅ Milestone 1 |
 | **2.5** | **Eco-Requirements** | |
 | 2.5.1 | The platform shall prioritize hosting providers with certified renewable energy usage... | 🔜 Milestone 2 |
