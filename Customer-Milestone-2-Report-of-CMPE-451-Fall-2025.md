@@ -45,7 +45,7 @@ In the design phase of our application, we took some of the **W3C standards** in
 
 **The Web Content Accessibility Guidelines (WCAG)** is an international standard developed by the **World Wide Web Consortium (W3C)** to achieve a single shared standard for web content accessibility. It aims to ensure that web content is accessible for all people, especially people with disabilities. The guidelines address the needs of individuals, developers, and international governments.
 
-In our project, we aim to conform to AA-level standards in the [WCAG 2.1 guidelines](https://www.w3.org/TR/WCAG21/) document. Although we have several guidelines covered, we don't plan to achieve full coverage due to the very large range of guidelines in the document. However, we are covering the fundamental ones that are needed to have an accessible application. The full table of covered standards in the WCAG 2.1 AA document is the following (the Requirement section refers to requirements in the [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451), and the WCAG 2.1 Standard section refers to standards in the original document):
+In our project, we aim to conform to AA-level standards in the [WCAG 2.1 guidelines](https://www.w3.org/TR/WCAG21/) document. Although we have several guidelines covered, we don't plan to achieve full coverage due to the very large range of guidelines in the document. However, we are covering the fundamental ones that are needed to have an accessible application. The full table of covered/to be covered standards in the WCAG 2.1 AA document is the following (the Requirement section refers to requirements in the [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451), and the WCAG 2.1 Standard section refers to standards in the original document):
 
 | Requirement | WCAG 2.1 Standard |
 |-------------|-------------------|
@@ -61,14 +61,57 @@ In our project, we aim to conform to AA-level standards in the [WCAG 2.1 guideli
 
 ### 7.1.1 Requirements
 
+In this section, we will go over the intended WCAG 2.1 standards one by one and explain how we achieved that standard on both web and mobile. Note that some of them are either not implemented or partially implemented. We included all of them to conduct a comprehensive analysis on WCAG 2.1 compliance of our application.
+
+#### 7.1.1.1 Non-text Content
+> 1.1.1 Non-text Content: All non-text content that is presented to the user has a text alternative that serves the equivalent purpose.
+
+In frontend, the whole code is revised and added alternative texts for image components or components that contain image somehow such as avatars in posts. Text alternatives were generally provided for non-text content while revising the code (provided while writing the code), but we also enhanced the text alternatives by providing variables in the text alternatives such as user names an including translations for text alternatives. Including a text alternative for a non-text item is done by adding a `alt='text alternative'` or `aria-label='text alternative'`, generally with a translation. Here is an example, text alternative for application logo:
+
+```jsx
+<img
+  src={logo}
+  alt={t ? t('navbar.logoAlt', 'WasteLess application logo') : 'WasteLess application logo'}
+  className="h-23 w-auto"
+/>
+```
+
+#### 7.1.1.2 Contrast (Minimum)
+> 1.4.3 Contrast (Minimum): The visual presentation of text and images of text has a contrast ratio of at least 4.5:1 and large-scale text and images of large-scale text have a contrast ratio of at least 3:1.
+
+#### 7.1.1.3 Keyboard
+> 2.1.1 Keyboard: All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes.
+
+#### 7.1.1.4 Focus Visible
+> 2.4.7 Focus Visible: Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible.
+
+#### 7.1.1.5 Consistent Navigation
+> 3.2.3 Consistent Navigation: Navigational mechanisms that are repeated on multiple web pages within a set of web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.
+
+#### 7.1.1.6 Name, Role, Value
+> 4.1.2 Name, Role, Value: For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies.
+
+#### 7.1.1.7 Resize Text
+> 1.4.4 Resize Text: Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality.
+
 ### 7.1.2 Relevant Development Artifacts
 
 #### 7.1.2.1 Issues
-*
+##### Frontend
+[#562](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for all accessibility features for frontend
+* [#573](https://github.com/bounswe/bounswe2025group5/issues/573): Non-text Content
 *
 *
 
+##### Mobile
+
 #### 7.1.2.2 Pull Requests
+##### Frontend
+* [#574](https://github.com/bounswe/bounswe2025group5/pull/574): Non-text Content
+*
+*
+
+##### Mobile
 *
 *
 *
