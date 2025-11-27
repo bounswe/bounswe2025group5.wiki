@@ -268,15 +268,50 @@ In the frontend, the whole code is revised and added alternative texts for image
 />
 ```
 
+In the mobile application, the code is revised and added text alternatives to non-text content, specifically for icon-based buttons. We enhanced the user interface by incorporating visible text labels alongside icons for actions like editing, deleting, saving, and reporting content. Including a text alternative for a non-text item is done by adding a `Text` or `ThemedText` component adjacent to the icon component, using translation variables to support localization. Here is an example of adding a text label to an edit button:
+
+```tsx
+<TouchableOpacity 
+  onPress={() => onEdit(post)} 
+  style={styles.actionIcon}
+>
+  <Ionicons name="pencil" size={20} color={editIconColor} />
+  <ThemedText style={[styles.actionText, { color: editIconColor }]}>
+    {' '}{t('edit')}
+  </ThemedText>
+</TouchableOpacity>
+```
+
+
+
 #### 7.1.1.2 Contrast (Minimum)
 > 1.4.3 Contrast (Minimum): The visual presentation of text and images of text has a contrast ratio of at least 4.5:1 and large-scale text and images of large-scale text have a contrast ratio of at least 3:1.
 
 In the frontend, just like in the text alternatives, we revised the UI manually and with assistance of AI to see if there is a contrast ratio inconsistent with our standard. Only places we detected a problem were welcome page, motivation, page, and the translation buttons. We have adjusted the color values so that the minimum contrast ratio required is achieved.
 
+In the mobile application, we performed a review to ensure all text elements meet the minimum contrast ratio standards. To achieve this across both light and dark modes, we implemented a dynamic contrast utility and a new `AccessibleText` component. This system accepts the background color of an element (like a card or button) and automatically calculates the most readable foreground color (e.g., switching between black or white) to ensure the contrast ratio stays above the required threshold (4.5:1 for normal text). Here is an example of a button using this dynamic contrast logic:
+
+```tsx
+<TouchableOpacity
+  style={[
+    styles.authButtonFull,
+    { backgroundColor: loginBg, borderColor: themeColors.borderColor },
+  ]}
+  onPress={() => setIsRegistering(false)}
+>
+  {/* The text color is programmatically picked based on loginBg */}
+  <Text style={[styles.authText, { color: pickAccessibleTextColor(loginBg) }]}>
+    {t("backToLogIn")}
+  </Text>
+</TouchableOpacity>
+```
+
 #### 7.1.1.3 Keyboard
 > 2.1.1 Keyboard: All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes.
 
-In the frontend, the application is revised comprehensively and tested manually whether keyboard navigation is supported or not. According to our revision, our web application can be navigable and operable through keyboard. The frontend code is written in a way that it supports keyboard navigation inherently. This standard is not applicable for the mobile app.
+In the frontend, the application is revised comprehensively and tested manually whether keyboard navigation is supported or not. According to our revision, our web application can be navigable and operable through keyboard. The frontend code is written in a way that it supports keyboard navigation inherently. 
+
+This standard is not applicable for the mobile application.
 
 #### 7.1.1.4 Focus Visible
 > 2.4.7 Focus Visible: Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible.
@@ -287,20 +322,29 @@ In frontend, the UI is revised manually with both keyboard and mouse to check wh
 default: "bg-primary text-primary-foreground hover:bg-primary/90"
 ```
 
+This standard is not applicable for the mobile application.
+
 #### 7.1.1.5 Consistent Navigation
 > 3.2.3 Consistent Navigation: Navigational mechanisms that are repeated on multiple web pages within a set of web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.
 
 In frontend, the consistent UI elements such as the navigation bar is places consistently in every page by including it in the layout file and using layout file in all pages. Also the placement of content cards are also defined as the same in every page to have a consistent navigational items. Later, the UI is checked as in the previous accessibility features and it is found out that our UI is compliant with the standard.
+
+In the mobile application, consistent navigation is achieved by utilizing a centralized Tab Layout that remains persistent at the bottom of all main screens, ensuring users can predictably switch between key features. We also implemented a standardized header and content structure across individual screens to maintain visual and functional consistency. A review of the user interface confirmed that navigation mechanisms are repeated identically across the application, complying with accessibility requirements for consistent identification.
 
 #### 7.1.1.6 Name, Role, Value
 > 4.1.2 Name, Role, Value: For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies.
 
 This standard is strictly relevant to the "Non-Text Content" standard for the frontend. Since the Assistive technologies such as VoiceOver uses alt attributes and aria-labels, having an application with meaningful labels make VoiceOver successful on our application. The VoiceOver is tested in our application and it is working by default. Although we did some work on this topic, there is still some problem such as VoiceOver not active in dialogs. The full compliance and seamless experience with VoiceOver will be finished in the final milestone.
 
+In the mobile application, we have integrated the necessary accessibility properties into our components, ensuring that names, roles, and states can be programmatically determined. While the implementation code covers these standards, we have not yet conducted formal testing with screen readers like VoiceOver or TalkBack. Validation of the user experience with these assistive technologies is scheduled for the final milestone.
+
 #### 7.1.1.7 Resize Text
 > 1.4.4 Resize Text: Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality.
 
 In the Frontend, the whole UI can be resized up to 200% with the zoom in/out feature of browsers. However, we haven't implemented a in application text resizing feature yet. It is planned to be implemented for the last milestone.
+
+In the mobile application, text resizing is primarily supported through the operating system's accessibility settings (Dynamic Type on iOS and Font Size on Android). Our text components are designed to respond to these system-level scale factors automatically. Comprehensive testing for 200% resizing and necessary layout adjustments are planned for the final milestone.
+
 
 ### 7.1.2 Relevant Development Artifacts
 
