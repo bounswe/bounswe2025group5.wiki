@@ -29,7 +29,27 @@
 
 # 2. List and Status of All the Project Deliverables
 
-# 3. Evaluation of the Status of Deliverables and its Impact on the Project Plan
+# 3. Evaluation of the status of deliverables and its impact on our project plan (reflection)
+## Weekly reports and any additional meeting notes
+To keep track of each other's progress and to plan/work on the deliverables, we had weekly meetings and lab sessions. During the weekly meetings, we shared tasks among us, discussed implementation details and planned our next steps; moreover, we went through the issues and prioritized the important issues among the open ones to move forward more efficiently. During the lab sessions, we prepared and planned the deliverables, and we also documented our discussions during these sessions.  These sessions and meetings helped us get quickly organized and be aware of each other's tasks and progresses.
+
+## Milestone Review
+We have written the milestone review to reflect on our progress. It has helped us to see how different components of the project complements each other and come together to make the project feel more complete. We reflected on our deliverables and saw if we have completed them as planned, we understood the importance of adhering to standards to make communication between different parts simpler, and how testing has helped the development phase to detect problems early on.
+
+## A pre-release version of your software
+In order to show the current status of the project, we have created the pre-release version of the application. Before this release, we finished up the remaining functionalities and added tests to detect errors and bugs early on. For the backend, we added unit tests to check if each independent part works correctly; moreover, we used Postman for End To End and Integration tests which helped multiple developers to test the functionalities in parallel before deployment. For the frontend, we used unit tests to see each component working as expected. During the demo, we presented this version of the application which worked without any bugs thanks to meticuluous testing.
+
+In the first milestone, our instructions for building the application were not complete, and we believe we have fixed it by being more clear and addressing each step during deployment.
+
+## (Extra) Main Functionalities Milestone
+In the first phase of project development, i.e. the planning phase, we thought a main functionalities milestone would be fitting for the Minimum Viable Product milestone. For this milestone, we prioritized data visualization and the notifications. Adding this milestone helped us finish these before the actual milestone, leaving room for further testing. This way, we were able to deliver the final functionalities without issue.
+
+## (Extra) Postman Collections
+For End to End and Integration tests, we used Postman which helped us easily tests if the endpoints work as intended together. Our Postman Collection could be visited [here](https://www.postman.com/cmpe352-backend/zero-waste/overview).
+
+## Evaluation
+For this milestone, we were able to deliver a working product by completing the deliverables in time and as expected. Thanks to testing, our application works well and satisfies the requirements for a Minimum Viable Product. Moreover, by organizing efficiently, we delivered the product in time without delay. We also believe we were able to address the feedback given in the first milestone i.e. making the instructions more clear, dockerizing the mobile app, updating the sequence diagrams, making the roadmap more specific etc.
+
 
 # 4. Evaluation of Tools and Processes Used to Manage the Team Project
 
