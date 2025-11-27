@@ -43,16 +43,15 @@ The client provided constructive and insightful feedback that will guide our nex
 - **Challenge Standardization & Unit Logic:** The customer questioned the current lack of strict type specification within the Challenge system. Currently, when a challenge is created, specifications are text-based, and user logs are recorded as generic "amounts" without defined units. The client emphasized the need for precision here.
     - Agreed Solution: We will align the Challenge system with the structured logic currently used in our "Waste Logging" feature. This involves implementing a rich, predefined unit pool for every recycling type. Furthermore, we will assign weighted "points" to these items based on their physical impacts. Consequently, the Challenge Leaderboard will be refactored to depend on these standardized points rather than raw counts, ensuring a fairer and more accurate gamification system.
 
-- **Overall Assessment:** 
+- **Overall Assessment:** The customer expressed satisfaction with the team’s responsiveness to previous feedback and the successful implementation of core functionalities presented in Milestone 2. The critique received was primarily focused on refining logical consistency (specifically in the Challenge domain) and enhancing User Experience (UX) regarding notifications, rather than identifying structural failures. The client validated that the project is on the correct path and that the proposed solutions for the identified issues were acceptable.
 
 ## Team Reflections
 
-- **Enhancing Notification Granularity:** 
+- **Enhancing Notification Granularity:** The team acknowledges that context is crucial for user engagement. While our backend architecture correctly adhered to Activity Streams 2.0 standards by linking actors to objects, our frontend presentation oversimplified this data. We realized that without explicit post titles, the user experience suffers from ambiguity. We have decided to implement a text-truncation utility on the frontend that extracts a "preview snippet" from the post body. This will allow us to provide meaningful context in notifications without requiring structural changes to our post data model. Another option is to provide image preview from the image attached in the post. However; because posts do not necessarily have image attachments, this feature cannot be enforced for all notifications. In the light of this, we decided to implement an image preview for posts including image attachments. 
 
-- **Demo Data Preparation Strategy:** 
+- **Demo Data Preparation Strategy:** The inquiry regarding "Impact Visibility" highlighted a flaw in our demonstration preparation rather than our development. While the feature was fully coded, we failed to showcase it effectively because we relied on a fresh user account with insufficient historical data during the live walkthrough. For the future milestone, although we have previously populated the application database with quality-rich data, we will prepare specific **demo accounts** pre-populated with rich, historical activity logs to ensure that statistical features and impact visualizations are immediately apparent to the audience.
 
-- **Overall Assessment:** 
-
+- **Overall Assessment:** From the team's perspective, Milestone 2 was a success that validated our development quality and architectural choices. The feedback regarding the "Challenge Standardization" is significant; we recognize that aligning the Challenge logic with the Waste Logging logic is not just a UI fix but a necessary backend refactor to ensure the integrity of our gamification system. We are confident that addressing these logical gaps will result in a highly polished final product for the next milestone.
 
 # 2. List and Status of All the Project Deliverables
 
@@ -346,7 +345,6 @@ The second one is the log created when a post has been liked.
 ```
 {"@context":"https://www.w3.org/ns/activitystreams","type":"Like","actor":{"type":"User","id":"Cengiz Bilal"},"object":{"type":"Post","id":46},"target":{"type":"User","id":"CuriousBartu"},"published":"2025-11-08T15:28:12.363020Z"}
 ```
-
 ## 7.3 Internationalization (i18n) Standards
 
 **Internationalization (i18n)** is the design and development process that ensures an application can be adapted to various languages, regions, and cultures without engineering changes. In our design phase, we referenced the [**W3C Internationalization Guidelines**](https://www.w3.org/International/) and the [**BCP 47 (Best Current Practice 47)**](https://tools.ietf.org/html/bcp47) standard for language tags to build a scalable architecture.
@@ -382,6 +380,7 @@ In our implementation, changing the application language updates the context pro
 ##### Frontend
 ##### Mobile
 * [#424](https://github.com/bounswe/bounswe2025group5/issues/424) Initial internationalization
+  * Since all **implementation** and **enhancement** related issues include new language key additions after initial implementation, we only provide the initial implementation of the locales and i18n integration.
 * [#594](https://github.com/bounswe/bounswe2025group5/issues/594), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#600](https://github.com/bounswe/bounswe2025group5/issues/600), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604), [#681](https://github.com/bounswe/bounswe2025group5/issues/681), [#682](https://github.com/bounswe/bounswe2025group5/issues/682), [#684](https://github.com/bounswe/bounswe2025group5/issues/684), [#685](https://github.com/bounswe/bounswe2025group5/issues/685) Unit tests covering content internationalization
 
 #### 7.3.2.2 PRs
