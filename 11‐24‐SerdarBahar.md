@@ -1,141 +1,28 @@
-# 7. Utilized Standards
 
-In the design phase of our application, we took some of the **W3C standards** into consideration to achieve a standardized and more accessible web/mobile application. The research about the standards and their relevance to our project is documented in a [W3C Standards Report](https://github.com/bounswe/bounswe2025group5/wiki/WC3-Standards) in our repository wiki. The key standards we have followed in practice are WCAG 2.1 AA, Activity Streams 2.0, and i18n.
+# 1. A Summary of the Customer Feedback and Reflections
 
-## 7.1 Web Content Accessibility Guidelines (WCAG) 2.1 AA
+The Milestone 2 presentation was executed successfully, adhering to the planned demonstration strategy and flow that was approved by the customer in the Milestone 1. The session concluded with a discussion where both the development team and the client expressed satisfaction with the project's current trajectory. The client validated our progress, particularly noting the effective integration of feedback from the previous milestone, though specific areas regarding user notification context and demonstration data management were highlighted for further refinement.
 
-**The Web Content Accessibility Guidelines (WCAG)** is an international standard developed by the **World Wide Web Consortium (W3C)** to achieve a single shared standard for web content accessibility. It aims to ensure that web content is accessible for all people, especially people with disabilities. The guidelines address the needs of individuals, developers, and international governments.
+## Customer Feedback
 
-In our project, we aim to conform to AA-level standards in the [WCAG 2.1 guidelines](https://www.w3.org/TR/WCAG21/) document. Although we have several guidelines covered, we don't plan to achieve full coverage due to the very large range of guidelines in the document. However, we are covering the fundamental ones that are needed to have an accessible application. The full table of covered/to be covered standards in the WCAG 2.1 AA document is the following (the Requirement section refers to requirements in the [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451), and the WCAG 2.1 Standard section refers to standards in the original document):
+The client provided constructive and insightful feedback that will guide our next iterations of the project:
 
-| Requirement | WCAG 2.1 Standard |
-|-------------|-------------------|
-| **2.1.2 Usability Requirements** |
-| **2.1.2.5** All non-text content (images, icons, charts) shall have meaningful text alternative or label. | [**1.1.1 Non-text Content:**](https://www.w3.org/TR/WCAG21/#non-text-content) All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. |
-| **2.1.2.6** Minimum color contrast ratio of 4.5:1 for text and 3:1 for large text/UI shall be maintained. | [**1.4.3 Contrast (Minimum):**](https://www.w3.org/TR/WCAG21/#contrast-minimum) The visual presentation of text and images of text has a contrast ratio of at least 4.5:1 and large-scale text and images of large-scale text have a contrast ratio of at least 3:1. |
-| **2.1.2.7** Interactive elements shall be fully operable via keyboard. | [**2.1.1 Keyboard:**](https://www.w3.org/TR/WCAG21/#keyboard) All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes. |
-| **2.1.2.8** Visible focus indicators for all interactive elements (keyboard, mouse etc.) shall be provided for all interactive elements. | [**2.4.7 Focus Visible:**](https://www.w3.org/TR/WCAG21/#focus-visible) Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible. |
-| **2.1.2.9** Navigational components shall be placed consistently through web pages. | [**3.2.3 Consistent Navigation:**](https://www.w3.org/TR/WCAG21/#consistent-navigation) Navigational mechanisms that are repeated on multiple web pages within a set of web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user. |
-| **2.4 Portability & Compatibility Requirements** |
-| **2.4.3** The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. | [**4.1.2 Name, Role, Value:**](https://www.w3.org/TR/WCAG21/#name-role-value) For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies. |
-| **2.4.4** The platform shall support text resizing up to 200% without loss of content or functionality. | [**1.4.4 Resize Text:**](https://www.w3.org/TR/WCAG21/#resize-text) Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality. |
+- **Activity Stream:** During the discussion the client raised a question regarding the Activity Stream in our project, regarding the specificity of notifications. The feedback emphasized that a notification such as “User X liked your post” is insufficient for a good user experience. The client suggested that users must understand exactly which event triggered the notification (e.g., “User X liked your post P”).
+    - Current State: Although our backend logs the exact event history, the frontend notification UI was not displaying the specific post reference.
 
-### 7.1.1 Requirements
+    - Agreed Solution: As discussed during the demo, since our posts do not utilize headers or titles, we plan to implement a solution where the first few words of the post body are included in the notification to serve as a context indicator.
 
-In this section, we will go over the intended WCAG 2.1 standards one by one and explain how we achieved that standard on both web and mobile. Note that some of them are either not implemented or partially implemented. We included all of them to conduct a comprehensive analysis on WCAG 2.1 compliance of our application.
+- **Impact Visibility Follow-up:** The client inquired about the status of "Impact Visibility," a key feedback that was carried over from Milestone 1. We confirmed that the feature has been implemented across the mobile application logic. However, the full demonstration of this feature in our scenario was constrained by the specific test user chosen for the live demo.
 
-#### 7.1.1.1 Non-text Content
-> 1.1.1 Non-text Content: All non-text content that is presented to the user has a text alternative that serves the equivalent purpose.
+- **Challenge Standardization & Unit Logic:** The customer questioned the current lack of strict type specification within the Challenge system. Currently, when a challenge is created, specifications are text-based, and user logs are recorded as generic "amounts" without defined units. The client emphasized the need for precision here.
+    - Agreed Solution: We will align the Challenge system with the structured logic currently used in our "Waste Logging" feature. This involves implementing a rich, predefined unit pool for every recycling type. Furthermore, we will assign weighted "points" to these items based on their physical impacts. Consequently, the Challenge Leaderboard will be refactored to depend on these standardized points rather than raw counts, ensuring a fairer and more accurate gamification system.
 
-In frontend, the whole code is revised and added alternative texts for image components or components that contain image somehow such as avatars in posts. Text alternatives were generally provided for non-text content while revising the code (provided while writing the code), but we also enhanced the text alternatives by providing variables in the text alternatives such as user names an including translations for text alternatives. Including a text alternative for a non-text item is done by adding a `alt='text alternative'` or `aria-label='text alternative'`, generally with a translation. Here is an example, text alternative for application logo:
+- **Overall Assessment:** The customer expressed satisfaction with the team’s responsiveness to previous feedback and the successful implementation of core functionalities presented in Milestone 2. The critique received was primarily focused on refining logical consistency (specifically in the Challenge domain) and enhancing User Experience (UX) regarding notifications, rather than identifying structural failures. The client validated that the project is on the correct path and that the proposed solutions for the identified issues were acceptable.
 
-```jsx
-<img
-  src={logo}
-  alt={t ? t('navbar.logoAlt', 'WasteLess application logo') : 'WasteLess application logo'}
-  className="h-23 w-auto"
-/>
-```
+## Team Reflections
 
-#### 7.1.1.2 Contrast (Minimum)
-> 1.4.3 Contrast (Minimum): The visual presentation of text and images of text has a contrast ratio of at least 4.5:1 and large-scale text and images of large-scale text have a contrast ratio of at least 3:1.
+- **Enhancing Notification Granularity:** The team acknowledges that context is crucial for user engagement. While our backend architecture correctly adhered to Activity Streams 2.0 standards by linking actors to objects, our frontend presentation oversimplified this data. We realized that without explicit post titles, the user experience suffers from ambiguity. We have decided to implement a text-truncation utility on the frontend that extracts a "preview snippet" from the post body. This will allow us to provide meaningful context in notifications without requiring structural changes to our post data model. Another option is to provide image preview from the image attached in the post. However; because posts do not necessarily have image attachments, this feature cannot be enforced for all notifications. In the light of this, we decided to implement an image preview for posts including image attachments. 
 
-#### 7.1.1.3 Keyboard
-> 2.1.1 Keyboard: All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes.
+- **Demo Data Preparation Strategy:** The inquiry regarding "Impact Visibility" highlighted a flaw in our demonstration preparation rather than our development. While the feature was fully coded, we failed to showcase it effectively because we relied on a fresh user account with insufficient historical data during the live walkthrough. For the future milestone, although we have previously populated the application database with quality-rich data, we will prepare specific **demo accounts** pre-populated with rich, historical activity logs to ensure that statistical features and impact visualizations are immediately apparent to the audience.
 
-#### 7.1.1.4 Focus Visible
-> 2.4.7 Focus Visible: Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible.
-
-#### 7.1.1.5 Consistent Navigation
-> 3.2.3 Consistent Navigation: Navigational mechanisms that are repeated on multiple web pages within a set of web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.
-
-#### 7.1.1.6 Name, Role, Value
-> 4.1.2 Name, Role, Value: For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies.
-
-#### 7.1.1.7 Resize Text
-> 1.4.4 Resize Text: Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality.
-
-### 7.1.2 Relevant Development Artifacts
-
-#### 7.1.2.1 Issues
-##### Frontend
-[#562](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for all accessibility features for frontend
-* [#573](https://github.com/bounswe/bounswe2025group5/issues/573): Non-text Content
-*
-*
-
-##### Mobile
-[#558](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for all accessibility features for frontend
-* [#563](https://github.com/bounswe/bounswe2025group5/issues/563): Non-text Content
-* [#564](https://github.com/bounswe/bounswe2025group5/issues/563): Contrast (Minimum)
-
-#### 7.1.2.2 Pull Requests
-##### Frontend
-* [#574](https://github.com/bounswe/bounswe2025group5/pull/574): Non-text Content
-*
-*
-
-##### Mobile
-* [#566](https://github.com/bounswe/bounswe2025group5/pull/566): Non-text Content
-* [#605](https://github.com/bounswe/bounswe2025group5/pull/605): Contrast (Minimum)
-
-## 7.2 Activity Streams 2.0
-Activity Streams 2.0 defines a JSON data model for describing social activities, such as liking posts, following other users or any other action performed by an actor on an object.
-
-In our project, we use this standard to structure our notifications in a consistent and semantically meaningful format. Although Activity Streams 2.0 does not define notification delivery or system side reactions, it provides a semantic model for describing actions that other subsystems can interpret.
-
-Our project uses the Activity Streams 2.0 formatted activity data to drive internal notification behavior. This approach aligns with the intended use of Activity Streams 2.0, providing structured, semantically clear descriptions of actions.
-
-### 7.2.1 Requirements
-
-#### 7.2.1.1 Use of the @context Field
-Activity Streams 2.0 requires the inclusion of an @context field to declare the semantic vocabulary so that external processors can interpret the document correctly. The activity log produced by the system includes "@context": "https://www.w3.org/ns/activitystreams", declaring that all fields in the activity object follow the Activity Streams 2.0 vocabulary. This makes the logged activities interpretable by Activity Streams 2.0 compatible systems.
-
-
-#### 7.2.1.2 Use of Standard Activity Properties
-Activity Streams defines fields such as:
-
-- type —> the kind of activity performed
-
-- actor —> the entity performing the action
-
-- object —> the item upon which the action was performed
-
-- target —> an optional secondary entity
-
-- published —> timestamp of the activity
-
-In our project, the notifications include all these fields:
-
-- The type field reflects the activity verb e.g., Like, Comment, Create.
-
-- The actor field contains a nested structure with type and id, describing who performed the action.
-
-- The object field contains a similar nested structure describing the entity that is affected.
-
-- The target field is includes the list of users affected by the event i.e. the users that will be notified.
-
-- The published field is generated using an Java's time class, which aligns with Activity Streams 2.0’s expectation for timestamp formatting.
-
-Our model matches the Activity Streams 2.0's conceptual model for activities and ensures structural compliance.
-
-
-#### 7.2.1.3 Use of Identifiers for Entities
-Activity Streams 2.0 encourages the use of globally unique identifiers i.e. id's within actor, object, and target representations.
-
-In our project, each entity that is placed into the logger and notification structure includes an id field. While the identifiers in the current system are internal identifiers rather than full IRIs, they satisfy the structural requirement. The model is extensible so that these identifiers can later be replaced with URLs if inter-service interoperability is desired.
-
-#### 7.2.1.4 JSON Compatible Structure
-
-Activity Streams 2.0 activities must be represented in a JSON format.
-
-In our project, all activity logs and notifications are serialized as JSON objects consistent with the Activity Streams 2.0 structure. The output is loggable, parsable, and could be used directly by Activity Streams 2.0 compatible processors.
-
-### 7.2.2 Relevant Development Artifacts
-#### 7.2.2.1 Issue
-- [The Issue](https://github.com/bounswe/bounswe2025group5/issues/456): This issue describes the functionality of logging activites and sending notifications.
-#### 7.2.2.2 Pull Requests
-- [Main PR](https://github.com/bounswe/bounswe2025group5/pull/622): In this PR, the functionality of sending notifications were added.
-- [Last PR](https://github.com/bounswe/bounswe2025group5/pull/655): Before this PR, the notifications were sent as a message. In this PR, they were changed so that they sent the relevant fields, and the message would be constructed in the frontend.
-
-## 7.3 Internationalization (i18n) Standards
+- **Overall Assessment:** From the team's perspective, Milestone 2 was a success that validated our development quality and architectural choices. The feedback regarding the "Challenge Standardization" is significant; we recognize that aligning the Challenge logic with the Waste Logging logic is not just a UI fix but a necessary backend refactor to ensure the integrity of our gamification system. We are confident that addressing these logical gaps will result in a highly polished final product for the next milestone.
