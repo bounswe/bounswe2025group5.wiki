@@ -17,33 +17,37 @@ I was generally responsible for the backend related tasks, namely adding functio
 | - | - |
 | 1 | [The issue for logging user activities](https://github.com/bounswe/bounswe2025group5/issues/456) |
 | 2 | [The issue for the follow functionality](https://github.com/bounswe/bounswe2025group5/issues/538) |
-| 3 | [The issue for the waste log history fuctionality](https://github.com/bounswe/bounswe2025group5/issues/536)| 
+| 3 | [The issue for the waste log history functionality](https://github.com/bounswe/bounswe2025group5/issues/536)| 
 
 ### Non Code Related significant issues
 | # | Issues |
 | - | - |
-| 1 | [The issue for logging user activities](https://github.com/bounswe/bounswe2025group5/issues/456) |
-| 2 | [The issue for the follow functionality](https://github.com/bounswe/bounswe2025group5/issues/538) |
-| 3 | [The issue for the waste log history fuctionality](https://github.com/bounswe/bounswe2025group5/issues/536)| 
+| 1 | [I have migrated the server to the new machine and ran it with HTTPS](https://github.com/bounswe/bounswe2025group5/issues/736) |
+| 2 | [I helped with the creation of the demo scenerio and presented the app with Yusuf Onur Öksüz](https://github.com/bounswe/bounswe2025group5/issues/646) |
+| 3 | [I populated the app with realistic data for the presentation in accordance with the demo scenerio](https://github.com/bounswe/bounswe2025group5/issues/723)| 
 
 
 ### Pull Requests
-- [Checked the project after initial arrangement](https://github.com/bounswe/bounswe2025group5/pull/343)
-- [Reviewed new URI names for endpoints](https://github.com/bounswe/bounswe2025group5/pull/404)
-- [Reviewed the new tokens](https://github.com/bounswe/bounswe2025group5/pull/376)
-- [Dependency hell solved](https://github.com/bounswe/bounswe2025group5/pull/381)
-- [Added account deletion](https://github.com/bounswe/bounswe2025group5/pull/417)
-- [Waste Goal Review](https://github.com/bounswe/bounswe2025group5/pull/416)
-- [Reviewed triggers](https://github.com/bounswe/bounswe2025group5/pull/437)
-- [Backend Code](https://github.com/bounswe/bounswe2025group5/pull/399)
-- [Reviewed challenges](https://github.com/bounswe/bounswe2025group5/pull/441)
-- [Frontend Code](https://github.com/bounswe/bounswe2025group5/pull/409)
-- [Small Backend Change/ Postman Testing](https://github.com/bounswe/bounswe2025group5/pull/438)
-- [Backend Search Functionality](https://github.com/bounswe/bounswe2025group5/pull/508)
-- [Fixed the fields of an object in the backend so that frontend could use it easier](https://github.com/bounswe/bounswe2025group5/pull/509)
-- [Backend Changes](https://github.com/bounswe/bounswe2025group5/pull/510)
-- [Frontend Update](https://github.com/bounswe/bounswe2025group5/pull/513)
-- [More frontend Changes](https://github.com/bounswe/bounswe2025group5/pull/515)
+| PR | Description |
+| - | - |
+| [#539](https://github.com/bounswe/bounswe2025group5/pull/539) | Waste Log History Visualization | 
+| [#540](https://github.com/bounswe/bounswe2025group5/pull/540) | Challenge History of Users |
+| [#542](https://github.com/bounswe/bounswe2025group5/pull/542) | Semantic Search |
+| [#544](https://github.com/bounswe/bounswe2025group5/pull/544) | Docker-compose file updated for the Vector DB which is used for semantic search |
+| [#568](https://github.com/bounswe/bounswe2025group5/pull/568) | Follow Functionality | 
+| [#610](https://github.com/bounswe/bounswe2025group5/pull/610) | Unit Tests for WasteGoal, WasteLog, Auth, Post, Challenge |
+| [#618](https://github.com/bounswe/bounswe2025group5/pull/618) | Setting environment variables |
+| [#622](https://github.com/bounswe/bounswe2025group5/pull/622) | Activity Logging Functionality |
+| [#645](https://github.com/bounswe/bounswe2025group5/pull/645) | Develop to Main |
+| [#649](https://github.com/bounswe/bounswe2025group5/pull/649) | isFollower endpoint |
+| [#650](https://github.com/bounswe/bounswe2025group5/pull/650) | Develop to Main |
+| [#655](https://github.com/bounswe/bounswe2025group5/pull/655) | Changed How Notifications are Sent to the frontend |
+| [#658](https://github.com/bounswe/bounswe2025group5/pull/658) | Develop to Main |
+| [#659](https://github.com/bounswe/bounswe2025group5/pull/659) | GetPost Endpoint for going to a post from a notification |
+| [#662](https://github.com/bounswe/bounswe2025group5/pull/662) | Update the .env file |
+| [#665](https://github.com/bounswe/bounswe2025group5/pull/665) | |
+
 
 ### Additional Information
-I have also helped Cengiz Bilal Sarı while setting up https and arranging a domain. I planned the Project Plan and created many issues regarding those tasks. I presented the application during the 1st demo. Lastly, I worked on [Logging User activities](https://github.com/bounswe/bounswe2025group5/issues/456) however I haven't made any commits yet.
+I have also written the [Evaluation of the status of deliverables section in the report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#3-evaluation-of-the-status-of-deliverables-and-its-impact-on-our-project-plan-reflection)
+and the [Activity Streams 2.0 part in the Utilized Standards section](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#72-activity-streams-20)
