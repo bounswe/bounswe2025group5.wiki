@@ -640,7 +640,9 @@ Mobile developer, documenter, database populator, presenter.
 | Follow Logic & User Profile Page / Testing | [#699](https://github.com/bounswe/bounswe2025group5/issues/699) |
 
 #### Non-code-related
-* [MVP Demo Scenario](https://github.com/bounswe/bounswe2025group5/issues/646)
+| Task name | Issue | 
+|---|---|
+| MVP Demo Scenario | [#646](https://github.com/bounswe/bounswe2025group5/issues/646) |
 
 #### Pull requests created, merged, or reviewed 
 | Task name | PR | 
