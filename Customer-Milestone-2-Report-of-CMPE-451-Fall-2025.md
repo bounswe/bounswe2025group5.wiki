@@ -482,6 +482,119 @@ In our implementation, changing the application language via the i18n packages u
 
 # 8. UX Design
 
+## 8.1 Use Case
+
+### Scenario: “Evening Waste Logging & Joining a Challenge”
+
+* On a rainy afternoon, Emir is sitting in the university library working on his laptop. His external mouse stopped working after a small coffee accident, and the laptop’s touchpad has been unresponsive for weeks. He’s stuck with a keyboard-only setup, the narrow bridge between him and the digital world.
+
+* His friend Aylin sits beside him.
+
+* ***Aylin:*** “We started using this app in our dorm, WasteLess. It helps track daily waste. Want to try it?”\
+***Emir:*** “Later… I can’t navigate anything right now. No mouse, no touchpad. My laptop is basically a typewriter.”\
+***Aylin:*** “No problem, it’s keyboard-friendly. Even the registration works smoothly with just keys. And you may want to switch it to Turkish.”
+
+* Curiosity wins. Emir opens **WasteLess**.
+
+* He presses **Tab** to go over elements. The focus ring hops to the **Register** button, fills the form with a username “dark_knight07”, he prefers to be anonymous in social apps, and accepts the terms and conditions.
+
+* Every field lights up with a clear, visible focus outline as he tabs through. Nothing jumps around unexpectedly. He sets the language to Turkish.
+
+* He wants to log today’s organic waste. From the main page, he presses the **Tab** key to navigate through the interface. Each interactive element shows a clear, visible focus outline, so he always knows where he is on the page.
+
+* He reaches the **Goals** button and presses **Enter**.
+
+* The tracking page presents a clean, minimalistic form: His Waste Impact Snapshot, 12-Month Waste Trends and previously opened Waste Goals. 
+
+* The layout is consistent with every other page he has used so far—same spacing, same font, same button positions—so he doesn’t need to re-learn the interface.
+
+* Emir navigates to the previously opened **ORGANIC** waste goal and hits the Log button.
+
+* He selects Coffee grounds, 1 cup and then types "-2"  to the Quantity by mistake.
+
+* The system prevents him from entering a non-positive number immediately.
+
+* Realizing he has written a wrong amount,  he enters "2" instead.
+
+* He presses **Save** to submit. The page updates:
+
+* After logging his waste, he tabs to the left menu and opens the **Challenge** page. The page is already displayed in Turkish because Emir selected that earlier, and the app remembers his language preference.
+
+* A new challenge appears: “Plastik’siz 7 Gün”
+
+* The challenge card includes when it is expanded:
+
+* A simple, non-competitive leaderboard that shows only usernames and logs opens when the **Leaderboard** button is clicked.
+
+* **Attend** and  **Add Log** buttons.
+
+* Emir clicks **Attend**.
+
+* After a short **Attending** label in an un-clickable button,  the button turns to the **Leave** button, confirming he attended. All of the process is fully operable with the keyboard.
+
+* Aylin says she uses the app just as a daily waste tracker but she suggests the social side of the app as well. He navigates to the feed page and looks at posts from completely different backgrounds, goals. Especially a grandma shared a photo of herself with people she invited to the app. He likes the post and comments on it “This app really doesn’t have any limits, lets goo.”
+
+## 8.2 Analysis Based on the Scenario
+
+### 8.2.1 Accessibility
+
+This scenario demonstrates accessibility features that WasteLess does commit to:
+
+#### Clear Focus Indicators
+Emir uses the keyboard to navigate.
+The visible focus outlines allow him to track his position in real time. This supports users who either prefer the keyboard or cannot rely solely on a mouse. All the interacted elements in UI have this obvious reaction for all kinds of control methods.
+
+#### Consistent Layout Across Pages
+Every page follows the same layout structure. Users can quickly develop intuitive feelings about navigation, location of buttons etc. Also, having consistency throughout the app feels familiar, unique and very well thought of.
+
+#### Text Alternatives for Visualizations
+Challenge page shows a progress visualization to Emir but also there is numerical representation as well as a text alternative.
+
+#### Accessible Keyboard-Operable Dialogs
+The challenge confirmation popup is operable entirely with Tab and Enter, ensuring no step requires precise mouse control. There is no lacking functionality for keyboard only use.
+
+#### Easily Perceivable Contrast Differences
+Emir can easily separate a UI element from other elements through sufficient contrast differences between the colors. Therefore, he can notice the components in the application easily and use every functionality seamlessly. 
+
+#### Error Prevention & Helpful Validation
+Emir types “-2,” and the system immediately flags the issue.
+This prevents incorrect submissions and supports users who may struggle with number formats or forms.
+
+### 8.2.2 Inclusivity
+
+The scenario includes multiple design choices supporting inclusivity:
+
+#### Multilingual Support
+Emir switches to Turkish and sees consistent UI text, layout, and labels. Availability of different languages supports bilingual users, immigrants, and non-English speakers.
+
+#### Multi Purpose Use Cases
+The app allows completely different user profiles to enjoy the experience. Using it solely as a tool for tracking waste and viewing logs and charts over months, using it for challenge events, using it for the social side, or any combination of these purposes is possible. Emir and Aylin use the app for different purposes from each other.
+
+#### Designed for All People
+Users with all ages, races or genders can find their own motivation or goal to use this app without experiencing any difficulty or different approach related to these matters. The app does not put personal information as a basis for personas in the social side of the app. Emir hasn't even asked for such information.
+
+### 8.2.3 Ethical Considerations
+
+The scenario is rich with ethical design elements:
+
+#### Permission for Use of Data
+Everything starts after approving the conditions. The app does not allow users to be an active user of the platform without this approval.
+
+#### Minimal Data Collection
+When he logs waste, the system stores only: category, amount and timestamp. For challenges, it's similar since only data is the amount added related to his username. No unnecessary personal data is recorded.
+
+#### Availability of Being Anonymous
+Emir wanted to be anonymous, so he picked up his username as “dark_knight07”. The app provides the opportunity of being anonymous and never requests the real name, age, or any sensitive data from the user.
+
+#### Voluntary Participation
+Emir should click the attend button to participate in a challenge, and from the moment he attends, he can see the leave button to leave the challenge whenever he wants.
+
+#### Secure Interaction
+Data is encrypted while being transmitted via HTTPS and sensitive data is protected via hashing in the storage level. This ensures Emir’s password, waste logs, and challenge logs remain private.
+
+#### Control Over Data Use
+Users can delete the data they provide at any time they desire. Emir can delete the posts he shared, delete his waste goals, and leave the challenge so that he is not shown in the challenge leaderboard.
+
 # 9. Testing
 ### Backend Testing Strategy
 
