@@ -221,7 +221,7 @@ Customer feedback is the main factor that leads us to adjust our plans, and our 
 
 We will plan our next steps based on the feedback we received but sticking with the original plan as much as possible. First, we will work on improvements that make the platform clearer for users, such as adding context to notifications and preparing demo accounts with richer data. After that, we will focus on larger structural updates like standardizing challenge units and improving the scoring system. By prioritizing work this way, we make sure we respond to real user needs and deliver meaningful improvements in a practical and focused manner.
 
-We detailed [Project Roadmap](https://github.com/orgs/bounswe/projects/123/views/4) and the [Board View](https://github.com/orgs/bounswe/projects/123/views/1) in our [Milestone 3 Plan](https://github.com/bounswe/bounswe2025group5/wiki/Project-Plan-For-Milestone-3).
+We included details of [Project Roadmap](https://github.com/orgs/bounswe/projects/123/views/4) and the [Board View](https://github.com/orgs/bounswe/projects/123/views/1) in our [Milestone 3 Plan](https://github.com/bounswe/bounswe2025group5/wiki/Project-Plan-For-Milestone-3).
 
 # 7. Utilized Standards
 
