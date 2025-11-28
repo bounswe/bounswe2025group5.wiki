@@ -700,7 +700,7 @@ Mobile developer, documenter, database populator, presenter.
 #### Code-related
 
 | Task name | Issue | 
-|---|---|---|
+|---|---|
 | Implementing Follow Logic Accross the App & Implementing User Profile | [#559](https://github.com/bounswe/bounswe2025group5/issues/559) |
 | Edit Profile Page / Testing | [#596](https://github.com/bounswe/bounswe2025group5/issues/596) |
 | Follow Logic & User Profile Page / Testing | [#699](https://github.com/bounswe/bounswe2025group5/issues/699) |
@@ -709,6 +709,8 @@ Mobile developer, documenter, database populator, presenter.
 * [MVP Demo Scenario](https://github.com/bounswe/bounswe2025group5/issues/646)
 
 ### Pull requests created, merged, or reviewed 
+| Task name | PR | 
+|---|---|
 | Unit test for edit_profile page | [#707](https://github.com/bounswe/bounswe2025group5/pull/707) |
 | Unit test for user_profile page | [#706](https://github.com/bounswe/bounswe2025group5/pull/706) |
 | Change of non-token endpoints | [#700](https://github.com/bounswe/bounswe2025group5/pull/700) |
@@ -718,6 +720,7 @@ Mobile developer, documenter, database populator, presenter.
 | Text improvements for accesibility | [#566](https://github.com/bounswe/bounswe2025group5/pull/566) |
 
 ### Additional information
+
 
 ## 10.7 Cengiz Bilal Sarı
 
