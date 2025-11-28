@@ -619,6 +619,21 @@ Our backend testing philosophy prioritizes isolated logic verification and real-
         * **Workflow Simulation:** We test chained user scenarios (e.g., User Registration, Login , Get Token, Create Post) to ensure state is maintained correctly across transactions.
         * **Quality Assurance:** A feature is considered "complete" only when the developer provides a Postman collection that the reviewer can successfully execute against the test environment.
 
+### Frontend Testing Strategy
+
+Our frontend testing philosophy focuses on verifying isolated component logic and ensuring smooth user interaction flows. We automated the unit tests and also complemented them with manual UI interaction tests during development and review.
+
+* **Unit Testing: Component & Utility Tests**
+    * **Tools:**  Vitest.
+    * **Methodology:** We test components and utility functions in isolation by mocking props, hooks, or external dependencies. Each significant component has its own test file, and tests cover rendering, state transitions, and basic interaction behavior.
+    * **Reasoning & Scenarios:**
+        * **Rendering Verification:** Ensures components render correctly under different props or states.
+        * **Interaction Logic:** Validates user actions such as button clicks, form updates, and conditional UI rendering.
+	* **Regression Prevention** Protects existing functionality from breaking after refactors or new features.
+
+We tested backend integration of frontend manually for each implementation.
+
+
 # 10. Individual Contributions
 
 ## 7.1 Abdurrahman Arslan
