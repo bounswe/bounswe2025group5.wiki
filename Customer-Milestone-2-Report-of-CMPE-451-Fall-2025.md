@@ -65,9 +65,8 @@ The client provided constructive and insightful feedback that will guide our nex
 | Git Contribution Plan/Standards |Done      | [Contribution Guidelines](https://github.com/bounswe/bounswe2025group5/wiki/Contribution-Guidelines) |
 | Communication Plan |Done      | [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) |
 | Meeting Notes |Done      | [Lab Reports](https://github.com/bounswe/bounswe2025group5/wiki#-lab-reports) [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki#%EF%B8%8F-meeting-notes) [Team Meeting Notes](github.com/bounswe/bounswe2025group5/wiki#-team-meeting-notes) |
-|Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025#7-individual-contributions)|
-|Pre-Release Of The Software |Done      |[0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025)|
-| (Extra) Deployment Milestone | Done | [Link to Milestone](https://github.com/bounswe/bounswe2025group5/milestone/7) |
+|Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#7-individual-contributions)|
+|Pre-Release Of The Software |Done      |[0.2.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-2_cmpe451-fall2025)|
 | (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
 
 
