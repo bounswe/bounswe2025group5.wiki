@@ -13,6 +13,7 @@
 | 11 | Reviewed and merged kindness reminder pr | [pr](https://github.com/bounswe/bounswe2025group5/pull/721)|
 | 12 | Reviewed and merged account delete fix pr | [pr](https://github.com/bounswe/bounswe2025group5/pull/709)|
 | 13 | Reviewed and merged test implementation pr | [pr](https://github.com/bounswe/bounswe2025group5/pull/708)|
+| 14 | Write the UX section of Milestone 2 report | [issue](https://github.com/bounswe/bounswe2025group5/issues/740),[report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025)|
 
 
 
