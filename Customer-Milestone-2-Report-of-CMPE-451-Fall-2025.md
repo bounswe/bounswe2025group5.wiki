@@ -962,7 +962,7 @@ I was generally responsible for mobile development tasks, including implementing
 
 ### Additional Information
 In some of the PRs I reviewed ([#631](https://github.com/bounswe/bounswe2025group5/pull/631), [#632](https://github.com/bounswe/bounswe2025group5/pull/632), [#651](https://github.com/bounswe/bounswe2025group5/pull/651), [#680](https://github.com/bounswe/bounswe2025group5/pull/680)) I also committed changes to resolve merge conflicts or fix minor bugs to help with the development process. 
-I also documented Meeting Notes 15 and Status of software requirements section of the Lab 7 Demo Report.
+I also documented [Meeting Notes 15](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-15-of-451), Lessons Learned & Mitigation section of the [Lab 5 MVP Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning) and Status of Software Requirements section of the [Lab 7 Demo Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation).
 
 ## 10.5 Ali Bartu Konca
 ### Responsibilities
