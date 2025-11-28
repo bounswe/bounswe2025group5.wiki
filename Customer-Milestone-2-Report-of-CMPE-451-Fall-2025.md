@@ -647,6 +647,24 @@ Our frontend testing philosophy focuses on verifying isolated component logic an
 
 We tested backend integration of frontend manually for each implementation.
 
+### Mobile Frontend Testing Strategy
+
+Our mobile testing focuses on keeping the React Native / Expo app stable on key user flows with lightweight automated tests.
+
+* Unit Tests with Jest
+
+  * Tools: Jest integrated into the Expo / React Native setup.
+  * Methodology: We test critical screens and view logic with mocked navigation and mock data. Tests verify that important UI elements render (buttons, forms, messages) and that basic interactions (button press, navigation call) behave as expected.
+
+Automation in Development Workflow
+
+  * Jest is wired into the mobile `npm` scripts so tests run automatically before `npm start`, catching basic issues early.
+  * Obsolete and failing tests from previous semesters were removed or updated so that the suite only contains working tests aligned with the current codebase.
+
+* Manual E2E Checks
+
+  * For flows such as login, feed, create post, report, and notifications, we manually tested the app on emulator/devices against the real backend to confirm that the tested screens also work correctly end to end.
+
 
 # 10. Individual Contributions
 
@@ -807,7 +825,7 @@ Group Communicator for CMPE451, Mobile Developer, Mobile Communicator, and Docum
 * Completed final mobile bugfixes and polishing before Customer Milestone 2, including Android specific follower list issues, double loading in notifications, intermittent test failures, and contributing to APK generation and delivery for the demo.  
   Related items: [PR #698](https://github.com/bounswe/bounswe2025group5/pull/698), [#710](https://github.com/bounswe/bounswe2025group5/issues/710)
 
-* As Group Communicator and Documenter, maintained lab documentation and Milestone 2 reporting, including lab pages, the Milestone 2 Customer Feedback Report, and the “Status of Project Deliverables” section.  
+* As Group Communicator, maintained lab documentation and Milestone 2 reporting, including lab pages, the Milestone 2 Customer Feedback Report, and the “Status of Project Deliverables” section.  
   Related items: [Lab 5](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning), [Lab 7](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation), [#735](https://github.com/bounswe/bounswe2025group5/issues/735), [#754](https://github.com/bounswe/bounswe2025group5/issues/754)
 
 ### Significant Issues  
@@ -855,7 +873,6 @@ Group Communicator for CMPE451, Mobile Developer, Mobile Communicator, and Docum
 * [PR #697](https://github.com/bounswe/bounswe2025group5/pull/697) – Develop to main branch pull request.  
 * [PR #706](https://github.com/bounswe/bounswe2025group5/pull/706) – Unit tests for profile page.  
 * [PR #707](https://github.com/bounswe/bounswe2025group5/pull/707) – Unit tests for edit profile page.  
-
 
 ### Additional Information  
 
@@ -982,7 +999,6 @@ and the [Activity Streams 2.0 part in the Utilized Standards section](https://gi
 
 ## 10.6 Yusuf Onur Öksüz
 
-
 ### Responsibilities
 Mobile developer, documenter, database populator, presenter.
 ### Main contributions
@@ -1030,7 +1046,6 @@ I was primarily responsible for the Backend Development, Database Management, De
 
 I have implemented follow feature,visualization of historical data of waste log and challenge, semantic search with vector embeddings and vector db services (qdrant). I wrote unit tests for 
 
-
 ### Main contributions
 - Implementation of follow feature for backend
 - Implementation of  visualization of historical data of waste log and challenge
@@ -1039,8 +1054,8 @@ I have implemented follow feature,visualization of historical data of waste log 
 - Change to .env file for build instructions, deployment of new machine, containerization of MySql and vector DB
 - Containerization of Mobile to generate APK
 - Milestone 2 Documentation
-### Significant issues
 
+### Significant issues
 
 #### Code-related significant issues
 | Issue Explanation | Issue Link |
