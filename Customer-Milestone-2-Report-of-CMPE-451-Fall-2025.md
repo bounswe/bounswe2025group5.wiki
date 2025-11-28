@@ -40,7 +40,7 @@ This is the milestone report for our group project, bounswe2025group5. We are a 
     * [8.2.2 Inclusivity](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#822-inclusivity)
     * [8.2.3 Ethical Considerations](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#823-ethical-considerations)
 * [9. Testing](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
-* [10. Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
+* [10. Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#10-individual-contributions)
 
 # 1. A Summary of the Customer Feedback and Reflections
 
