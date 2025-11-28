@@ -18,7 +18,7 @@ This is the milestone report for our group project, bounswe2025group5. We are a 
 # Table of Contents
 * [1. A Summary of the Customer Feedback and Reflections](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections)
 * [2. List and Status of All the Project Deliverables](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#2-list-and-status-of-all-the-project-deliverables)
-* [3. Evaluation of the Status of Deliverables and its Impact on the Project Plan](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#3-evaluation-of-the-status-of-deliverables-and-its-impact-on-the-project-plan)
+* [3. Evaluation of the Status of Deliverables and its Impact on the Project Plan](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#3-evaluation-of-the-status-of-deliverables-and-its-impact-on-our-project-plan-reflection)
 * [4. Evaluation of Tools and Processes Used to Manage the Team Project](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#4-evaluation-of-tools-and-processes-used-to-manage-the-team-project)
 * [5. The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
 * [6. Planning and Team Process](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#6-planning-and-team-process)
