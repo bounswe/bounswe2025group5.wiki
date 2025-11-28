@@ -9,6 +9,11 @@
 | 7 | Add tests for notification system | [pr](https://github.com/bounswe/bounswe2025group5/pull/703)|
 | 8 | Add tests for navbar | [pr](https://github.com/bounswe/bounswe2025group5/pull/702)|
 | 9 | Reviewed main merge for frontend | [pr](https://github.com/bounswe/bounswe2025group5/pull/701)|
+| 10 | Reviewed bug fix pr and merged it | [pr](https://github.com/bounswe/bounswe2025group5/pull/728)|
+| 11 | Reviewed and merged kindness reminder pr | [pr](https://github.com/bounswe/bounswe2025group5/pull/721)|
+| 12 | Reviewed and merged account delete fix pr | [pr](https://github.com/bounswe/bounswe2025group5/pull/709)|
+| 13 | Reviewed and merged test implementation pr | [pr](https://github.com/bounswe/bounswe2025group5/pull/708)|
+
 
 
 
