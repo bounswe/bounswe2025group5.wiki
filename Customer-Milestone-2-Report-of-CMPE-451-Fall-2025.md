@@ -743,6 +743,31 @@ I have implemented follow feature,visualization of historical data of waste log 
 | write build instructions for app development| [#664](https://github.com/bounswe/bounswe2025group5/issues/664)| 
 
 #### Pull requests created, merged, or reviewed
+#### Created by Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+| Feature/backend waste log visualization  |[#539](https://github.com/bounswe/bounswe2025group5/pull/539)|
+|Feature/backend semantic search  |[#542](https://github.com/bounswe/bounswe2025group5/pull/542)|
+|feature/(backend): docker compose for deployment of the vector db  |[#544](https://github.com/bounswe/bounswe2025group5/pull/544)|
+| feature/(backend): configuration changes for vector db |[#545](https://github.com/bounswe/bounswe2025group5/pull/545)|
+| feature/(backend):follow |[#568](https://github.com/bounswe/bounswe2025group5/pull/568)|
+|Unit tests for waste goal, waste log, auth, post , challenge  |[#610](https://github.com/bounswe/bounswe2025group5/pull/610)|
+|Build with environment variables  |[#618](https://github.com/bounswe/bounswe2025group5/pull/618)|
+| Feature/backend isfollower endpoint |[#649](https://github.com/bounswe/bounswe2025group5/pull/649)|
+|  update of .env application.properties and compose for build|[#662](https://github.com/bounswe/bounswe2025group5/pull/662)|
+| Test/backend/user controller |[#665](https://github.com/bounswe/bounswe2025group5/pull/665)|
+| profile controller tests |[#666](https://github.com/bounswe/bounswe2025group5/pull/666)|
+|search controller tests  |[#667](https://github.com/bounswe/bounswe2025group5/pull/667)|
+| Feature/db/new deployment to new db  |[#696](https://github.com/bounswe/bounswe2025group5/pull/696)|
+| addition of endpoints for non jwt token list  |[#700](https://github.com/bounswe/bounswe2025group5/pull/700) [#715](https://github.com/bounswe/bounswe2025group5/pull/715)|
+| configurations of the frontend for prod and build  |[#724](https://github.com/bounswe/bounswe2025group5/pull/724)|
+|to develop, or to main merge PRs |[#546](https://github.com/bounswe/bounswe2025group5/pull/546) [#697](https://github.com/bounswe/bounswe2025group5/pull/697), and much more|
+
+
+#### Reviewed-Modified/Merged By Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+| | [#417](https://github.com/bounswe/bounswe2025group5/pull/417)|
 
 #### Additional information
 I have also written the [The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
