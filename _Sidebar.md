@@ -63,6 +63,8 @@
 - [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan)
 - [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan)
 - [Contribution Guidelines](Contribution-Guidelines)
+- [Plan From Milestone 2 to 3](Project-Plan-For-Milestone-3)
+
 ##  
 ## 📌 CMPE451 Project
 
