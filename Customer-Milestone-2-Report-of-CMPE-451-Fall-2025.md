@@ -682,12 +682,12 @@ Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 
 ### Main Contributions
 
-#### Mobile Development
+#### Mobile Development and Code-Related Significant Issues
 
-* Implemented core moderation and account management flows on mobile by adding “Report to admins” for posts and comments and wiring it to the backend, as well as permanent account deletion on the mobile side, including confirmation flows and error handling.  
+* Implemented core moderation and account management flows on mobile by adding “Report to admins” for posts and comments, as well as permanent account deletion on the mobile side, including confirmation flows and error handling.  
   Related items: [#561](https://github.com/bounswe/bounswe2025group5/issues/561), [#624](https://github.com/bounswe/bounswe2025group5/issues/624), [PR #623](https://github.com/bounswe/bounswe2025group5/pull/623), [PR #626](https://github.com/bounswe/bounswe2025group5/pull/626)
 
-* Resolved long-standing navigation and refresh issues on the Explore page by refactoring the refresh logic and scroll handling. The app now “remembers” the user’s position on Explore and supports smooth infinite scrolling without duplicate fetches.  
+* Resolved long-standing navigation and refresh issues on the Explore page by refactoring the refresh logic and scroll handling. The app now remembers the user’s position on Explore and supports smooth infinite scrolling without duplicate fetches.  
   Related items: [#629](https://github.com/bounswe/bounswe2025group5/issues/629), [#453](https://github.com/bounswe/bounswe2025group5/issues/453), [PR #632](https://github.com/bounswe/bounswe2025group5/pull/632)
 
 * Enhanced the forum and authentication experience before Milestone 2 by:
@@ -757,19 +757,6 @@ Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 
 ---
 
-#### Code-Related Significant Issues
-
-* [#561](https://github.com/bounswe/bounswe2025group5/issues/561) – Implemented “Report to admins” functionality on mobile.
-* [#624](https://github.com/bounswe/bounswe2025group5/issues/624) – Implemented permanent account deletion flow on mobile.
-* [#629](https://github.com/bounswe/bounswe2025group5/issues/629) and [#453](https://github.com/bounswe/bounswe2025group5/issues/453) – Fixed chronic Explore page refresh and infinite scrolling problems.
-* [#620](https://github.com/bounswe/bounswe2025group5/issues/620), [#630](https://github.com/bounswe/bounswe2025group5/issues/630), [#628](https://github.com/bounswe/bounswe2025group5/issues/628) – Introduced mock notification banner, password strength meter, improved guest login and forum feed options.
-* [#652](https://github.com/bounswe/bounswe2025group5/issues/652), [#653](https://github.com/bounswe/bounswe2025group5/issues/653), [#654](https://github.com/bounswe/bounswe2025group5/issues/654) – Integrated the Notifications module with backend endpoints, including navigation and UI polish.
-* [#673](https://github.com/bounswe/bounswe2025group5/issues/673) – Added impact messages about recovered waste to the login screen.
-* [#594](https://github.com/bounswe/bounswe2025group5/issues/594), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604), [#681](https://github.com/bounswe/bounswe2025group5/issues/681), [#682](https://github.com/bounswe/bounswe2025group5/issues/682), [#684](https://github.com/bounswe/bounswe2025group5/issues/684), [#685](https://github.com/bounswe/bounswe2025group5/issues/685) – Designed and implemented unit tests for key mobile flows.
-* [#710](https://github.com/bounswe/bounswe2025group5/issues/710) – APK generation and packaging for Milestone 2 mobile delivery.
-
----
-
 #### Management-Related Significant Issues
 
 * [#556](https://github.com/bounswe/bounswe2025group5/issues/556), [#557](https://github.com/bounswe/bounswe2025group5/issues/557), [#558](https://github.com/bounswe/bounswe2025group5/issues/558), [#560](https://github.com/bounswe/bounswe2025group5/issues/560), [#561](https://github.com/bounswe/bounswe2025group5/issues/561) – Opened and assigned MVP-related mobile issues to structure the team’s work.
@@ -812,10 +799,11 @@ Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 
 This page is a summary and extraction of the main parts of my contribution in later weeks. For a detailed log of weekly contributions and time spent, please refer to my weekly contribution pages on the course wiki:
 Week 
-[Week of 3 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9003%E2%80%90Abd%C3%BClkerimKasar)
-[Week of 10 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9010%E2%80%90Abd%C3%BClkerimKasar)
-[Week of 17 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9017%E2%80%90Abd%C3%BClkerimKasar)
-[Week of 24 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9024%E2%80%90Abd%C3%BClkerimKasar)
+[Week of 3 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9003%E2%80%90Abd%C3%BClkerimKasar)      
+[Week of 10 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9010%E2%80%90Abd%C3%BClkerimKasar)     
+[Week of 17 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9017%E2%80%90Abd%C3%BClkerimKasar)     
+[Week of 24 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9024%E2%80%90Abd%C3%BClkerimKasar)     
+
 
 ## 10.4 Emre Kılıç
 ### Responsibilities
