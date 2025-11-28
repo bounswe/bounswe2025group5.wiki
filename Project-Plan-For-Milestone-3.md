@@ -27,13 +27,13 @@ Below are snapshots from our GitHub Projects board, illustrating how we visualiz
 
 This high-level view allows us to track the timeline of tasks and visualize their deadlines across the milestone sprints.
 
-<img width="1800" height="912" alt="Screenshot 2025-11-28 at 15 34 15" src="https://github.com/user-attachments/assets/ccb7b06a-24fa-4dc9-aeac-201362b6387d" />
+<img width="1200" height="608" alt="Roadmap View" src="https://github.com/user-attachments/assets/ccb7b06a-24fa-4dc9-aeac-201362b6387d" />
 
 ### Board
 
 We utilize the board view to track the immediate status of tasks (Todo, In Progress, In Review, Done) during each development sprint. 
 
-<img width="1800" height="912" alt="Screenshot 2025-11-28 at 15 34 39" src="https://github.com/user-attachments/assets/8fcdd5b6-e264-4067-83c7-1dc820b38549" />
+<img width="1200" height="608" alt="Board View" src="https://github.com/user-attachments/assets/8fcdd5b6-e264-4067-83c7-1dc820b38549" />
 
 ---
 
