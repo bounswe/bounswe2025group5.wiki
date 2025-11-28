@@ -778,13 +778,13 @@ My main contributions for Milestone 2 was on making the mobile application into 
 ### Additional information
 Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-12-of-451).
 
-## 10.3 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) 
+## 10.3 Abdülkerim Kasar
 
 ### Member  
 Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
 
 ### Responsibilities  
-Group Communicator for CMPE451, Mobile Developer, Mobile Communicator, and Documenter.
+Group Communicator, Mobile Developer, Mobile Communicator, and Documenter.
 
 ### Main Contributions  
 
@@ -800,7 +800,7 @@ Group Communicator for CMPE451, Mobile Developer, Mobile Communicator, and Docum
 * Fully integrated the mobile Notifications section with the backend and finalized its UI by connecting endpoints, adding avatars in notification bubbles, enabling navigation to related posts, and adding the “real world impact of recovered waste” texts on the login screen and other waste statistics on mobile.  
   Related items: [#652](https://github.com/bounswe/bounswe2025group5/issues/652), [#653](https://github.com/bounswe/bounswe2025group5/issues/653), [#654](https://github.com/bounswe/bounswe2025group5/issues/654), [#673](https://github.com/bounswe/bounswe2025group5/issues/673), [PR #651](https://github.com/bounswe/bounswe2025group5/pull/651), [PR #661](https://github.com/bounswe/bounswe2025group5/pull/661)
 
-* Developed a comprehensive unit test suite for the mobile application in line with course guidelines, covering index and authentication flows, reporting, saving posts, Explore and create post screens, notifications and the search bar.  
+* Developed a comprehensive unit test suite for the mobile application in line with course guidelines (the features that I implemented or mostly took part in), covering index and authentication flows, reporting, saving posts, Explore and create post screens, notifications and the search bar.  
   Related items: [#594](https://github.com/bounswe/bounswe2025group5/issues/594), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604), [#681](https://github.com/bounswe/bounswe2025group5/issues/681), [#682](https://github.com/bounswe/bounswe2025group5/issues/682), [#684](https://github.com/bounswe/bounswe2025group5/issues/684), [#685](https://github.com/bounswe/bounswe2025group5/issues/685), [PR #680](https://github.com/bounswe/bounswe2025group5/pull/680)
 
 * Completed final mobile bugfixes and polishing before Customer Milestone 2, including Android specific follower list issues, double loading in notifications, intermittent test failures, and contributing to APK generation and delivery for the demo.  
@@ -825,7 +825,7 @@ Group Communicator for CMPE451, Mobile Developer, Mobile Communicator, and Docum
 #### Non-code-related  
 
 * [#735](https://github.com/bounswe/bounswe2025group5/issues/735)  
-  Wrote the “Status of Project Deliverables” part of the Milestone 2 report, summarizing completed and pending items and how the scope evolved between milestones.
+  Wrote the “Status of Project Deliverables” and "Unit tests" part of the Milestone 2 report, summarizing completed and pending items and how the scope evolved between milestones.
 
 * [#754](https://github.com/bounswe/bounswe2025group5/issues/754)  
   Authored the Milestone 2 Customer Feedback Report based on demo feedback and internal discussions before and after the customer session.
