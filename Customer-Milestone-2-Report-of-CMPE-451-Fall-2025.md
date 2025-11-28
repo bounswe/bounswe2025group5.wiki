@@ -743,25 +743,6 @@ Abdurrahman Arslan, Group 5, Frontend Team
 |----------------|---------|
 | Took the meeting notes of meeting 14 this week. | [Notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-14-of-451)|
 
-### Responsibilities
-
-### Main contributions
-
-### Significant issues
-
-#### Code-related
-*
-*
-*
-
-#### Non-code-related
-*
-*
-*
-
-### Pull requests created, merged, or reviewed
-
-### Additional information
 
 ## 10.2 Serdar Bahar
 
