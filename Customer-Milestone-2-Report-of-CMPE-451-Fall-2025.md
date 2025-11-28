@@ -656,8 +656,9 @@ Mobile developer, documenter, database populator, presenter.
 | Text improvements for accesibility | [#566](https://github.com/bounswe/bounswe2025group5/pull/566) |
 
 #### Additional information
-Note Taker in [Meeting 11](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-11-of-451)
-Documented [Part 1](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections) in this document.
+* Note Taker in [Meeting 11](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-11-of-451)
+
+* Documented [Part 1](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections) in this document.
 ## 10.7 Cengiz Bilal Sarı
 
 ### Responsibilities
