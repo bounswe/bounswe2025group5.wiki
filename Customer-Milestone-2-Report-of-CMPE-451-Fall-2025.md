@@ -767,7 +767,10 @@ I have implemented follow feature,visualization of historical data of waste log 
 #### Reviewed-Modified/Merged By Me
 | PR Explanation|PR Link|
 |-------------|---------------|
-| | [#417](https://github.com/bounswe/bounswe2025group5/pull/417)|
+|Fixed activity logging and removed message construction | [#655](https://github.com/bounswe/bounswe2025group5/pull/655)|
+|Fix/get post   | [#659](https://github.com/bounswe/bounswe2025group5/pull/659)|
+|Logging activities|[#622](https://github.com/bounswe/bounswe2025group5/pull/622)|
+|Added tests for PostLike and Comment | [#712](https://github.com/bounswe/bounswe2025group5/pull/712)|
 
 #### Additional information
 I have also written the [The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
