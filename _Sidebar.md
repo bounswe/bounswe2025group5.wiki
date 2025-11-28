@@ -90,6 +90,7 @@
   - [11-03-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9003%E2%80%90AbdurrahmanArslan)
   - [11-10-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9010%E2%80%90AbdurrahmanArslan)
   - [11-17-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9017%E2%80%90AbdurrahmanArslan)
+  - [11-24-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9024%E2%80%90AbdurrahmanArslan)
 
 
 </details>
