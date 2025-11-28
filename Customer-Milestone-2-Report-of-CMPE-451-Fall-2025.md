@@ -710,25 +710,43 @@ Mobile developer, documenter, database populator, presenter.
 ## 10.7 Cengiz Bilal Sarı
 
 ### Responsibilities
+Backend Engineer, Devops Engineer, DB Manager, Documenter.
+
+I was primarily responsible for the Backend Development, Database Management, DevOps and project documentation. I have implemented the backend part of the milestone 2 features as given below, I wrote unit tests for the controllers, I deployed the vector db. I worked much more for deployment for this milestone since containerization of the Mobile APK, containerization of MySQL db ( since we had used Google Cloud MySQL server before), deployment of Vector DB needs to be done by me.
+
+I have implemented follow feature,visualization of historical data of waste log and challenge, semantic search with vector embeddings and vector db services (qdrant). I wrote unit tests for 
+
 
 ### Main contributions
-
+- Implementation of follow feature for backend
+- Implementation of  visualization of historical data of waste log and challenge
+- Implementation of  semantic search with vector embeddings, deployment of vector DB  (qdrant)
+- Writing unit tests for the 9 different controller of the backend.
+- Change to .env file for build instructions, deployment of new machine, containerization of MySql and vector DB
+- Containerization of Mobile to generate APK
+- Milestone 2 Documentation
 ### Significant issues
 
-#### Code-related
-*
-*
-*
 
-#### Non-code-related
-*
-*
-*
+### Code-related significant issues
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+|embedding and vector db service and endpoints for semantic search | [#541](https://github.com/bounswe/bounswe2025group5/issues/541) |
+| follow functionality for backend| [#538](https://github.com/bounswe/bounswe2025group5/issues/538) |
+| waste log history functionality for backend| [#536](https://github.com/bounswe/bounswe2025group5/issues/536)| 
+
+### Non Code Related significant issues
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+|Dockerization of mobile for apk generation for milestone 2 | [#710](https://github.com/bounswe/bounswe2025group5/issues/710) |
+|create db at digital ocean for new machine, dockerize db , arrange configurations | [#695](https://github.com/bounswe/bounswe2025group5/issues/695) |
+| write build instructions for app development| [#664](https://github.com/bounswe/bounswe2025group5/issues/664)| 
 
 #### Pull requests created, merged, or reviewed
 
 #### Additional information
-
+I have also written the [The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
+, [Evaluation of Tools and Processes Used to Manage the Team Project](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#4-evaluation-of-tools-and-processes-used-to-manage-the-team-project) and  the [Testing (Backend Part)](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#backend-testing-strategy) of the report.
 ## 10.8 Yüksel Eren Şen
 
 ### Responsibilities
