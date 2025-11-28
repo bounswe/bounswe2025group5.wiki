@@ -34,6 +34,11 @@ This is the milestone report for our group project, bounswe2025group5. We are a 
     * [7.3.1 Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#731-requirements)
     * [7.3.2 Relevant Development Artifacts](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#732-relevant-development-artifacts)
 * [8. UX Design](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#8-ux-design)
+  * [8.1 Use Case](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#81-use-case)
+  * [8.2 Analysis Based on the Scenario](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#82-analysis-based-on-the-scenario)
+    * [8.2.1 Accessibility](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#821-accessibility)
+    * [8.2.2 Inclusivity](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#822-inclusivity)
+    * [8.2.3 Ethical Considerations](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#823-ethical-considerations)
 * [9. Testing](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
 * [10. Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
 
