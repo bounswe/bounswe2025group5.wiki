@@ -706,7 +706,9 @@ Mobile developer, documenter, database populator, presenter.
 | Follow Logic & User Profile Page / Testing | [#699](https://github.com/bounswe/bounswe2025group5/issues/699) |
 
 #### Non-code-related
-* [MVP Demo Scenario](https://github.com/bounswe/bounswe2025group5/issues/646)
+| Task name | Issue | 
+|---|---|
+| MVP Demo Scenario | [#646](https://github.com/bounswe/bounswe2025group5/issues/646) |
 
 ### Pull requests created, merged, or reviewed 
 | Task name | PR | 
@@ -720,7 +722,7 @@ Mobile developer, documenter, database populator, presenter.
 | Text improvements for accesibility | [#566](https://github.com/bounswe/bounswe2025group5/pull/566) |
 
 ### Additional information
-
+I have also written the [Summary of Customer Feedback and Reflection](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections) part of this report.
 
 ## 10.7 Cengiz Bilal Sarı
 
