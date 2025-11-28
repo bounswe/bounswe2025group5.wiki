@@ -961,7 +961,8 @@ I was generally responsible for mobile development tasks, including implementing
 | [#707](https://github.com/bounswe/bounswe2025group5/pull/707) | Unit tests for edit profile page | Reviewed |
 
 ### Additional Information
-In some of the PRs I reviewed ([#605](https://github.com/bounswe/bounswe2025group5/pull/605), [#617](https://github.com/bounswe/bounswe2025group5/pull/617), [#631](https://github.com/bounswe/bounswe2025group5/pull/631), [#632](https://github.com/bounswe/bounswe2025group5/pull/632), [#651](https://github.com/bounswe/bounswe2025group5/pull/651), [#680](https://github.com/bounswe/bounswe2025group5/pull/680), [#689](https://github.com/bounswe/bounswe2025group5/pull/689), [#700](https://github.com/bounswe/bounswe2025group5/pull/700), [#707](https://github.com/bounswe/bounswe2025group5/pull/707)) I also committed changes to resolve merge conflicts or fix minor bugs to help with the development process. 
+In some of the PRs I reviewed ([#631](https://github.com/bounswe/bounswe2025group5/pull/631), [#632](https://github.com/bounswe/bounswe2025group5/pull/632), [#651](https://github.com/bounswe/bounswe2025group5/pull/651), [#680](https://github.com/bounswe/bounswe2025group5/pull/680)) I also committed changes to resolve merge conflicts or fix minor bugs to help with the development process. 
+I also documented Meeting Notes 15 and Status of software requirements section of the Lab 7 Demo Report.
 
 ## 10.5 Ali Bartu Konca
 ### Responsibilities
