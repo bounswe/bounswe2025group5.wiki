@@ -1060,7 +1060,8 @@ Mobile developer, documenter, database populator, presenter.
 | Text improvements for accesibility | [#566](https://github.com/bounswe/bounswe2025group5/pull/566) |
 
 ### Additional information
-I have also written the [Summary of Customer Feedback and Reflection](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections) part of this report.
+* I have written the [Summary of Customer Feedback and Reflection](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections) part of this report.
+* I have documented the [Meeting Notes 11](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-11-of-451)
 
 ## 10.7 Cengiz Bilal Sarı
 
