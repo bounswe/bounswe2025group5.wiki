@@ -642,9 +642,9 @@ I was generally responsible for mobile development tasks, including implementing
 | [#690](https://github.com/bounswe/bounswe2025group5/pull/690) | Unit tests for index, challenge and profile pages | Created |
 | [#661](https://github.com/bounswe/bounswe2025group5/pull/661) | Visual logs feature - waste log visualization with charts | Created |
 | [#601](https://github.com/bounswe/bounswe2025group5/pull/601) | Fixed challenge unit type display | Created |
-| [#605](https://github. com/bounswe/bounswe2025group5/pull/605) | Mobile color contrast improvements | Reviewed |
+| [#605](https://github.com/bounswe/bounswe2025group5/pull/605) | Mobile color contrast improvements | Reviewed |
 | [#617](https://github.com/bounswe/bounswe2025group5/pull/617) | Develop to Main merge | Reviewed |
-| [#631](https://github. com/bounswe/bounswe2025group5/pull/631) | Mobile notifications and security | Reviewed |
+| [#631](https://github.com/bounswe/bounswe2025group5/pull/631) | Mobile notifications and security | Reviewed |
 | [#632](https://github.com/bounswe/bounswe2025group5/pull/632) | Mobile bugfixes and explore page refresh refactoring | Reviewed |
 | [#651](https://github.com/bounswe/bounswe2025group5/pull/651) | Mobile notification API connect and other improvements | Reviewed |
 | [#680](https://github.com/bounswe/bounswe2025group5/pull/680) | Mobile unit tests | Reviewed |
