@@ -1134,6 +1134,7 @@ I led the architectural design of the frontend and ensured that all implementati
 
 #### Non-code-related
 * Decided the final coverage of the testing for our frontend application and discussed it with our team. Made a research about several tools and considering the packages, architectures we use in the implementation; decided to go with these tools. [issue](https://github.com/bounswe/bounswe2025group5/issues/614)
+* Wrote the testing for frontend in this report [issue](https://github.com/bounswe/bounswe2025group5/issues/756)
 
 
 #### Pull requests created, merged, or reviewed
