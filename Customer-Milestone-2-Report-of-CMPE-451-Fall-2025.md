@@ -1,7 +1,5 @@
 ## Introduction
 
-This is the milestone report for our group project, bounswe2025group5. We are a group of dedicated students, committed to building WasteLess, a comprehensive platform designed to empower users to track, manage, and reduce their environmental footprint through features like waste logging, community challenges, and a supportive forum. This report is written for primarly addressing the deliverables and current status of the project.
-
 ## Team Members
 
 - [Abdurrahman Arslan](https://github.com/bounswe/bounswe2025group5/wiki/Abdurrahman-Arslan)
@@ -23,16 +21,6 @@ This is the milestone report for our group project, bounswe2025group5. We are a 
 * [5. The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
 * [6. Planning and Team Process](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#6-planning-and-team-process)
 * [7. Utilized Standards](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#7-utilized-standards)
-  * [7.1 Web Content Accessibility Guidelines (WCAG) 2.1 AA](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#71-web-content-accessibility-guidelines-wcag-21-aa)
-    * [7.1.1 Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#711-requirements)
-    * [7.1.2 Relevant Development Artifacts](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#712-relevant-development-artifacts)
-  * [7.2 Activity Streams 2.0](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#72-activity-streams-20)
-    * [7.2.1 Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#721-requirements)
-    * [7.2.2 Relevant Development Artifacts](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#722-relevant-development-artifacts)
-    * [7.2.3 Log Examples](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#723-log-examples)
-  * [7.3 Internationalization (i18n) Standards](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#73-internationalization-i18n-standards)
-    * [7.3.1 Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#731-requirements)
-    * [7.3.2 Relevant Development Artifacts](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#732-relevant-development-artifacts)
 * [8. UX Design](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#8-ux-design)
 * [9. Testing](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
 * [10. Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#9-testing)
@@ -66,6 +54,23 @@ The client provided constructive and insightful feedback that will guide our nex
 - **Overall Assessment:** From the team's perspective, Milestone 2 was a success that validated our development quality and architectural choices. The feedback regarding the "Challenge Standardization" is significant; we recognize that aligning the Challenge logic with the Waste Logging logic is not just a UI fix but a necessary backend refactor to ensure the integrity of our gamification system. We are confident that addressing these logical gaps will result in a highly polished final product for the next milestone.
 
 # 2. List and Status of All the Project Deliverables
+
+| Deliverable                | Status | Related Link |
+|----------------------------|--------|--------------|
+| Requirements |Done       | [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) |
+| Use Case Diagram |Done      | [Use Case Diagram](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagram-of-CMPE451) |
+| Class Diagram |Done      | [Class Diagram](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLDiagram-of-CMPE451) |
+| Sequence Diagram |Done      | [Sequence Diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451) |
+| Project Plan |Done      | [RoadMap](https://github.com/orgs/bounswe/projects/123/views/4) [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan) |
+| Git Contribution Plan/Standards |Done      | [Contribution Guidelines](https://github.com/bounswe/bounswe2025group5/wiki/Contribution-Guidelines) |
+| Communication Plan |Done      | [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) |
+| Meeting Notes |Done      | [Lab Reports](https://github.com/bounswe/bounswe2025group5/wiki#-lab-reports) [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki#%EF%B8%8F-meeting-notes) [Team Meeting Notes](github.com/bounswe/bounswe2025group5/wiki#-team-meeting-notes) |
+|Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-1-Report-of-CMPE-451-Fall-2025#7-individual-contributions)|
+|Pre-Release Of The Software |Done      |[0.1.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-1_cmpe451-fall2025)|
+| (Extra) Deployment Milestone | Done | [Link to Milestone](https://github.com/bounswe/bounswe2025group5/milestone/7) |
+| (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
+
+
 
 # 3. Evaluation of the status of deliverables and its impact on our project plan (reflection)
 ## Weekly reports and any additional meeting notes
@@ -202,7 +207,7 @@ We classify the status of the requirements as follows:
 | 2.4.1 | The platform shall function correctly on modern web browsers... | ✅ Milestone 1 |
 | 2.4.2 | The platform shall be responsive and function correctly on mobile devices... | ☑️ Milestone 2|
 | 2.4.3 | The platform shall support at least one screen reader... | 🔜  Milestone 3/ ☑️ Milestone 2 (partially done) |
-| 2.4.4 | The platform shall support text resizing up to 200%... | 🔜  Milestone 3|
+| 2.4.4 | The platform shall support text resizing up to 200%... | ✅ Milestone 1 |
 | **2.5** | **Eco-Requirements** | |
 | 2.5.1 | The platform shall prioritize hosting providers with certified renewable energy usage... | 🔜 Milestone 2 |
 # 6. Planning and Team Process
@@ -280,50 +285,15 @@ In the frontend, the whole code is revised and added alternative texts for image
 />
 ```
 
-In the mobile application, the code is revised and added text alternatives to non-text content, specifically for icon-based buttons. We enhanced the user interface by incorporating visible text labels alongside icons for actions like editing, deleting, saving, and reporting content. Including a text alternative for a non-text item is done by adding a `Text` or `ThemedText` component adjacent to the icon component, using translation variables to support localization. Here is an example of adding a text label to an edit button:
-
-```tsx
-<TouchableOpacity 
-  onPress={() => onEdit(post)} 
-  style={styles.actionIcon}
->
-  <Ionicons name="pencil" size={20} color={editIconColor} />
-  <ThemedText style={[styles.actionText, { color: editIconColor }]}>
-    {' '}{t('edit')}
-  </ThemedText>
-</TouchableOpacity>
-```
-
-
-
 #### 7.1.1.2 Contrast (Minimum)
 > 1.4.3 Contrast (Minimum): The visual presentation of text and images of text has a contrast ratio of at least 4.5:1 and large-scale text and images of large-scale text have a contrast ratio of at least 3:1.
 
 In the frontend, just like in the text alternatives, we revised the UI manually and with assistance of AI to see if there is a contrast ratio inconsistent with our standard. Only places we detected a problem were welcome page, motivation, page, and the translation buttons. We have adjusted the color values so that the minimum contrast ratio required is achieved.
 
-In the mobile application, we performed a review to ensure all text elements meet the minimum contrast ratio standards. To achieve this across both light and dark modes, we implemented a dynamic contrast utility and a new `AccessibleText` component. This system accepts the background color of an element (like a card or button) and automatically calculates the most readable foreground color (e.g., switching between black or white) to ensure the contrast ratio stays above the required threshold (4.5:1 for normal text). Here is an example of a button using this dynamic contrast logic:
-
-```tsx
-<TouchableOpacity
-  style={[
-    styles.authButtonFull,
-    { backgroundColor: loginBg, borderColor: themeColors.borderColor },
-  ]}
-  onPress={() => setIsRegistering(false)}
->
-  {/* The text color is programmatically picked based on loginBg */}
-  <Text style={[styles.authText, { color: pickAccessibleTextColor(loginBg) }]}>
-    {t("backToLogIn")}
-  </Text>
-</TouchableOpacity>
-```
-
 #### 7.1.1.3 Keyboard
 > 2.1.1 Keyboard: All functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes.
 
-In the frontend, the application is revised comprehensively and tested manually whether keyboard navigation is supported or not. According to our revision, our web application can be navigable and operable through keyboard. The frontend code is written in a way that it supports keyboard navigation inherently. 
-
-This standard is not applicable for the mobile application.
+In the frontend, the application is revised comprehensively and tested manually whether keyboard navigation is supported or not. According to our revision, our web application can be navigable and operable through keyboard. The frontend code is written in a way that it supports keyboard navigation inherently. This standard is not applicable for the mobile app.
 
 #### 7.1.1.4 Focus Visible
 > 2.4.7 Focus Visible: Any keyboard operable user interface has a mode of operation where the keyboard focus indicator is visible.
@@ -334,29 +304,20 @@ In frontend, the UI is revised manually with both keyboard and mouse to check wh
 default: "bg-primary text-primary-foreground hover:bg-primary/90"
 ```
 
-This standard is not applicable for the mobile application.
-
 #### 7.1.1.5 Consistent Navigation
 > 3.2.3 Consistent Navigation: Navigational mechanisms that are repeated on multiple web pages within a set of web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user.
 
 In frontend, the consistent UI elements such as the navigation bar is places consistently in every page by including it in the layout file and using layout file in all pages. Also the placement of content cards are also defined as the same in every page to have a consistent navigational items. Later, the UI is checked as in the previous accessibility features and it is found out that our UI is compliant with the standard.
-
-In the mobile application, consistent navigation is achieved by utilizing a centralized Tab Layout that remains persistent at the bottom of all main screens, ensuring users can predictably switch between key features. We also implemented a standardized header and content structure across individual screens to maintain visual and functional consistency. A review of the user interface confirmed that navigation mechanisms are repeated identically across the application, complying with accessibility requirements for consistent identification.
 
 #### 7.1.1.6 Name, Role, Value
 > 4.1.2 Name, Role, Value: For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies.
 
 This standard is strictly relevant to the "Non-Text Content" standard for the frontend. Since the Assistive technologies such as VoiceOver uses alt attributes and aria-labels, having an application with meaningful labels make VoiceOver successful on our application. The VoiceOver is tested in our application and it is working by default. Although we did some work on this topic, there is still some problem such as VoiceOver not active in dialogs. The full compliance and seamless experience with VoiceOver will be finished in the final milestone.
 
-In the mobile application, we have integrated the necessary accessibility properties into our components, ensuring that names, roles, and states can be programmatically determined. While the implementation code covers these standards, we have not yet conducted formal testing with screen readers like VoiceOver or TalkBack. Validation of the user experience with these assistive technologies is scheduled for the final milestone.
-
 #### 7.1.1.7 Resize Text
 > 1.4.4 Resize Text: Except for captions and images of text, text can be resized without assistive technology up to 200 percent without loss of content or functionality.
 
 In the Frontend, the whole UI can be resized up to 200% with the zoom in/out feature of browsers. However, we haven't implemented a in application text resizing feature yet. It is planned to be implemented for the last milestone.
-
-In the mobile application, text resizing is primarily supported through the operating system's accessibility settings (Dynamic Type on iOS and Font Size on Android). Our text components are designed to respond to these system-level scale factors automatically. Comprehensive testing for 200% resizing and necessary layout adjustments are planned for the final milestone.
-
 
 ### 7.1.2 Relevant Development Artifacts
 
@@ -544,9 +505,9 @@ Our backend testing philosophy prioritizes isolated logic verification and real-
 *
 *
 
-### Pull requests created, merged, or reviewed
+#### Pull requests created, merged, or reviewed
 
-### Additional information
+#### Additional information
 
 ## 10.2 Serdar Bahar
 
@@ -568,7 +529,7 @@ My main contributions for Milestone 2 was on making the mobile application into 
 * [data population before Milestone 2 #723:](https://github.com/bounswe/bounswe2025group5/issues/723) Contributed to data population of the application before Milestone presentation
 * [configurations of mobile for prod and build #729:](https://github.com/bounswe/bounswe2025group5/issues/729) Helped with establishing the necessary environment variables and build configurations for mobile
 
-### Pull requests created, merged, or reviewed
+#### Pull requests created, merged, or reviewed
 
 * [#566:](https://github.com/bounswe/bounswe2025group5/pull/566) Added semantic labels and text alternatives to mobile image components to fix accessibility issues. (Created)
 * [#605:](https://github.com/bounswe/bounswe2025group5/pull/605) Refactored the application color theme to ensure all text meets WCAG contrast standards. (Created)
@@ -579,7 +540,7 @@ My main contributions for Milestone 2 was on making the mobile application into 
 * [#716:](https://github.com/bounswe/bounswe2025group5/pull/716) Helped reviewing merging development code to main for Milestone 2. (Reviewed)
 * [#718:](https://github.com/bounswe/bounswe2025group5/pull/718) Reviewed .env variable integration. (Reviewed)
 
-### Additional information
+#### Additional information
 Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-12-of-451).
 
 ## 10.3 Abdülkerim Kasar
@@ -600,9 +561,9 @@ Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Mee
 *
 *
 
-### Pull requests created, merged, or reviewed
+#### Pull requests created, merged, or reviewed
 
-### Additional information
+#### Additional information
 
 ## 10.4 Emre Kılıç
 
@@ -622,9 +583,9 @@ Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Mee
 *
 *
 
-### Pull requests created, merged, or reviewed
+#### Pull requests created, merged, or reviewed
 
-### Additional information
+#### Additional information
 
 ## 10.5 Ali Bartu Konca
 ### Responsibilities
@@ -700,19 +661,15 @@ Mobile developer, documenter, database populator, presenter.
 #### Code-related
 
 | Task name | Issue | 
-|---|---|
+|---|---|---|
 | Implementing Follow Logic Accross the App & Implementing User Profile | [#559](https://github.com/bounswe/bounswe2025group5/issues/559) |
 | Edit Profile Page / Testing | [#596](https://github.com/bounswe/bounswe2025group5/issues/596) |
 | Follow Logic & User Profile Page / Testing | [#699](https://github.com/bounswe/bounswe2025group5/issues/699) |
 
 #### Non-code-related
-| Task name | Issue | 
-|---|---|
-| MVP Demo Scenario | [#646](https://github.com/bounswe/bounswe2025group5/issues/646) |
+* [MVP Demo Scenario](https://github.com/bounswe/bounswe2025group5/issues/646)
 
-### Pull requests created, merged, or reviewed 
-| Task name | PR | 
-|---|---|
+#### Pull requests created, merged, or reviewed 
 | Unit test for edit_profile page | [#707](https://github.com/bounswe/bounswe2025group5/pull/707) |
 | Unit test for user_profile page | [#706](https://github.com/bounswe/bounswe2025group5/pull/706) |
 | Change of non-token endpoints | [#700](https://github.com/bounswe/bounswe2025group5/pull/700) |
@@ -721,77 +678,30 @@ Mobile developer, documenter, database populator, presenter.
 | Merging develop branch to main for release | [#660](https://github.com/bounswe/bounswe2025group5/pull/660) |
 | Text improvements for accesibility | [#566](https://github.com/bounswe/bounswe2025group5/pull/566) |
 
-### Additional information
-I have also written the [Summary of Customer Feedback and Reflection](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#1-a-summary-of-the-customer-feedback-and-reflections) part of this report.
+#### Additional information
 
 ## 10.7 Cengiz Bilal Sarı
 
 ### Responsibilities
-Backend Engineer, Devops Engineer, DB Manager, Documenter.
-
-I was primarily responsible for the Backend Development, Database Management, DevOps and project documentation. I have implemented the backend part of the milestone 2 features as given below, I wrote unit tests for the controllers, I deployed the vector db. I worked much more for deployment for this milestone since containerization of the Mobile APK, containerization of MySQL db ( since we had used Google Cloud MySQL server before), deployment of Vector DB needs to be done by me.
-
-I have implemented follow feature,visualization of historical data of waste log and challenge, semantic search with vector embeddings and vector db services (qdrant). I wrote unit tests for 
-
 
 ### Main contributions
-- Implementation of follow feature for backend
-- Implementation of  visualization of historical data of waste log and challenge
-- Implementation of  semantic search with vector embeddings, deployment of vector DB  (qdrant)
-- Writing unit tests for the 9 different controller of the backend.
-- Change to .env file for build instructions, deployment of new machine, containerization of MySql and vector DB
-- Containerization of Mobile to generate APK
-- Milestone 2 Documentation
+
 ### Significant issues
 
+#### Code-related
+*
+*
+*
 
-#### Code-related significant issues
-| Issue Explanation | Issue Link |
-|-------------|---------------|
-|embedding and vector db service and endpoints for semantic search | [#541](https://github.com/bounswe/bounswe2025group5/issues/541) |
-| follow functionality for backend| [#538](https://github.com/bounswe/bounswe2025group5/issues/538) |
-| waste log history functionality for backend| [#536](https://github.com/bounswe/bounswe2025group5/issues/536)| 
+#### Non-code-related
+*
+*
+*
 
-#### Non Code Related significant issues
-| Issue Explanation | Issue Link |
-|-------------|---------------|
-|Dockerization of mobile for apk generation for milestone 2 | [#710](https://github.com/bounswe/bounswe2025group5/issues/710) |
-|create db at digital ocean for new machine, dockerize db , arrange configurations | [#695](https://github.com/bounswe/bounswe2025group5/issues/695) |
-| write build instructions for app development| [#664](https://github.com/bounswe/bounswe2025group5/issues/664)| 
+#### Pull requests created, merged, or reviewed
 
-### Pull requests created, merged, or reviewed
-#### Created by Me
-| PR Explanation|PR Link|
-|-------------|---------------|
-| Feature/backend waste log visualization  |[#539](https://github.com/bounswe/bounswe2025group5/pull/539)|
-|Feature/backend semantic search  |[#542](https://github.com/bounswe/bounswe2025group5/pull/542)|
-|feature/(backend): docker compose for deployment of the vector db  |[#544](https://github.com/bounswe/bounswe2025group5/pull/544)|
-| feature/(backend): configuration changes for vector db |[#545](https://github.com/bounswe/bounswe2025group5/pull/545)|
-| feature/(backend):follow |[#568](https://github.com/bounswe/bounswe2025group5/pull/568)|
-|Unit tests for waste goal, waste log, auth, post , challenge  |[#610](https://github.com/bounswe/bounswe2025group5/pull/610)|
-|Build with environment variables  |[#618](https://github.com/bounswe/bounswe2025group5/pull/618)|
-| Feature/backend isfollower endpoint |[#649](https://github.com/bounswe/bounswe2025group5/pull/649)|
-|  update of .env application.properties and compose for build|[#662](https://github.com/bounswe/bounswe2025group5/pull/662)|
-| Test/backend/user controller |[#665](https://github.com/bounswe/bounswe2025group5/pull/665)|
-| profile controller tests |[#666](https://github.com/bounswe/bounswe2025group5/pull/666)|
-|search controller tests  |[#667](https://github.com/bounswe/bounswe2025group5/pull/667)|
-| Feature/db/new deployment to new db  |[#696](https://github.com/bounswe/bounswe2025group5/pull/696)|
-| addition of endpoints for non jwt token list  |[#700](https://github.com/bounswe/bounswe2025group5/pull/700) [#715](https://github.com/bounswe/bounswe2025group5/pull/715)|
-| configurations of the frontend for prod and build  |[#724](https://github.com/bounswe/bounswe2025group5/pull/724)|
-|to develop, or to main merge PRs |[#546](https://github.com/bounswe/bounswe2025group5/pull/546) [#697](https://github.com/bounswe/bounswe2025group5/pull/697), and much more|
+#### Additional information
 
-
-#### Reviewed-Modified/Merged By Me
-| PR Explanation|PR Link|
-|-------------|---------------|
-|Fixed activity logging and removed message construction | [#655](https://github.com/bounswe/bounswe2025group5/pull/655)|
-|Fix/get post   | [#659](https://github.com/bounswe/bounswe2025group5/pull/659)|
-|Logging activities|[#622](https://github.com/bounswe/bounswe2025group5/pull/622)|
-|Added tests for PostLike and Comment | [#712](https://github.com/bounswe/bounswe2025group5/pull/712)|
-
-### Additional information
-I have also written the [The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
-, [Evaluation of Tools and Processes Used to Manage the Team Project](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#4-evaluation-of-tools-and-processes-used-to-manage-the-team-project) and  the [Testing (Backend Part)](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#backend-testing-strategy) of the report.
 ## 10.8 Yüksel Eren Şen
 
 ### Responsibilities
@@ -810,9 +720,9 @@ I have also written the [The Requirements Addressed in This Milestone](https://g
 *
 *
 
-### Pull requests created, merged, or reviewed
+#### Pull requests created, merged, or reviewed
 
-### Additional information
+#### Additional information
 
 ## 10.9 Osman Yusuf Tosun
 
@@ -820,49 +730,20 @@ I have also written the [The Requirements Addressed in This Milestone](https://g
 
 ### Responsibilities
 
-I am part of the frontend team, and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the project planning, conducting necessary research, and writing reports and documentation.
-
 ### Main contributions
-
-For milestone 2, my main contribution was the development of the frontend. In particular, I implemented the follow feature and the profile modal. The implementation of the follow feature included developing the client-side API for follow endpoints, adding follow/unfollow buttons, showing follower/following counts, and displaying follower and following lists on the profile page. To allow users to view other users’ profile pages, the profile modal was implemented; it is similar to the profile page and opens when users click other users’ names in various locations such as posts or comments. Additionally, I implemented some accessibility features, such as ensuring contrast ratios and providing text alternatives for non-text content. Furthermore, I implemented strong password enforcement, wrote unit tests for the parts I developed, and fixed several bugs. I also reviewed my teammates’ work, discussed it with them, reviewed and tested their PRs, and merged them. Aside from my tasks in the frontend team, I proactively discussed important decisions for our project, attended all meetings and labs, and collaborated with my teammates about the project throughout the process.
 
 ### Significant issues
 
 #### Code-related
-* [#636](https://github.com/bounswe/bounswe2025group5/issues/636): Implementation of follow feature and profile modal in the frontend.
-* [#590](https://github.com/bounswe/bounswe2025group5/issues/590): Parent issue for all unit tests in frontend for milestone 2. I have also opened sub-issues for unit tests I have implemented.
-* [#562](https://github.com/bounswe/bounswe2025group5/issues/562): Parent issue for accessibility implementations. I have also opened sub-issues for some of the accessibility features.
+*
+*
+*
 
 #### Non-code-related
-* [#646](https://github.com/bounswe/bounswe2025group5/issues/646): Written a demo scenario with Yusuf Onur Öksüz for the milestone 2 demo presentation.
-* [#723](https://github.com/bounswe/bounswe2025group5/issues/723): Populated data for the application for the the milestone 2 demo presentation.
-* [#547](https://github.com/bounswe/bounswe2025group5/issues/547): Taken notes during a weekly meeting and documented it on our wiki.
+*
+*
+*
 
-### Pull requests created, merged, or reviewed
+#### Pull requests created, merged, or reviewed
 
-#### Created
-* [#572](https://github.com/bounswe/bounswe2025group5/pull/572): Implementation of ensuring desired contrast ratios and new language toggle button.
-* [#574](https://github.com/bounswe/bounswe2025group5/pull/574): Implementation of text alternatives for non-text content.
-* [#633](https://github.com/bounswe/bounswe2025group5/pull/633): Implementation of strong password enforcement in register page.
-* [#639](https://github.com/bounswe/bounswe2025group5/pull/639): Fix of leaderboards UI bug.
-* [#656](https://github.com/bounswe/bounswe2025group5/pull/656): Fix of used email/username bug.
-* [#678](https://github.com/bounswe/bounswe2025group5/pull/678): Implementation of follow feature and profile modal.
-* [#683](https://github.com/bounswe/bounswe2025group5/pull/683): Implementation of unit tests for challenge components and challenge page.
-* [#692](https://github.com/bounswe/bounswe2025group5/pull/692): Implementation of unit tests for language toggle button.
-* [#721](https://github.com/bounswe/bounswe2025group5/pull/721): Implementation of kindness remainder while creating a post or commenting to a post. 
-* [#728](https://github.com/bounswe/bounswe2025group5/pull/728): Fix of invalid credentials in login page bug.
-
-#### Merged or Reviewed
-
-* [#545](https://github.com/bounswe/bounswe2025group5/pull/545): Reviewed and merged configuration changes for vector Database.
-* [#575](https://github.com/bounswe/bounswe2025group5/pull/575): Commented on the PR with a detailed review.
-* [#668](https://github.com/bounswe/bounswe2025group5/pull/668): Commented on the PR with a detailed review and requested changes.
-* [#675](https://github.com/bounswe/bounswe2025group5/pull/675): Reviewed the PR, requested changes, and merged it when it is finished.
-* [#687](https://github.com/bounswe/bounswe2025group5/pull/687): Reviewed and merged the PR on notifications - profile dialog integration.
-* [#722](https://github.com/bounswe/bounswe2025group5/pull/722): Reviewed and merged the PR on profile pictures not showing on avatars bug.
-* [#730](https://github.com/bounswe/bounswe2025group5/pull/730): Reviewed and merged the PR on UI makeover.
-* [#732](https://github.com/bounswe/bounswe2025group5/pull/732): Reviewed and merged the PR on notifications messages.
-
-### Additional information
-
-I have written the [UX Design](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025/_edit#8-ux-design) and [Utilized Standards](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#7-utilized-standards) part in the [Milestone 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025).
+#### Additional information
