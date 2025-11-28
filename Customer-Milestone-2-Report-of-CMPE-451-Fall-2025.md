@@ -605,26 +605,55 @@ Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Mee
 ### Additional information
 
 ## 10.4 Emre Kılıç
-
 ### Responsibilities
+I was generally responsible for mobile development tasks, including implementing new features, fixing bugs, writing unit tests, and reviewing code for the mobile application.  I also contributed to documentation, research on software standards, and repository maintenance tasks like branch cleanup and release management.
 
-### Main contributions
+### Main Contributions
+- Implementing mobile application features (waste log visualization, challenge page functionality)
+- Writing unit tests for mobile application (profile page, index page, challenges page)
+- Fixing bugs and improving mobile UI/UX
+- Configuring mobile API connections through environment variables
+- Reviewing and testing mobile-related pull requests
+- Documentation of meeting notes
+- Research and documentation about RESTful APIs and design criteria for smart environments
+- APK generation for milestone releases
+- Repository maintenance (branch cleanup, release publishing)
 
-### Significant issues
-
+### Issues
 #### Code-related
-*
-*
-*
+| # | Issues |
+| - | - |
+| 1 | [Visualize waste log in mobile application](https://github.com/bounswe/bounswe2025group5/issues/557) |
+| 2 | [Unit tests for challenges page](https://github.com/bounswe/bounswe2025group5/issues/598) |
+| 3 | [Change challenge contribution units](https://github.com/bounswe/bounswe2025group5/issues/555) |
 
 #### Non-code-related
-*
-*
-*
+| # | Issues |
+| - | - |
+| 1 | [APK generation for milestone 2](https://github. com/bounswe/bounswe2025group5/issues/710) |
+| 2 | [Create . env file to address the backend modularly](https://github.com/bounswe/bounswe2025group5/issues/717) |
+| 3 | [Write planning and team process part of milestone 2 report](https://github.com/bounswe/bounswe2025group5/issues/755) |
 
 ### Pull requests created, merged, or reviewed
+| PR | Description | Role |
+| - | - | - |
+| [#718](https://github.com/bounswe/bounswe2025group5/pull/718) | API connections are configured through .env file | Created |
+| [#698](https://github.com/bounswe/bounswe2025group5/pull/698) | Mobile milestone 2 final improvements | Created |
+| [#690](https://github.com/bounswe/bounswe2025group5/pull/690) | Unit tests for index, challenge and profile pages | Created |
+| [#661](https://github.com/bounswe/bounswe2025group5/pull/661) | Visual logs feature - waste log visualization with charts | Created |
+| [#601](https://github.com/bounswe/bounswe2025group5/pull/601) | Fixed challenge unit type display | Created |
+| [#605](https://github. com/bounswe/bounswe2025group5/pull/605) | Mobile color contrast improvements | Reviewed |
+| [#617](https://github.com/bounswe/bounswe2025group5/pull/617) | Develop to Main merge | Reviewed |
+| [#631](https://github. com/bounswe/bounswe2025group5/pull/631) | Mobile notifications and security | Reviewed |
+| [#632](https://github.com/bounswe/bounswe2025group5/pull/632) | Mobile bugfixes and explore page refresh refactoring | Reviewed |
+| [#651](https://github.com/bounswe/bounswe2025group5/pull/651) | Mobile notification API connect and other improvements | Reviewed |
+| [#680](https://github.com/bounswe/bounswe2025group5/pull/680) | Mobile unit tests | Reviewed |
+| [#689](https://github.com/bounswe/bounswe2025group5/pull/689) | Follow functionality | Reviewed |
+| [#700](https://github.com/bounswe/bounswe2025group5/pull/700) | Addition of get posts to non JWT token part | Reviewed |
+| [#707](https://github.com/bounswe/bounswe2025group5/pull/707) | Unit tests for edit profile page | Reviewed |
 
-### Additional information
+### Additional Information
+I reviewed multiple mobile-related pull requests listed above ([#605](https://github.com/bounswe/bounswe2025group5/pull/605), [#617](https://github.com/bounswe/bounswe2025group5/pull/617), [#631](https://github.com/bounswe/bounswe2025group5/pull/631), [#632](https://github.com/bounswe/bounswe2025group5/pull/632), [#651](https://github. com/bounswe/bounswe2025group5/pull/651), [#680](https://github.com/bounswe/bounswe2025group5/pull/680), [#689](https://github.com/bounswe/bounswe2025group5/pull/689), [#700](https://github.com/bounswe/bounswe2025group5/pull/700), [#707](https://github.com/bounswe/bounswe2025group5/pull/707)). In some of my teammates' PRs, I also committed changes to resolve merge conflicts or fix minor bugs to help with the development process. 
 
 ## 10.5 Ali Bartu Konca
 ### Responsibilities
