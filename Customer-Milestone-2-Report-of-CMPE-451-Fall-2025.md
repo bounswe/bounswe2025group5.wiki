@@ -582,27 +582,150 @@ My main contributions for Milestone 2 was on making the mobile application into 
 ### Additional information
 Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-12-of-451).
 
-## 10.3 Abdülkerim Kasar
+## 10.3 [ABDÜLKERİM KASAR](https://github.com/bounswe/bounswe2025group5/wiki/Abd%C3%BClkerim-Kasar) 
 
-### Responsibilities
+### Member  
+Abdülkerim Kasar, Group 5, Mobile (React Native/Expo).
 
-### Main contributions
+### Responsibilities  
+Group Communicator, Mobile Developer, Mobile Communicator, Documenter.
 
-### Significant issues
+### Main Contributions
 
-#### Code-related
-*
-*
-*
+#### Mobile Development
 
-#### Non-code-related
-*
-*
-*
+* Implemented core moderation and account management flows on mobile by adding “Report to admins” for posts and comments and wiring it to the backend, as well as permanent account deletion on the mobile side, including confirmation flows and error handling.  
+  Related items: [#561](https://github.com/bounswe/bounswe2025group5/issues/561), [#624](https://github.com/bounswe/bounswe2025group5/issues/624), [PR #623](https://github.com/bounswe/bounswe2025group5/pull/623), [PR #626](https://github.com/bounswe/bounswe2025group5/pull/626)
 
-### Pull requests created, merged, or reviewed
+* Resolved long-standing navigation and refresh issues on the Explore page by refactoring the refresh logic and scroll handling. The app now “remembers” the user’s position on Explore and supports smooth infinite scrolling without duplicate fetches.  
+  Related items: [#629](https://github.com/bounswe/bounswe2025group5/issues/629), [#453](https://github.com/bounswe/bounswe2025group5/issues/453), [PR #632](https://github.com/bounswe/bounswe2025group5/pull/632)
 
-### Additional information
+* Enhanced the forum and authentication experience before Milestone 2 by:
+  * Adding a mock notifications banner on mobile while backend endpoints were being finalized.
+  * Integrating a real-time password strength meter aligned with web-frontend specifications.
+  * Refactoring the “Continue as Guest” flow to fix a logic bug and avoid potential data leaks.
+  * Improving the forum UI with profile pictures in comments and new feed filters (Friends vs Global) to increase engagement.  
+  Related items: [#620](https://github.com/bounswe/bounswe2025group5/issues/620), [#630](https://github.com/bounswe/bounswe2025group5/issues/630), [#628](https://github.com/bounswe/bounswe2025group5/issues/628), [PR #631](https://github.com/bounswe/bounswe2025group5/pull/631)
+
+* Fully integrated the Mobile Notifications section with the backend once the REST endpoints were available. Finalized the feature with production-ready UI:
+  * Connected list endpoints and navigation targets.
+  * Added user avatars inside notification bubbles.
+  * Made each notification tap navigate to the related post or screen.  
+  Related items: [#652](https://github.com/bounswe/bounswe2025group5/issues/652), [#653](https://github.com/bounswe/bounswe2025group5/issues/653), [#654](https://github.com/bounswe/bounswe2025group5/issues/654), [PR #651](https://github.com/bounswe/bounswe2025group5/pull/651)
+
+* Added a “real-world impact of recovered waste” text feature on the login screen that shows randomized static messages to increase user awareness and make the entry experience more meaningful.  
+  Related items: [#673](https://github.com/bounswe/bounswe2025group5/issues/673), again delivered as part of [PR #651](https://github.com/bounswe/bounswe2025group5/pull/651)
+
+* Contributed to feature delivery by merging and validating visual analytics for waste reduction, ensuring that the new visual waste reduction statistics work correctly on mobile and are ready for demo.  
+  Related item: [PR #661](https://github.com/bounswe/bounswe2025group5/pull/661)
+
+* Developed a comprehensive unit test suite for the mobile application, following course guidelines. Test coverage includes:
+  * Index and authentication flow.
+  * Report functionality.
+  * Saving and managing posts.
+  * Explore page and create post screen.
+  * Notifications and search bar.  
+  Related items: [#594](https://github.com/bounswe/bounswe2025group5/issues/594), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604), [#681](https://github.com/bounswe/bounswe2025group5/issues/681), [#682](https://github.com/bounswe/bounswe2025group5/issues/682), [#684](https://github.com/bounswe/bounswe2025group5/issues/684), [#685](https://github.com/bounswe/bounswe2025group5/issues/685), [PR #680](https://github.com/bounswe/bounswe2025group5/pull/680)
+
+* Completed final mobile bugfixes and polishing before Milestone 2, including:
+  * Fixes on follower list incompatibility on Android.
+  * Resolving double loading issues in notifications.
+  * Addressing intermittent unit test failures without clear error messages.  
+  Related items: [PR #698](https://github.com/bounswe/bounswe2025group5/pull/698)
+
+* Contributed to APK generation and delivery for Milestone 2, ensuring that the mobile app was packaged and ready for demo and submission.  
+  Related item: [#710](https://github.com/bounswe/bounswe2025group5/issues/710)
+
+#### Project Management & Documentation
+
+* Created and maintained lab documentation by:
+  * Creating two new lab report pages to keep track of the course’s lab work.
+  * Writing Section 2 in [Lab 5: MVP Implementation and Planning](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning), documenting the MVP scope, priorities, and next steps.
+
+* Acted as note-taker and documenter during lab sessions:
+  * Took the official notes for [Meeting 13 of 451](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-13-of-451) and shared them on the wiki so that all teams could refer to the same source.
+  * Contributed the Data Generation part of the [Lab 7: Milestone 2 Demo Preparation](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation) report.  
+    Related commit: [c01ff94](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation/c01ff94a296f3656c2367b1d0b01858bf94d47d9)
+
+* Helped structure the mobile workload by opening and assigning issues to mobile team members both during and after lab hours. This included coordinating MVP and Milestone 2 tasks and distributing them according to each member’s focus.  
+  Related items: [#556](https://github.com/bounswe/bounswe2025group5/issues/556), [#557](https://github.com/bounswe/bounswe2025group5/issues/557), [#558](https://github.com/bounswe/bounswe2025group5/issues/558), [#560](https://github.com/bounswe/bounswe2025group5/issues/560), [#561](https://github.com/bounswe/bounswe2025group5/issues/561), [#602](https://github.com/bounswe/bounswe2025group5/issues/602), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604)
+
+* Continued Group Communicator responsibilities by:
+  * Discussing the APK status and deployment expectations with TAs during lab hours.
+  * Sending a detailed email to TAs about Milestone 1 feedback, collecting questions from teammates and ensuring that all open points were clarified.  
+    Related item: [#694](https://github.com/bounswe/bounswe2025group5/issues/694)
+
+* Contributed to Milestone 2 documentation and reflection:
+  * Authored the Milestone 2 Customer Feedback Report.  
+    Related item: [#754](https://github.com/bounswe/bounswe2025group5/issues/754)  
+  * Wrote the “Status of Project Deliverables” part of the Milestone 2 report, summarizing what was completed, what was pending, and how the scope evolved.  
+    Related item: [#735](https://github.com/bounswe/bounswe2025group5/issues/735)
+
+* Supported infrastructure and deployment work by helping the backend team claim a free DigitalOcean account, providing the necessary payment details to enable their deployment pipeline.
+
+* Throughout these weeks, continued to monitor mobile progress, coordinate issue assignment, and ensure that the mobile side stayed aligned with overall Milestone 2 goals and deadlines.
+
+---
+
+#### Code-Related Significant Issues
+
+* [#561](https://github.com/bounswe/bounswe2025group5/issues/561) – Implemented “Report to admins” functionality on mobile.
+* [#624](https://github.com/bounswe/bounswe2025group5/issues/624) – Implemented permanent account deletion flow on mobile.
+* [#629](https://github.com/bounswe/bounswe2025group5/issues/629) and [#453](https://github.com/bounswe/bounswe2025group5/issues/453) – Fixed chronic Explore page refresh and infinite scrolling problems.
+* [#620](https://github.com/bounswe/bounswe2025group5/issues/620), [#630](https://github.com/bounswe/bounswe2025group5/issues/630), [#628](https://github.com/bounswe/bounswe2025group5/issues/628) – Introduced mock notification banner, password strength meter, improved guest login and forum feed options.
+* [#652](https://github.com/bounswe/bounswe2025group5/issues/652), [#653](https://github.com/bounswe/bounswe2025group5/issues/653), [#654](https://github.com/bounswe/bounswe2025group5/issues/654) – Integrated the Notifications module with backend endpoints, including navigation and UI polish.
+* [#673](https://github.com/bounswe/bounswe2025group5/issues/673) – Added impact messages about recovered waste to the login screen.
+* [#594](https://github.com/bounswe/bounswe2025group5/issues/594), [#599](https://github.com/bounswe/bounswe2025group5/issues/599), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604), [#681](https://github.com/bounswe/bounswe2025group5/issues/681), [#682](https://github.com/bounswe/bounswe2025group5/issues/682), [#684](https://github.com/bounswe/bounswe2025group5/issues/684), [#685](https://github.com/bounswe/bounswe2025group5/issues/685) – Designed and implemented unit tests for key mobile flows.
+* [#710](https://github.com/bounswe/bounswe2025group5/issues/710) – APK generation and packaging for Milestone 2 mobile delivery.
+
+---
+
+#### Management-Related Significant Issues
+
+* [#556](https://github.com/bounswe/bounswe2025group5/issues/556), [#557](https://github.com/bounswe/bounswe2025group5/issues/557), [#558](https://github.com/bounswe/bounswe2025group5/issues/558), [#560](https://github.com/bounswe/bounswe2025group5/issues/560), [#561](https://github.com/bounswe/bounswe2025group5/issues/561) – Opened and assigned MVP-related mobile issues to structure the team’s work.
+* [#602](https://github.com/bounswe/bounswe2025group5/issues/602), [#603](https://github.com/bounswe/bounswe2025group5/issues/603), [#604](https://github.com/bounswe/bounswe2025group5/issues/604) – Created and assigned Milestone 2 mobile issues during lab hours.
+* [#694](https://github.com/bounswe/bounswe2025group5/issues/694) – Coordinated and sent the Milestone 1 feedback email to TAs as Group Communicator.
+* [#735](https://github.com/bounswe/bounswe2025group5/issues/735) – Wrote the Status of Project Deliverables part of the Milestone 2 report.
+* [#754](https://github.com/bounswe/bounswe2025group5/issues/754) – Prepared the Milestone 2 Customer Feedback Report.
+
+---
+
+### Pull Requests
+
+#### Created by Me
+
+* [PR #623](https://github.com/bounswe/bounswe2025group5/pull/623) – Implemented “Report to admins” feature on mobile and without connecting it to backend.
+* [PR #626](https://github.com/bounswe/bounswe2025group5/pull/626) – Implemented permanent account deletion flow on mobile.
+* [PR #632](https://github.com/bounswe/bounswe2025group5/pull/632) – Fixed Explore page refresh behavior and enabled infinite scrolling with proper state management.
+* [PR #631](https://github.com/bounswe/bounswe2025group5/pull/631) – Added mock notifications banner, password strength meter, improved guest flow, and forum feed options on mobile.
+* [PR #651](https://github.com/bounswe/bounswe2025group5/pull/651) – Integrated notification endpoints, added avatars to notification bubbles, set up navigation to related posts, and added impact messages on the login screen.
+* [PR #680](https://github.com/bounswe/bounswe2025group5/pull/680) – Implemented unit tests for index/auth, reporting, posts, explore, create post, notifications, and search bar.
+* [PR #698](https://github.com/bounswe/bounswe2025group5/pull/698) – Final Milestone 2 bugfixes for follower list on Android, notification double loading, and buggy tests.
+
+#### Reviewed / Merged by Me
+
+* [PR #601](https://github.com/bounswe/bounswe2025group5/pull/601) – Reviewed and merged challenge page unit type bugfix.
+* [PR #661](https://github.com/bounswe/bounswe2025group5/pull/661) – Merged visual waste reduction statistics feature on mobile.
+* [PR #677](https://github.com/bounswe/bounswe2025group5/pull/677) – Merged unit tests written by another mobile team member.
+* [PR #697](https://github.com/bounswe/bounswe2025group5/pull/697) – Revriewed a develop to main branch PR.
+* [PR #706](https://github.com/bounswe/bounswe2025group5/pull/706) – Merged unit tests for profile page.
+* [PR #707](https://github.com/bounswe/bounswe2025group5/pull/707) – Merged unit tests for edit profile page.
+
+---
+
+#### Non-Issue Tasks
+
+* Created and updated lab report wiki pages and kept Lab 5 and Lab 7 documentation.
+* Discussed APK generation and deployment details with TAs during lab hours and followed up to ensure the mobile app met Milestone expectations.
+* Helped the backend team by using a personal DigitalOcean free account.
+* Opened and assigned mobile issues to balance the workload across the team, both for MVP and Milestone 2.
+
+This page is a summary and extraction of the main parts of my contribution in later weeks. For a detailed log of weekly contributions and time spent, please refer to my weekly contribution pages on the course wiki:
+Week 
+[Week of 3 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9003%E2%80%90Abd%C3%BClkerimKasar)
+[Week of 10 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9010%E2%80%90Abd%C3%BClkerimKasar)
+[Week of 17 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9017%E2%80%90Abd%C3%BClkerimKasar)
+[Week of 24 November](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9024%E2%80%90Abd%C3%BClkerimKasar)
 
 ## 10.4 Emre Kılıç
 ### Responsibilities
