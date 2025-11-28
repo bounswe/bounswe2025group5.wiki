@@ -616,7 +616,80 @@ Our backend testing philosophy prioritizes isolated logic verification and real-
 
 # 10. Individual Contributions
 
-## 10.1 Abdurrahman Arslan
+## 7.1 Abdurrahman Arslan
+
+### Member  
+Abdurrahman Arslan, Group 5, Frontend Team  
+
+### Responsibilities  
+- I have been primarily responsible for the frontend implementation, UI/UX design and consistency, standardization across the project. My work involves developing core features like notification system, image dailogs, challenge visualizations while ensuring API integrations and reusable component design. On top of this I maintain the ui language across the app by updating ui in detail and fixing functionalities.
+
+- **Main contributions:** 
+ For this milestone, I focused on implementing notification system, challenge visualisation and improvement over components and pages we already have. I made design changes in pages to make them share the same layout, colors and mindset. I actively participated in some feature implementation decisions and endpoint structures. In addition, I played an active role in reviewing PRs, resolving conflicts, and maintaining cross-team collaboration and design uniformity.  
+---
+
+#### Issues  
+
+##### Code-Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Implemented notification system. Notification button on navbar with unread notification counter on it, popover to list notifications with unread notifications highlighted, dialog for notification object view. | https://github.com/bounswe/bounswe2025group5/issues/647 |
+| Implemented visualized progress for challenges. | https://github.com/bounswe/bounswe2025group5/issues/549 |
+| Implemented tests for navbar, feed page and notification system | https://github.com/bounswe/bounswe2025group5/issues/590 |
+
+##### Documentation and Management Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+
+
+---
+
+## Pull Requests
+
+### Created by Me
+
+| PR Explanation | PR Link |
+|----------------|---------|
+| Added delete/edit comment functionality and delete post feature | https://github.com/bounswe/bounswe2025group5/pull/551 |
+| Implemented challenge visualization system | https://github.com/bounswe/bounswe2025group5/pull/552 |
+| Fixed feed pagination logic | https://github.com/bounswe/bounswe2025group5/pull/554 |
+| Added accordion system & redesigned challenge layout | https://github.com/bounswe/bounswe2025group5/pull/575 |
+| Implemented full notification system | https://github.com/bounswe/bounswe2025group5/pull/668 |
+| Added tests for post card, create post card, search card, feedpage | https://github.com/bounswe/bounswe2025group5/pull/672 |
+| Added full-image dialog for clickable post images | https://github.com/bounswe/bounswe2025group5/pull/675 |
+| Enhancements to notifications with profile dialogs | https://github.com/bounswe/bounswe2025group5/pull/687 |
+| UI updates: logout dialog, image dialog, spacing, timestamp fix | https://github.com/bounswe/bounswe2025group5/pull/730 |
+| Added missing notification types | https://github.com/bounswe/bounswe2025group5/pull/732 |
+| Added backend error display for login | https://github.com/bounswe/bounswe2025group5/pull/711 |
+| Implemented profile photo fetching | https://github.com/bounswe/bounswe2025group5/pull/722 |
+| Improved screen reader support | https://github.com/bounswe/bounswe2025group5/pull/705 |
+| Added tests for notification system | https://github.com/bounswe/bounswe2025group5/pull/703 |
+| Added tests for navbar | https://github.com/bounswe/bounswe2025group5/pull/702 |
+
+---
+
+### Reviewed / Modified / Merged by Me
+
+| PR Explanation | PR Link |
+|----------------|---------|
+| Reviewed challenge PR, requested change | https://github.com/bounswe/bounswe2025group5/pull/572 |
+| Reviewed and merged challenge layout PR | https://github.com/bounswe/bounswe2025group5/pull/574 |
+| Reviewed strong password PR, requested changes & merged | https://github.com/bounswe/bounswe2025group5/pull/633 |
+| Reviewed leaderboard fixes, applied UI adjustments, merged | https://github.com/bounswe/bounswe2025group5/pull/639 |
+| Reviewed and merged Vite config PR | https://github.com/bounswe/bounswe2025group5/pull/641 |
+| Reviewed bug fix PR & completed UI error patch | https://github.com/bounswe/bounswe2025group5/pull/656 |
+| Reviewed waste chart PR, applied UI fixes, merged | https://github.com/bounswe/bounswe2025group5/pull/679 |
+| Reviewed follow/profile dialog PR, requested changes, merged | https://github.com/bounswe/bounswe2025group5/pull/678 |
+| Reviewed main frontend merge | https://github.com/bounswe/bounswe2025group5/pull/701 |
+| Reviewed and merged bug fix PR | https://github.com/bounswe/bounswe2025group5/pull/728 |
+| Reviewed and merged kindness reminder PR | https://github.com/bounswe/bounswe2025group5/pull/721 |
+| Reviewed and merged account delete fix PR | https://github.com/bounswe/bounswe2025group5/pull/709 |
+| Reviewed and merged test implementation PR | https://github.com/bounswe/bounswe2025group5/pull/708 |
+
+### Other works
+|  Explanation |  Link |
+|----------------|---------|
+| Took the meeting notes of meeting 14 this week. | [Notes](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-14-of-451)|
 
 ### Responsibilities
 
