@@ -532,9 +532,9 @@ Our backend testing philosophy prioritizes isolated logic verification and real-
 *
 *
 
-#### Pull requests created, merged, or reviewed
+### Pull requests created, merged, or reviewed
 
-#### Additional information
+### Additional information
 
 ## 10.2 Serdar Bahar
 
@@ -556,7 +556,7 @@ My main contributions for Milestone 2 was on making the mobile application into 
 * [data population before Milestone 2 #723:](https://github.com/bounswe/bounswe2025group5/issues/723) Contributed to data population of the application before Milestone presentation
 * [configurations of mobile for prod and build #729:](https://github.com/bounswe/bounswe2025group5/issues/729) Helped with establishing the necessary environment variables and build configurations for mobile
 
-#### Pull requests created, merged, or reviewed
+### Pull requests created, merged, or reviewed
 
 * [#566:](https://github.com/bounswe/bounswe2025group5/pull/566) Added semantic labels and text alternatives to mobile image components to fix accessibility issues. (Created)
 * [#605:](https://github.com/bounswe/bounswe2025group5/pull/605) Refactored the application color theme to ensure all text meets WCAG contrast standards. (Created)
@@ -567,7 +567,7 @@ My main contributions for Milestone 2 was on making the mobile application into 
 * [#716:](https://github.com/bounswe/bounswe2025group5/pull/716) Helped reviewing merging development code to main for Milestone 2. (Reviewed)
 * [#718:](https://github.com/bounswe/bounswe2025group5/pull/718) Reviewed .env variable integration. (Reviewed)
 
-#### Additional information
+### Additional information
 Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-12-of-451).
 
 ## 10.3 Abdülkerim Kasar
@@ -588,9 +588,9 @@ Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Mee
 *
 *
 
-#### Pull requests created, merged, or reviewed
+### Pull requests created, merged, or reviewed
 
-#### Additional information
+### Additional information
 
 ## 10.4 Emre Kılıç
 
@@ -610,9 +610,9 @@ Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Mee
 *
 *
 
-#### Pull requests created, merged, or reviewed
+### Pull requests created, merged, or reviewed
 
-#### Additional information
+### Additional information
 
 ## 10.5 Ali Bartu Konca
 ### Responsibilities
@@ -696,7 +696,7 @@ Mobile developer, documenter, database populator, presenter.
 #### Non-code-related
 * [MVP Demo Scenario](https://github.com/bounswe/bounswe2025group5/issues/646)
 
-#### Pull requests created, merged, or reviewed 
+### Pull requests created, merged, or reviewed 
 | Unit test for edit_profile page | [#707](https://github.com/bounswe/bounswe2025group5/pull/707) |
 | Unit test for user_profile page | [#706](https://github.com/bounswe/bounswe2025group5/pull/706) |
 | Change of non-token endpoints | [#700](https://github.com/bounswe/bounswe2025group5/pull/700) |
@@ -705,7 +705,7 @@ Mobile developer, documenter, database populator, presenter.
 | Merging develop branch to main for release | [#660](https://github.com/bounswe/bounswe2025group5/pull/660) |
 | Text improvements for accesibility | [#566](https://github.com/bounswe/bounswe2025group5/pull/566) |
 
-#### Additional information
+### Additional information
 
 ## 10.7 Cengiz Bilal Sarı
 
@@ -728,21 +728,21 @@ I have implemented follow feature,visualization of historical data of waste log 
 ### Significant issues
 
 
-### Code-related significant issues
+#### Code-related significant issues
 | Issue Explanation | Issue Link |
 |-------------|---------------|
 |embedding and vector db service and endpoints for semantic search | [#541](https://github.com/bounswe/bounswe2025group5/issues/541) |
 | follow functionality for backend| [#538](https://github.com/bounswe/bounswe2025group5/issues/538) |
 | waste log history functionality for backend| [#536](https://github.com/bounswe/bounswe2025group5/issues/536)| 
 
-### Non Code Related significant issues
+#### Non Code Related significant issues
 | Issue Explanation | Issue Link |
 |-------------|---------------|
 |Dockerization of mobile for apk generation for milestone 2 | [#710](https://github.com/bounswe/bounswe2025group5/issues/710) |
 |create db at digital ocean for new machine, dockerize db , arrange configurations | [#695](https://github.com/bounswe/bounswe2025group5/issues/695) |
 | write build instructions for app development| [#664](https://github.com/bounswe/bounswe2025group5/issues/664)| 
 
-#### Pull requests created, merged, or reviewed
+### Pull requests created, merged, or reviewed
 #### Created by Me
 | PR Explanation|PR Link|
 |-------------|---------------|
@@ -772,7 +772,7 @@ I have implemented follow feature,visualization of historical data of waste log 
 |Logging activities|[#622](https://github.com/bounswe/bounswe2025group5/pull/622)|
 |Added tests for PostLike and Comment | [#712](https://github.com/bounswe/bounswe2025group5/pull/712)|
 
-#### Additional information
+### Additional information
 I have also written the [The Requirements Addressed in This Milestone](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#5-the-requirements-addressed-in-this-milestone)
 , [Evaluation of Tools and Processes Used to Manage the Team Project](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#4-evaluation-of-tools-and-processes-used-to-manage-the-team-project) and  the [Testing (Backend Part)](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#backend-testing-strategy) of the report.
 ## 10.8 Yüksel Eren Şen
@@ -793,9 +793,9 @@ I have also written the [The Requirements Addressed in This Milestone](https://g
 *
 *
 
-#### Pull requests created, merged, or reviewed
+### Pull requests created, merged, or reviewed
 
-#### Additional information
+### Additional information
 
 ## 10.9 Osman Yusuf Tosun
 
@@ -821,9 +821,9 @@ For milestone 2, my main contribution was the development of the frontend. In pa
 * [#723](https://github.com/bounswe/bounswe2025group5/issues/723): Populated data for the application for the the milestone 2 demo presentation.
 * [#547](https://github.com/bounswe/bounswe2025group5/issues/547): Taken notes during a weekly meeting and documented it on our wiki.
 
-#### Pull requests created, merged, or reviewed
+### Pull requests created, merged, or reviewed
 
-##### Created
+#### Created
 * [#572](https://github.com/bounswe/bounswe2025group5/pull/572): Implementation of ensuring desired contrast ratios and new language toggle button.
 * [#574](https://github.com/bounswe/bounswe2025group5/pull/574): Implementation of text alternatives for non-text content.
 * [#633](https://github.com/bounswe/bounswe2025group5/pull/633): Implementation of strong password enforcement in register page.
@@ -835,7 +835,7 @@ For milestone 2, my main contribution was the development of the frontend. In pa
 * [#721](https://github.com/bounswe/bounswe2025group5/pull/721): Implementation of kindness remainder while creating a post or commenting to a post. 
 * [#728](https://github.com/bounswe/bounswe2025group5/pull/728): Fix of invalid credentials in login page bug.
 
-##### Merged or Reviewed
+#### Merged or Reviewed
 
 * [#545](https://github.com/bounswe/bounswe2025group5/pull/545): Reviewed and merged configuration changes for vector Database.
 * [#575](https://github.com/bounswe/bounswe2025group5/pull/575): Commented on the PR with a detailed review.
@@ -846,6 +846,6 @@ For milestone 2, my main contribution was the development of the frontend. In pa
 * [#730](https://github.com/bounswe/bounswe2025group5/pull/730): Reviewed and merged the PR on UI makeover.
 * [#732](https://github.com/bounswe/bounswe2025group5/pull/732): Reviewed and merged the PR on notifications messages.
 
-#### Additional information
+### Additional information
 
 I have written the [UX Design](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025/_edit#8-ux-design) and [Utilized Standards](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#7-utilized-standards) part in the [Milestone 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025).
