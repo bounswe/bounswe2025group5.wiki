@@ -205,41 +205,18 @@ We classify the status of the requirements as follows:
 | 2.4.4 | The platform shall support text resizing up to 200%... | 🔜  Milestone 3|
 | **2.5** | **Eco-Requirements** | |
 | 2.5.1 | The platform shall prioritize hosting providers with certified renewable energy usage... | 🔜 Milestone 2 |
+
 # 6. Planning and Team Process
 
-This section summarizes how customer feedback influenced our decisions during Milestone 2, what process changes we used to stay on track, and the next steps toward completing the Main Functionalities milestone and final delivery.
+## Changes Since Milestone 1
 
-## How customer feedback shaped our work
-- Notification context (Activity Stream)
-  - Feedback: Notifications like “User X liked your post” lacked context.
-  - Decision: Add a frontend preview snippet (first few words of the post body) to notifications and show an image preview when a post has an image. This gives users immediate context without changing the post data model.
-
-- Impact Visibility and demo data
-  - Feedback: Impact Visibility was implemented but not visible in the live demo because the demo account lacked historical data.
-  - Decision: Prepare pre-populated demo accounts with rich historical activity so statistical and visualization features are immediately visible during demos.
-
-- Challenge standardization & unit logic
-  - Feedback: Challenge specifications were text-based and logged as generic amounts without units.
-  - Decision: Refactor Challenge logic to match Waste Logging: define a unit pool per recycling type, assign weighted points based on impact, and make the leaderboard score use standardized points rather than raw counts.
-
-## Main Functionalities milestone and prioritization
-- We created a "Main Functionalities" milestone to capture the minimal, customer-facing feature set required before handover (e.g., data visualization, notifications).
-- In weekly meetings and lab sessions we agreed which issues to complete for Milestone 2 and explicitly prioritized tasks that block other work.
-- Roadmap use: prioritized tasks are reflected on our Project page roadmap so blocking tasks are scheduled earlier, reducing dependency stalls and improving planning clarity.
-
-## Team practices that supported delivery
-- Weekly meetings and lab sessions for task assignment, backlog triage, and decision documentation.
-- Feature-branch workflow, PRs linked to issues/milestones, and basic CI + code review checks before merging.
-- Pre-release preparation including backend unit tests, Postman collections for E2E/integration testing, and frontend component tests.
-- Improved deployment instructions since Milestone 1 to ensure reproducible builds.
+Customer feedback is the main factor that leads us to adjust our plans, and our current implementation process is built to respond to these changes quickly. After the customer asked us to include the impact visualization feature, we updated our plan and made the necessary adjustments without disrupting the existing roadmap. We created a [Main Functionalities Milestone](https://github.com/bounswe/bounswe2025group5/milestone/8) to define the essential customer-facing features needed before handover, such as data visualization and notifications. During weekly meetings and lab sessions, we decided which issues belonged in [Milestone 2](https://github.com/bounswe/bounswe2025group5/milestone/5) and focused first on tasks that blocked other development work. These priorities were also reflected in our Project page roadmap, allowing us to schedule blocking tasks earlier and avoid delays caused by dependencies.
 
 ## Plan moving forward
-1. Implement notification previews and optional image previews for posts with images.
-2. Refactor Challenge logic to use standardized units and weighted points; update leaderboard calculations.
-3. Create and maintain pre-populated demo accounts for future demos.
-4. Finish remaining Milestone 2 items required for the Main Functionalities milestone, then complete integration, validation, and release preparations.
-5. Continue weekly meetings and lab sessions; keep using roadmap + issue↔milestone linking to preserve transparency and minimize blocking.
 
+We will plan our next steps based on the feedback we received but sticking with the original plan as much as possible. First, we will work on improvements that make the platform clearer for users, such as adding context to notifications and preparing demo accounts with richer data. After that, we will focus on larger structural updates like standardizing challenge units and improving the scoring system. By prioritizing work this way, we make sure we respond to real user needs and deliver meaningful improvements in a practical and focused manner.
+
+We detailed [Project Roadmap](https://github.com/orgs/bounswe/projects/123/views/4) and the [Board View](https://github.com/orgs/bounswe/projects/123/views/1) in our [Milestone 3 Plan](https://github.com/bounswe/bounswe2025group5/wiki/Project-Plan-For-Milestone-3).
 
 # 7. Utilized Standards
 
