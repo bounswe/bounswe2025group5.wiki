@@ -1104,23 +1104,42 @@ I have also written the [The Requirements Addressed in This Milestone](https://g
 
 ### Responsibilities
 
+I am mainly responsible for architectural design of the frontend for the web app, reviewing the implementations in terms of our code structure and reliability, implementing the code and the decisions that need frontend integrations. Also I played a role for the decision making process for our devops implementation. 
+
 ### Main contributions
+
+I led the architectural design of the frontend and ensured that all implementations aligned with our code structure, reliability standards, and component organization. I tried to review and give feedback for most of the implementations to sustain an organized implemenation for frontend. I implemented several core features that required frontend integrations, including the statistics components introduced after Milestone 1 feedback, and improved accessibility through keyboard navigation support. I also created the initial testing setup using Vitest, providing configurations and an example test file that established the foundation for all future frontend tests. Additionally, I contributed to our DevOps decisions and configured the frontend for proper deployment using a global .env approach, ensuring seamless integration with our infrastructure.
 
 ### Significant issues
 
 #### Code-related
-*
-*
-*
+* Initial test tool implementation where I showed the procedure for our frontend developers for them to follow. The implementation included the initial configurations and an example unit test file. [issue](https://github.com/bounswe/bounswe2025group5/issues/640)
+* Implemented the statistics related components after our feedback from customer after milestone 1. The components showed the process of one person or the impact created by the community. [issue](https://github.com/bounswe/bounswe2025group5/issues/642)
+* To ensure accessibility, I checked the keyboard navigation support for our app and implemented where it is deficient. [issue](https://github.com/bounswe/bounswe2025group5/issues/576)
 
 #### Non-code-related
-*
-*
-*
+* Decided the final coverage of the testing for our frontend application and discussed it with our team. Made a research about several tools and considering the packages, architectures we use in the implementation; decided to go with these tools. [issue](https://github.com/bounswe/bounswe2025group5/issues/614)
 
-### Pull requests created, merged, or reviewed
 
-### Additional information
+#### Pull requests created, merged, or reviewed
+
+| Task name | PR | 
+|---|---|
+| Created the initial vitest configuration with one example test implementation for the team | [PR](https://github.com/bounswe/bounswe2025group5/pull/641) |
+| Fixed the related bug with a meeting with Arda and explained the client.ts's behaviour. Corrected some implementations there and gave suggestions in my review. | [PR](https://github.com/bounswe/bounswe2025group5/pull/656) |
+| Created statistics related components and made improvements for goals page | [PR](https://github.com/bounswe/bounswe2025group5/pull/679) |
+| Implemented the unit tests for my implementations | [PR](https://github.com/bounswe/bounswe2025group5/pull/708) |
+| Fixed the delete account api since it was changed by backend | [PR](https://github.com/bounswe/bounswe2025group5/pull/709) |
+| Adjusted the frontend configuration for the global .env handling and correct deployment | [PR](https://github.com/bounswe/bounswe2025group5/pull/713) |
+| Reviewed the challenge process visualization implementation by Arslan. | [PR](https://github.com/bounswe/bounswe2025group5/pull/552) |
+| Reviewed and merged the notification implementation | [PR](https://github.com/bounswe/bounswe2025group5/pull/668) |
+| Reviewed the test implementation and gave feedback | [PR](https://github.com/bounswe/bounswe2025group5/pull/672) [PR](https://github.com/bounswe/bounswe2025group5/pull/702) |
+| After the meeting Arslan, reviewed and gave feedback-suggestions for the implementation | [PR](https://github.com/bounswe/bounswe2025group5/pull/711) |
+| Guided and gave feedback for accesibility implementation | [PR](https://github.com/bounswe/bounswe2025group5/pull/705)|
+| Reviewed and gave feedback about the implementation of the tests | [PR](https://github.com/bounswe/bounswe2025group5/pull/692) [PR](https://github.com/bounswe/bounswe2025group5/pull/683) |
+| Reviewed the dockerization of the app and made necessary changes in the VM | [PR](https://github.com/bounswe/bounswe2025group5/pull/696)
+
+
 
 ## 10.9 Osman Yusuf Tosun
 
