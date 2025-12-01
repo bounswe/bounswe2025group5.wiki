@@ -49,19 +49,31 @@ You can find any information about the app here!
 - [Lab 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab2)
 - [Lab 3 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab3)
 - [Lab 4 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab4)
+- [Lab 5 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab5)
+- [Lab 5 MVP Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-5:-MVP-Implementation-&-Planning)
+- [Lab 6 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab6)
+- [Lab 7 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab7)
+- [Lab 7 M2 Demo Preparation Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-7:-Milestone-2-Demo-Preparation)
 
 ## ✍️ Meeting Notes
-  - [Meeting 1 (Lab-1) - (23.09.2025)          ](Meeting-1-of-451)
-  - [Meeting 2 (Zoom) - (25.09.2025)         ](Meeting-2-of-451)
+  - [Meeting 1 (Lab-1) - (23.09.2025)              ](Meeting-1-of-451)
+  - [Meeting 2 (Zoom) - (25.09.2025)               ](Meeting-2-of-451)
   - [Meeting 3 (Lab-2) - (30.09.2025)              ](Meeting-3-of-451)
-  - [Meeting 4 (Zoom) - (02.10.2025)              ](Meeting-4-of-451)
-  - [Customer Meeting 1 - (06.10.2025)              ](Customer-Meeting-1-of-451)
+  - [Meeting 4 (Zoom) - (02.10.2025)               ](Meeting-4-of-451)
+  - [Customer Meeting 1 - (06.10.2025)             ](Customer-Meeting-1-of-451)
   - [Meeting 5 (Lab-3) - (07.10.2025)              ](Meeting-5-of-451)
   - [Meeting 6 (Zoom) - (09.10.2025)               ](Meeting-6-of-451)
   - [Meeting 7 (Lab-4) - (14.10.2025)              ](Meeting-7-of-451)
   - [Meeting 8 (Zoom) - (16.10.2025)               ](Meeting-8-of-451)
   - [Meeting 9 (Zoom) - (22.10.2025)               ](Meeting-9-of-451)
-
+  - [Meeting 10 (Zoom) - (30.10.2025)              ](Meeting-10-of-451)
+  - [Meeting 11 (Lab-5) - (05.11.2025)             ](Meeting-11-of-451)
+  - [Meeting 12 (Zoom) - (6.11.2025)               ](Meeting-12-of-451)
+  - [Meeting 13 (Lab-6) - (11.11.2025)             ](Meeting-13-of-451)
+  - [Meeting 14 (Zoom) - (13.11.2025)              ](Meeting-14-of-451)
+  - [Meeting 15 (Lab-7) - (18.11.2025)             ](Meeting-15-of-451)
+  - [Meeting 16 (Zoom) - (20.11.2025)              ](Meeting-16-of-451)
+  - [Meeting 17 (Zoom) - (26.11.2025)              ](Meeting-17-of-451)
 
 ## 📋 Team Meeting Notes
 <details>
