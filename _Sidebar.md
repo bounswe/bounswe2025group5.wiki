@@ -216,6 +216,7 @@
   - [10-27-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9027%E2%80%90Y%C3%BCkselEren%C5%9Een)
   - [11-10-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9010%E2%80%90Y%C3%BCkselEren%C5%9Een)
   - [11-17-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9017%E2%80%90Y%C3%BCkselEren%C5%9Een)
+  - [11-24-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9024%E2%80%90Y%C3%BCkselEren%C5%9Een)
 
 
 
