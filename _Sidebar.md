@@ -169,6 +169,7 @@
   - [11-03-EmreKılıç](11-03-EmreKılıç)
   - [11-10-EmreKılıç](11-10-EmreKılıç)
   - [11-17-EmreKılıç](11-17-EmreKılıç)
+  - [11-24-EmreKılıç](11-24-EmreKılıç)
 
 </details>
 <details>
