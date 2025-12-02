@@ -57,7 +57,18 @@ Integration and End-to-End (E2E) validation will continue via chained user scena
 
 ### Acceptance Criteria
 
-
+- Users can use voiceover with full support.
+- Users can write feedback messages for the app.
+- Users can search other users by their usernames
+- Users can filter their posts via waste type
+- Display waste savings in real-life equivalent terms for user engagement.
+- Users earn points as they recycle within a challenge. Points increase as users participate more, moving them up in leaderboards.
+- Conversion of the waste save amount to real life savings
+- Reset passwords functionality for the application
+- Challenges to be for specific types
+- Feature for reporting accounts/posts
+- Earning points feature for logging recycling
+- Feature that shows earned badges and makes them visible to others
 
 ## Current Compliance Status
 
