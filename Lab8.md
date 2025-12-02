@@ -35,10 +35,9 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-|| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Discussion of requirements that will be done at Milestone 3 ||
+| 2 | Writing of Requirement Revisit Part at Lab 8 | [#document](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#revisit-requirements) [#762](https://github.com/bounswe/bounswe2025group5/issues/762) |
+
 
 ## Emre Kılıç
 
