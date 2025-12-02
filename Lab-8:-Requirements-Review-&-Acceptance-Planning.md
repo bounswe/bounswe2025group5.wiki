@@ -50,11 +50,11 @@ We will meet these requirements by implementing support for screen readers and t
 
 
 ## Current Compliance Status
+
 ### W3C ActivityStreams 2.0 
 
 #### Current Status
 Our current implementation of the ActivityLogger and NotificationService meets our project's core requirements. We have successfully established a logging format compatible with W3C ActivityStreams standards, ensuring our data is structured correctly for future interoperability.  We successfully generate JSON payloads using the standard @context. Standard fields (actor, object, target, type) are mapped correctly for third-party parsers. Moreover, our code is concise, combining serialization and notification triggering to reduce complexity. The NotificationService handles user alerts cleanly, and ObjectMapper ensures reliable JSON output. While the system is operational, we have identified a couple areas where minor adjustments will ensure long-term stability.
-
 
 #### Plans to Address Compliance Gaps
 Currently, we keep local IDs instead of strict absolute URIs which the Activity Streams 2.0 expects. However, we cannot switch to URL-based IDs because our frontend architecture relies on pop-ups rather than distinct pages for users and posts. Due to tight delivery timelines, a frontend refactor to support URL doesn't seem possible.
@@ -63,7 +63,13 @@ Furthermore, the logger currently writes logs and triggers database notification
 
 Laslty, we currently use the check ```(targetId instanceof List<?> l)``` which is a creative solution to handle multiple targets, but it is slightly fragile. We will standardize the input to always expect a list, or separate the method into logAction (single) and logGroupAction (multiple) to prevent runtime casting errors so the targetId will always be a list and therefore the JSONs will all be of the same structure.
 
+### WCAG 2.1 AA
 
+#### Current status
+At the start of the first phase of project development, we have enhanced our [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) with new requirements to increase our application's compliance with WCAG 2.1 AA. We have partially competed these requirements. We implemented and manually verified core AA practices on the web such as non-text alternatives, contrast, keyboard operability, visible focus, consistent navigation. On mobile, we implemented non-text alternatives and contrast support, and consistent navigation patterns. Remaining gaps are mainly screen-reader completeness (VoiceOver behavior in dialogs, and formal VoiceOver/TalkBack validation) and in-application text resize implementation (200%/large scaling checks and any needed layout fixes). Detailed analysis of the related requirements/standards and their implementation details are explained in the [related section of Milestone 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#711-requirements).
+
+#### Plan to Address Compliance Gaps
+We plan to conduct a complete screen-reader testing on both platforms, either manually or with E2E testing, fix/add any missing aria-label, and achieve a seamless experience with assistive technologies such as VoiceOver. Although text can be resized up to 200% with the browser resizing tools, we plan to implement up to in-application 200% text resizing feature on both web and mobile. These two enhancements/implementation done, all the aimed standards will be achieved and our application will be compliant with WCAG 2.1 AA guidelines to a large extent.
 
 ## User Experience Assessment
 
