@@ -65,16 +65,14 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Written User Experience and Assessment part in the Lab 8: Requirements Review & Acceptance Planning Report | [#760](https://github.com/bounswe/bounswe2025group5/issues/760), [#761](https://github.com/bounswe/bounswe2025group5/issues/761), [User Experience and Assessment](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#user-experience-assessment) |
+
 
 ## Yusuf Onur Öksüz
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Distributed the lab tasks between teammates with the teammates and opened issues for the distributions. | [#760](https://github.com/bounswe/bounswe2025group5/issues/760), [#761](https://github.com/bounswe/bounswe2025group5/issues/761), [#761](https://github.com/bounswe/bounswe2025group5/issues/761), [#763](https://github.com/bounswe/bounswe2025group5/issues/763), [#764](https://github.com/bounswe/bounswe2025group5/issues/764)  |
+| 1 | Distributed the lab tasks between teammates with the teammates and opened issues for the distributions. | [#760](https://github.com/bounswe/bounswe2025group5/issues/760), [#761](https://github.com/bounswe/bounswe2025group5/issues/761), [#762](https://github.com/bounswe/bounswe2025group5/issues/762), [#763](https://github.com/bounswe/bounswe2025group5/issues/763), [#764](https://github.com/bounswe/bounswe2025group5/issues/764)  |
 | 2 | Written User Experience and Assessment part in the Lab 8: Requirements Review & Acceptance Planning Report | [#760](https://github.com/bounswe/bounswe2025group5/issues/760), [#761](https://github.com/bounswe/bounswe2025group5/issues/761), [User Experience and Assessment](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#user-experience-assessment) |
 | 3 | Reviewed "Revisit Requirements" part in the Lab 8: Requirements Review & Acceptance Planning Report | [#762](https://github.com/bounswe/bounswe2025group5/issues/762), [Revisit Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#revisit-requirements)  |
 
