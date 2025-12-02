@@ -1,4 +1,4 @@
-# Lab # report
+# Lab 8 report
 
 ## Abdurrahman Arslan
 
@@ -41,10 +41,7 @@
 | 1 | Write Acceptance Planning and Criteria  | [Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning), [#764](https://github.com/bounswe/bounswe2025group5/issues/764) |
 
 ## Osman Yusuf Tosun
-
-|   | Contribution | Related Reference |
-|---|--------------|-------------------|
-|  | DID NOT PRESENT | |
+***DID NOT PRESENT***
 
 ## Serdar Bahar
 
