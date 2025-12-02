@@ -39,6 +39,19 @@ Since our system has not many user for this lecture and we will not need to figu
 
 
 ## Current Compliance Status
+### W3C ActivityStreams 2.0 
+
+#### Current Status
+Our current implementation of the ActivityLogger and NotificationService meets our project's core requirements. We have successfully established a logging format compatible with W3C ActivityStreams standards, ensuring our data is structured correctly for future interoperability.  We successfully generate JSON payloads using the standard @context. Standard fields (actor, object, target, type) are mapped correctly for third-party parsers. Moreover, our code is concise, combining serialization and notification triggering to reduce complexity. The NotificationService handles user alerts cleanly, and ObjectMapper ensures reliable JSON output. While the system is operational, we have identified a couple areas where minor adjustments will ensure long-term stability.
+
+
+#### Plans to Address Compliance Gaps
+Currently, we keep local IDs instead of strict absolute URIs which the Activity Streams 2.0 expects. However, we cannot switch to URL-based IDs because our frontend architecture relies on pop-ups rather than distinct pages for users and posts. Due to tight delivery timelines, a frontend refactor to support URL doesn't seem possible.
+
+Furthermore, the logger currently writes logs and triggers database notifications. If there is any database related errors, we risk losing the log trace. To deal with this potential error, we will separate logging from notifications. This ensures logs are written even if the notification service fails.
+
+Laslty, we currently use the check ```(targetId instanceof List<?> l)``` which is a creative solution to handle multiple targets, but it is slightly fragile. We will standardize the input to always expect a list, or separate the method into logAction (single) and logGroupAction (multiple) to prevent runtime casting errors so the targetId will always be a list and therefore the JSONs will all be of the same structure.
+
 
 
 ## User Experience Assessment
