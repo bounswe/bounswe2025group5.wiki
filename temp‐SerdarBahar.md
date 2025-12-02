@@ -1,35 +1,15 @@
-## 10.2 Serdar Bahar
+# User Experience Assessment
 
-### Responsibilities
+## 1. Stakeholder Feedback on User Experience
+During the Milestone 2 presentation, the customer validated the core functionality of the project. However, specific feedback was provided regarding the clarity and logic of the user interface:
 
-### Main contributions
+* **Ambiguity in Notifications:** The customer identified a gap in the **Activity Stream**. The current notification format (e.g., *"User X liked your post"*) was deemed insufficient for a positive UX. Users currently lack the context to identify exactly which post triggered the interaction, and when the trigger emerged, leading to potential confusion or disengagement.
+* **Generic Wastes in Challenges:** The customer highlighted the lack of waste type specification in the Challenges. The current text-based input and "amount" logs create a disconnected experience compared to the rest of the app. The feedback emphasized that for the challenge gamification to be engaging, it needs to have precise units and standardized metrics. This was already done for the Waste Goal functionality and the same UX needs to be transferred to Challenges.
+* **Impact Visibility:** While the feature exists, the UX for Impact Visibility relies on historical data. Our demo revealed that without rich data population, the value of this feature cannot be showcased. Hence, more precise and careful data population, based on specific users, should be done before Milestone 3 presentation.
 
-### Significant issues
+## 2. UX Goals for Final Delivery
+Our goal in the UX side for the final delivery is as following:
 
-#### Code-related
-* [mobile/ text alternatives for non-text content #563:](https://github.com/bounswe/bounswe2025group5/issues/563) 
-* [mobile/ enforce sufficient color contrast #564:](https://github.com/bounswe/bounswe2025group5/issues/564)
-* [mobile/ unit tests for comments #602:](https://github.com/bounswe/bounswe2025group5/issues/602)
-
-#### Non-code-related
-* [mobile/ apk generation for milestone 2 #710:](https://github.com/bounswe/bounswe2025group5/issues/710)
-* [data population before Milestone 2 #723:](https://github.com/bounswe/bounswe2025group5/issues/723)
-* [configurations of mobile for prod and build #729:](https://github.com/bounswe/bounswe2025group5/issues/729)
-
-#### Pull requests created, merged, or reviewed
-
-* [#566:](https://github.com/bounswe/bounswe2025group5/pull/566)
-* [#605:](https://github.com/bounswe/bounswe2025group5/pull/605)
-* [#623:](https://github.com/bounswe/bounswe2025group5/pull/623)
-* [#626:](https://github.com/bounswe/bounswe2025group5/pull/626)
-* [#651:](https://github.com/bounswe/bounswe2025group5/pull/651)
-* [#677:](https://github.com/bounswe/bounswe2025group5/pull/677)
-* [#716:](https://github.com/bounswe/bounswe2025group5/pull/716)
-* [#718:](https://github.com/bounswe/bounswe2025group5/pull/718)
-
-#### Additional information
-Note taker in [Meeting 12](https://github.com/bounswe/bounswe2025group5/wiki/Meeting-12-of-451)
-
-
-
-
+1.  **Eliminate Ambiguity:** Every notification and alert must provide context. The user should never have to guess the source of an interaction.
+2.  **Unified Logical Flow:** The experience between "Logging Waste" and "Participating in Challenges" must feel similar. By standardizing the units and inputs as we did in Waste Goals, we aim to reduce the cognitive load on the user.
+3.  **Data-Rich Visualization:** We will ensure the final product is populated with sufficient demo data to allow the statistical visualizations to be accurately shown.
