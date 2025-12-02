@@ -21,7 +21,19 @@ The remaining requirements are given here  for Milestone 3, and evaluation is do
 | 2.2.1 | The platform should be designed for horizontal scalability... 
 | 2.5.1 | The platform shall prioritize hosting providers with certified renewable energy usage...
 
+#### Reset password (1.1.1.3)
+It is a small feature , so we will just put a reset password button and implement its endpoint.
+#### Moderator and Report ( 1.1.4.3 ,1.1.4.4)
+The report and moderator implementation is one the main features of the Milestone 3, we will figure out first before anything else.
 
+#### Feedback ( 1.1.5.3 )
+At the moderator page , there will be also feedbacks, and users will give feedback about the application which will have title, description etc.
+
+#### Notification Addition ( 1.2.4.2 )
+The notification feature is done at Milestone 2, we will just add new type for leaderboard.
+
+#### Horizontal Scability ( 2.2.1 )
+Since our system has not many user for this lecture and we will not need to figure out scaling, our deployment will be just as it is , digital ocean machine and containerized system with fixed memory, disk etc.
 
 ## Acceptance Test Planning
 
