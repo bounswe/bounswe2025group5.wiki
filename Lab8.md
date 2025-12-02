@@ -13,8 +13,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | No specific contributions for this lab | |
-
+| 1 | Wrote [Milestone 2 Customer Insights Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Insights-Report-of-Milestone-2-Demo) from my notes taken during the MS2  | [ec65839](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Insights-Report-of-Milestone-2-Demo/ec658394ff0f0e7d3fa39ab8583ccb96474e8c36) |
+| 2 | Revisit Requirements section in [Lab 8 Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning)                 |     [3b9308f](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning/3b9308fd7ae081699005b4daa28d5c11414525e4)              | 
 
 ## Ali Bartu Konca
 
