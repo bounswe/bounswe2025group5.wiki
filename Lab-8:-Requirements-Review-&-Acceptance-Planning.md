@@ -70,6 +70,8 @@ Integration and End-to-End (E2E) validation will continue via chained user scena
 
 ## Current Compliance Status
 
+In this section, we assessed our application's W3C compliance in several aspects through several standards.
+
 ### W3C ActivityStreams 2.0 
 
 #### Current Status
@@ -89,6 +91,16 @@ At the start of the first phase of project development, we have enhanced our [SR
 
 #### Plan to Address Compliance Gaps
 We plan to conduct a complete screen-reader testing on both platforms, either manually or with E2E testing, fix/add any missing aria-label, and achieve a seamless experience with assistive technologies such as VoiceOver. Although text can be resized up to 200% with the browser resizing tools, we plan to implement up to in-application 200% text resizing feature on both web and mobile. These two enhancements/implementation done, all the aimed standards will be achieved and our application will be compliant with WCAG 2.1 AA guidelines to a large extent.
+
+### Internationalization (i18n)
+
+#### Current status
+
+Our application is mostly compliant for core i18n requirements. We support English and Turkish using react-i18next (web) and i18next (mobile), follow BCP 47 locale conventions, and use key-based translation via per-locale JSON resources and alt/aria-label attributes in elements (no hardcoded UI strings in translated areas). We also have a fallback mechanism (fallbackLng: 'en') and unit tests for content internationalization and dynamic content verification. Advanced i18n topics (RTL, locale-aware number/currency/calendar formatting) are intentionally out of scope. Further detail consists in the [related section of the Milestone 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#73-internationalization-i18n-standards).
+
+#### Plan to close gaps
+
+We plan to perform a final audit to eliminate remaining hardcoded strings, ensure all new UI text (including accessibility labels like alt/aria-label) uses translation keys, and verify language switching across all major flows. Our ultimate goal is to test our whole application with E2E tests to ensure full i18n compliance.
 
 ## User Experience Assessment
 
