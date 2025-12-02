@@ -20,10 +20,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Written the Activity Streams 2.0 compliance status of the report | [Report Section](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning#w3c-activitystreams-20) |
 
 ## Arda Yalçındağ
 
