@@ -32,3 +32,8 @@ Positive Reception: The overall "happy" and "familiar" vibe of the interface was
 
 
 ## Internal Team Feedback:
+
+* The feedback regarding notifications is very clear and guiding. Development on these improvements has already started.
+* Distinguishing between items like large and small basins was already a topic under team discussion. Receiving external feedback on this validated our internal concerns.
+* There is a specific request/need to allow entering custom amounts in the waste log.
+* We aim to refine the usage statistics section to make it more understandable and free of clutter.
