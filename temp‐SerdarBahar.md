@@ -10,6 +10,6 @@ During the Milestone 2 presentation, the customer validated the core functionali
 ## 2. UX Goals for Final Delivery
 Our goal in the UX side for the final delivery is as following:
 
-1.  **Eliminate Ambiguity:** Every notification and alert must provide context. The user should never have to guess the source of an interaction. Our curernt plan is to achieve this by providing the following: if a post has a photo attached it will be included in the notification, the first 30 characters of the post body will be included, although the exact event time is included we will change it to "x <unit time> ago" for smoother user experience.
+1.  **Eliminate Ambiguity:** Every notification must provide context. The user should never have to guess the source of an interaction. Our current plan is to achieve this by providing the following: if a post has a photo attached it will be included in the notification, the first 30 characters of the post body will be included, although the exact event time is included we will change it to "x <unit time> ago" for smoother user experience.
 2.  **Unified Logical Flow:** The experience between "Logging Waste" and "Participating in Challenges" must feel similar. By standardizing the units and inputs as we did in Waste Goals, we aim to reduce the cognitive load on the user.
 3.  **Data-Rich Visualization:** We will ensure the final product is populated with sufficient demo data to allow the statistical visualizations to be accurately shown.
