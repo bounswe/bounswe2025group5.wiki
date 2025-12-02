@@ -46,7 +46,17 @@ Since our system does not require many users for this lecture and we will not ne
 
 #### Additional Accessibility and Sustainability Requirements (2.4.3, 2.4.4 and 2.5.1)
 We will meet these requirements by implementing support for screen readers and text resizing in the frontend, and by ensuring our hosting provider utilizes renewable energy.
+
 ## Acceptance Test Planning
+
+In our overall project plan, backend testing was intentionally prioritized and performed earlier because the smaller, foundational units of the backend functions needed to be stable and available for the frontend to successfully execute its further development and their end-to-end tests.
+
+This strategy includes continued use of Unit Testing for both backend and frontend/mobile components with explicit emphasis on implementing these unit tests within the frontend to assure the correctness of individual component implementations. 
+
+Integration and End-to-End (E2E) validation will continue via chained user scenarios executed through Postman collections for the backend. For the frontend, we use the application during development and review to confirm that all acceptance criteria are met from a direct user interaction perspective.
+
+### Acceptance Criteria
+
 
 
 ## Current Compliance Status
