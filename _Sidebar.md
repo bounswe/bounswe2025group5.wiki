@@ -108,6 +108,7 @@
   - [11‐10‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐AbdülkerimKasar)
   - [11‐17‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐AbdülkerimKasar)
   - [11‐24‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐AbdülkerimKasar)
+  - [12‐01‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/12‐01‐AbdülkerimKasar)
 
 
 
