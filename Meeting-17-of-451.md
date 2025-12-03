@@ -22,7 +22,7 @@
 
 ## Discussion Items
 
-- Discussed about how frontend behave if a false URL is returned from backend for a picture URL requests posts. This is relevant since the database will be migrated soon and this situation might be the case.
+- Discussed about how frontend behaves if a false URL is returned from backend for a picture URL requests posts. This is relevant since the database will be migrated soon and this situation might be the case.
 - Milestone 2 deliverables document on the Moodle was read and analyzed together as a team and discussed about it. 
 - Distributed the tasks for milestone 2 report. The tasks and their assignees are in the action items.
 - [The requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) were reviewed one by one. Discussed which ones are done and which ones are remaining for milestone 3, and also which ones should be prioritized. Details:
