@@ -1,0 +1,4 @@
+- contributed to PR (authored by Kerim Kasar) about UI friendly notifications
+  - [PR758](https://github.com/bounswe/bounswe2025group5/pull/758)
+- created draft PR regarding voiceover in mobile
+  - [PR765](https://github.com/bounswe/bounswe2025group5/pull/765)
