@@ -177,6 +177,7 @@
   - [11-10-EmreKılıç](11-10-EmreKılıç)
   - [11-17-EmreKılıç](11-17-EmreKılıç)
   - [11-24-EmreKılıç](11-24-EmreKılıç)
+  - [12-01-EmreKılıç](12-01-EmreKılıç)
 
 </details>
 <details>
@@ -213,6 +214,7 @@
   - [11‐10‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐YusufOnurÖksüz)
   - [11‐17‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐YusufOnurÖksüz)
   - [11‐24‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐YusufOnurÖksüz)
+  - [12‐01‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/12‐01YusufOnurÖksüz)
 </details>
 <details>
   <summary> Yüksel Eren Şen </summary>
