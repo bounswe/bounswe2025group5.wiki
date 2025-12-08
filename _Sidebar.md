@@ -145,7 +145,7 @@
   - [11‐10‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐ArdaYalçındağ)
   - [11‐17‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐ArdaYalçındağ)
   - [11‐24‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐ArdaYalçındağ)
-  - [12-01‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/12-01‐ArdaYalçındağ)
+  - [12-01‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/12%E2%80%9001%E2%80%90ArdaYal%C3%A7%C4%B1nda%C4%9F)
 
 </details>
 <details>
