@@ -32,3 +32,5 @@ Bartu replies, “I cannot do anything about it unless you report it. You can re
 Yusuf: Reports hateful comments on his post after seeing the moderator functionality
 Bartu: Inspects and “deletes” the comments as a moderator, checks the report as handled
 Yusuf: Gets a notification about it, and becomes delighted.
+
+03.00: Bartu asks his granddad what he thinks about the new point system in the challenges, since he is proud of the new gamification he implemented. Yusuf tells him he likes the point system, shows his points in the glass challenge he just logged and then gets curious and looks at his personal contribution stats. 
