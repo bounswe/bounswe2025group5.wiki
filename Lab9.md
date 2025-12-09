@@ -44,9 +44,8 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Reviewed and merged a PR about mobile feedbacks | [#758](https://github.com/bounswe/bounswe2025group5/pull/758) [#757](https://github.com/bounswe/bounswe2025group5/issues/757) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 2 | Written ... section in the Milestone 3 Demo Preparation report | [report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation) [commit]() |
+
 
 ## Osman Yusuf Tosun
 ***NOT ATTENDED***
