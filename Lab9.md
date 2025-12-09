@@ -71,7 +71,5 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Helped demod strategy and scenario | [issue](https://github.com/bounswe/bounswe2025group5/issues/786)  |
+| 2 | Fixed get comment feature | [pr](https://github.com/bounswe/bounswe2025group5/pull/793) , [issue](https://github.com/bounswe/bounswe2025group5/issues/785) |
