@@ -1,5 +1,3 @@
-# Lab # report
-
 ## Abdurrahman Arslan
 
 |   | Contribution | Related Reference |
