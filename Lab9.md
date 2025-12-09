@@ -35,7 +35,7 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | write user roles part of the milestone 3 demo preparation | [#789](https://github.com/bounswe/bounswe2025group5/issues/789) [#document](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation#user-roles) |
-| 2 | implement badges triggers | [#PR1](https://github.com/bounswe/bounswe2025group5/pull/790) |
+| 2 | implement badges triggers |[#791](https://github.com/bounswe/bounswe2025group5/issues/791) [#PR1](https://github.com/bounswe/bounswe2025group5/pull/790) |
 
 
 ## Emre Kılıç
