@@ -2,7 +2,10 @@
 
 ## User Roles
 
-We have created a 'Department Head' user (Dr. Smith) and a 'Student' user (John Doe).
+For the final milestone, we have created a 'Moderator' user. To showcase, Bartu will play as a “Normal” user and also a 'Moderator' user, Yusuf Onur will play as Bartu's granddad.
+The same demo cinematic universe from previous milestones is continued. 
+Bartu is now a new employee in WasteLess Inc. thus, he is an admin and has access to the moderator page. Granddad uses glasses to see, has very bad eyesight without glasses, 10.5 presbyopia in both eyes.
+
 ## Pre-populated State
 Dr. Smith will already have 5 "Pending" approval requests in her dashboard so we can immediately demonstrate the "Approve/Reject" workflow without having to create requests from scratch during the demo.
 ## Edge Case Data
