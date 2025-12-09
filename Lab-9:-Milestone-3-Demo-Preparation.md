@@ -26,8 +26,9 @@ Bartu is now a new employee in WasteLess Inc. thus, he is an admin and has acces
 Outline the step-by-step flow of your presentation, including who is speaking and what actions are being performed.
 
 ## Timeline
-0:00 - 0:30 (Alice): Introduction and login as 'Dr. Smith'.
-0:30 - 1:30 (Alice): Navigate to the Dashboard. Demonstrate filtering the 5 pending requests by date.
-1:30 - 2:30 (Bob): Narrate while Alice clicks "Reject" on the expired request. Show the error message validation.
-2:30 - 3:00 (Bob): Logout and login as 'Student' to verify the request status changed to "Rejected".
-...and rest of the presentation
+Yusuf asks Bartu:  “How is your new job going? Have you gotten used to it?” 
+Bartu says his time in Wasteless goes pretty well, and he is also now an admin because of his success. As an old-headed guy, Yusuf asks Bartu to do something about the hateful comments on his post. Some guy threatens him about his private info.
+Bartu replies, “I cannot do anything about it unless you report it. You can report the comment, and I can inspect and take action accordingly.“
+Yusuf: Reports hateful comments on his post after seeing the moderator functionality
+Bartu: Inspects and “deletes” the comments as a moderator, checks the report as handled
+Yusuf: Gets a notification about it, and becomes delighted.
