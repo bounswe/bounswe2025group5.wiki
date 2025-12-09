@@ -33,6 +33,7 @@ Bartu replies, “I cannot do anything about it unless you report it. You can re
 Yusuf: Reports hateful comments on his post after seeing the moderator functionality
 Bartu: Inspects and “deletes” the comments as a moderator, checks the report as handled
 Yusuf: Gets a notification about it, and becomes delighted.
+
 Bartu also warns his granddad about cybersecurity and tells his granddad to update his passwords just in case.
 Granddad navigates to the edit profile page and tries to reset his password. He enters a weak password, the system asks for a higher security password, he enters a new one and then passes the control.
 
