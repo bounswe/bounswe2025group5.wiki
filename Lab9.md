@@ -34,6 +34,7 @@
 | 2 | Discussed the feedback implementation with Abdurrahman Arslan, refined the UI together. Later I have reviewed, tested, and merged the PR. | [issue (#774) ](https://github.com/bounswe/bounswe2025group5/issues/774), [PR (#792) ](https://github.com/bounswe/bounswe2025group5/pull/792) |
 | 3 | Discussed the implementation of badge feature with backend team (Cengiz Bilal Sarı). | [PR (#790)](https://github.com/bounswe/bounswe2025group5/pull/790)
 | 4 | Written a part of the demo scenario and added it into the timeline section in lab 9 report. | [Lab 9 report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation#timeline), [issue (#789)](https://github.com/bounswe/bounswe2025group5/issues/789) |
+| 5 | The related issues for Lab 9: Milestone 3 Demo Preparation are open and the progress is tracked. Made sure the report is completed. | [issue (#788)](https://github.com/bounswe/bounswe2025group5/issues/788) |
 
 ## Cengiz Bilal Sarı
 
