@@ -36,6 +36,7 @@ Yusuf: Gets a notification about it, and becomes delighted.
 Bartu also warns his granddad about cybersecurity and tells his granddad to update his passwords just in case.
 Granddad navigates to the edit profile page and tries to reset his password. He enters a weak password, the system asks for a higher security password, he enters a new one and then passes the control.
 
+01.15: Yusuf’s glasses broke at the moment because they fell. He can't see, Bartu activates VoiceOver for him. Yusuf asks Bartu to get him his other glasses from his room. While Bartu gets the glasses, he logs the “glasses” to the challenge he was already in after recycling them. 
 
 03.00: Bartu asks his granddad what he thinks about the new point system in the challenges, since he is proud of the new gamification he implemented. Yusuf tells him he likes the point system, shows his points in the glass challenge he just logged and then gets curious and looks at his personal contribution stats. 
 
