@@ -19,8 +19,4 @@ Dr. Smith will already have 5 "Pending" approval requests in her dashboard so we
 Outline the step-by-step flow of your presentation, including who is speaking and what actions are being performed.
 
 ## Timeline
-0:00 - 0:30 (Alice): Introduction and login as 'Dr. Smith'.
-0:30 - 1:30 (Alice): Navigate to the Dashboard. Demonstrate filtering the 5 pending requests by date.
-1:30 - 2:30 (Bob): Narrate while Alice clicks "Reject" on the expired request. Show the error message validation.
-2:30 - 3:00 (Bob): Logout and login as 'Student' to verify the request status changed to "Rejected".
-...and rest of the presentation
+03.00: Bartu asks his granddad what he thinks about the new point system in the challenges, since he is proud of the new gamification he implemented. Yusuf tells him he likes the point system, shows his points in the glass challenge he just logged and then gets curious and looks at his personal contribution stats.
