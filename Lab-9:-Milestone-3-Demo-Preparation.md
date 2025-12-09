@@ -8,8 +8,11 @@ Bartu is now a new employee in WasteLess Inc. thus, he is an admin and has acces
 
 ## Pre-populated State
 Dr. Smith will already have 5 "Pending" approval requests in her dashboard so we can immediately demonstrate the "Approve/Reject" workflow without having to create requests from scratch during the demo.
+
 ## Edge Case Data
-We included one request with a past due date to demonstrate how the system flags expired items in red.
+- Yusuf will enter a weak password while resetting. The application should reject this new password and ask the user to enter a stronger password.
+- In order to show a rich waste log visualization, Yusuf will have 5 months of waste logging data, which pushes the visualization to the limits.
+
 
 # Demo plan (Presentation flow & Key scenarios)
 
