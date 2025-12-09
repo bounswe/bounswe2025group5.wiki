@@ -2,9 +2,8 @@
 
 ## Abdurrahman Arslan
 
-|   | Contribution | Related Reference |
-|---|--------------|-------------------|
 | 1 | Implemented feeback system, discussed some design decisions with team. | [issue](https://github.com/bounswe/bounswe2025group5/issues/774), [pr](https://github.com/bounswe/bounswe2025group5/pull/792) |
+| 2 | Reviewed pr and merged it. | [issue](https://github.com/bounswe/bounswe2025group5/issues/785), [pr](https://github.com/bounswe/bounswe2025group5/pull/793) |
 
 ## Abdülkerim Kasar
 
