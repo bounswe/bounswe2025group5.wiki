@@ -13,7 +13,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | No specific contributions for this lab | |
+| 1 |  | |
 
 
 ## Ali Bartu Konca
