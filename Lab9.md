@@ -53,10 +53,8 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Discussed with teammates about scenario and data population, written Edge Case Data part  | [Lab9-M3-Demo-Preparation](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation) |
+| 2 | Reviewed backend implementation about badge triggers |[#791](https://github.com/bounswe/bounswe2025group5/issues/791) [#PR1](https://github.com/bounswe/bounswe2025group5/pull/790) |
 
 ## Yusuf Onur Öksüz
 
