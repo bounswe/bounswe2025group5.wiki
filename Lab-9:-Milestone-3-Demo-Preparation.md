@@ -23,7 +23,8 @@ Bartu is now a new employee in WasteLess Inc. thus, he is an admin and has acces
 
 # Demo plan (Presentation flow & Key scenarios)
 
-Outline the step-by-step flow of your presentation, including who is speaking and what actions are being performed.
+The detailed scenario can be seen below:
+Along the scenario, new badges will be earned. Every time a new badge is earned, a pop-up appears on the page, and the teammates will blow a party whistle at the same time to celebrate the badges. 
 
 ## Timeline
 Yusuf asks Bartu:  “How is your new job going? Have you gotten used to it?” 
