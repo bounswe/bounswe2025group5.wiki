@@ -62,11 +62,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
-
+| 1 | Discussed with teammates about scenario and data population, and written my part in the demo plan | [Lab9-M3-Demo-Preparation](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation) [revision](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation/1a2047d567dc807ca7d787b8c1b563b0d3323dc6), [#789](https://github.com/bounswe/bounswe2025group5/issues/789), [#788](https://github.com/bounswe/bounswe2025group5/issues/788)|
 ## Yüksel Eren Şen
 
 |   | Contribution | Related Reference |
