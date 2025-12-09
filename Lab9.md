@@ -18,10 +18,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Contributed to the Timeline Section of the Demo Preperation report | [Commit](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation/6b9f5f1b88c3a01e0e758a2f966d22dca67c9755) |
 
 ## Arda Yalçındağ
 
