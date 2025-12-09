@@ -14,6 +14,7 @@
 | 1 | Reviewed and merged a PR about the VoiceOver feature in mobile. |[pr765](https://github.com/bounswe/bounswe2025group5/pull/765) |
 | 2 | Merged another development PR | [pr787](https://github.com/bounswe/bounswe2025group5/pull/787) | 
 | 3 | Contributed to Milestone 3 Demo Lab Report  |         [commit f6b1cd3](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation/f6b1cd3272c10c8b83b488c114fe5d7269fb2c90)
+| 4 |  Decided on final features as a Mobile team and distributed workflow   |                  | 
 
 ## Ali Bartu Konca
 
