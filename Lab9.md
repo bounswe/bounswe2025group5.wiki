@@ -28,6 +28,7 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Discussed new challenges endpoints and custom challenge log consideration with backend (Cengiz Bilal Sarı) and mobile (Abdülkerim Kasar) teams. | [#768](https://github.com/bounswe/bounswe2025group5/issues/768) |
+| 1 | Dicussed the feedback implementation with Abdurrahman Arslan, refined the UI together. Later I have reviewed, tested, and merged the PR. | [issue](https://github.com/bounswe/bounswe2025group5/issues/774), [PR](https://github.com/bounswe/bounswe2025group5/pull/792) |
 
 ## Cengiz Bilal Sarı
 
