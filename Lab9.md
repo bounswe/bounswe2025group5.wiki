@@ -43,7 +43,8 @@
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
 | 1 | Reviewed and merged a PR about mobile feedbacks | [#758](https://github.com/bounswe/bounswe2025group5/pull/758) [#757](https://github.com/bounswe/bounswe2025group5/issues/757) |
-| 2 | Written ... section in the Milestone 3 Demo Preparation report | [report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation) [commit]() |
+| 2 | Discussed about Milestone 3 demo and worked on scenarios and data strategy. | [report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation) [#788](https://github.com/bounswe/bounswe2025group5/issues/788) |
+| 3 | Written Pre Populated State section in the Milestone 3 Demo Preparation report | [#786](https://github.com/bounswe/bounswe2025group5/issues/786) [add8a20](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation/add8a20cffef9b4d698992c6ad1afc5157b2c42a) |
 
 
 ## Osman Yusuf Tosun
