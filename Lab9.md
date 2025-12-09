@@ -11,14 +11,18 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 |  | |
-
+| 1 | Reviewed and merged a PR about the VoiceOver feature in mobile. |[pr765](https://github.com/bounswe/bounswe2025group5/pull/765) |
+| 2 | Merged another development PR | [pr787](https://github.com/bounswe/bounswe2025group5/pull/787) | 
+| 3 | Contributed to Milestone 3 Demo Lab Report  |         [commit f6b1cd3](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation/f6b1cd3272c10c8b83b488c114fe5d7269fb2c90)
 
 ## Ali Bartu Konca
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Contributed to the Timeline Section of the Demo Preperation report | [Commit](https://github.com/bounswe/bounswe2025group5/wiki/Lab-9:-Milestone-3-Demo-Preparation/6b9f5f1b88c3a01e0e758a2f966d22dca67c9755) |
+| 1 | Organized wiki | [#7](link) |
+| 2 | Contributed to project planning | [#6](link) |
+| 3 | Organized repository | [#2](link) |
+| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Arda Yalçındağ
 
