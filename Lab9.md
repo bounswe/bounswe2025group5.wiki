@@ -29,10 +29,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+| 1 | Discussed new challenges endpoints and custom challenge log consideration with backend (Cengiz Bilal Sarı) and mobile (Abdülkerim Kasar) teams. | [#768](https://github.com/bounswe/bounswe2025group5/issues/768) |
 
 ## Cengiz Bilal Sarı
 
@@ -53,13 +50,7 @@
 | 4 | Documented lab 1 meeting | [#3 (closed)](link) |
 
 ## Osman Yusuf Tosun
-
-|   | Contribution | Related Reference |
-|---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
-| 2 | Contributed to project planning | [#6](link) |
-| 3 | Organized repository | [#2](link) |
-| 4 | Documented lab 1 meeting | [#3 (closed)](link) |
+***NOT ATTENDED***
 
 ## Serdar Bahar
 
