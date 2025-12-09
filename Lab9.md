@@ -42,7 +42,7 @@
 
 |   | Contribution | Related Reference |
 |---|--------------|-------------------|
-| 1 | Organized wiki | [#7](link) |
+| 1 | Reviewed and merged a PR about mobile feedbacks | [#758](https://github.com/bounswe/bounswe2025group5/pull/758) [#757](https://github.com/bounswe/bounswe2025group5/issues/757) |
 | 2 | Contributed to project planning | [#6](link) |
 | 3 | Organized repository | [#2](link) |
 | 4 | Documented lab 1 meeting | [#3 (closed)](link) |
