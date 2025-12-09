@@ -34,3 +34,5 @@ Bartu: Inspects and “deletes” the comments as a moderator, checks the report
 Yusuf: Gets a notification about it, and becomes delighted.
 
 03.00: Bartu asks his granddad what he thinks about the new point system in the challenges, since he is proud of the new gamification he implemented. Yusuf tells him he likes the point system, shows his points in the glass challenge he just logged and then gets curious and looks at his personal contribution stats. 
+
+05.00: Bartu sees his granddad's points in the challenge, is surprised, and asks about his achievements. Granddad navigates to his badge page and shows Bartu. Bartu also opens his badges; they compare, a sweet competition environment is already created. Bartu is also curious about the impact screen; this sweet competition leads to them comparing their historical waste log impacts. 
