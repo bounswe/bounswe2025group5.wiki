@@ -224,6 +224,7 @@
   - [11‐17‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐YusufOnurÖksüz)
   - [11‐24‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐YusufOnurÖksüz)
   - [12‐01‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/12‐01YusufOnurÖksüz)
+  - [12‐08‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/12‐08-YusufOnurÖksüz)
 </details>
 <details>
   <summary> Yüksel Eren Şen </summary>
