@@ -5,4 +5,4 @@
 | 3 | Update challenge page for better distinction of active-inactive challenges. Disable buttons for inactive challenges. | [issue](https://github.com/bounswe/bounswe2025group5/issues/820), [pr](https://github.com/bounswe/bounswe2025group5/pull/819)|
 | 4 | Big ui makeover. Mostly in feedpage: search mode visual distincions, animated post cards, fix comment section appearance etc. | [pr](https://github.com/bounswe/bounswe2025group5/pull/819)|
 | 5 | Reviewed and tested a pr and merged | [issue](https://github.com/bounswe/bounswe2025group5/issues/783), [pr](https://github.com/bounswe/bounswe2025group5/pull/797)|
-| 6 | Reviewed and tested a pr and asked for changes | [pr](https://github.com/bounswe/bounswe2025group5/pull/814)|
+| 6 | Reviewed and tested a pr and asked for changes. Resolved conflicts: mostly timing conflicts of empty comparisons, some updated versions are accepted | [pr](https://github.com/bounswe/bounswe2025group5/pull/814)|
