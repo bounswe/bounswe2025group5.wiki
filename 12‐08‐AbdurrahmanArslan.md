@@ -6,3 +6,4 @@
 | 4 | Big ui makeover. Mostly in feedpage: search mode visual distincions, animated post cards, fix comment section appearance etc. | [pr](https://github.com/bounswe/bounswe2025group5/pull/819)|
 | 5 | Reviewed and tested a pr and merged | [issue](https://github.com/bounswe/bounswe2025group5/issues/783), [pr](https://github.com/bounswe/bounswe2025group5/pull/797)|
 | 6 | Reviewed and tested a pr and asked for changes. Resolved conflicts: mostly timing conflicts of empty comparisons, some updated versions are accepted | [pr](https://github.com/bounswe/bounswe2025group5/pull/814)|
+| 7 | Reviewed and tested a pr and made some changes. Postpone merge until a meeting. | [pr](https://github.com/bounswe/bounswe2025group5/pull/817)|
