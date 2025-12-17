@@ -1,4 +1,7 @@
 ### Status of Deliverables
+
+should be changed with m3 deliverables
+
 | Deliverable                | Status | Related Link |
 |----------------------------|--------|--------------|
 | Requirements |Done       | [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) |
