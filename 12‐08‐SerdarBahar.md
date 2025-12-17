@@ -1,0 +1,5 @@
+- authored [PR765](https://github.com/bounswe/bounswe2025group5/pull/765)
+  - implemented core voiceover functionalities in the mobile application. The PR was authored the week before, but it was merged this week.
+- authored [PR808](https://github.com/bounswe/bounswe2025group5/pull/808)
+  - connecting newly implemented report API endpoints in the mobile application.
+- reviewed [PR790](https://github.com/bounswe/bounswe2025group5/pull/790), [PR796](https://github.com/bounswe/bounswe2025group5/pull/796), [PR802](https://github.com/bounswe/bounswe2025group5/pull/802), [PR806](https://github.com/bounswe/bounswe2025group5/pull/806)
