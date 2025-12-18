@@ -26,6 +26,7 @@
   - [Meeting 16 (Zoom) - (20.11.2025)              ](Meeting-16-of-451)
   - [Meeting 17 (Zoom) - (26.11.2025)              ](Meeting-17-of-451)
   - [Meeting 19 (Zoom) - (11.12.2025)              ](Meeting-19-of-451)
+  - [Meeting 20 (Zoom) - (18.12.2025)              ](Meeting-20-of-451)
 
 
 
