@@ -49,9 +49,32 @@ should be changed with m3 deliverables
 |[Name]         |[Summary]              |[Link #1], [Link #2]| 
 
 ## 4.2 Status of Requirements
-- Completed: [List Requirement IDs] 
-- In Progress: [List Requirement IDs]
-- Not Started: [List Requirement IDs] 
+
+- **Completed:**
+    * **1.1.1 [Account Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#111-account-requirements):** 1.1.1.1, 1.1.1.2, 1.1.1.3, 1.1.1.4, 1.1.1.5, 1.1.1.6, 1.1.1.7, 1.1.1.8, 1.1.1.9, 1.1.1.10, 1.1.1.11, 1.1.1.12
+    * **1.1.2 [Waste Tracking Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#112-waste-tracking-requirements):** 1.1.2.1, 1.1.2.2, 1.1.2.3, 1.1.2.4, 1.1.2.5
+    * **1.1.3 [Gamification and Challenge Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#113-gamification-and-challenge-requirements):** 1.1.3.1, 1.1.3.2
+    * **1.1.4 [Post Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#114-post-requirements):** 1.1.4.1, 1.1.4.2, 1.1.4.3, 1.1.4.4, 1.1.4.5, 1.1.4.6, 1.1.4.7, 1.1.4.8
+    * **1.1.5 [Incentive, Reward and Feedback Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#115-incentive-reward-and-feedback-requirements):** 1.1.5.1, 1.1.5.2, 1.1.5.3
+    * **1.2.1 [Performance and Storage](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#121-performance-and-storage):** 1.2.1.1, 1.2.1.2
+    * **1.2.2 [Waste Tracking Requirements (System)](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#122-waste-tracking-requirements):** 1.2.2.1, 1.2.2.2, 1.2.2.3
+    * **1.2.3 [Gamification and Incentive Requirements (System)](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#123-gamification-and-incentive-requirements):** 1.2.3.1, 1.2.3.2, 1.2.3.3, 1.2.3.4
+    * **1.2.4 [Notification System Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#124-notification-system-requirements):** 1.2.4.1, 1.2.4.2, 1.2.4.3, 1.2.4.4
+    * **1.2.5 [Post Requirements (System)](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#125-post-requirements):** 1.2.5.1, 1.2.5.2, 1.2.5.3, 1.2.5.4
+    * **1.2.6 [Standardization Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#126-standardization-requirements):** 1.2.6.1, 1.2.6.2
+    * **1.2.7 [Localization Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#127-localization-requirements):** 1.2.7.1, 1.2.7.2
+    * **2.1.1 [Performance Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#211-performance-requirements):** 2.1.1.1
+    * **2.1.2 [Usability and Accessibility Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#212-usability-and-accessibility-requirements):** 2.1.2.1, 2.1.2.2, 2.1.2.3, 2.1.2.4, 2.1.2.5, 2.1.2.6, 2.1.2.7, 2.1.2.8, 2.1.2.9
+    * **2.1.3 [Waste Tracking Requirements (UX)](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#213-waste-tracking-requirements):** 2.1.3.1, 2.1.3.2
+    * **2.3 [Security Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#23-security-requirements):** 2.3.1, 2.3.2, 2.3.3, 2.3.4, 2.3.5, 2.3.6
+    * **2.4 [Portability & Compatibility Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#24-portability--compatibility-requirements):** 2.4.1, 2.4.2, 2.4.3, 2.4.4
+  
+
+- **In Progress:** * [None]
+
+- **Not Started:** 
+    * **2.5 [Eco-Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#25-eco-requirements):** 2.5.1
+    * **2.2 [Scalability Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#22-scalability-requirements):** 2.2.1
 
 ## 4.3 API Endpoints 
 
