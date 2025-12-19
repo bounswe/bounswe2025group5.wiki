@@ -112,7 +112,25 @@ should be changed with m3 deliverables
   - [Link] & [Description] 
 ### 4.4.2 UX & Accessibility Analysis
 #### 4.4.2.1 Accessibility & Inclusivity: 
-We had already implemented several accessibility/inclusivity implementations before milestone 2 such as providing text alternatives for non-text content or maintaining a minimum contrast ratio. For milestone 3, we focused on delivering a comprehensive and seamless screen reader compatibility, namely VoiceOver for the web and TalkBack for the mobile.
+We had already implemented several accessibility/inclusivity implementations before Milestone 2 such as providing text alternatives for non-text content or maintaining a minimum contrast ratio. For Milestone 3, we focused on delivering a comprehensive and seamless screen reader compatibility, namely VoiceOver for the web and TalkBack for the mobile.
+
+> Example use case with TalkBack
+
+In the Explore Screen, the notification list provides a complex set of information (sender, action, time, and read status). To ensure a TalkBack user receives all necessary context in a single announcement, we implemented a dynamic accessibilityLabel in the mobile application. Instead of TalkBack reading isolated text fragments, we programmed the container to announce a synthesized string:
+
+```tsx
+// From explore.tsx: Dynamic label construction for TalkBack
+accessibilityLabel={t("notificationItemLabel", {
+    status: notif.isRead ? t("read") : t("unread"), // Spoken as "Read" or "Unread".
+    message: messageText, // Spoken as the specific notification message (e.g., "Someone liked your post").
+    time: timestamp, // Spoken as the relative timestamp (e.g., "2 minutes ago").
+    defaultValue: `${notif.isRead ? "Read" : "Unread"}. ${messageText}. ${timestamp}`,
+})}
+accessibilityHint={t("doubleTapToOpenNotification", {
+    defaultValue: "Double tap to open notification", // Added to inform the user that a double-tap will open the post preview.
+})}
+```
+This approach allows a visually impaired user to navigate the feed efficiently, as the screen reader provides a coherent summary of the notification's state and purpose without requiring the user to explore multiple sub-elements.
 
 #### 4.4.2.2 Ethical Considerations: 
 
