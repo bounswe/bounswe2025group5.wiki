@@ -20,15 +20,172 @@ should be changed with m3 deliverables
 ### Group Number: 5 
 
 # 1. Weekly Reports and Meeting Notes 
-- Weekly Reports: [Link to weekly reports] 
-- Meeting Notes: [Link to meeting notes] 
+<details>
+<summary> <b>Weekly Reports:</b> </summary>
+
+  #### Abdurrahman Arslan
+
+  - [09‐22‐AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AbdurrahmanArslan)
+  - [09‐29‐AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/09%E2%80%9029%E2%80%90AbdurrahmanArslan)
+  - [10-06-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9006%E2%80%90AbdurrahmanArslan)
+  - [10‐13‐AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9013%E2%80%90AbdurrahmanArslan)
+  - [10-20-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9020%E2%80%90AbdurrahmanArslan)
+  - [10-27-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9027%E2%80%90AbdurrahmanArslan)
+  - [11-03-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9003%E2%80%90AbdurrahmanArslan)
+  - [11-10-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9010%E2%80%90AbdurrahmanArslan)
+  - [11-17-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9017%E2%80%90AbdurrahmanArslan)
+  - [11-24-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9024%E2%80%90AbdurrahmanArslan)
+  - [12-01-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/12%E2%80%9001%E2%80%90AbdurrahmanArslan)
+  - [12-08-AbdurrahmanArslan](https://github.com/bounswe/bounswe2025group5/wiki/12%E2%80%9008%E2%80%90AbdurrahmanArslan)
+
+  #### Abdülkerim Kasar
+
+  - [09‐22‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AbdülkerimKasar)
+  - [09‐30‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/09‐30‐AbdülkerimKasar)
+  - [10‐06‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐AbdülkerimKasar)
+  - [10‐13‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐AbdülkerimKasar)
+  - [10‐20‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐AbdülkerimKasar)
+  - [11‐03‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐03‐AbdülkerimKasar)
+  - [11‐10‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐AbdülkerimKasar)
+  - [11‐17‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐AbdülkerimKasar)
+  - [11‐24‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐AbdülkerimKasar)
+  - [12‐01‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/12‐01‐AbdülkerimKasar)
+  - [12‐08‐AbdülkerimKasar](https://github.com/bounswe/bounswe2025group5/wiki/12‐08‐AbdülkerimKasar)
+
+  #### Ali Bartu Konca
+
+  - [09‐22‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐AliBartuKonca)
+  - [09‐29‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐AliBartuKonca)
+  - [10‐06‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐AliBartuKonca)
+  - [10‐13‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐AliBartuKonca)
+  - [10‐20‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐AliBartuKonca)
+  - [10‐27‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐AliBartuKonca)
+  - [11‐03‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/11‐03‐AliBartuKonca)
+  - [11‐10‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐AliBartuKonca)
+  - [11‐17‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐AliBartuKonca)
+  - [11‐24‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐AliBartuKonca)
+  - [12‐01‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/12‐01‐AliBartuKonca)
+  - [12‐08‐AliBartuKonca](https://github.com/bounswe/bounswe2025group5/wiki/12‐08‐AliBartuKonca)
+
+  #### Arda Yalçındağ
+
+  - [09‐22‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐ArdaYalçındağ)
+  - [09‐29‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐ArdaYalçındağ)
+  - [10‐06‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9006%E2%80%90ArdaYalçındağ)
+  - [10-13‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9013%E2%80%90ArdaYalçındağ)
+  - [10-20‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9020%E2%80%90ArdaYal%C3%A7%C4%B1nda%C4%9F)
+  - [10‐27‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐ArdaYalçındağ)
+  - [11-03‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9003%E2%80%90ArdaYal%C3%A7%C4%B1nda%C4%9F)
+  - [11‐10‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐ArdaYalçındağ)
+  - [11‐17‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐ArdaYalçındağ)
+  - [11‐24‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐ArdaYalçındağ)
+  - [12-01‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/12%E2%80%9001%E2%80%90ArdaYal%C3%A7%C4%B1nda%C4%9F)
+  - [12‐08‐ArdaYalçındağ](https://github.com/bounswe/bounswe2025group5/wiki/12‐08‐ArdaYalçındağ)
+
+  #### Cengiz Bilal Sarı
+
+  - [09‐22‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐CengizBilalSarı)
+  - [09‐29‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐CengizBilalSarı)
+  - [10‐06‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐CengizBilalSarı)
+  - [10‐13‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐CengizBilalSarı)
+  - [10‐20‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐CengizBilalSarı)
+  - [10‐27‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐CengizBilalSarı)
+  - [11‐03‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/11‐03‐CengizBilalSarı)
+  - [11‐10‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐CengizBilalSarı)
+  - [11‐17‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐CengizBilalSarı)
+  - [11‐24‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐CengizBilalSarı)
+  - [12‐01‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/12-01‐CengizBilalSarı)
+  - [12‐08‐CengizBilalSarı](https://github.com/bounswe/bounswe2025group5/wiki/12-08‐CengizBilalSarı)
+
+  #### Emre Kılıç
+
+  - [09‐22‐EmreKılıç](09‐22‐EmreKılıç)
+  - [09-29-EmreKılıç](09-29-EmreKılıç)
+  - [10-06-EmreKılıç](10-06-EmreKılıç)
+  - [10-13-EmreKılıç](10-13-EmreKılıç)
+  - [10-20-EmreKılıç](10-20-EmreKılıç)
+  - [11-03-EmreKılıç](11-03-EmreKılıç)
+  - [11-10-EmreKılıç](11-10-EmreKılıç)
+  - [11-17-EmreKılıç](11-17-EmreKılıç)
+  - [11-24-EmreKılıç](11-24-EmreKılıç)
+  - [12-01-EmreKılıç](12-01-EmreKılıç)
+  - [12-08-EmreKılıç](12-08-EmreKılıç)
+
+  #### Serdar Bahar
+
+  - [09‐22‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐SerdarBahar)
+  - [09‐29‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐SerdarBahar)
+  - [10‐06‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐SerdarBahar)
+  - [10‐13‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐SerdarBahar)
+  - [10‐20‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐SerdarBahar)
+  - [10‐27‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐SerdarBahar)
+  - [11-3‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐3‐SerdarBahar)
+  - [11-10‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐SerdarBahar)
+  - [11-17‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐SerdarBahar)
+  - [11-24‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐SerdarBahar)
+  - [12-01‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/12‐01‐SerdarBahar)
+  - [12-08‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/12‐08‐SerdarBahar)
+  - [temp‐SerdarBahar](https://github.com/bounswe/bounswe2025group5/wiki/temp‐SerdarBahar)
+
+  #### Yusuf Onur Öksüz
+
+  - [09‐22‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YusufOnurÖksüz)
+  - [10-06-YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/10‐06‐YusufOnurÖksüz)
+  - [10‐13‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/10‐13‐YusufOnurÖksüz)
+  - [10‐20‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/10‐20‐YusufOnurÖksüz)
+  - [10‐27‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/10‐27‐YusufOnurÖksüz)
+  - [11‐03‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐03‐YusufOnurÖksüz)
+  - [11‐10‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐10‐YusufOnurÖksüz)
+  - [11‐17‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐17‐YusufOnurÖksüz)
+  - [11‐24‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/11‐24‐YusufOnurÖksüz)
+  - [12‐01‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/12‐01YusufOnurÖksüz)
+  - [12‐08‐YusufOnurÖksüz](https://github.com/bounswe/bounswe2025group5/wiki/12‐08-YusufOnurÖksüz)
+
+  #### Yüksel Eren Şen
+
+  - [09‐22‐YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/09‐22‐YükselErenŞen)
+  - [09‐29‐YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/09‐29‐YükselErenŞen)
+  - [10-06-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9006%E2%80%90Y%C3%BCkselEren%C5%9Een)
+  - [10-13-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9013%E2%80%90Y%C3%BCkselEren%C5%9Een)
+  - [10-20-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9020%E2%80%90YukselErenSen)
+  - [10-27-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/10%E2%80%9027%E2%80%90Y%C3%BCkselEren%C5%9Een)
+  - [11-10-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9010%E2%80%90Y%C3%BCkselEren%C5%9Een)
+  - [11-17-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9017%E2%80%90Y%C3%BCkselEren%C5%9Een)
+  - [11-24-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/11%E2%80%9024%E2%80%90Y%C3%BCkselEren%C5%9Een)
+  - [12-01-YükselErenŞen](https://github.com/bounswe/bounswe2025group5/wiki/12%E2%80%9001%E2%80%90Y%C3%BCkselEren%C5%9Een)
+
+</details>
+<details>
+<summary> <b>Meeting Notes:</b> </summary>
+
+  - [Meeting 1 (Lab-1) - (23.09.2025)              ](Meeting-1-of-451)
+  - [Meeting 2 (Zoom) - (25.09.2025)               ](Meeting-2-of-451)
+  - [Meeting 3 (Lab-2) - (30.09.2025)              ](Meeting-3-of-451)
+  - [Meeting 4 (Zoom) - (02.10.2025)               ](Meeting-4-of-451)
+  - [Customer Meeting 1 - (06.10.2025)             ](Customer-Meeting-1-of-451)
+  - [Meeting 5 (Lab-3) - (07.10.2025)              ](Meeting-5-of-451)
+  - [Meeting 6 (Zoom) - (09.10.2025)               ](Meeting-6-of-451)
+  - [Meeting 7 (Lab-4) - (14.10.2025)              ](Meeting-7-of-451)
+  - [Meeting 8 (Zoom) - (16.10.2025)               ](Meeting-8-of-451)
+  - [Meeting 9 (Zoom) - (22.10.2025)               ](Meeting-9-of-451)
+  - [Meeting 10 (Zoom) - (30.10.2025)              ](Meeting-10-of-451)
+  - [Meeting 11 (Lab-5) - (05.11.2025)             ](Meeting-11-of-451)
+  - [Meeting 12 (Zoom) - (6.11.2025)               ](Meeting-12-of-451)
+  - [Meeting 13 (Lab-6) - (11.11.2025)             ](Meeting-13-of-451)
+  - [Meeting 14 (Zoom) - (13.11.2025)              ](Meeting-14-of-451)
+  - [Meeting 15 (Lab-7) - (18.11.2025)             ](Meeting-15-of-451)
+  - [Meeting 16 (Zoom) - (20.11.2025)              ](Meeting-16-of-451)
+  - [Meeting 17 (Zoom) - (26.11.2025)              ](Meeting-17-of-451)
+  - [Meeting 19 (Zoom) - (11.12.2025)              ](Meeting-19-of-451)
+  - [Meeting 20 (Zoom) - (17.12.2025)              ](Meeting-20-of-451)
+</details>
 
 # 2. Project Documentation 
-- Final SRS: [Link to updated SRS v1.0.0] 
-- Final Design: [Link to updated UML Diagrams] 
+- Final SRS: [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451)
+- Final Design: [Use Case Diagram](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagram-of-CMPE451), [Class Diagram](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLDiagram-of-CMPE451), [Sequence Diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451)
 - API Documentation: [Link to Swagger/OpenAPI] 
-- Deployed Web App: [Link] 
-- Mobile Release: [Link to GitHub Release with .apk] 
+- Deployed Web App: [waste-less.alibartukonca.org](https://waste-less.alibartukonca.org) 
+- Mobile Release: [Release](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-3_cmpe451-fall2025) 
 
 # 3. Project Review 
 ## Executive Summary 
@@ -202,7 +359,7 @@ Mobile App: [Link to HTML Report] | [Link to XML]
 # 6. Final Software Release & Setup
 
 - Release Tag: customer-milestone-3_cmpe451-fall2025 
-- Live Deployment: [URL] 
-- README Instructions: [Link to README.md] 
-- Docker Setup: [Link to docker-compose.yml] 
-- Mobile APK: [Link to release asset]
+- Live Deployment: [waste-less.alibartukonca.org](https://waste-less.alibartukonca.org)
+- README Instructions: [README.md](https://github.com/bounswe/bounswe2025group5/blob/main/README.md) 
+- Docker Setup: [docker-compose.yml](https://github.com/bounswe/bounswe2025group5/blob/main/docker-compose.yml)
+- Mobile APK: [Mobile Asset](https://github.com/bounswe/bounswe2025group5/releases/download/customer-milestone-3_cmpe451-fall2025/app-standalone-new.apk)
