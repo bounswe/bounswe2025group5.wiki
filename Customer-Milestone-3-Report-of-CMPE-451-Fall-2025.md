@@ -121,7 +121,7 @@ We had already implemented several accessibility/inclusivity implementations bef
 ### 4.5.1 Compliance Summary
 
 #### 4.5.1.1 Web Content Accessibility Guidelines (WCAG) 2.1 AA
-Since the design phase of our application, we have aimed to met several guidelines from the [WCAG 2.1 guidelines](https://www.w3.org/TR/WCAG21/) document. Although full coverage was not our aim, we have covered most of the important ones. Here is the summary of all the guidelines in WCAG 2.1 AA included in the v1.0.0 release in a list format with corresponding requirements in the [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451).
+Since the design phase of our application, we have aimed to met several guidelines from the [WCAG 2.1 guidelines](https://www.w3.org/TR/WCAG21/) document. Although full coverage was not our aim, we have covered most of the important ones. Here is the summary of all the guidelines in WCAG 2.1 AA included in the v1.0.0 release in a list format with corresponding requirements in the [SRS](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451). Except requirements **2.1.2.7** and **2.1.2.8** which are not applicable to the mobile application, all listed requirements are both complied in web and mobile applications.
 
 | Requirement | WCAG 2.1 Standard |
 |-------------|-------------------|
@@ -136,7 +136,7 @@ Since the design phase of our application, we have aimed to met several guidelin
 
 #### 4.5.1.3 Internationalization (i18n) Standards
 
-Throughout the development phases, we have aimed to meet the [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards. Our v1.0.0 release focuses on providing a robust infrastructure for English and Turkish, both in web and mobile applications. Below is the compliance summary of the functional requirements that we have identified from [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards, relating to our single internationalization SRS requirement (2.1.2.1). The implementation descriptions cover implementations in both the web and the mobile application. While we achieved full content decoupling and language switching, features such as Right-to-Left (RTL) support and locale-aware numeric formatting were discarded to prioritize core implementation of the requirements
+Throughout the development phases, we have aimed to meet the [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards. Our v1.0.0 release focuses on providing a robust infrastructure for English and Turkish, both in web and mobile applications. Below is the compliance summary of the functional requirements that we have identified from [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards, relating to our single internationalization SRS requirement (**2.1.2.1**). The implementation descriptions cover implementations in both the web and the mobile application. While we achieved full content decoupling and language switching, features such as Right-to-Left (RTL) support and locale-aware numeric formatting were discarded to prioritize core implementation.
 
 |Internationalization (i18n) Requirement|Implementation Description|
 |--------------------------------|--------------------------|
