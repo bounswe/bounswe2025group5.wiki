@@ -354,7 +354,67 @@ Mobile App: [Link to HTML Report] | [Link to XML]
 
 # 5. Individual Contributions 
 
-[Member Name] ([Subgroup]) Responsibilities: Main Contributions: Significant Issues (Top 3 per category): Code-Related: [Issue #ID]: [Brief explanation] [Issue #ID]: [Brief explanation] Non-Code-Related: [Issue #ID]: [Brief explanation] Pull Requests: [PR #ID]: [Description] - [Conflict Resolution if applicable] Additional Information: 
+[Member Name] ([Subgroup]) 
+Responsibilities: 
+Main Contributions: 
+Significant Issues (Top 3 per category): 
+Code-Related: 
+[Issue #ID]: [Brief explanation] 
+[Issue #ID]: [Brief explanation] 
+Non-Code-Related: 
+[Issue #ID]: [Brief explanation] 
+Pull Requests: [PR #ID]: [Description] - [Conflict Resolution if applicable] 
+Additional Information: 
+
+## Emre Kılıç (Mobile)
+
+### 1. Responsibilities
+Mobile Team Member - Responsible for implementing core mobile features, optimizing application performance, managing API integrations, and ensuring high-quality user experience across the mobile platform.
+
+### 2. Main Contributions
+- Implemented a comprehensive badges system with 15 badges across 5 waste types and 3 achievement levels
+- Developed search filter functionality with waste type filters for the Explore screen
+- Optimized mobile app performance by eliminating N+1 query patterns and implementing local image caching system
+- Contributed to demo data strategy and planning for milestone presentations
+- Participated in acceptance test planning and milestone reporting
+
+### 3. Significant Issues
+
+#### 3.1 Code-Related Issues
+1. **[#801 - Mobile Badges Implementation](https://github.com/bounswe/bounswe2025group5/issues/801)**: Implemented badges display on user profiles with API connection and unit tests.  Delivered 15 badges across 5 waste types with interactive modal displays.
+
+2. **[#803 - Mobile Search Filter Implementation](https://github.com/bounswe/bounswe2025group5/issues/803)**: Developed search filtering system enabling users to filter posts by waste type (Plastic, Paper, Glass, Metal, Organic) with comprehensive unit tests.
+
+3. **[#805 - Mobile Performance Optimization](https://github.com/bounswe/bounswe2025group5/issues/805)**: Enhanced app performance by optimizing backend queries, removing N+1 patterns, implementing 3-week image caching, and cleaning up irrelevant code blocks.
+
+#### 3.2 Non-Code-Related Issues
+1. **[#764 - Lab 8 Report:  Acceptance Test Planning](https://github.com/bounswe/bounswe2025group5/issues/764)**: Contributed to writing the acceptance test planning section for the Lab 8 requirements review and acceptance planning report.
+
+2. **[#786 - Demo Data Strategy](https://github.com/bounswe/bounswe2025group5/issues/786)**: Collaborated on defining demo data strategy including user creation, pre-populated states, and edge case handling to align with use case scenarios.
+
+3. **[#860 - Milestone 3 Report Section 3](https://github.com/bounswe/bounswe2025group5/issues/860)**: Currently working on writing Section 3 of the Milestone 3 report covering project status, deliverables, and reflections. 
+
+### 4. Pull Requests
+
+#### 4.1 Created PRs
+1. **[#802 - Mobile Badges Implementation](https://github.com/bounswe/bounswe2025group5/pull/802)**: Added comprehensive badges system with 1,121 additions across 6 files.  Implemented 15 badges with clickable chips, modal descriptions, and profile integration.  Merged successfully with 17 review comments addressed.
+
+2. **[#806 - Mobile Search Filter](https://github.com/bounswe/bounswe2025group5/pull/806)**: Implemented semantic search with waste type filters (376 additions). Also resolved Profile Screen test failures and added comprehensive test coverage for search execution and filter buttons.
+
+3. **[#828 - Mobile Performance](https://github.com/bounswe/bounswe2025group5/pull/828)**: Major performance optimization PR with 1,226 additions across 14 files. Eliminated N+1 queries, implemented local image caching with automatic cleanup, significantly improving feed loading speed and app responsiveness.
+
+#### 4.2 Reviewed PRs
+1. **[#758 - Milestone 2 Feedbacks: Notification System](https://github.com/bounswe/bounswe2025group5/pull/758)**: Reviewed and approved enhancements to the notification system addressing feedback from Milestone 2 presentation (579 additions, 7 files changed).
+
+2. **[#796 - Show Impact Reconstruction & Custom Waste Logging](https://github.com/bounswe/bounswe2025group5/pull/796)**: Reviewed major structural changes to the "Show my Impact" section and custom waste logging implementation (1,031 additions across 7 files).
+
+3. **[#821 - Mobile Badges and Final Improvements](https://github.com/bounswe/bounswe2025group5/pull/821)**: Reviewed comprehensive PR including profile redesign, feedback system implementation, and general badges design improvements (1,035 additions, 28 files changed).
+
+### 5. Additional Information
+- Actively participated in mobile team coordination and code review processes
+- Contributed to milestone demo preparation through demo data strategy planning
+- Maintained high test coverage for all implemented features with comprehensive unit tests
+- Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
 
 # 6. Final Software Release & Setup
 
