@@ -134,6 +134,16 @@ Since the design phase of our application, we have aimed to met several guidelin
 | **2.4 Portability & Compatibility Requirements** |
 | **2.4.3** The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. | [**4.1.2 Name, Role, Value:**](https://www.w3.org/TR/WCAG21/#name-role-value) For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies. |
 
+#### 4.5.1.3 Internationalization (i18n) Standards
+
+Throughout the development phases, we have aimed to meet the [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards. Our v1.0.0 release focuses on providing a robust infrastructure for English and Turkish. Below is the compliance summary of the functional requirements that we have identified from [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards, relating to our single internationalization SRS requirement (2.1.2.1). While we achieved full content decoupling and language switching, features such as Right-to-Left (RTL) support and locale-aware numeric formatting were discarded to prioritize core implementation of the requirements
+
+|Internationalization (i18n) Requirement|Implementation Description|
+|--------------------------------|--------------------------|
+|Language and Locale Support|We utilize BCP 47 language tags ("en", "tr") across the stack. The system supports multiple languages via react-i18next (Web) and i18next (Mobile), allowing users to select their preferred locale with a global fallback to English.|
+|Content Internationalization|All UI elements, including menus, messages, and error notifications, are decoupled from the code. Text is referenced via identifiers in en.json and tr.json files, supporting dynamic variable interpolation for personalized content.|
+|Accessibility and Compatibility|While we satisfy [WCAG 4.1.2](https://www.w3.org/TR/WCAG21/#name-role-value) by programmatically communicating language state to assistive technologies, the application lacks a specific switch for Turkish enunciation. VoiceOver currently defaults to English pronunciation rules.|
+
 ### 4.5.2 Deep Dive
 
 #### 4.5.2.1 Web Content Accessibility Guidelines (WCAG) 2.1 AA
