@@ -392,7 +392,7 @@ Mobile Team Member - Responsible for implementing core mobile features, optimizi
 
 2. **[#786 - Demo Data Strategy](https://github.com/bounswe/bounswe2025group5/issues/786)**: Collaborated on defining demo data strategy including user creation, pre-populated states, and edge case handling to align with use case scenarios.
 
-3. **[#860 - Milestone 3 Report Section 3](https://github.com/bounswe/bounswe2025group5/issues/860)**: Currently working on writing Section 3 of the Milestone 3 report covering project status, deliverables, and reflections. 
+3. **[#860 - Milestone 3 Report Section 3](https://github.com/bounswe/bounswe2025group5/issues/860)**: Wrote Section 3 of the Milestone 3 report covering project status, deliverables, and reflections. 
 
 ### 4. Pull Requests
 
