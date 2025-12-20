@@ -532,11 +532,10 @@ Backend Team Member - Responsible for implementing core backend features, manage
 |Profile picture field in db|[#829](https://github.com/bounswe/bounswe2025group5/pull/829)|
 |Fix comment preview | [#842](https://github.com/bounswe/bounswe2025group5/pull/842)|
 ### 5. Additional Information
-- Actively participated in mobile team coordination and code review processes
+- I wrote the [swagger api](https://cbs-0ly.portal.swaggerhub.com/waste-less/docs/authentication-v-1-0-0) of our backend.
 - Contributed to milestone demo preparation through demo data strategy planning
-- Maintained high test coverage for all implemented features with comprehensive unit tests
-- Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
-
+- Maintained high test coverage for all implemented features with comprehensive unit tests in backend
+- Wrote the status of requirements, testing of backend part of the milestone 3
 
 
 # 6. Final Software Release & Setup
