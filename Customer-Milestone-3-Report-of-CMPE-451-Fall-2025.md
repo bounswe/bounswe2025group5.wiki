@@ -212,7 +212,10 @@ The users are able to perform all the intended functions through our app such as
  - Published v1.0.0 as the official release with finalized documentation.
 
 ### 3.4 Process Improvements
+
 ### 3.5 Final Milestone Demo Reflections
+During our final milestone demo, we presented the fully realised WasteLess platform across both web and mobile. The demonstration highlighted not only the core functionality delivered throughout previous milestones such as waste goals, challenge system, and community features but also newer enhancements like post and comment reporting mechanism with moderator page, semantic search with predefined tags, badge system, and assistive technology support, i.e VoiceOver. Customers responded positively to the new features and overall polish of the product. The coherence of our application's features with the zero-waste domain is also praised considerably. The customers were overall satisfied with our final product.
+
 ### 3.6 What Could Have Been Done Differently
 
 # 4. Progress Based on Teamwork 
