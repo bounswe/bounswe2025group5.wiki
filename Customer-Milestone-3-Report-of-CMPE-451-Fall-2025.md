@@ -511,21 +511,26 @@ Backend Team Member - Responsible for implementing core backend features, manage
 3. **[#822 - Update of profiles and posts for new machine](https://github.com/bounswe/bounswe2025group5/issues/822)**: Since we needed to pass to new machine, the space object of the new machine is required to be created and photos in the mysql db are needed to be updated with the new urls.
 
 ### 4. Pull Requests
+#### Created by Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+| Feature/backend report  |[#767](https://github.com/bounswe/bounswe2025group5/pull/767)|
+|Feature/backend change of challenge feature for predetermined type |[#769](https://github.com/bounswe/bounswe2025group5/pull/769)|
+|feature/(backend) reset password  |[#771](https://github.com/bounswe/bounswe2025group5/pull/771)|
+| feature/(backend): get comment endpoint |[#779](https://github.com/bounswe/bounswe2025group5/pull/779)|
+| feature/(backend):badge triggers|[#790](https://github.com/bounswe/bounswe2025group5/pull/790)|
+|feature/(backend): challenge badge trigger |[#810](https://github.com/bounswe/bounswe2025group5/pull/810)|
+|Milestone 3 unit tests of the backend  |[#834](https://github.com/bounswe/bounswe2025group5/pull/834)|
+|to develop, or to main merge PRs |[#838](https://github.com/bounswe/bounswe2025group5/pull/838) [#835](https://github.com/bounswe/bounswe2025group5/pull/835), and much more|
 
-#### 4.1 Created PRs
-1. **[#802 - Mobile Badges Implementation](https://github.com/bounswe/bounswe2025group5/pull/802)**: Added comprehensive badges system with 1,121 additions across 6 files.  Implemented 15 badges with clickable chips, modal descriptions, and profile integration.  Merged successfully with 17 review comments addressed.
 
-2. **[#806 - Mobile Search Filter](https://github.com/bounswe/bounswe2025group5/pull/806)**: Implemented semantic search with waste type filters (376 additions). Also resolved Profile Screen test failures and added comprehensive test coverage for search execution and filter buttons.
-
-3. **[#828 - Mobile Performance](https://github.com/bounswe/bounswe2025group5/pull/828)**: Major performance optimization PR with 1,226 additions across 14 files. Eliminated N+1 queries, implemented local image caching with automatic cleanup, significantly improving feed loading speed and app responsiveness.
-
-#### 4.2 Reviewed PRs
-1. **[#758 - Milestone 2 Feedbacks: Notification System](https://github.com/bounswe/bounswe2025group5/pull/758)**: Reviewed and approved enhancements to the notification system addressing feedback from Milestone 2 presentation (579 additions, 7 files changed).
-
-2. **[#796 - Show Impact Reconstruction & Custom Waste Logging](https://github.com/bounswe/bounswe2025group5/pull/796)**: Reviewed major structural changes to the "Show my Impact" section and custom waste logging implementation (1,031 additions across 7 files).
-
-3. **[#821 - Mobile Badges and Final Improvements](https://github.com/bounswe/bounswe2025group5/pull/821)**: Reviewed comprehensive PR including profile redesign, feedback system implementation, and general badges design improvements (1,035 additions, 28 files changed).
-
+#### Reviewed-Modified/Merged By Me
+| PR Explanation|PR Link|
+|-------------|---------------|
+|Preview addition to notifications| [#799](https://github.com/bounswe/bounswe2025group5/pull/799)|
+|First comment and first like badge triggers| [#815](https://github.com/bounswe/bounswe2025group5/pull/815)|
+|Profile picture field in db|[#829](https://github.com/bounswe/bounswe2025group5/pull/829)|
+|Fix comment preview | [#842](https://github.com/bounswe/bounswe2025group5/pull/842)|
 ### 5. Additional Information
 - Actively participated in mobile team coordination and code review processes
 - Contributed to milestone demo preparation through demo data strategy planning
