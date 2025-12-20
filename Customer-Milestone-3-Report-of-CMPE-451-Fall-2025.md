@@ -418,7 +418,10 @@ accessibilityHint={t("doubleTapToOpenNotification", {
 ```
 This approach allows a visually impaired user to navigate the feed efficiently, as the screen reader provides a coherent summary of the notification's state and purpose without requiring the user to explore multiple sub-elements.
 
-#### 4.4.2.2 Ethical Considerations: 
+#### 4.4.2.2 Ethical Considerations:
+In milestone 3, We have mitigated the ethical risks by adding post and comment report functionality and moderators to address reports. This new feature allows users to flag content that violates our community guidelines, such as harassment, misinformation, or other harmful content, and alerts administrators for review and action. By enabling the community to help moderate the platform, we address risks like bullying and abuse.
+
+Other than post and comment report functionality, we haven't included a new feature related to ethical considerations. The application was already brought into a level in terms of conforming ethical principles previously. The application still collects only the minimal data necessary to provide its core functionality, and all data transmission is encrypted both in transit and at rest. We are asking approval of Personal Data Protection Law (KVKK) terms while signing up, and we continue to honor the consent and deletion controls implemented earlier. Further detail about our application's ethical considerations is available in [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#823-ethical-considerations).
 
 ## 4.5 Utilized Standards
 
