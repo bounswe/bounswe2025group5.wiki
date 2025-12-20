@@ -509,8 +509,11 @@ We have already did some work on this standard in previous milestone. The detail
 - [Implementing preview for activity logging](https://github.com/bounswe/bounswe2025group5/pull/799)
 - [Profile Picture field for activity logging](https://github.com/bounswe/bounswe2025group5/pull/829)
 - [Fixing the comment preview](https://github.com/bounswe/bounswe2025group5/pull/842)
+
 ***Reasoning:***
 We introduced a preview field to capture a description of events. This fulfills the standard’s requirement for the summary property, which is intended to provide a human-readable description of an activity. This allows our system to present "human interpretation" data alongside machine-readable JSON-LD.
+
+We added Profile Picture field for performance considerations. Got rid of many requests coming from frontend to load the profile pictures.
 
 ## 4.6 Testing & Quality Assurance 
 
