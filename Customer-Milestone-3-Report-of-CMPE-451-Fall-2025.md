@@ -286,9 +286,9 @@ should be changed with m3 deliverables
   </tr>
 </table>
 
--
--
--
+- For Milestone 3, we started by implementing features that were previously only in a mock state. We implemented the APIs that send the report text to the backend for reporting a post or a comment, and we tested them end to end. We also shipped the custom waste log feature.
+- We made visual improvements to the User Profile section.
+- In the Notifications section, we implemented a preview of the related post, including the post image and a content snippet. We aldo added new notifications for feedback and reports. Lateron under performance improvements, we worked with the backend team to make these API calls more efficient.
 
 
 
@@ -307,8 +307,10 @@ should be changed with m3 deliverables
   </tr>
 </table>
 
-- 
--
+- Based on the feedback we received in Milestone 2, we updated the Challenge section to support more flexible logging options instead of limiting users to discrete and numeric inputs only.
+- We simplified the Profile page design and introduced a priority list for badges, displaying the most important ones directly on the profile. - Elements such as Edit Profile, Log Out, and Language Toggle were grouped under a single Settings section.
+
+
 
 <table>
   <tr>
@@ -326,10 +328,9 @@ should be changed with m3 deliverables
   </tr>
 </table>
 
-
-- 
--
--
+- The Change Password feature has been enabled and is now available to users.
+- Badge catalogs and detailed descriptions have been created. Badges are ordered based on their rarity scores to encourage progression.
+- In the Show My Impact section, we aimed to introduce a clear benchmark that allows users to understand their environmental impact more effectively. On this page, users can view their individual waste logs over the past five months as historical data. While tracking their personal progress over time, they can also compare their behavior with global, category-wise consumption data. The chart grows along the -y axis because every unit of waste, even if recycled, still represents an environmental burden. Therefore, a reduction in waste over time indicates positive improvement.
 
 
 ### 4.4.2 UX & Accessibility Analysis
