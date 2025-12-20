@@ -504,6 +504,14 @@ For the standards 1.1.1 Non-text Content to 3.2.3 Consistent Navigation, the imp
 ***Reasoning:***
 We have already did some work on this standard in previous milestone. The details for those implementations are provided in the related part in the [Customer Milestone 2 Report](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#7116-name-role-value). Similar to our work in milestone 2, we have conducted a comprehensive check on all UI components and provided missing ARIA attributes and roles such as `aria-label`, `aria-describedBy`, `aria-required` etc. By providing these attributes, we aimed to achieve a seamless VoiceOver support (or any other assistive technology, we aimed for just one for this project). Thereby, names and roles of components can be programmatically determined as stated in the guideline. We showed the availability of this property by using the VoiceOver with our web application, and presented it in our customer milestone 3 demo presentation. By fulfilling this guideline, we reached a more accessible application for people who use these assistive technologies such as visually impaired people.
 
+#### 4.5.2.2 Activity Streams 2.0
+***Evidence:***
+- [Implementing preview for activity logging](https://github.com/bounswe/bounswe2025group5/pull/799)
+- [Profile Picture field for activity logging](https://github.com/bounswe/bounswe2025group5/pull/829)
+- [Fixing the comment preview](https://github.com/bounswe/bounswe2025group5/pull/842)
+***Reasoning:***
+We introduced a preview field to capture a description of events. This fulfills the standard’s requirement for the summary property, which is intended to provide a human-readable description of an activity. This allows our system to present "human interpretation" data alongside machine-readable JSON-LD.
+
 ## 4.6 Testing & Quality Assurance 
 
 ### Test Execution Reports 
