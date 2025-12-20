@@ -237,7 +237,7 @@ should be changed with m3 deliverables
 ## 4.3 API Endpoints 
 
 ### API Documentation 
-[Link to your live API documentation] 
+[Swagger API](https://cbs-0ly.portal.swaggerhub.com/waste-less/docs/authentication-v-1-0-0) 
 
 ### Sample Usage Scenarios 
 
