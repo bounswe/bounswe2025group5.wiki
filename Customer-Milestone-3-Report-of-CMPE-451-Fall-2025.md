@@ -2,19 +2,7 @@
 
 should be changed with m3 deliverables
 
-| Deliverable                | Status | Related Link |
-|----------------------------|--------|--------------|
-| Requirements |Done       | [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) |
-| Use Case Diagram |Done      | [Use Case Diagram](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagram-of-CMPE451) |
-| Class Diagram |Done      | [Class Diagram](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLDiagram-of-CMPE451) |
-| Sequence Diagram |Done      | [Sequence Diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451) |
-| Project Plan |Done      | [RoadMap](https://github.com/orgs/bounswe/projects/123/views/4) [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan) |
-| Git Contribution Plan/Standards |Done      | [Contribution Guidelines](https://github.com/bounswe/bounswe2025group5/wiki/Contribution-Guidelines) |
-| Communication Plan |Done      | [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) |
-| Meeting Notes |Done      | [Lab Reports](https://github.com/bounswe/bounswe2025group5/wiki#-lab-reports) [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki#%EF%B8%8F-meeting-notes) [Team Meeting Notes](github.com/bounswe/bounswe2025group5/wiki#-team-meeting-notes) |
-|Individual Contributions  |Done      |[Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-2-Report-of-CMPE-451-Fall-2025#10-individual-contributions)|
-|Pre-Release Of The Software |Done      |[0.2.0-beta](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-2_cmpe451-fall2025)|
-| (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
+
 
 ### Report Date: 21.12.2025, 17:00 
 ### Group Number: 5 
@@ -190,8 +178,37 @@ should be changed with m3 deliverables
 # 3. Project Review 
 ## Executive Summary 
 1. Project Status Summary: 
+
 2. Deliverable Status: 
+
+| Deliverable                | Status | Related Link |
+|----------------------------|--------|--------------|
+| Requirements | Done | [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451) |
+| Use Case Diagram | Done | [Use Case Diagram](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagram-of-CMPE451) |
+| Class Diagram | Done | [Class Diagram](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLDiagram-of-CMPE451) |
+| Sequence Diagram | Done | [Sequence Diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451) |
+| Project Plan | Done | [RoadMap](https://github.com/orgs/bounswe/projects/123/views/4) [General Plan](https://github.com/bounswe/bounswe2025group5/wiki/General-Plan) [Plan For Milestone 3](https://github.com/bounswe/bounswe2025group5/wiki/Project-Plan-For-Milestone-3) |
+| Git Contribution Plan/Standards | Done | [Contribution Guidelines](https://github.com/bounswe/bounswe2025group5/wiki/Contribution-Guidelines) |
+| Communication Plan | Done | [Communication Plan](https://github.com/bounswe/bounswe2025group5/wiki/451-Communication-Plan) |
+| Meeting Notes | Done | [Lab Reports](https://github.com/bounswe/bounswe2025group5/wiki#-lab-reports) [Meeting Notes](https://github.com/bounswe/bounswe2025group5/wiki#%EF%B8%8F-meeting-notes) |
+| Individual Contributions  | Done | [Individual Contributions](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025#10-individual-contributions) |
+| Release Of The Software | Done | [1.0.0](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-3_cmpe451-fall2025)|
+| API Documentation | Done | [Swagger API](https://cbs-0ly.portal.swaggerhub.com/waste-less/docs/authentication-v-1-0-0) |
+| (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
+
 3. Final Release Notes: 
+
+ - Completed all remaining functional requirements, including:
+   - Standardized challenge units and point-based scoring.
+   - Contextualized notifications with meaningful event references.
+   - Achievement badges, rewards, and feedback mechanisms.
+   - Moderator tools and reporting workflows.
+ - Accessibility support enhancements and final compliance checks.
+ - Verified WCAG 2.1 AA alignment for implemented accessibility features.
+ - Finalized multilingual support and accessibility-aware i18n integration.
+ - Released stable, production-ready backend, web, and mobile applications.
+ - Published v1.0.0 as the official release with finalized documentation.
+
 4. Process Improvements: 
 5. Final Milestone Demo Reflections: 
 6. What Could Have Been Done Differently: 
