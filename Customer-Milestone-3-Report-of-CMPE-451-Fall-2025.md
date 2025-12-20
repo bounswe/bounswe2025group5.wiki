@@ -461,6 +461,25 @@ Since the design phase of our application, we have aimed to met several guidelin
 | **2.4 Portability & Compatibility Requirements** |
 | **2.4.3** The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. | [**4.1.2 Name, Role, Value:**](https://www.w3.org/TR/WCAG21/#name-role-value) For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies. |
 
+#### 4.5.1.2 ActivityStreams 2.0
+
+We have aimed to follow the core recommendations of the W3C ActivityStreams 2.0 standard for activity logging and notifications. We focused on practical, internal compatibility with ActivityStreams type consumers. Each logged activity consistently includes an `@context`, a top-level `type`, structured `actor` and `object` entities, and a `published` timestamp.
+
+Although the current implementation is compliant for an internal system, some interoperability recommendations are not strictly enforced. These include using IRIs for identifiers, omitting `null` properties in serialized JSON, and validating activity types against the official ActivityStreams vocabulary. These deviations are intentional and acceptable within a closed-system, where activities are used by internal logging and notification  rather than external services.
+
+| Requirement | ActivityStreams / JSON-LD Reference |
+|-------------|------------------------------------|
+| **1. Context and Core Properties** | Activities include `@context`, `type`, `actor`, `object`, and `published`, matching the ActivityStreams core activity structure. |
+| **2. Timestamp Format** | The `published` field is generated in ISO-8601 format using the Java `Instant` API, satisfying temporal representation requirements. |
+| **3. Omission of Null Properties** | JSON-LD best practices recommend omitting absent properties rather than serializing `null`. The current implementation may emit `null` values (e.g., `target`) but this does not impact internal consumers. |
+| **4. Identifier Representation** | ActivityStreams favors IRIs or `@id` values for identifying actors and objects. The implementation uses application-level identifiers (e.g., usernames), which is sufficient for internal use |
+| **5. Activity Type Vocabulary** | Activity types are passed as free-form strings rather than validated against the ActivityStreams vocabulary. This provides flexibility but reduces strict semantic compliance. |
+| **6. Serialization Configuration** | A default Jackson `ObjectMapper` is used. |
+| **7. Error Handling and Logging** | Errors during activity logging are caught and logged, ensuring system robustness. |
+| **8. Notification Integration** | Activities are correctly translated into persistent user notifications, preserving a clear link between activity events and user-facing updates. |
+
+
+
 #### 4.5.1.3 Internationalization (i18n) Standards
 
 Throughout the development phases, we have aimed to meet the [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards. Our v1.0.0 release focuses on providing a robust infrastructure for English and Turkish, both in web and mobile applications. Below is the compliance summary of the functional requirements that we have identified from [W3C Internationalization Guidelines](https://www.w3.org/International/) and [BCP 47](https://tools.ietf.org/html/bcp47) standards, relating to our single internationalization SRS requirement (**2.1.2.1**). The implementation descriptions cover implementations in both the web and the mobile application. While we achieved full content decoupling and language switching, features such as Right-to-Left (RTL) support and locale-aware numeric formatting were discarded to prioritize core implementation.
