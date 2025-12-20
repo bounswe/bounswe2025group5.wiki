@@ -183,7 +183,7 @@ should be changed with m3 deliverables
 # 2. Project Documentation 
 - Final SRS: [Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451)
 - Final Design: [Use Case Diagram](https://github.com/bounswe/bounswe2025group5/wiki/UseCaseDiagram-of-CMPE451), [Class Diagram](https://github.com/bounswe/bounswe2025group5/wiki/ClassUMLDiagram-of-CMPE451), [Sequence Diagram](https://github.com/bounswe/bounswe2025group5/wiki/SequenceDiagrams-of-CMPE451)
-- API Documentation: [Link to Swagger/OpenAPI] 
+- API Documentation: [Swagger API](https://cbs-0ly.portal.swaggerhub.com/waste-less/docs/authentication-v-1-0-0) 
 - Deployed Web App: [waste-less.alibartukonca.org](https://waste-less.alibartukonca.org) 
 - Mobile Release: [Release](https://github.com/bounswe/bounswe2025group5/releases/tag/customer-milestone-3_cmpe451-fall2025) 
 
