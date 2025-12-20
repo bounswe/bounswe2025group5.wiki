@@ -171,16 +171,15 @@
 
 # 3. Project Review 
 ## Executive Summary 
-### 1. Project Status Summary: 
+### 3.1 Project Status Summary
 
-Milestone 3 marks the completion and final delivery of the WasteLess platform. At the end of this milestone, all functional and non-functional requirements defined in the Software Requirements Specification have been implemented, tested, and validated. The final demo we took also confirmed that the system meets customer expectations in terms of functionality, usability, and accessibility.
+By the Milestone 3, the WasteLess platform has matured into a fully functional, deployed final delivery of web and mobile applications. All functional and non-functional requirements defined in the [Software Requirements Specification](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451), except some minor ones such as implementing [horizontal scalability](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#22-scalability-requirements), have been implemented, tested, and validated. Although there is still room for refinements and improvements, our application is complete and polished and can be considered ***Finished***.
 
-All planned deliverables have been completed and finalized. Design artifacts, implementation, documentation, and testing outputs are aligned with the final system behavior. The backend, web frontend, and mobile application have been deployed successfully.
+All planned deliverables have been completed and finalized. Design artifacts, implementation, documentation, and testing outputs are aligned with the final system behavior. The backend, web frontend, and mobile application have been deployed successfully. The v1.0.0 release represents a stable and deployable version of the platform. 
 
-The v1.0.0 release represents a stable and deployable version of the platform. 
+The users are able to perform all the intended functions through our app such as creating personal waste goals, joining into community challenges, utilizing social side of the application through seeing posts, searching them with a semantic search, commenting to them, Seeing other users' profiles, following them, getting notifications, getting badges about their achievements in the application, and so on. Our final product, WasteLess, provides a platform for users to track their waste and reduce their environmental footprint while educating themself through a forum section to make an impact on protecting the environment. The final demo we took also confirmed that the system meets customer expectations in terms of functionality, usability, and accessibility.
 
-
-### 2. Deliverable Status: 
+### 3.2 Deliverable Status
 
 | Deliverable                | Status | Related Link |
 |----------------------------|--------|--------------|
@@ -197,7 +196,7 @@ The v1.0.0 release represents a stable and deployable version of the platform.
 | API Documentation | Done | [Swagger API](https://cbs-0ly.portal.swaggerhub.com/waste-less/docs/authentication-v-1-0-0) |
 | (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
 
-### 3. Final Release Notes: 
+### 3.3 Final Release Notes
 
  - Completed all remaining functional requirements, including:
 
@@ -212,9 +211,9 @@ The v1.0.0 release represents a stable and deployable version of the platform.
  - Released stable, production-ready backend, web, and mobile applications.
  - Published v1.0.0 as the official release with finalized documentation.
 
-### 4. Process Improvements: 
-### 5. Final Milestone Demo Reflections: 
-### 6. What Could Have Been Done Differently: 
+### 3.4 Process Improvements
+### 3.5 Final Milestone Demo Reflections
+### 3.6 What Could Have Been Done Differently
 
 # 4. Progress Based on Teamwork 
 
