@@ -336,9 +336,9 @@ We have already did some work on this standard in previous milestone. The detail
 ## 4.6 Testing & Quality Assurance 
 
 ### Test Execution Reports 
-Backend API: [Link to HTML Report] | [Link to XML] 
-Web App: [Link to HTML Report] | [Link to XML] 
-Mobile App: [Link to HTML Report] | [Link to XML] 
+- Backend API: [HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [XMLs](https://github.com/bounswe/bounswe2025group5/tree/main/reports/backend_xmls)
+- Web App: [Link to HTML Report] | [Link to XML] 
+- Mobile App: [Link to HTML Report] | [Link to XML] 
 
 ### New Test Evidence 
 - Integration Tests: [Link to source code] 
