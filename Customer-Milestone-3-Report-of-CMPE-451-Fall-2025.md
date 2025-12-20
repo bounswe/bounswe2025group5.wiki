@@ -584,8 +584,60 @@ Developed core additions to mobile features with test coverage, conducted code r
 | Backend / Badge triggers | Reviewed and merged | [#790](https://github.com/bounswe/bounswe2025group5/pull/790)|
 | Mobile / Improvements in notification system | Reviewed, added 5 commits for bug resolution and improvement | [#758](https://github.com/bounswe/bounswe2025group5/pull/758)|
 
+---
+
 ## Abdülkerim Kasar (Mobile)
 
+### 1. Responsibilities
+Mobile Team Lead, Group Communicator. Responsible for writing mobile code, developing and maintaining tests, placing new features on the timeline and distributing tasks within the team by collecting customer feedback.
+
+### 2. Main Contributions
+* Implemented “Notification post preview” and “Diversified Challenge Waste Logging” based on Milestone 2 customer feedback.
+* Prioritized and implemented “My Impact on Planet” on mobile by combining user waste logs with researched impact data.
+* Refactored the badges system: visuals, catalog, descriptions, and rarity-based prioritization on profiles.
+* Simplified the profile page by consolidating options under a single Settings entry.
+* Added a mobile feedback submission feature with the required API integrations.
+* Contributed across milestone planning, testing, and documentation.
+
+### 3. Significant Issues
+
+#### 3.1 Code-Related Issues
+1. **[#757 - Notification Section Post-Milestone-2-Feedback ](https://github.com/bounswe/bounswe2025group5/issues/757)**: After the Milestone 2 demo, the customer emphasized the importance of having a body preview and image (if available) in notifications to improve user engagement. Based on this feedback, body previews, images, and navigation links were added to the notification items.
+
+2. **[#794 - Structural Changes in "Impact on Planet" Section](https://github.com/bounswe/bounswe2025group5/issues/794)**: Displaying the solid impact of logged waste was a frequently stated customer request in the first 2 milestones. To address this, I redesigned the graph to grow toward the negative y-axis, researched global average consumption per category from external sources and added them as benchmarks, and applied several improvements to the graph and modal behavior in a section that was previously basic and not fully accurate.
+
+3. **[#824 - Mobile Feedback System](https://github.com/bounswe/bounswe2025group5/issues/824)**: Implemented a mobile feedback feature that allows users to directly share their thoughts with the app owners. As part of this work, the profile page was also redesigned to include an entry button point for this feature.
+
+#### 3.2 Non-Code-Related Issues
+1. **[#764 - Lab 8 Report: Revisit Requirements ](https://github.com/bounswe/bounswe2025group5/issues/764)**: Contributed to writing the revisit requirements section for the [Requirements Review & Acceptance Planning Report](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning).
+
+2. **[#786 - Demo Data Strategy](https://github.com/bounswe/bounswe2025group5/issues/786)**: Collaborated on defining a demo data strategy by creating realistic user profiles and data states to ensure scenario authenticity and proper coverage of edge cases.
+
+3. **[#865 - User Interface/ UX for Milestone 3 Report](https://github.com/bounswe/bounswe2025group5/issues/865)**: Added screenshots and explanations of newly developed mobile features to the Milestone 3 report.
+
+### 4. Pull Requests
+
+#### 4.1 PRs Created by Me
+| PR Explanation | PR Link |
+|---------------|--------|
+| Badges Refactoring, Feedback, Settings Button, Other Users Page Fixes, Translations | [#821](https://github.com/bounswe/bounswe2025group5/pull/821) |
+| Notification System | [#758](https://github.com/bounswe/bounswe2025group5/pull/758) |
+| Show My Impact, Custom Waste Logging | [#796](https://github.com/bounswe/bounswe2025group5/pull/796) |
+| Unit Tests for Newly Added Features | [#833](https://github.com/bounswe/bounswe2025group5/pull/833) |
+
+#### 4.2 PRs Reviewed/Modified/Merged by Me
+| PR Explanation | PR Link |
+|---------------|--------|
+| Mobile Challenge Endpoint Fixes | [#835](https://github.com/bounswe/bounswe2025group5/pull/835) |
+| Mobile Performance Improvements | [#828](https://github.com/bounswe/bounswe2025group5/pull/828) |
+| To Main Merge | [#758](https://github.com/bounswe/bounswe2025group5/pull/758) |
+
+
+### 5. Additional Information
+- Supported the team in writing a series finale for our scenario.
+- Further info: [Week12](https://github.com/bounswe/bounswe2025group5/wiki/12%E2%80%9008%E2%80%90Abd%C3%BClkerimKasar), [Week 11](https://github.com/bounswe/bounswe2025group5/wiki/12%E2%80%9001%E2%80%90Abd%C3%BClkerimKasar)
+
+---
 ## Emre Kılıç (Mobile)
 
 ### 1. Responsibilities
