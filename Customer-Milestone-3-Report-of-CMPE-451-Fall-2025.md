@@ -263,10 +263,75 @@ should be changed with m3 deliverables
 
 ## 4.4 User Interface / User Experience 
 ### 4.4.1 Artifacts 
-#### 4.4.1.1 Link to Frontend Code: [Link] 
+#### 4.4.1.1 Link to Frontend Code: 
+- Mobile UI Implementation: [repo](https://github.com/bounswe/bounswe2025group5/tree/main/mobile)    
+- 
+
 #### 4.4.1.2 Screenshots: 
-  - [Link] & [Description] 
-  - [Link] & [Description] 
+
+#### Mobile 
+
+<table>
+  <tr>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/e80542d5-5ae3-438c-b2b3-57e697470fc6" /></td>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/feb25f43-20ea-4444-80bd-f59ad8ab25ee" /></td>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/c4b40b6a-7439-4526-915e-9fd4a84e7935" /></td>   
+    <td> <img width="300" src="https://github.com/user-attachments/assets/0c7a2968-b955-44c6-a442-18e8e09dd22b" /></td>
+  </tr>
+  <tr>
+    <td>1. Report Form  </td>
+    <td>2. Custom Waste Logging  </td>
+    <td>3. Users Profile </td>
+    <td>4. Notifications </td>
+  </tr>
+</table>
+
+-
+-
+-
+
+
+
+<table>
+  <tr>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/cb931784-42ee-469e-9ba7-eec062157561" /></td>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/befac78b-9388-4a42-b702-54e101ce77b3" /></td>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/d0ef2125-9ba2-47bc-9d00-a39c4db9f28c" /></td>   
+    <td> <img width="300" src="https://github.com/user-attachments/assets/96c98890-22df-4bbc-88ef-6b2ff87ece4a" /></td>
+  </tr>
+  <tr>
+    <td>5. Challenge Page  </td>
+    <td>6. Adding Logs   </td>
+    <td>7. Profile Page </td>
+    <td>8. New Settings Button  </td>
+  </tr>
+</table>
+
+- 
+-
+
+<table>
+  <tr>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/00e9e134-ef1a-4937-9d21-1192f6b07139" /></td>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/73d77f07-acee-44b5-9284-a1b1f4d9fbe1" /></td>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/843e8ff5-680f-4490-a44a-dab072af5d59" /></td>
+    <td> <img width="300" src="https://github.com/user-attachments/assets/753f54f0-07d6-4417-b378-0a6d38ebdbff" /></td>   
+  </tr>
+  <tr>
+    <td>9. Change Password </td>
+    <td>10. Badges Catalog   </td>
+    <td>11. Badges Description </td>
+    <td>12. Show My Impact Page </td>
+
+  </tr>
+</table>
+
+
+- 
+-
+-
+
+
 ### 4.4.2 UX & Accessibility Analysis
 #### 4.4.2.1 Accessibility & Inclusivity: 
 We had already implemented several accessibility/inclusivity implementations before Milestone 2 such as providing text alternatives for non-text content or maintaining a minimum contrast ratio. For Milestone 3, we focused on delivering a comprehensive and seamless screen reader compatibility, namely VoiceOver for the web and TalkBack for the mobile.
