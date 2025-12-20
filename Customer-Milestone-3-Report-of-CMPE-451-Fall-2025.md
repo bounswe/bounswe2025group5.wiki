@@ -540,17 +540,7 @@ We added Profile Picture field for performance considerations. Got rid of many r
 
 # 5. Individual Contributions 
 
-[Member Name] ([Subgroup]) 
-Responsibilities: 
-Main Contributions: 
-Significant Issues (Top 3 per category): 
-Code-Related: 
-[Issue #ID]: [Brief explanation] 
-[Issue #ID]: [Brief explanation] 
-Non-Code-Related: 
-[Issue #ID]: [Brief explanation] 
-Pull Requests: [PR #ID]: [Description] - [Conflict Resolution if applicable] 
-Additional Information: 
+## Abdurrahman Arslan (Frontend)
 
 ## Serdar Bahar (Mobile)
 
@@ -594,6 +584,7 @@ Developed core additions to mobile features with test coverage, conducted code r
 | Backend / Badge triggers | Reviewed and merged | [#790](https://github.com/bounswe/bounswe2025group5/pull/790)|
 | Mobile / Improvements in notification system | Reviewed, added 5 commits for bug resolution and improvement | [#758](https://github.com/bounswe/bounswe2025group5/pull/758)|
 
+## Abdülkerim Kasar (Mobile)
 
 ## Emre Kılıç (Mobile)
 
@@ -644,6 +635,10 @@ Mobile Team Member - Responsible for implementing core mobile features, optimizi
 - Contributed to milestone demo preparation through demo data strategy planning
 - Maintained high test coverage for all implemented features with comprehensive unit tests
 - Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
+
+## Ali Bartu Konca (Backend)
+
+## Yusuf Onur Öksüz (Mobile)
 
 ## Cengiz Bilal Sarı (Backend)
 
@@ -700,6 +695,11 @@ Backend Team Member - Responsible for implementing core backend features, manage
 - Maintained high test coverage for all implemented features with comprehensive unit tests in backend
 - Wrote the status of requirements, testing of backend part of the milestone 3
 
+## Yüksel Eren Şen (Frontend)
+
+## Osman Yusuf Torun (Mobile)
+
+## Arda Yalçındağ (Frontend)
 
 # 6. Final Software Release & Setup
 
