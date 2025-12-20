@@ -1,9 +1,3 @@
-### Status of Deliverables
-
-should be changed with m3 deliverables
-
-
-
 ### Report Date: 21.12.2025, 17:00 
 ### Group Number: 5 
 
@@ -177,9 +171,16 @@ should be changed with m3 deliverables
 
 # 3. Project Review 
 ## Executive Summary 
-1. Project Status Summary: 
+### 1. Project Status Summary: 
 
-2. Deliverable Status: 
+Milestone 3 marks the completion and final delivery of the WasteLess platform. At the end of this milestone, all functional and non-functional requirements defined in the Software Requirements Specification have been implemented, tested, and validated. The final demo we took also confirmed that the system meets customer expectations in terms of functionality, usability, and accessibility.
+
+All planned deliverables have been completed and finalized. Design artifacts, implementation, documentation, and testing outputs are aligned with the final system behavior. The backend, web frontend, and mobile application have been deployed successfully.
+
+The v1.0.0 release represents a stable and deployable version of the platform. 
+
+
+### 2. Deliverable Status: 
 
 | Deliverable                | Status | Related Link |
 |----------------------------|--------|--------------|
@@ -196,22 +197,24 @@ should be changed with m3 deliverables
 | API Documentation | Done | [Swagger API](https://cbs-0ly.portal.swaggerhub.com/waste-less/docs/authentication-v-1-0-0) |
 | (Extra) Postman Collections | Done | [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview) |
 
-3. Final Release Notes: 
+### 3. Final Release Notes: 
 
  - Completed all remaining functional requirements, including:
+
    - Standardized challenge units and point-based scoring.
    - Contextualized notifications with meaningful event references.
    - Achievement badges, rewards, and feedback mechanisms.
    - Moderator tools and reporting workflows.
+
  - Accessibility support enhancements and final compliance checks.
  - Verified WCAG 2.1 AA alignment for implemented accessibility features.
  - Finalized multilingual support and accessibility-aware i18n integration.
  - Released stable, production-ready backend, web, and mobile applications.
  - Published v1.0.0 as the official release with finalized documentation.
 
-4. Process Improvements: 
-5. Final Milestone Demo Reflections: 
-6. What Could Have Been Done Differently: 
+### 4. Process Improvements: 
+### 5. Final Milestone Demo Reflections: 
+### 6. What Could Have Been Done Differently: 
 
 # 4. Progress Based on Teamwork 
 
