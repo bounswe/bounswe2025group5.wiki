@@ -482,6 +482,58 @@ Mobile Team Member - Responsible for implementing core mobile features, optimizi
 - Maintained high test coverage for all implemented features with comprehensive unit tests
 - Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
 
+## Cengiz Bilal Sarı (Backend)
+
+### 1. Responsibilities
+Backend Team Member - Responsible for implementing core backend features, management of database , management of deployment, release of the web application and mobile application.
+
+### 2. Main Contributions
+- Implementation of feedback and report/moderator  feature at backend
+- Implementation of badges and its triggers
+- Creation and deployment configuration of the new machine(since previous one's free credit ended, space objects for photo and profile, configuration of nginx for https.
+- Generate APK for mobile
+- Participated in  test coverage of backend and milestone reporting
+
+### 3. Significant Issues
+
+#### 3.1 Code-Related Issues
+1. **[#766 - Backend Report-Moderator Implementation](https://github.com/bounswe/bounswe2025group5/issues/766)**: Implemented the report- moderator feature at backend. The users are able to report comments and posts and moderator can see the reports and delete the posts or comments.
+
+2. **[#780 - Backend Feedback Implementation](https://github.com/bounswe/bounswe2025group5/issues/780)**: Feedback implementation is done at milestone 3, as we aim to gather feedback from our users to improve our app.
+
+3. **[#791 - Backend Badge Implementation](https://github.com/bounswe/bounswe2025group5/issues/791)**: Implemented badges in backend part, they are obtained with triggers, the implementation is done at the db level since the badges are about the update of the tables and depend on the previous values in db.
+
+#### 3.2 Non-Code-Related Issues
+1. **[#387 - Generate APK for final release](https://github.com/bounswe/bounswe2025group5/issues/387)**: I arranged the dockerfile for the last release and build the mobile apk with a dockerfile.
+
+2. **[#789 - Writing Demo Plan](https://github.com/bounswe/bounswe2025group5/issues/789)**: I participated in the development of the demo plan, I have written the user roles part of it.
+
+3. **[#822 - Update of profiles and posts for new machine](https://github.com/bounswe/bounswe2025group5/issues/822)**: Since we needed to pass to new machine, the space object of the new machine is required to be created and photos in the mysql db are needed to be updated with the new urls.
+
+### 4. Pull Requests
+
+#### 4.1 Created PRs
+1. **[#802 - Mobile Badges Implementation](https://github.com/bounswe/bounswe2025group5/pull/802)**: Added comprehensive badges system with 1,121 additions across 6 files.  Implemented 15 badges with clickable chips, modal descriptions, and profile integration.  Merged successfully with 17 review comments addressed.
+
+2. **[#806 - Mobile Search Filter](https://github.com/bounswe/bounswe2025group5/pull/806)**: Implemented semantic search with waste type filters (376 additions). Also resolved Profile Screen test failures and added comprehensive test coverage for search execution and filter buttons.
+
+3. **[#828 - Mobile Performance](https://github.com/bounswe/bounswe2025group5/pull/828)**: Major performance optimization PR with 1,226 additions across 14 files. Eliminated N+1 queries, implemented local image caching with automatic cleanup, significantly improving feed loading speed and app responsiveness.
+
+#### 4.2 Reviewed PRs
+1. **[#758 - Milestone 2 Feedbacks: Notification System](https://github.com/bounswe/bounswe2025group5/pull/758)**: Reviewed and approved enhancements to the notification system addressing feedback from Milestone 2 presentation (579 additions, 7 files changed).
+
+2. **[#796 - Show Impact Reconstruction & Custom Waste Logging](https://github.com/bounswe/bounswe2025group5/pull/796)**: Reviewed major structural changes to the "Show my Impact" section and custom waste logging implementation (1,031 additions across 7 files).
+
+3. **[#821 - Mobile Badges and Final Improvements](https://github.com/bounswe/bounswe2025group5/pull/821)**: Reviewed comprehensive PR including profile redesign, feedback system implementation, and general badges design improvements (1,035 additions, 28 files changed).
+
+### 5. Additional Information
+- Actively participated in mobile team coordination and code review processes
+- Contributed to milestone demo preparation through demo data strategy planning
+- Maintained high test coverage for all implemented features with comprehensive unit tests
+- Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
+
+
+
 # 6. Final Software Release & Setup
 
 - Release Tag: customer-milestone-3_cmpe451-fall2025 
