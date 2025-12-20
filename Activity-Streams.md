@@ -29,4 +29,9 @@ Although the current implementation is compliant for an internal system, some in
 - [Fixing the comment preview](https://github.com/bounswe/bounswe2025group5/pull/842)
 
 # Implementation: We introduced a preview field to capture a description of events. This fulfills the standard’s requirement for the summary property, which is intended to provide a human-readable description of an activity. This allows our system to present "human interpretation" data alongside machine-readable JSON-LD.
+j
+
+| Team Member | Contributions (Summary) | Major PRs/Issues |
+|-------------|------------------------|--------------------|
+| Ali Bartu Konca | Added user deletion functionality, worked on code refactoring, dealt with all aspects of activity logging and notification sending in accordance with Activity Streams 2.0, created the project plan, worked on the demo scenerios, presented the app and prepared mock data, prepared unit tests, changed notification structure to reduce request overhead, helped with the releases, worked on setting the domain, worked on server migration and reviewed all backend code which I didn't write (which Cengiz Bilal Sarı wrote)  | [#1](https://github.com/bounswe/bounswe2025group5/pull/417), [#2](https://github.com/bounswe/bounswe2025group5/pull/404), [#3](https://github.com/bounswe/bounswe2025group5/issues/456), [#4](https://github.com/bounswe/bounswe2025group5/issues/736), [#5](https://github.com/bounswe/bounswe2025group5/pull/666), [#6](https://github.com/bounswe/bounswe2025group5/pull/655), [#7](https://github.com/bounswe/bounswe2025group5/pull/667), [#8](https://github.com/bounswe/bounswe2025group5/pull/712), [#9](https://github.com/bounswe/bounswe2025group5/pull/659), [#10](https://github.com/bounswe/bounswe2025group5/pull/799), [#11](https://github.com/bounswe/bounswe2025group5/issues/823) | 
 
