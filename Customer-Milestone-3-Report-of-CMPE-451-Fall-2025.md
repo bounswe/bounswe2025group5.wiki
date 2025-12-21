@@ -212,6 +212,18 @@ The users are able to perform all the intended functions through our app such as
  - Published v1.0.0 as the official release with finalized documentation.
 
 ### 3.4 Process Improvements
+After dicussing and materializing what we have changed throughout our project lifetime we could agree on the following bullet points for our process improvements:
+
+* **Feedback-Driven Refinement:** Following Milestone 2 demos and customer evaluations, we adopted a tighter and more structured feedback loop. Instead of treating feedback as high-level suggestions, we directly translated concrete usability and feature critiques—such as the need for notification previews, more flexible waste logging and impact visualizations into prioritized development tasks. This shift ensured that Milestone 3 focused on addressing real user pain points identified during demos rather than expanding functionality without clear user value.
+
+* **Performance-Centric Refactoring:** We shifted our process to prioritize **Non-Functional Requirements** alongside standard features. Recognized that system "smoothness" is vital for the UX, since only a "working" app is not sufficient. Hence we proactively refactored backend endpoints, database and frontend logic—such as reducing repetitive API calls and embedding data in notifications and switching to Vector-DB to minimize latency and enhance the application's responsiveness.
+
+* **Automated Accessibility & Testing:** We moved from manual verification to automated tooling, implementing custom static analyzers and expanding Jest unit test coverage. This allowed us to enforce WCAG 2.1 AA standards and logic correctness programmatically, reducing regression risks during the final sprint.
+
+* **API-First Collaboration:** We standardized our communication via updated Swagger documentation and shared Postman collections. This "contract-first" approach allowed the frontend and mobile teams to implement features in parallel with backend development, significantly reducing integration wait times.
+
+* **Containerized Deployment:** We matured our DevOps process by utilizing Dockerfiles for both backend deployment and mobile APK generation. This standardization eliminated environment-specific bugs and streamlined the migration to our new production server.
+
 
 ### 3.5 Final Milestone Demo Reflections
 During our final milestone demo, we presented the fully realised WasteLess platform across both web and mobile. The demonstration highlighted not only the core functionality delivered throughout previous milestones such as waste goals, challenge system, and community features but also newer enhancements like post and comment reporting mechanism with moderator page, semantic search with predefined tags, badge system, and assistive technology support, i.e VoiceOver. Customers responded positively to the new features and overall polish of the product. The coherence of our application's features with the zero-waste domain is also praised considerably. The customers were overall satisfied with our final product.
