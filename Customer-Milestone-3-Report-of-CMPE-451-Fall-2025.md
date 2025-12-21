@@ -951,6 +951,14 @@ Backend Team Member - Responsible for implementing core backend features, manage
 
 ## Arda Yalçındağ (Frontend)
 
+### 1. Responsibilities:
+
+I am part of the frontend team, and I am responsible for the development of the frontend side of the project. Additionally, I am responsible for attending weekly and non-routine meetings, being part of the project planning, conducting necessary research, and writing reports and documentation.
+
+### 2. Main Contributions: 
+
+For milestone 3, my main contribution was the development of the web frontend side of the project.
+
 # 6. Final Software Release & Setup
 
 - Release Tag: customer-milestone-3_cmpe451-fall2025 
