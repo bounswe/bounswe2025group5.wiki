@@ -12,4 +12,5 @@
 | 8 | Comprehensive badges refactoring | [#825](https://github.com/bounswe/bounswe2025group5/issues/825)  [pr821](https://github.com/bounswe/bounswe2025group5/pull/821) |    
 | 9 | Milestone 3 Unit Tests | [#826](https://github.com/bounswe/bounswe2025group5/issues/826) [pr823](https://github.com/bounswe/bounswe2025group5/pull/823)    |
 | 10| Reviewed PRs on mobile development |[pr828](https://github.com/bounswe/bounswe2025group5/pull/828) [pr835](https://github.com/bounswe/bounswe2025group5/pull/835)  etc.  | 
-
+| 11| Milestone 3 report, mobile UI part | [#865](https://github.com/bounswe/bounswe2025group5/issues/865) [Here](https://github.com/bounswe/bounswe2025group5/wiki/Customer-Milestone-3-Report-of-CMPE-451-Fall-2025#44-user-interface--user-experience) 
+| 12 | Milestone 3 report, general and personal contributions | [#863](https://github.com/bounswe/bounswe2025group5/issues/863) [#862](https://github.com/bounswe/bounswe2025group5/issues/862)|
