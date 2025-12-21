@@ -662,7 +662,7 @@ We added Profile Picture field for performance considerations. By embedding the 
 
 ### Test Execution Reports 
 - Backend API: [HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [XMLs](https://github.com/bounswe/bounswe2025group5/tree/main/reports/backend_xmls)
-- Web App: [Link to HTML Report] | [Link to XML] 
+- Web App: [Link to Unit test XML](https://github.com/bounswe/bounswe2025group5/blob/main/reports/frontend/unit/vitest-junit.xml) [Link to Unit test HTML](https://github.com/bounswe/bounswe2025group5/blob/main/reports/frontend/unit/vitest-report.html) | [Link to e2e XML](https://github.com/bounswe/bounswe2025group5/blob/main/reports/frontend/e2e/results.xml) [Link to e2e HTML](https://github.com/bounswe/bounswe2025group5/blob/main/reports/frontend/e2e/html/index.html)
 - Mobile App: [HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [XML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/mobile-junit.xml) 
 
 ### New Test Evidence 
