@@ -230,6 +230,53 @@ During our final milestone demo, we presented the fully realised WasteLess platf
 
 ### 3.6 What Could Have Been Done Differently
 
+Although the project was successfully finalized and delivered as a stable and feature-complete system, several early-stage decisions could have been handled differently to improve architectural stability, reduce rework, and clarify product semantics. The following points outline concrete areas where earlier alignment and planning would have strengthened the overall development process.
+
+---
+
+#### Early Architectural Commitment to Scalability Boundaries
+
+From the start of the project, scalability was treated as a future consideration rather than an architectural constraint. While this approach allowed faster initial development, it also meant that horizontal scalability requirements (e.g., stateless service design, scaling assumptions for storage and traffic) were not explicitly accounted for during early system design.
+
+If scalability boundaries and assumptions had been defined earlier—even without full implementation—the backend architecture could have been structured in a way that would better support future horizontal scaling. This would have reduced architectural uncertainty and limited the need for later reassessment of deployment and infrastructure decisions.
+
+---
+
+#### Stronger Early Domain Modeling for Activities, Notifications, and Semantic Data
+
+The core data model was initially designed to support feature delivery rather than long-term semantic consistency. As the project evolved, features such as activity logging, notification previews, badge triggers, and semantic search required multiple adjustments to existing schemas and data flows.
+
+A more rigorous domain modeling phase at the beginning—treating activities, notifications, and events as first-class domain concepts—could have reduced schema evolution and refactoring effort. Early alignment on these concepts would have provided a more stable foundation for later integrations such as ActivityStreams 2.0 compliance and semantic search.
+
+---
+
+#### Accessibility as a Foundational Design Constraint Rather Than a Later Enhancement
+
+Although accessibility was always a project requirement, many accessibility-related improvements—such as comprehensive screen reader support, dynamic accessibility labels, and automated contrast checking—were implemented in later milestones.
+
+If accessibility constraints had been fully integrated into UI and component design from the beginning, fewer UI elements would have required retrofitting. Early enforcement of accessibility principles during design and component creation would have reduced implementation overhead and ensured more consistent coverage across the application.
+
+---
+
+#### Earlier Definition of API Evolution and Versioning Strategy
+
+During the early phases of the project, API endpoints evolved organically as features were added and refined. While this flexibility supported rapid development, it also led to repeated adjustments on the frontend and mobile sides as endpoint structures changed.
+
+Defining a clear API versioning and evolution strategy at the start—including expectations for backward compatibility and contract stability—could have reduced integration friction and rework. Early use of strict API contracts and mock endpoints would have further improved parallel development across teams.
+
+---
+
+#### Clear Early Agreement on Gamification Style and Mechanics
+
+The gamification approach of the project changed multiple times throughout development, largely due to ambiguity in how mechanics such as challenges, points, badges, and progress feedback were intended to function and be perceived by users. In several cases, customers found the mechanics unclear or unintuitive, leading to redesigns and adjustments in later milestones.
+
+This could have been mitigated by establishing a clear and agreed-upon gamification model at the very beginning of the project. Defining the intended style of gamification (e.g., progression-based, competitive, or achievement-driven), its core mechanics, and how it integrates with waste tracking and user motivation would have reduced ambiguity and minimized later revisions. Early validation of this model with customers would have ensured shared understanding and more stable implementation throughout development.
+
+---
+
+Overall, these points highlight opportunities for stronger early-stage architectural foresight, clearer domain definitions, and more explicit product semantics. Addressing these aspects earlier would not have changed the project’s goals but would have reduced rework and increased development efficiency in later milestones.
+
+
 # 4. Progress Based on Teamwork 
 
 ## 4.1 Team Contribution Summary 
