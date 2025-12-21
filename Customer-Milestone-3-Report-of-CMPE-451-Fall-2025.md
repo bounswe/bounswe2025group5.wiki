@@ -290,21 +290,30 @@ curl -X POST "https://waste-less.alibartukonca.org/api/reports" \
 }
 ```
 
-#### Scenario 2: Deleting Content Based on a Report
+#### Scenario 2: Giving Feedback
 
-- Endpoint: `PUT /api/reports/{username}/{id}/delete-flag`
-- Scenario Description: A moderator marks the report as deletion, meaning that the content that is reported will be deleted
+- Endpoint: `POST /api/feedback`
+- Scenario Description: A user gives a positive feedback to the application which can be seen by the moderators
 - The Request: 
 ```
-curl -X PUT "https://waste-less.alibartukonca.org/api/reports/CuriousBartu/64/delete-flag" \
-     -H "Authorization: Bearer ADMIN_JWT_TOKEN" \
-     -H "Content-Type: application/json" 
+curl -X POST "https://waste-less.alibartukonca.org/api/feedback" \
+     -H "Authorization: Bearer USER_JWT_TOKEN" \
+     -H "Content-Type: application/json" \
+     -d '{
+       "content": "Such a good designer",
+       "contentType": "Compliment",
+       "feedbackerUsername": "Aarslan"
+     }'
+
 ```
 - The Response: 
 ```
 {
-    "success": true,
-    "id": 64
+    "feedbackId": 29,
+    "feedbackerUsername": "Aarslan",
+    "contentType": "Compliment",
+    "content": "Such a good designer",
+    "createdAt": "2025-12-20T07:43:17.751+00:00"
 }
 ```
 
