@@ -424,22 +424,35 @@ curl -X PUT "https://waste-less.alibartukonca.org/api/forum/search/semantic?user
 
 <table>
   <tr>
-    <td><img width="400" src="https://github.com/user-attachments/assets/13b00ce7-4626-4c06-912d-3cf62011e23a" /></td>
-    <td><img width="400" src="https://github.com/user-attachments/assets/cd567896-2dbf-4e96-855b-3abcc7b463c9" /></td>
-    <td><img width="400" src="https://github.com/user-attachments/assets/02dd5b1d-78af-44e4-b395-ee99ca4dcbdd" /></td>
-    <td><img width="400" src="https://github.com/user-attachments/assets/f890a992-2f1c-4528-8457-782a5d6c2306" /></td>
+    <td><img width="500" src="https://github.com/user-attachments/assets/13b00ce7-4626-4c06-912d-3cf62011e23a" /></td>
+    <td><img width="300" src="https://github.com/user-attachments/assets/cd567896-2dbf-4e96-855b-3abcc7b463c9" /></td>
+
   </tr>
   <tr>
     <td>1. Report</td>
     <td>2. Notifications & Previews</td>
-    <td>3. Feedback</td>
-    <td>4. Moderator Page</td>
   </tr>
 </table>
 
 - Reporting functionality was fully integrated into the web UI, enabling users to report posts and comments.
 - The Notifications section was extended with new notification types for reports and feedbacks.
 - Notifications now shows previews of object like comment, post text or feedback report texts.
+- Feedback button is added and it opens up feedback creation dialog with feedback types and text sections.
+- A Moderator page was added to support moderation workflows, enabling review and handling of reports.
+
+---
+
+<table>
+  <tr>
+    <td><img width="500" src="https://github.com/user-attachments/assets/02dd5b1d-78af-44e4-b395-ee99ca4dcbdd" /></td>
+    <td><img width="500" src="https://github.com/user-attachments/assets/f890a992-2f1c-4528-8457-782a5d6c2306" /></td>
+  </tr>
+  <tr>
+    <td>1. Feedback</td>
+    <td>2. Moderator Page</td>
+  </tr>
+</table>
+
 - Feedback button is added and it opens up feedback creation dialog with feedback types and text sections.
 - A Moderator page was added to support moderation workflows, enabling review and handling of reports.
 
