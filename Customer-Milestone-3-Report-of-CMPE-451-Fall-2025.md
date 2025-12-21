@@ -879,7 +879,8 @@ I was generally responsible for the backend related tasks, namely adding functio
 | [#781](https://github.com/bounswe/bounswe2025group5/pull/781) | Reviewed feedback PR | 
 | [#799](https://github.com/bounswe/bounswe2025group5/pull/799) | Opened notification review PR and added notifications to reports and feedbacks | 
 | [#810](https://github.com/bounswe/bounswe2025group5/pull/810) | Reviewed challenge badge trigger PR | 
-| [#815](https://github.com/bounswe/bounswe2025group5/pull/815) | Opened profile picture field in notifications and posts PR | 
+| [#815](https://github.com/bounswe/bounswe2025group5/pull/815) | Opened first comment and first like trigger PR | 
+| [#829](https://github.com/bounswe/bounswe2025group5/pull/829) | Opened profile picture field in notifications and posts PR | 
 | [#834](https://github.com/bounswe/bounswe2025group5/pull/834) | Reviewed unit tests PR | 
 | [#842](https://github.com/bounswe/bounswe2025group5/pull/842) | Opened comment preview fix PR | 
 
