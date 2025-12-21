@@ -940,6 +940,54 @@ I have also presented the app with Yusuf Onur Öksüz. And helped with the relea
 
 ## Yusuf Onur Öksüz (Mobile)
 
+
+### 1. Responsibilities
+Mobile Team Member - Responsible for implementing core mobile features, managing API integrations, leading the demo strategy and planning.
+
+### 2. Main Contributions
+- Implemented the preview functionality for notifications by integrating optimized APIs to enhance listing performance and user engagement.
+- Redesigned the Challenges section by integrating the new gamification process. Connectied new endpoints, added new predefined type selection feature, implemented the point scoring system, and added a challenge log history view.
+- Planned the demo strategy, created the demo scenario, presented the demo.
+- Participated in meetings and planning of the project. Contributed to the documentations and the task distributions in labs.
+
+### 3. Significant Issues
+
+#### 3.1 Code-Related Issues
+1. **[predefined specific types](https://github.com/bounswe/bounswe2025group5/issues/750)**: The new challenge logic accross the app.
+
+2. **[mobile/ challenge page redesign](https://github.com/bounswe/bounswe2025group5/issues/812)**: Integrating the new gamification process. Connectied new endpoints. Added new predefined type selection feature, implemented the point scoring system, and added a challenge log history view.
+
+3. **[mobile/ notifications preview](https://github.com/bounswe/bounswe2025group5/issues/813)**: Integrated the preview functionality for notifications by using new optimized APIs to enhance listing performance and user engagement.
+
+
+#### 3.2 Non-Code-Related Issues
+1. **[#789](https://github.com/bounswe/bounswe2025group5/issues/789)**: Created the demo plan and strategy, [latest version](https://github.com/bounswe/bounswe2025group5/wiki/Final-Demo-Scenario).
+
+2. **[#760](https://github.com/bounswe/bounswe2025group5/issues/760)**: Requirements review & acceptance planning. Distributed lab tasks and written my section of "write user experience assessment"
+
+3. **[#863](https://github.com/bounswe/bounswe2025group5/issues/863)**: Written Milestone 3 report section 3.4 and 3.6 
+
+### 4. Pull Requests
+
+#### 4.1 Created PRs
+1. **[#835 - Mobile Challenge Page Redesign](https://github.com/bounswe/bounswe2025group5/pull/835)**: Integrating the new gamification process. Connectied new endpoints. Added new predefined type selection feature, implemented the point scoring system, and added a challenge log history view. related to issue 1 and 2 above.
+
+2. **[#843 - Mobile Notification Previews](https://github.com/bounswe/bounswe2025group5/pull/806)**: Integrated the preview functionality for notifications by using new optimized APIs to enhance listing performance and user engagement. related to issue 3 above.
+
+
+#### 4.2 Reviewed PRs
+1. **[#808 - Mobile/ report endpoints](https://github.com/bounswe/bounswe2025group5/pull/808)**: Reviewed, tested, approved and merged the new report feature.
+
+2. **[#833 - mobile/ unit test for badges and feedback](https://github.com/bounswe/bounswe2025group5/pull/833)**: Reviewed, tested and merged the new jest tests for the newly added features.
+
+3. **[#840 - Mobile/ report notifications](https://github.com/bounswe/bounswe2025group5/pull/840)**: Reviewed, tested, approved and merged the notification connecction for the new feature "report".
+
+### 5. Additional Information
+- Actively participated in mobile team coordination and code review processes
+- Contributed to data population via pointing out what data is needed and how it need to be populated
+
+
+
 ## Cengiz Bilal Sarı (Backend)
 
 ### 1. Responsibilities
@@ -997,7 +1045,7 @@ Backend Team Member - Responsible for implementing core backend features, manage
 
 ## Yüksel Eren Şen (Frontend)
 
-## Osman Yusuf Torun (Mobile)
+## Osman Yusuf Tosun (Mobile)
 
 ## Arda Yalçındağ (Frontend)
 
