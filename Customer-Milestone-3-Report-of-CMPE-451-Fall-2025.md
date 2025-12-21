@@ -1073,6 +1073,29 @@ For milestone 3, my main contribution was the development of the web frontend si
 
 ### 4. Pull Requests:
 
+#### 4.1 Created
+
+- [#797](https://github.com/bounswe/bounswe2025group5/pull/797): Implementation of updated predefined challenge types and log types in the frontend.
+- [#804](https://github.com/bounswe/bounswe2025group5/pull/804): Bug fix in backend related to badge endpoint in the frontend.
+- [#814](https://github.com/bounswe/bounswe2025group5/pull/814): Implementation of reset password section in profile page in the frontend.
+- [#817](https://github.com/bounswe/bounswe2025group5/pull/817): Implementation of badge feature in the frontend.
+- [#847](https://github.com/bounswe/bounswe2025group5/pull/847): Addition of our application logo as a web page icon.
+- [#851](https://github.com/bounswe/bounswe2025group5/pull/851): Enhancement of VoiceOver support of our web application.
+
+#### 4.2 Merged or Reviewed
+
+- [#792](https://github.com/bounswe/bounswe2025group5/pull/792): Reviewed and merged the PR on feedback feature implementation in the frontend.
+- [#818](https://github.com/bounswe/bounswe2025group5/pull/818): Reviewed, tested, and merged the PR on fix of displaying unloaded images in the frontend.
+- [#819](https://github.com/bounswe/bounswe2025group5/pull/819): Reviewed, tested, merged, and asked for a change for a comprehensive UI makeover for the frontend.
+- [#827](https://github.com/bounswe/bounswe2025group5/pull/827): Reviewed and merged the PR on increasing test coverage for the frontend.
+- [#837](https://github.com/bounswe/bounswe2025group5/pull/837): Reviewed and merged the PR on updating moderator page design and functionality in the frontend.
+- [#846](https://github.com/bounswe/bounswe2025group5/pull/846): Reviewed and merged the PR on predefined waste type buttons in post searches in the frontend.
+- [#848](https://github.com/bounswe/bounswe2025group5/pull/848): Reviewed and merged the PR on general frontend updates on components such as feedback, notification, moderator etc.
+- [#850](https://github.com/bounswe/bounswe2025group5/pull/850): Reviewed and merged the PR on fixing of failed frontend unit tests.
+
+### 5. Additional Information:
+Joined every single meeting/lab and actively contributed to discussions, organized my team members, actively discussed every aspect of our project through our communication platforms, and helped team members both in frontend team and in other teams on development of the application. 
+
 # 6. Final Software Release & Setup
 
 - Release Tag: customer-milestone-3_cmpe451-fall2025 
