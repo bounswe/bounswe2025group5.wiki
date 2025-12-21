@@ -662,7 +662,7 @@ We added Profile Picture field for performance considerations. By embedding the 
 ### Test Execution Reports 
 - Backend API: [HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [XMLs](https://github.com/bounswe/bounswe2025group5/tree/main/reports/backend_xmls)
 - Web App: [Link to HTML Report] | [Link to XML] 
-- Mobile App: [Link to HTML Report] | [Link to XML] 
+- Mobile App: [Link to HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group5/blob/main/reports/mobile-junit.xml) 
 
 ### New Test Evidence 
 - Integration Tests: [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview)
