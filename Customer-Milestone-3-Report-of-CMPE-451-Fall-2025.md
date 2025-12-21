@@ -1045,6 +1045,52 @@ Backend Team Member - Responsible for implementing core backend features, manage
 
 ## Yüksel Eren Şen (Frontend)
 
+## Yüksel Eren Şen (Frontend)
+
+### Responsibilities  
+- I was responsible for frontend team leading. I reviewed all the implementations and discussed them before implementation. Checked and decided on the technologies used. Maintained the api connection with services. Implemented needed features mostly focusing on testing and moderating for this milestone.
+
+- **Main contributions:**  
+For this milestone, I focused on implementing needed features like reporting, moderation and e2e tests. We faced lots of difficulties while trying to implement some advices from milestone 2 presentations. I reviewed and tried to ensure the stability of our app after improvements. Also again as a feedback from second meeting, I revisited the waste page to show the impact a user can do and fixed bugs in that page.
+
+---
+
+#### Issues  
+
+##### Code-Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Added get comment for frontend and asked for backend to implement endpoint | [issue](https://github.com/bounswe/bounswe2025group5/issues/785) |
+| Implemented moderator page and everything related to it | [issue](https://github.com/bounswe/bounswe2025group5/issues/773) |
+| Implemented e2e tests | [issue](https://github.com/bounswe/bounswe2025group5/issues/614) |
+
+##### Documentation and Management Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Wrote Acceptance Planning and Acceptance Criteria as part of Lab 8. | [document](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) [issue](https://github.com/bounswe/bounswe2025group5/issues/764) |
+
+---
+
+## Pull Requests
+
+### Created / Contributed by Me  
+
+| PR Explanation | PR Link |
+|----------------|---------|
+| Reviewed and asked for correction | [pr](https://github.com/bounswe/bounswe2025group5/pull/777) |
+| Reviewed after implementation in a meeting | [pr](https://github.com/bounswe/bounswe2025group5/pull/772) |
+| Merged after testing | [pr](https://github.com/bounswe/bounswe2025group5/pull/771) [pr] (https://github.com/bounswe/bounswe2025group5/pull/769) |
+| Implemented the moderation page | [pr](https://github.com/bounswe/bounswe2025group5/pull/775) |
+| Fixed bug | [pr](https://github.com/bounswe/bounswe2025group5/pull/793) |
+| Implemented the waste impact | [pr](https://github.com/bounswe/bounswe2025group5/pull/831) |
+| General merge | [pr](https://github.com/bounswe/bounswe2025group5/pull/849) |
+| E2E test | [pr](https://github.com/bounswe/bounswe2025group5/pull/852) |
+| Final Merge | [pr](https://github.com/bounswe/bounswe2025group5/pull/853) |
+ 
+
+
+
+
 ## Osman Yusuf Tosun (Mobile)
 
 ## Arda Yalçındağ (Frontend)
