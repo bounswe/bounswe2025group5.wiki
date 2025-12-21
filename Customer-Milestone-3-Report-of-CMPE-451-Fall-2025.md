@@ -308,7 +308,7 @@ curl -X PUT "https://waste-less.alibartukonca.org/api/reports/CuriousBartu/64/de
 }
 ```
 
-#### Scenario 3: Elastic Search 
+#### Scenario 3: Semantic Search 
 
 - Endpoint: `PUT /api/forum/search/semantic?username={username}&query={query}`
 - Scenario Description: A user makes a search based on waste type.
