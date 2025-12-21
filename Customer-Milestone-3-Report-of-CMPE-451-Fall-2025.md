@@ -670,7 +670,7 @@ We added Profile Picture field for performance considerations. By embedding the 
 - UI/UX Tests: [Link to source code] 
 
 ### Impact Analysis 
-- Coverage: 
+Coverage: The test suite now provides 100% coverage for the Feedback and Report modules in backend. Specifically, it covers the logic for reporting various content types and ensures the Moderator Dashboard correctly filters solved vs. unsolved reports. Additionally, we have added coverage for the enhanced Notification System, verifying that preview snippets are correctly generated and truncated to 255 characters before being served to the client.
 - Bug Detection: 
   - 1. 
   - 2. 
