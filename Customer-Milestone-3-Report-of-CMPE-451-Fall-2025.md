@@ -672,7 +672,7 @@ We added Profile Picture field for performance considerations. By embedding the 
 ### Impact Analysis 
 Coverage: The test suite now provides 100% coverage for the Feedback and Report modules in backend. Specifically, it covers the logic for reporting various content types and ensures the Moderator Dashboard correctly filters solved vs. unsolved reports. Additionally, we have added coverage for the enhanced Notification System, verifying that preview snippets are correctly generated and truncated to 255 characters before being served to the client.
 - Bug Detection: 
-  - 1. 
+  - 1. During Postman testing of the notification endpoint, we discovered that the "Comment Notification" was pulling the username of the commenter instead of the actual Comment Text for the preview snippet. This would have resulted in confusing notifications for users. We corrected the mapping logic to ensure the preview field accurately reflects the start of the comment.
   - 2. 
 - Readiness: 
 
