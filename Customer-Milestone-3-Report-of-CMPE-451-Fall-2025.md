@@ -420,8 +420,77 @@ curl -X PUT "https://waste-less.alibartukonca.org/api/forum/search/semantic?user
 - Badge catalogs and detailed descriptions have been created. Badges are ordered based on their rarity scores to encourage progression.
 - In the Show My Impact section, we aimed to introduce a clear benchmark that allows users to understand their environmental impact more effectively. On this page, users can view their individual waste logs over the past five months as historical data. While tracking their personal progress over time, they can also compare their behavior with global, category-wise consumption data. The chart grows along the -y axis because every unit of waste, even if recycled, still represents an environmental burden. Therefore, a reduction in waste over time indicates positive improvement.
 
-#### Web
+#### Web UI
 
+<table>
+  <tr>
+    <td><img width="400" src="https://github.com/user-attachments/assets/13b00ce7-4626-4c06-912d-3cf62011e23a" /></td>
+    <td><img width="400" src="https://github.com/user-attachments/assets/cd567896-2dbf-4e96-855b-3abcc7b463c9" /></td>
+    <td><img width="400" src="https://github.com/user-attachments/assets/02dd5b1d-78af-44e4-b395-ee99ca4dcbdd" /></td>
+    <td><img width="400" src="https://github.com/user-attachments/assets/f890a992-2f1c-4528-8457-782a5d6c2306" /></td>
+  </tr>
+  <tr>
+    <td>1. Report</td>
+    <td>2. Notifications & Previews</td>
+    <td>3. Feedback</td>
+    <td>4. Moderator Page</td>
+  </tr>
+</table>
+
+- Reporting functionality was fully integrated into the web UI, enabling users to report posts and comments.
+- The Notifications section was extended with new notification types for reports and feedbacks.
+- Notifications now shows previews of object like comment, post text or feedback report texts.
+- Feedback button is added and it opens up feedback creation dialog with feedback types and text sections.
+- A Moderator page was added to support moderation workflows, enabling review and handling of reports.
+
+---
+
+<table>
+  <tr>
+    <td><img width="400" src="https://github.com/user-attachments/assets/ff8e91ee-2756-4ae5-87eb-d742171535c1" /></td>
+    <td><img width="400" src="https://github.com/user-attachments/assets/8a5ab0a3-8ec2-4755-bc6a-d05abfb0035e" /></td>
+    <td><img width="400" src="https://github.com/user-attachments/assets/86924720-2686-431f-a262-a9ec8c627f87" /></td>
+  </tr>
+  <tr>
+    <td>5. Profile Page with Badges</td>
+    <td>6. Reset Password</td>
+    <td>7. Badge Catalog</td>
+  </tr>
+</table>
+
+- The Profile page was redesigned for better placement and to include badges section.
+- Password reset functionality was enabled and made accessible through the web UI.
+- A dedicated Badge Catalog page was introduced, presenting badges in a clear and organized structure.
+
+---
+
+<table>
+  <tr>
+    <td><img width="400" src="https://github.com/user-attachments/assets/c003f106-fdfa-49f5-ba6b-db7ed1c435ca" /></td>
+    <td><img width="400" src="https://github.com/user-attachments/assets/fba5cdb5-9027-4a12-a120-c27a5c691118" /></td>
+  </tr>
+  <tr>
+    <td>8. Challenge Page Grouping</td>
+    <td>9. Waste Type Search Buttons, search UI update </td>
+  </tr>
+</table>
+
+- The Challenge page was restructured to group challenges with separate sections. Cardss has different designs according to their status. If they are inactive and reached to goal they are faded green, and if they didnt reach they are faded red. If the user is attended to a challenge there is a green ring around that challenge but if the challenge is ended and it didnt reach to goal then the ring is red. 
+- There are waste type buttons in feed page to initiate search for specific waste types.
+- Search active mode is now noticably different to with blue puls animations all around with changed color of glass background, search is auto initiated after certain time, cleaning the search box turns off search mode.
+
+---
+
+<table>
+  <tr>
+    <td><img width="400" src="https://github.com/user-attachments/assets/1e44d5f3-c0ec-4c59-957e-c7d3e3d54345" /></td>
+  </tr>
+  <tr>
+    <td>10. Waste Impact</td>
+  </tr>
+</table>
+
+- Waste charts now shows meaningful impact data both for platform and for the specific user.
 
 ### 4.4.2 UX & Accessibility Analysis
 #### 4.4.2.1 Accessibility & Inclusivity: 
