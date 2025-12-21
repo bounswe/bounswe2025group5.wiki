@@ -842,25 +842,25 @@ Mobile Team Member - Responsible for implementing core mobile features, optimizi
 - Maintained high test coverage for all implemented features with comprehensive unit tests
 - Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
 
-Ali Bartu Konca (Backend)
-### Responsibilities
+## Ali Bartu Konca (Backend)
+### 1. Responsibilities
 I was generally responsible for the backend related tasks, namely adding functionality and reviewing/testing code. I also helped with the presentation tasks and release.
 
-### Main Contributions
+### 2. Main Contributions
 - Adding functionality to the backend
 - Reviewing code related to backend development
 - Demo presentation
 - Milestone 3 Documentation
 
 
-### Code-related significant issues
+### 3.1. Code-related significant issues
 | # | Issues |
 | - | - |
 | 1 | [The issue for adding profile picture to posts and notifications](https://github.com/bounswe/bounswe2025group5/issues/823) |
 | 2 | [The issue for adding preview to notifications](https://github.com/bounswe/bounswe2025group5/issues/742) |
 | 3 | [The issue for unit tests](https://github.com/bounswe/bounswe2025group5/issues/836)| 
 
-### Non Code Related significant issues
+### 3.2. Non Code Related significant issues
 | # | Issues |
 | - | - |
 | 1 | [I worked on populating the application with realistic data](https://github.com/bounswe/bounswe2025group5/issues/321) |
@@ -868,7 +868,7 @@ I was generally responsible for the backend related tasks, namely adding functio
 | 3 | [I modified the requests in postman which were later exported to swagger API by Cengiz Bilal Sarı and wrote the API scenerios](https://github.com/bounswe/bounswe2025group5/issues/861)| 
 
 
-### Pull Requests
+### 4. Pull Requests
 | PR | Description |
 | - | - |
 | [#779](https://github.com/bounswe/bounswe2025group5/pull/779) | Reviewed Get comment endpoint PR | 
@@ -880,7 +880,7 @@ I was generally responsible for the backend related tasks, namely adding functio
 | [#842](https://github.com/bounswe/bounswe2025group5/pull/842) | Opened comment preview fix PR | 
 
 
-### Additional Information
+### 5. Additional Information
 I have also presented the app with Yusuf Onur Öksüz. And helped with the release of the final version.
 
 ## Yusuf Onur Öksüz (Mobile)
