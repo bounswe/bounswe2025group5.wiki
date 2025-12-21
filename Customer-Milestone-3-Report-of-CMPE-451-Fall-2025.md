@@ -665,8 +665,8 @@ We added Profile Picture field for performance considerations. By embedding the 
 - Mobile App: [Link to HTML Report] | [Link to XML] 
 
 ### New Test Evidence 
-- Integration Tests: [Link to source code] 
-- End-to-end (E2E) Tests: [Link to source code] 
+- Integration Tests: [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview)
+- End-to-end (E2E) Tests: [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview)
 - UI/UX Tests: [Link to source code] 
 
 ### Impact Analysis 
