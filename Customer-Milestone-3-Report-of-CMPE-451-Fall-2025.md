@@ -242,19 +242,11 @@ If scalability boundaries and assumptions had been defined earlier—even withou
 
 ---
 
-#### Stronger Early Domain Modeling for Activities, Notifications, and Semantic Data
-
-The core data model was initially designed to support feature delivery rather than long-term semantic consistency. As the project evolved, features such as activity logging, notification previews, badge triggers, and semantic search required multiple adjustments to existing schemas and data flows.
-
-A more rigorous domain modeling phase at the beginning—treating activities, notifications, and events as first-class domain concepts—could have reduced schema evolution and refactoring effort. Early alignment on these concepts would have provided a more stable foundation for later integrations such as ActivityStreams 2.0 compliance and semantic search.
-
----
-
 #### Accessibility as a Foundational Design Constraint Rather Than a Later Enhancement
 
-Although accessibility was always a project requirement, many accessibility-related improvements—such as comprehensive screen reader support, dynamic accessibility labels, and automated contrast checking—were implemented in later milestones.
+Although accessibility was always a project requirement, many accessibility-related improvements such as comprehensive screen reader support, dynamic accessibility labels, and automated contrast checking were implemented in later milestones.
 
-If accessibility constraints had been fully integrated into UI and component design from the beginning, fewer UI elements would have required retrofitting. Early enforcement of accessibility principles during design and component creation would have reduced implementation overhead and ensured more consistent coverage across the application.
+If accessibility constraints had been fully integrated into UI and component design from the beginning, fewer UI elements would have required refactoring. Early enforcement of accessibility principles during design and component creation would have reduced implementation overhead and ensured more consistent coverage across the application.
 
 ---
 
@@ -268,13 +260,10 @@ Defining a clear API versioning and evolution strategy at the start—including 
 
 #### Clear Early Agreement on Gamification Style and Mechanics
 
-The gamification approach of the project changed multiple times throughout development, largely due to ambiguity in how mechanics such as challenges, points, badges, and progress feedback were intended to function and be perceived by users. In several cases, customers found the mechanics unclear or unintuitive, leading to redesigns and adjustments in later milestones.
+The gamification approach of the project changed multiple times throughout development, largely due to ambiguity in how mechanics such as challenges, points and progress feedback were intended to function and be perceived by users. In several cases, customers found the mechanics unclear or unintuitive, leading to redesigns and adjustments in later milestones.
 
 This could have been mitigated by establishing a clear and agreed-upon gamification model at the very beginning of the project. Defining the intended style of gamification (e.g., progression-based, competitive, or achievement-driven), its core mechanics, and how it integrates with waste tracking and user motivation would have reduced ambiguity and minimized later revisions. Early validation of this model with customers would have ensured shared understanding and more stable implementation throughout development.
 
----
-
-Overall, these points highlight opportunities for stronger early-stage architectural foresight, clearer domain definitions, and more explicit product semantics. Addressing these aspects earlier would not have changed the project’s goals but would have reduced rework and increased development efficiency in later milestones.
 
 
 # 4. Progress Based on Teamwork 
