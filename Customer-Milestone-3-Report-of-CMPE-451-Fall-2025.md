@@ -1006,7 +1006,23 @@ I am part of the frontend team, and I am responsible for the development of the 
 
 ### 2. Main Contributions: 
 
-For milestone 3, my main contribution was the development of the web frontend side of the project.
+For milestone 3, my main contribution was the development of the web frontend side of the project. In particular, I updated challenge cards and create challenge modal as discussed in meetings and according to updated backend endpoints. Predefined challenge types and logging predefined waste types are introduced for challenges in addition to new point logic. Furthermore, I implemented the comprehensive badge feature for web application. Created badge icons that is being used on both web application and mobile application. Created a badge catalog page and implemented a badge showcase component to enable users to show their earned badges. Moreover, I introduced tabs for edit profile modal and added reset password tab. Thereby, users are able to change their passwords in web application. Lastly, I have consideraqbly improved our application's VoiceOver support and made web application ready for customer demo. Aside these, I have reviewed and tested several PRs from my team members and merged them, proactively discussed important decisions for our project, attended all meetings and labs, and collaborated with my teammates about the project throughout the process.
+
+### 3. Significant Issues:
+
+#### 3.1 Code-Related:
+
+- [#782](https://github.com/bounswe/bounswe2025group5/issues/782): Implementation of reset password feature for the frontend.
+- [#783](https://github.com/bounswe/bounswe2025group5/issues/783): Implementation of predefined challenge types and challenge logs for the frontend.
+- [#800](https://github.com/bounswe/bounswe2025group5/issues/800): Implementation of badge feature for the frontend.
+
+#### 3.2 Non-Code-Related:
+
+- [#763](https://github.com/bounswe/bounswe2025group5/issues/763): Written WCAG 2.1 and i18 parts of Current Compliance Status sections of lab 8 report.
+- [#789](https://github.com/bounswe/bounswe2025group5/issues/789): Written Timeline part in Demo Plan section of Lab 9 report.
+- [#862](https://github.com/bounswe/bounswe2025group5/issues/862): Written UX & Accessibility Analysis part of 4.4 User Interface / User Experience section and WCAG 2.1 part of 4.5 Utilized Standards section in Customer Milestone 3 Report.
+
+### 4. Pull Requests:
 
 # 6. Final Software Release & Setup
 
