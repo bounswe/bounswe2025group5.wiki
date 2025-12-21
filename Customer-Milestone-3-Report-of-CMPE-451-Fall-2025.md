@@ -331,11 +331,11 @@ curl -X POST "https://waste-less.alibartukonca.org/api/feedback" \
 
 #### Scenario 3: Semantic Search 
 
-- Endpoint: `PUT /api/forum/search/semantic?username={username}&query={query}`
+- Endpoint: `GET /api/forum/search/semantic?username={username}&query={query}`
 - Scenario Description: A user makes a search based on waste type.
 - The Request: 
 ```
-curl -X PUT "https://waste-less.alibartukonca.org/api/forum/search/semantic?username=CuriousBartu&query=Plastic" \
+curl -X GET "https://waste-less.alibartukonca.org/api/forum/search/semantic?username=CuriousBartu&query=Plastic" \
      -H "Authorization: Bearer USER_JWT_TOKEN" \
      -H "Content-Type: application/json" 
 ```
