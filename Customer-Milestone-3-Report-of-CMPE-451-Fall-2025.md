@@ -561,7 +561,7 @@ For this milestone, I focused on improving the notification system with content 
 |-------------|---------------|
 | Added content previews to notifications and integrated new backend endpoints for notification previews. | [issue](https://github.com/bounswe/bounswe2025group5/issues/776) |
 | Updated challenge page to clearly distinguish active/inactive challenges and disabled actions for inactive ones. | [issue](https://github.com/bounswe/bounswe2025group5/issues/820) |
-| Optimized profile photo fetching by reducing repetitive API calls (~70% reduction). | [pr](https://github.com/bounswe/bounswe2025group5/pull/848) |
+| Updated moderator page design and improved its functionality. | [issue](https://github.com/bounswe/bounswe2025group5/issues/839) |
 
 ##### Documentation and Management Related Significant Issues  
 | Issue Explanation | Issue Link |
