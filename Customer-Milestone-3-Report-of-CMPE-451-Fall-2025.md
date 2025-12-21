@@ -672,7 +672,9 @@ We added Profile Picture field for performance considerations. By embedding the 
 
 ### Impact Analysis 
 Coverage: The test suite now provides 100% coverage for the Feedback and Report modules in backend. Specifically, it covers the logic for reporting various content types and ensures the Moderator Dashboard correctly filters solved vs. unsolved reports. Additionally, we have added coverage for the enhanced Notification System, verifying that preview snippets are correctly generated and truncated to 255 characters before being served to the client.
+
 Coverage in mobile team perspective: The current test suite provides comprehensive coverage across the core user journey, spanning from initial authentication and guest access to complex social interactions and environmental goal tracking. By validating the ProfileScreen across 21 distinct scenarios, we have ensured that data-heavy components remain resilient during loading states, API failures, and empty data returns. The inclusion of specialized utility tests for badgeUtils further guarantees that the gamification logic remains consistent regardless of backend naming conventions. Additionally, the coverage of the WasteGoalScreen and ReportModal ensures that both the primary functional features and the community safety tools are verified for logic accuracy and localization support. This multi-layered approach ensures that critical path regressions are caught early, maintaining a stable and accessible experience for both guest and authenticated users.
+
 For Frontend:
 Unit/Integration (Vitest)
 Scope: React components, hooks, and utilities (form validation, i18n, layout guards, feed/challenge UI pieces).
