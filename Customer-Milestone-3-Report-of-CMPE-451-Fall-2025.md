@@ -353,7 +353,7 @@ curl -X PUT "https://waste-less.alibartukonca.org/api/forum/search/semantic?user
 ### 4.4.1 Artifacts 
 #### 4.4.1.1 Link to Frontend Code: 
 - Mobile UI Implementation: [repo](https://github.com/bounswe/bounswe2025group5/tree/main/mobile)    
-- 
+- Web UI Implementation: [repo](https://github.com/bounswe/bounswe2025group5/tree/main/frontend)
 
 #### 4.4.1.2 Screenshots: 
 
@@ -419,6 +419,8 @@ curl -X PUT "https://waste-less.alibartukonca.org/api/forum/search/semantic?user
 - The Change Password feature has been enabled and is now available to users.
 - Badge catalogs and detailed descriptions have been created. Badges are ordered based on their rarity scores to encourage progression.
 - In the Show My Impact section, we aimed to introduce a clear benchmark that allows users to understand their environmental impact more effectively. On this page, users can view their individual waste logs over the past five months as historical data. While tracking their personal progress over time, they can also compare their behavior with global, category-wise consumption data. The chart grows along the -y axis because every unit of waste, even if recycled, still represents an environmental burden. Therefore, a reduction in waste over time indicates positive improvement.
+
+#### Web
 
 
 ### 4.4.2 UX & Accessibility Analysis
