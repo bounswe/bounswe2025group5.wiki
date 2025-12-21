@@ -965,7 +965,7 @@ Mobile Team Member - Responsible for implementing core mobile features, managing
 
 2. **[#760](https://github.com/bounswe/bounswe2025group5/issues/760)**: Requirements review & acceptance planning. Distributed lab tasks and written my section of "write user experience assessment"
 
-3. **[#863](https://github.com/bounswe/bounswe2025group5/issues/863)**: Written Milestone 3 report section 3.4 and 3.6 
+3. **[#863](https://github.com/bounswe/bounswe2025group5/issues/863)**: Written Milestone 3 report section 3.4, 3.6 and 4.6 (it is in a different issue)
 
 ### 4. Pull Requests
 
