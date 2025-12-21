@@ -541,7 +541,68 @@ We added Profile Picture field for performance considerations. Got rid of many r
 
 # 5. Individual Contributions 
 
-## Abdurrahman Arslan (Frontend)
+## Abdurrahman Arslan
+
+### Member  
+Abdurrahman Arslan, Group 5, Frontend Team  
+
+### Responsibilities  
+- I continued to be primarily responsible for frontend implementation, UI/UX consistency, and standardization across the application. During this milestone, my focus shifted more towards refining existing features, improving usability, performance optimization, and ensuring alignment with acceptance criteria. I worked closely with backend changes (new endpoints), reviewed and tested multiple PRs, and contributed to acceptance planning and documentation while maintaining overall design coherence across pages.
+
+- **Main contributions:**  
+For this milestone, I focused on improving the notification system with content previews, refining UI consistency (especially in feed, challenge, moderator, and report-related views), and performing a major UI makeover for better clarity and interaction feedback. I optimized frontend performance by reducing repetitive API calls, implemented fallbacks for invalid media, and improved challenge state visibility. Additionally, I actively reviewed, tested, and coordinated PRs, resolved conflicts, and contributed to acceptance planning and criteria documentation.
+
+---
+
+#### Issues  
+
+##### Code-Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Added content previews to notifications and integrated new backend endpoints for notification previews. | [issue](https://github.com/bounswe/bounswe2025group5/issues/776) |
+| Updated challenge page to clearly distinguish active/inactive challenges and disabled actions for inactive ones. | [issue](https://github.com/bounswe/bounswe2025group5/issues/820) |
+| Optimized profile photo fetching by reducing repetitive API calls (~70% reduction). | [pr](https://github.com/bounswe/bounswe2025group5/pull/848) |
+
+##### Documentation and Management Related Significant Issues  
+| Issue Explanation | Issue Link |
+|-------------|---------------|
+| Wrote Acceptance Planning and Acceptance Criteria as part of Lab 8. | [document](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) |
+
+---
+
+## Pull Requests
+
+### Created / Contributed by Me  
+
+| PR Explanation | PR Link |
+|----------------|---------|
+| Reviewed, tested, and merged report functionality PR; updated report button design for UI consistency. | [pr](https://github.com/bounswe/bounswe2025group5/pull/775) |
+| Implemented notification content previews using new backend endpoints. | [pr](https://github.com/bounswe/bounswe2025group5/pull/777) |
+| Added fallback images for posts and profile photos. | [pr](https://github.com/bounswe/bounswe2025group5/pull/818) |
+| Updated challenge page UI and behavior for active/inactive challenges; included broader UI improvements. | [pr](https://github.com/bounswe/bounswe2025group5/pull/819) |
+| Major UI makeover on feed page (search mode distinctions, animated post cards, improved comment section). | [pr](https://github.com/bounswe/bounswe2025group5/pull/819) |
+| Updated moderator page design and functionality. | [pr](https://github.com/bounswe/bounswe2025group5/pull/837) |
+| Added waste-type-specific button to feed page. | [pr](https://github.com/bounswe/bounswe2025group5/pull/846) |
+| Performance optimization for profile photo API calls. | [pr](https://github.com/bounswe/bounswe2025group5/pull/848) |
+
+---
+
+### Reviewed / Modified / Merged by Me  
+
+| PR Explanation | PR Link |
+|----------------|---------|
+| Reviewed, tested, and merged PR related to report functionality. | [pr](https://github.com/bounswe/bounswe2025group5/pull/775) |
+| Reviewed and merged PR after testing and validation. | [pr](https://github.com/bounswe/bounswe2025group5/pull/797) |
+| Reviewed PR, requested changes, and resolved conflicts related to timing and comparison logic. | [pr](https://github.com/bounswe/bounswe2025group5/pull/814) |
+| Reviewed and tested PR, applied minor changes, and postponed merge pending team discussion. | [pr](https://github.com/bounswe/bounswe2025group5/pull/817) |
+
+---
+
+### Other Works  
+| Explanation | Link |
+|----------------|---------|
+| Contributed to Acceptance Planning and Criteria documentation for Lab 8. | [document](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) |
+
 
 ## Serdar Bahar (Mobile)
 
