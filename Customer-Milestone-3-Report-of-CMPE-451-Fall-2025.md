@@ -258,7 +258,7 @@ During our final milestone demo, we presented the fully realised WasteLess platf
 - **Not Started:** 
     * **2.5 [Eco-Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#25-eco-requirements):** 2.5.1
     * **2.2 [Scalability Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#22-scalability-requirements):** 2.2.1
-
+    * **2.4 [Portability & Compatibility Requirements](https://github.com/bounswe/bounswe2025group5/wiki/Requirements-of-CMPE451#24-portability--compatibility-requirements):** 2.4.4
 ## 4.3 API Endpoints 
 
 ### API Documentation 
