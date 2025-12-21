@@ -549,24 +549,18 @@ Since the design phase of our application, we have aimed to met several guidelin
 | **2.1.2.9** Navigational components shall be placed consistently through web pages. | [**3.2.3 Consistent Navigation:**](https://www.w3.org/TR/WCAG21/#consistent-navigation) Navigational mechanisms that are repeated on multiple web pages within a set of web pages occur in the same relative order each time they are repeated, unless a change is initiated by the user. |
 | **2.4 Portability & Compatibility Requirements** |
 | **2.4.3** The platform shall support screen readers such as NonVisual Desktop Access (NVDA) and VoiceOver. | [**4.1.2 Name, Role, Value:**](https://www.w3.org/TR/WCAG21/#name-role-value) For all user interface components, the name and role can be programmatically determined; states, properties, and values that can be set by the user can be programmatically set; and notification of changes to these items is available to user agents, including assistive technologies. |
-
 #### 4.5.1.2 ActivityStreams 2.0
 
-We have aimed to follow the core recommendations of the W3C ActivityStreams 2.0 standard for activity logging and notifications. We focused on practical, internal compatibility with ActivityStreams type consumers. Each logged activity consistently includes an `@context`, a top-level `type`, structured `actor` and `object` entities, and a `published` timestamp.
+We have aimed to follow the core recommendations of the W3C ActivityStreams 2.0 standard for activity logging and notifications. Each logged activity consistently includes an `@context`, a top-level `type`, structured `actor` and `object` entities, and a `published` timestamp. By  using unique identifiers for the objects of logs we can find the exact object with no problem. We also build the logs and notifications so that they all have the same structure.
 
-Although the current implementation is compliant for an internal system, some interoperability recommendations are not strictly enforced. These include using IRIs for identifiers, omitting `null` properties in serialized JSON, and validating activity types against the official ActivityStreams vocabulary. These deviations are intentional and acceptable within a closed-system, where activities are used by internal logging and notification  rather than external services.
-
-| Requirement | ActivityStreams / JSON-LD Reference |
+| Requirement | ActivityStreams Reference |
 |-------------|------------------------------------|
 | **1. Context and Core Properties** | Activities include `@context`, `type`, `actor`, `object`, and `published`, matching the ActivityStreams core activity structure. |
 | **2. Timestamp Format** | The `published` field is generated in ISO-8601 format using the Java `Instant` API, satisfying temporal representation requirements. |
-| **3. Omission of Null Properties** | JSON-LD best practices recommend omitting absent properties rather than serializing `null`. The current implementation may emit `null` values (e.g., `target`) but this does not impact internal consumers. |
-| **4. Identifier Representation** | ActivityStreams favors IRIs or `@id` values for identifying actors and objects. The implementation uses application-level identifiers (e.g., usernames), which is sufficient for internal use |
-| **5. Activity Type Vocabulary** | Activity types are passed as free-form strings rather than validated against the ActivityStreams vocabulary. This provides flexibility but reduces strict semantic compliance. |
-| **6. Serialization Configuration** | A default Jackson `ObjectMapper` is used. |
-| **7. Error Handling and Logging** | Errors during activity logging are caught and logged, ensuring system robustness. |
-| **8. Notification Integration** | Activities are correctly translated into persistent user notifications, preserving a clear link between activity events and user-facing updates. |
-
+| **3. Identifier Representation** | Our implementation uses unique identifiers for logs |
+| **4. Serialization Configuration** | A Jackson `ObjectMapper` is used, ensuring the same structure for all notifications and logs |
+| **5. Error Handling and Logging** | Errors during activity logging are caught and logged, ensuring system robustness. |
+| **6. Notification Integration** | Activities are correctly translated into persistent user notifications, preserving a clear link between activity events and user-facing updates. |
 
 
 #### 4.5.1.3 Internationalization (i18n) Standards
@@ -602,7 +596,7 @@ We have already did some work on this standard in previous milestone. The detail
 ***Reasoning:***
 We introduced a preview field to capture a description of events. This fulfills the standard’s requirement for the summary property, which is intended to provide a human-readable description of an activity. This allows our system to present "human interpretation" data alongside machine-readable JSON-LD.
 
-We added Profile Picture field for performance considerations. Got rid of many requests coming from frontend to load the profile pictures.
+We added Profile Picture field for performance considerations. By embedding the profile pictures in the notifications, we eliminated many unnecessary requests coming from frontend to load the profile pictures.
 
 ## 4.6 Testing & Quality Assurance 
 
