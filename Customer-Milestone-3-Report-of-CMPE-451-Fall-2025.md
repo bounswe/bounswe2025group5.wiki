@@ -584,6 +584,9 @@ For this milestone, I focused on improving the notification system with content 
 | Updated moderator page design and functionality. | [pr](https://github.com/bounswe/bounswe2025group5/pull/837) |
 | Added waste-type-specific button to feed page. | [pr](https://github.com/bounswe/bounswe2025group5/pull/846) |
 | Performance optimization for profile photo API calls. | [pr](https://github.com/bounswe/bounswe2025group5/pull/848) |
+| Expand the unit test coverage and update the ones that are failing because of changes | [pr](https://github.com/bounswe/bounswe2025group5/pull/850) |
+| Merge to main | [pr](https://github.com/bounswe/bounswe2025group5/pull/853) |
+| Expand unit test coverage and update the ones that are failing | [pr](https://github.com/bounswe/bounswe2025group5/pull/827) |
 
 ---
 
@@ -591,10 +594,14 @@ For this milestone, I focused on improving the notification system with content 
 
 | PR Explanation | PR Link |
 |----------------|---------|
-| Reviewed, tested, and merged PR related to report functionality. | [pr](https://github.com/bounswe/bounswe2025group5/pull/775) |
-| Reviewed and merged PR after testing and validation. | [pr](https://github.com/bounswe/bounswe2025group5/pull/797) |
-| Reviewed PR, requested changes, and resolved conflicts related to timing and comparison logic. | [pr](https://github.com/bounswe/bounswe2025group5/pull/814) |
-| Reviewed and tested PR, applied minor changes, and postponed merge pending team discussion. | [pr](https://github.com/bounswe/bounswe2025group5/pull/817) |
+| Reviewed, tested and merged PR related to report functionality. | [pr](https://github.com/bounswe/bounswe2025group5/pull/775) |
+| Reviewed, tested and merged PR of voicover compatibility works. | [pr](https://github.com/bounswe/bounswe2025group5/pull/851) |
+| Reviewed, tested and merged PR of challenge type update | [pr](https://github.com/bounswe/bounswe2025group5/pull/797) |
+| Reviewed PR, requested changes with visual feedback, resolved branching timing caused conflicts and merged. Reset password feature. | [pr](https://github.com/bounswe/bounswe2025group5/pull/814) |
+| Reviewed and tested PR, applied minor changes, and postponed merge pending team discussion. Badge feature works. | [pr](https://github.com/bounswe/bounswe2025group5/pull/817) |
+| Review, test and merged web icon implementation | [pr](https://github.com/bounswe/bounswe2025group5/pull/847) |
+| Reviewed, tested and merged waste impact implementation work | [pr](https://github.com/bounswe/bounswe2025group5/pull/831) |
+ 
 
 ---
 
@@ -602,6 +609,7 @@ For this milestone, I focused on improving the notification system with content 
 | Explanation | Link |
 |----------------|---------|
 | Contributed to Acceptance Planning and Criteria documentation for Lab 8. | [document](https://github.com/bounswe/bounswe2025group5/wiki/Lab-8:-Requirements-Review-&-Acceptance-Planning) |
+| Hot fixes for build errors and failing tests | [pr](https://github.com/bounswe/bounswe2025group5/pull/857) |
 
 
 ## Serdar Bahar (Mobile)
