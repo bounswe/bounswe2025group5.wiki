@@ -842,7 +842,46 @@ Mobile Team Member - Responsible for implementing core mobile features, optimizi
 - Maintained high test coverage for all implemented features with comprehensive unit tests
 - Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
 
-## Ali Bartu Konca (Backend)
+Ali Bartu Konca (Backend)
+### Responsibilities
+I was generally responsible for the backend related tasks, namely adding functionality and reviewing/testing code. I also helped with the presentation tasks and release.
+
+### Main Contributions
+- Adding functionality to the backend
+- Reviewing code related to backend development
+- Demo presentation
+- Milestone 3 Documentation
+
+
+### Code-related significant issues
+| # | Issues |
+| - | - |
+| 1 | [The issue for adding profile picture to posts and notifications](https://github.com/bounswe/bounswe2025group5/issues/823) |
+| 2 | [The issue for adding preview to notifications](https://github.com/bounswe/bounswe2025group5/issues/742) |
+| 3 | [The issue for unit tests](https://github.com/bounswe/bounswe2025group5/issues/836)| 
+
+### Non Code Related significant issues
+| # | Issues |
+| - | - |
+| 1 | [I worked on populating the application with realistic data](https://github.com/bounswe/bounswe2025group5/issues/321) |
+| 2 | [I wrote the Activity Streams 2.0 Compliance for the Utilized Standards section in milestone 3 report ](https://github.com/bounswe/bounswe2025group5/issues/862?issue=bounswe%7Cbounswe2025group5%7C864) |
+| 3 | [I modified the requests in postman which were later exported to swagger API by Cengiz Bilal Sarı and wrote the API scenerios](https://github.com/bounswe/bounswe2025group5/issues/861)| 
+
+
+### Pull Requests
+| PR | Description |
+| - | - |
+| [#779](https://github.com/bounswe/bounswe2025group5/pull/779) | Reviewed Get comment endpoint PR | 
+| [#781](https://github.com/bounswe/bounswe2025group5/pull/781) | Reviewed feedback PR | 
+| [#799](https://github.com/bounswe/bounswe2025group5/pull/799) | Opened notification review PR and added notifications to reports and feedbacks | 
+| [#810](https://github.com/bounswe/bounswe2025group5/pull/810) | Reviewed challenge badge trigger PR | 
+| [#815](https://github.com/bounswe/bounswe2025group5/pull/815) | Opened profile picture field in notifications and posts PR | 
+| [#834](https://github.com/bounswe/bounswe2025group5/pull/834) | Reviewed unit tests PR | 
+| [#842](https://github.com/bounswe/bounswe2025group5/pull/842) | Opened comment preview fix PR | 
+
+
+### Additional Information
+I have also presented the app with Yusuf Onur Öksüz. And helped with the release of the final version.
 
 ## Yusuf Onur Öksüz (Mobile)
 
