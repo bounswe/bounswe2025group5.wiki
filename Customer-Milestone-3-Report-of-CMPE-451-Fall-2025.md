@@ -662,12 +662,12 @@ We added Profile Picture field for performance considerations. By embedding the 
 ### Test Execution Reports 
 - Backend API: [HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [XMLs](https://github.com/bounswe/bounswe2025group5/tree/main/reports/backend_xmls)
 - Web App: [Link to HTML Report] | [Link to XML] 
-- Mobile App: [Link to HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [Link to XML](https://github.com/bounswe/bounswe2025group5/blob/main/reports/mobile-junit.xml) 
+- Mobile App: [HTML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/site/surefire-report.html) | [XML Report](https://github.com/bounswe/bounswe2025group5/blob/main/reports/mobile-junit.xml) 
 
 ### New Test Evidence 
 - Integration Tests: [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview)
 - End-to-end (E2E) Tests: [Postman](https://www.postman.com/cmpe352-backend/zero-waste/overview)
-- UI/UX Tests: [Link to source code] 
+- UI/UX Tests: [Link to source code] [FeedbackModal](https://github.com/bounswe/bounswe2025group5/blob/main/mobile/__tests__/FeedbackModal.test.tsx), [BadgeUtils](https://github.com/bounswe/bounswe2025group5/blob/main/mobile/__tests__/BadgeUtils.test.ts), [ColorContrast](https://github.com/bounswe/bounswe2025group5/blob/main/mobile/__tests__/ColorContrast.test.tsx)
 
 ### Impact Analysis 
 Coverage: The test suite now provides 100% coverage for the Feedback and Report modules in backend. Specifically, it covers the logic for reporting various content types and ensures the Moderator Dashboard correctly filters solved vs. unsolved reports. Additionally, we have added coverage for the enhanced Notification System, verifying that preview snippets are correctly generated and truncated to 255 characters before being served to the client.
