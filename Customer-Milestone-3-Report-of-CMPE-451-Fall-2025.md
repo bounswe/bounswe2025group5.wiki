@@ -853,14 +853,16 @@ I was generally responsible for the backend related tasks, namely adding functio
 - Milestone 3 Documentation
 
 
-### 3.1. Code-related significant issues
+### 3. Significant Issues
+
+#### 3.1 Code-Related Issues
 | # | Issues |
 | - | - |
-| 1 | [The issue for adding profile picture to posts and notifications](https://github.com/bounswe/bounswe2025group5/issues/823) |
-| 2 | [The issue for adding preview to notifications](https://github.com/bounswe/bounswe2025group5/issues/742) |
-| 3 | [The issue for unit tests](https://github.com/bounswe/bounswe2025group5/issues/836)| 
+| 1 | [Adding profile picture to posts and notifications](https://github.com/bounswe/bounswe2025group5/issues/823) |
+| 2 | [Adding preview to notifications](https://github.com/bounswe/bounswe2025group5/issues/742) |
+| 3 | [Reviewing unit tests](https://github.com/bounswe/bounswe2025group5/issues/836)| 
 
-### 3.2. Non Code Related significant issues
+#### 3.2 Non Code Related significant issues
 | # | Issues |
 | - | - |
 | 1 | [I worked on populating the application with realistic data](https://github.com/bounswe/bounswe2025group5/issues/321) |
