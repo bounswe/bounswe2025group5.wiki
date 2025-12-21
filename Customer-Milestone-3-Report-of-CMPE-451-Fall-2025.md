@@ -834,7 +834,6 @@ Mobile Team Member - Responsible for implementing core mobile features, optimizi
 - Actively participated in mobile team coordination and code review processes
 - Contributed to milestone demo preparation through demo data strategy planning
 - Maintained high test coverage for all implemented features with comprehensive unit tests
-- Focused on performance optimization resulting in measurable improvements in app responsiveness and reduced network bandwidth usage
 
 ## Ali Bartu Konca (Backend)
 ### 1. Responsibilities
