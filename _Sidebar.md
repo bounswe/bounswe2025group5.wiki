@@ -77,7 +77,6 @@
 ## 📌 CMPE451 Project
 
   - [Requirements](Requirements-of-CMPE451)
-  - [Scenarios](Project-Scenarios-For-CMPE451)
   - [Elicitation Questions](ElicitationQuestions-For-CMPE451)
   - [Use Case Diagrams](UseCaseDiagram-of-CMPE451)
   - [Class UML Diagram](ClassUMLDiagram-of-CMPE451)
